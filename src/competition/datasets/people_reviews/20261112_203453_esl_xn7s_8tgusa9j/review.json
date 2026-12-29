@@ -1,0 +1,142 @@
+{
+  "source_session": "src/competition/datasets/street_A/20261112_203453_esl_xn7s",
+  "reviewed_at": "2026-11-12T20:40:59.315140",
+  "images": [
+    {
+      "path": "src/competition/datasets/street_A/20261112_203453_esl_xn7s/images/00001_20261112_203456_954434.png",
+      "sha256": "e72897a40b426bf7c7fbb62fb73ccc400b216ff49b4d96bc833cc1efb46cced6",
+      "width": 640,
+      "height": 480
+    },
+    {
+      "path": "src/competition/datasets/street_A/20261112_203453_esl_xn7s/images/00002_20261112_203457_490837.png",
+      "sha256": "157cddc8cb7ff102151b45352f00aee8f47be988ef68294229a4d3725c43aa1f",
+      "width": 640,
+      "height": 480
+    },
+    {
+      "path": "src/competition/datasets/street_A/20261112_203453_esl_xn7s/images/00003_20261112_203458_738693.png",
+      "sha256": "2675df9e20b31b9a1a63e8d8406fcee79cd20ae51c74928060607dfa53566930",
+      "width": 640,
+      "height": 480
+    },
+    {
+      "path": "src/competition/datasets/street_A/20261112_203453_esl_xn7s/images/00004_20261112_203459_207772.png",
+      "sha256": "22868abe0d40bb0e407578908ea067cde681d3c22e1d8564aebaa9780fe9c23f",
+      "width": 640,
+      "height": 480
+    },
+    {
+      "path": "src/competition/datasets/street_A/20261112_203453_esl_xn7s/images/00005_20261112_203459_673149.png",
+      "sha256": "a40a15dd9bbb4bb4796f02e128b9d1eb4e3fc48673e148d6f0ff894b1af736ee",
+      "width": 640,
+      "height": 480
+    },
+    {
+      "path": "src/competition/datasets/street_A/20261112_203453_esl_xn7s/images/00006_20261112_203459_883096.png",
+      "sha256": "0cc320d837074f520e11e5f38d3fe3199acf67c081b8db2b0ccb89a2e298435b",
+      "width": 640,
+      "height": 480
+    },
+    {
+      "path": "src/competition/datasets/street_A/20261112_203453_esl_xn7s/images/00007_20261112_203516_267449.png",
+      "sha256": "a309aa032bc8bc255a08787dfb8c5afc6610f47629dd5c52e20c877da347bf19",
+      "width": 640,
+      "height": 480
+    },
+    {
+      "path": "src/competition/datasets/street_A/20261112_203453_esl_xn7s/images/00008_20261112_203516_745373.png",
+      "sha256": "7018ffc0fd0ec04acc1db88dce44407c317c731c87d2ca7a672e188403776196",
+      "width": 640,
+      "height": 480
+    },
+    {
+      "path": "src/competition/datasets/street_A/20261112_203453_esl_xn7s/images/00009_20261112_203547_065449.png",
+      "sha256": "7596e870bd5de6b0c2b075d8dcc8fd0d0cb26624863715c96ba7066a5f88378c",
+      "width": 640,
+      "height": 480
+    },
+    {
+      "path": "src/competition/datasets/street_A/20261112_203453_esl_xn7s/images/00010_20261112_203548_601021.png",
+      "sha256": "0addc6bb2ebf74690b8f609fc351c803d5fa8f878b7ce78a650d3539699b9cd1",
+      "width": 640,
+      "height": 480
+    },
+    {
+      "path": "src/competition/datasets/street_A/20261112_203453_esl_xn7s/images/00011_20261112_203550_096815.png",
+      "sha256": "90d6885d0f5fd94f28abd34ece1e6f09abbd96352ed643a80b9d9207730b9a0f",
+      "width": 640,
+      "height": 480
+    },
+    {
+      "path": "src/competition/datasets/street_A/20261112_203453_esl_xn7s/images/00012_20261112_203553_431157.png",
+      "sha256": "ea9363c98da34712edb2afce51db0fe44ca445d783fa376d6e991ab6483061ec",
+      "width": 640,
+      "height": 480
+    },
+    {
+      "path": "src/competition/datasets/street_A/20261112_203453_esl_xn7s/images/00013_20261112_203609_882608.png",
+      "sha256": "6bac74d5cd7e912faf60695ca2a31852889763ccedc4f72479dcffdd00577eee",
+      "width": 640,
+      "height": 480
+    },
+    {
+      "path": "src/competition/datasets/street_A/20261112_203453_esl_xn7s/images/00014_20261112_203610_450012.png",
+      "sha256": "1806a2452dbce200bd7991f1593c54324ba902dcce1a8f29fd6ee31c288a622b",
+      "width": 640,
+      "height": 480
+    },
+    {
+      "path": "src/competition/datasets/street_A/20261112_203453_esl_xn7s/images/00015_20261112_203611_204076.png",
+      "sha256": "ec10c1ed5f191d582a5ba3dc7a9706802cdd81ba1d3277cb0a30c7986770d41c",
+      "width": 640,
+      "height": 480
+    },
+    {
+      "path": "src/competition/datasets/street_A/20261112_203453_esl_xn7s/images/00016_20261112_203626_753248.png",
+      "sha256": "d7cc9b039b1dc1383e65f6347abbe7e681ea0c37381de3853a1cf2a37cd59b1a",
+      "width": 640,
+      "height": 480
+    },
+    {
+      "path": "src/competition/datasets/street_A/20261112_203453_esl_xn7s/images/00017_20261112_203627_258492.png",
+      "sha256": "f21be3f8365cfe4339aa74b26e0faadd70b62fcdd576638c5fb66c4415a67b5a",
+      "width": 640,
+      "height": 480
+    },
+    {
+      "path": "src/competition/datasets/street_A/20261112_203453_esl_xn7s/images/00018_20261112_203648_193234.png",
+      "sha256": "06f34f446b1c2f1cdc6d62fe3be9425d188aaeaa34d41e09ca7db1b1ebdd4061",
+      "width": 640,
+      "height": 480
+    },
+    {
+      "path": "src/competition/datasets/street_A/20261112_203453_esl_xn7s/images/00019_20261112_203648_526740.png",
+      "sha256": "d9bff51979171062af0cf06839acbc048832e6e0ec3252b8b4616ed677fb8b31",
+      "width": 640,
+      "height": 480
+    },
+    {
+      "path": "src/competition/datasets/street_A/20261112_203453_esl_xn7s/images/00020_20261112_203648_836714.png",
+      "sha256": "b99648b5a213f2b83f8e715cc82fe701cd66f0d86a6a90c712ce7db2c8ee7b20",
+      "width": 640,
+      "height": 480
+    }
+  ],
+  "image_count": 20,
+  "unique_sha256_count": 20,
+  "annotation_status": "pending",
+  "model_trained": false,
+  "observations": [
+    "640x480，20张均可解码",
+    "主要是同一人偶摆法的距离/角度变化，不能随机分相邻帧评估泛化",
+    "前排可见3个正面人偶及2个白色人形轮廓；后者是否计数、社区/非社区依据尚待用户确认",
+    "背景真实工作人员及远处人偶的标注范围需确认"
+  ],
+  "split_constraint": "保持整个采集场次/相同人偶摆法在同一个集合；测试另采新摆法",
+  "pending_questions": [
+    "白色轮廓是否人偶背面，是否计入人数",
+    "社区/非社区判定依据",
+    "任务统计区域及远处人偶是否属于当前街区"
+  ]
+}
