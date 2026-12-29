@@ -1,0 +1,73 @@
+{
+  "scope": "saved_frames_offline_not_field_performance",
+  "torch_threads": 2,
+  "run_dir": "/home/mowen/newznzc_ws/people_training/field_reviews/20261126_vehicle_as_person/latency_comparison/20261126_023534",
+  "rows": [
+    {
+      "mode": "baseline_warmup",
+      "elapsed_s": 7.265,
+      "community": 1,
+      "non_community": 2,
+      "vehicles": 1,
+      "vehicle_check_ms": [
+        null,
+        null
+      ]
+    },
+    {
+      "mode": "corrected_warmup",
+      "elapsed_s": 6.564,
+      "community": 1,
+      "non_community": 1,
+      "vehicles": 1,
+      "vehicle_check_ms": [
+        647.0,
+        2176.04
+      ]
+    },
+    {
+      "mode": "baseline",
+      "elapsed_s": 3.536,
+      "community": 1,
+      "non_community": 2,
+      "vehicles": 1,
+      "vehicle_check_ms": [
+        null,
+        null
+      ]
+    },
+    {
+      "mode": "corrected",
+      "elapsed_s": 4.11,
+      "community": 1,
+      "non_community": 1,
+      "vehicles": 1,
+      "vehicle_check_ms": [
+        472.45,
+        429.3
+      ]
+    },
+    {
+      "mode": "baseline",
+      "elapsed_s": 3.579,
+      "community": 1,
+      "non_community": 2,
+      "vehicles": 1,
+      "vehicle_check_ms": [
+        null,
+        null
+      ]
+    },
+    {
+      "mode": "corrected",
+      "elapsed_s": 4.355,
+      "community": 1,
+      "non_community": 1,
+      "vehicles": 1,
+      "vehicle_check_ms": [
+        424.04,
+        432.28
+      ]
+    }
+  ]
+}

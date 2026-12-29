@@ -1,0 +1,34 @@
+{
+  "scope": "offline_saved_field_frames_and_development_regression_not_new_live_test",
+  "worker_file": "src/competition/scripts/task_worker.py",
+  "worker_sha256": "e2c86ff9c0477d24dc8672d55e2b356a7aff81a6ac9668feb3402d90bbf7c1f8",
+  "regression_images": 282,
+  "before_counts_match": 279,
+  "after_counts_match": 279,
+  "all_original_counts_unchanged": true,
+  "true_noncommunity_boxes_removed": 0,
+  "saved_A1_frames_corrected": 5,
+  "six_point_vehicles_unchanged": true,
+  "other_five_point_people_unchanged": true,
+  "unit_tests": {
+    "command": "python3 -B src/competition/test/test_task_worker.py SingleBucketConsensusTest ParkingAggregationTest ResultPresentationTest PeopleVehicleConfusionTest",
+    "passed": 16,
+    "exit_code": 0
+  },
+  "navigation_checks": {
+    "command": "COMPETITION_LOG_DIR=/tmp/competition_people_vehicle_check_20261126 bash src/competition/run.sh test",
+    "exit_code": 0
+  },
+  "protected_files_unchanged_now": true,
+  "corrected_image": "/home/mowen/newznzc_ws/people_training/field_reviews/20261126_vehicle_as_person/worker_replay/20261126_023358/annotated/001_street_A_1_result.jpg",
+  "warm_two_thread_A1_latency_s": {
+    "baseline": [
+      3.536,
+      3.579
+    ],
+    "corrected": [
+      4.11,
+      4.355
+    ]
+  }
+}

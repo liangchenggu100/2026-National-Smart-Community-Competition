@@ -1,0 +1,6 @@
+{
+  "people_training/latest_people.json": "6d6cb2b1b14c531b07c19858a77915d5a4748157fb3e217c7ba40d501b3756cb",
+  "vision_training/latest_bike_state.json": "10b572aaf4ae8670df3924ee8d4c0a55c226389531cafb1a2282336e0b95cee6",
+  "vision_training/latest_bike_presence.json": "958b898bd498b26283690433d6e078854ff7cd5ec528b00b9b5f3439294f6f57",
+  "people_training/models/people/20261122_165207_16qjv8yw/model.torchscript.pt": "bd745e8c7ba1481cd9991f0cd7d557d6e450fce0694a9f68ec859e2162d23d85"
+}

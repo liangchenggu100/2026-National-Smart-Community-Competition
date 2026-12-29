@@ -1,0 +1,73 @@
+{
+  "run_dir": "/home/mowen/newznzc_ws/people_training/field_reviews/20261126_vehicle_as_person/worker_replay/20261126_023358",
+  "source": "/home/mowen/newznzc_ws/src/competition/runs/20261126_020958",
+  "scope": "saved_field_images_replay_not_new_live_test",
+  "rows": [
+    {
+      "tag": "street_A_1",
+      "before": "A街区第1点社区1人，非社区2人；A街区有1辆非机动车违停",
+      "after": "A街区第1点社区1人，非社区1人；A街区有1辆非机动车违停",
+      "vehicle_count_unchanged": true,
+      "people_count_unchanged": false,
+      "elapsed_s": 10.923,
+      "annotated": [
+        "annotated/001_street_A_1_result.jpg"
+      ]
+    },
+    {
+      "tag": "street_A_2",
+      "before": "A街区第2点社区3人，非社区0人；A街区有1辆非机动车违停",
+      "after": "A街区第2点社区3人，非社区0人；A街区有1辆非机动车违停",
+      "vehicle_count_unchanged": true,
+      "people_count_unchanged": true,
+      "elapsed_s": 4.186,
+      "annotated": [
+        "annotated/003_street_A_2_result.jpg"
+      ]
+    },
+    {
+      "tag": "street_B_1",
+      "before": "B街区第1点社区1人，非社区0人；B街区有1辆非机动车违停",
+      "after": "B街区第1点社区1人，非社区0人；B街区有1辆非机动车违停",
+      "vehicle_count_unchanged": true,
+      "people_count_unchanged": true,
+      "elapsed_s": 3.949,
+      "annotated": [
+        "annotated/004_street_B_1_result.jpg"
+      ]
+    },
+    {
+      "tag": "street_B_2",
+      "before": "B街区第2点社区1人，非社区0人；B街区无违停",
+      "after": "B街区第2点社区1人，非社区0人；B街区无违停",
+      "vehicle_count_unchanged": true,
+      "people_count_unchanged": true,
+      "elapsed_s": 3.726,
+      "annotated": [
+        "annotated/007_street_B_2_result.jpg"
+      ]
+    },
+    {
+      "tag": "street_A_3",
+      "before": "A街区第3点社区2人，非社区0人；A街区无违停",
+      "after": "A街区第3点社区2人，非社区0人；A街区无违停",
+      "vehicle_count_unchanged": true,
+      "people_count_unchanged": true,
+      "elapsed_s": 4.528,
+      "annotated": [
+        "annotated/010_street_A_3_result.jpg"
+      ]
+    },
+    {
+      "tag": "street_B_3",
+      "before": "B街区第3点社区1人，非社区0人；B街区有1辆非机动车违停",
+      "after": "B街区第3点社区1人，非社区0人；B街区有1辆非机动车违停",
+      "vehicle_count_unchanged": true,
+      "people_count_unchanged": true,
+      "elapsed_s": 4.937,
+      "annotated": [
+        "annotated/011_street_B_3_result.jpg"
+      ]
+    }
+  ]
+}

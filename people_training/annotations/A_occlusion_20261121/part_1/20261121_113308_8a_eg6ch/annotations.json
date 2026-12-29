@@ -1,0 +1,669 @@
+{
+  "format": "people_boxes_v1",
+  "session": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第1部分/20261121_113308_8a_eg6ch",
+  "district": "A",
+  "part": 1,
+  "labels": [
+    "community",
+    "non_community",
+    "back"
+  ],
+  "split_group": "20261121_113308_8a_eg6ch",
+  "note": "back does not count toward front mannequin totals; reviewed means every visible mannequin was checked.",
+  "images": [
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第1部分/20261121_113308_8a_eg6ch/images/00001_20261121_113451_790657.png",
+      "sha256": "86c3b3e411de9da884c116061b359949448c6b4f437d851cfb6ed34753f95a8f",
+      "width": 640,
+      "height": 480,
+      "objects": [
+        {
+          "label": "non_community",
+          "bbox": [
+            184,
+            249,
+            250,
+            445
+          ],
+          "confidence": 0.87195,
+          "source": "previous_model_suggestion"
+        },
+        {
+          "label": "community",
+          "bbox": [
+            318,
+            243,
+            341,
+            336
+          ],
+          "confidence": 0.31364,
+          "source": "previous_model_suggestion"
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第1部分/20261121_113308_8a_eg6ch/images/00002_20261121_113503_804722.png",
+      "sha256": "d3e79bf1262b1eca3e7042efd195a9e4bb65da3fff8ab271978f83c6e69985ef",
+      "width": 640,
+      "height": 480,
+      "objects": [
+        {
+          "label": "community",
+          "bbox": [
+            302,
+            254,
+            356,
+            341
+          ]
+        },
+        {
+          "label": "non_community",
+          "bbox": [
+            189,
+            261,
+            241,
+            334
+          ]
+        },
+        {
+          "label": "community",
+          "bbox": [
+            480,
+            252,
+            535,
+            328
+          ]
+        },
+        {
+          "label": "back",
+          "bbox": [
+            384,
+            249,
+            432,
+            344
+          ]
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第1部分/20261121_113308_8a_eg6ch/images/00003_20261121_113513_003758.png",
+      "sha256": "635b95e57934802302b03503c23adf8eb441916649fc1bc604233b4ca23cce37",
+      "width": 640,
+      "height": 480,
+      "objects": [
+        {
+          "label": "community",
+          "bbox": [
+            306,
+            251,
+            355,
+            344
+          ]
+        },
+        {
+          "label": "community",
+          "bbox": [
+            483,
+            250,
+            535,
+            332
+          ]
+        },
+        {
+          "label": "back",
+          "bbox": [
+            579,
+            247,
+            612,
+            315
+          ]
+        },
+        {
+          "label": "back",
+          "bbox": [
+            385,
+            249,
+            430,
+            350
+          ]
+        },
+        {
+          "label": "non_community",
+          "bbox": [
+            186,
+            252,
+            249,
+            325
+          ]
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第1部分/20261121_113308_8a_eg6ch/images/00004_20261121_113524_682305.png",
+      "sha256": "685f21ba5972151e89767c02b8f1a21bf60b6ef72a1afd6aac9cfde12efc0d92",
+      "width": 640,
+      "height": 480,
+      "objects": [
+        {
+          "label": "community",
+          "bbox": [
+            301,
+            247,
+            363,
+            334
+          ]
+        },
+        {
+          "label": "community",
+          "bbox": [
+            480,
+            246,
+            538,
+            332
+          ]
+        },
+        {
+          "label": "non_community",
+          "bbox": [
+            181,
+            255,
+            253,
+            323
+          ]
+        },
+        {
+          "label": "back",
+          "bbox": [
+            382,
+            244,
+            435,
+            332
+          ]
+        },
+        {
+          "label": "back",
+          "bbox": [
+            567,
+            245,
+            624,
+            317
+          ]
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第1部分/20261121_113308_8a_eg6ch/images/00005_20261121_113539_918552.png",
+      "sha256": "375b60917bb590a0b3f5307ee076a71a3cc436683e8e1ff78658e071bcb38018",
+      "width": 640,
+      "height": 480,
+      "objects": [
+        {
+          "label": "back",
+          "bbox": [
+            379,
+            240,
+            444,
+            415
+          ]
+        },
+        {
+          "label": "back",
+          "bbox": [
+            570,
+            245,
+            607,
+            285
+          ]
+        },
+        {
+          "label": "non_community",
+          "bbox": [
+            187,
+            256,
+            240,
+            382
+          ]
+        },
+        {
+          "label": "community",
+          "bbox": [
+            304,
+            249,
+            352,
+            372
+          ]
+        },
+        {
+          "label": "community",
+          "bbox": [
+            478,
+            246,
+            529,
+            352
+          ]
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第1部分/20261121_113308_8a_eg6ch/images/00006_20261121_113608_326256.png",
+      "sha256": "b8db670c6d32890bb708bb7a5a93af7dee4058af1e539f87843f8ddc528d376b",
+      "width": 640,
+      "height": 480,
+      "objects": [
+        {
+          "label": "non_community",
+          "bbox": [
+            132,
+            255,
+            184,
+            301
+          ]
+        },
+        {
+          "label": "community",
+          "bbox": [
+            237,
+            246,
+            296,
+            337
+          ]
+        },
+        {
+          "label": "back",
+          "bbox": [
+            327,
+            246,
+            360,
+            407
+          ]
+        },
+        {
+          "label": "community",
+          "bbox": [
+            418,
+            247,
+            471,
+            282
+          ]
+        },
+        {
+          "label": "back",
+          "bbox": [
+            522,
+            247,
+            570,
+            326
+          ]
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第1部分/20261121_113308_8a_eg6ch/images/00007_20261121_113629_511245.png",
+      "sha256": "983530655bb95579d18f2af5ac7d6d9177fe67fe5576532c670da7a460561182",
+      "width": 640,
+      "height": 480,
+      "objects": [
+        {
+          "label": "community",
+          "bbox": [
+            240,
+            259,
+            288,
+            410
+          ],
+          "confidence": 0.83868,
+          "source": "previous_model_suggestion"
+        },
+        {
+          "label": "non_community",
+          "bbox": [
+            138,
+            255,
+            168,
+            382
+          ]
+        },
+        {
+          "label": "back",
+          "bbox": [
+            331,
+            261,
+            356,
+            407
+          ]
+        },
+        {
+          "label": "community",
+          "bbox": [
+            427,
+            249,
+            480,
+            369
+          ]
+        },
+        {
+          "label": "back",
+          "bbox": [
+            529,
+            248,
+            570,
+            397
+          ]
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第1部分/20261121_113308_8a_eg6ch/images/00008_20261121_113643_954828.png",
+      "sha256": "112a50a215834582dd95354b0f0483782c24a59bae8e3bf7ff521ed7bb9af0fe",
+      "width": 640,
+      "height": 480,
+      "objects": [
+        {
+          "label": "community",
+          "bbox": [
+            424,
+            251,
+            486,
+            409
+          ],
+          "confidence": 0.88847,
+          "source": "previous_model_suggestion"
+        },
+        {
+          "label": "community",
+          "bbox": [
+            242,
+            254,
+            290,
+            421
+          ],
+          "confidence": 0.83165,
+          "source": "previous_model_suggestion"
+        },
+        {
+          "label": "back",
+          "bbox": [
+            521,
+            252,
+            588,
+            395
+          ],
+          "confidence": 0.57689,
+          "source": "previous_model_suggestion"
+        },
+        {
+          "label": "back",
+          "bbox": [
+            328,
+            242,
+            372,
+            399
+          ],
+          "confidence": 0.36291,
+          "source": "previous_model_suggestion"
+        },
+        {
+          "label": "non_community",
+          "bbox": [
+            140,
+            264,
+            176,
+            375
+          ]
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第1部分/20261121_113308_8a_eg6ch/images/00009_20261121_113659_898714.png",
+      "sha256": "bdd374304692bedbe698adbc1b1fbd85457bb5999d875035a6381e984180f215",
+      "width": 640,
+      "height": 480,
+      "objects": [
+        {
+          "label": "non_community",
+          "bbox": [
+            141,
+            260,
+            178,
+            338
+          ]
+        },
+        {
+          "label": "community",
+          "bbox": [
+            252,
+            255,
+            297,
+            336
+          ]
+        },
+        {
+          "label": "back",
+          "bbox": [
+            334,
+            254,
+            357,
+            380
+          ]
+        },
+        {
+          "label": "community",
+          "bbox": [
+            432,
+            249,
+            471,
+            321
+          ]
+        },
+        {
+          "label": "back",
+          "bbox": [
+            527,
+            249,
+            568,
+            330
+          ]
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第1部分/20261121_113308_8a_eg6ch/images/00010_20261121_113708_397150.png",
+      "sha256": "fd74e5e9b2c9b725f3efcca6888c40639c94617cc9207d53ef17fd7bb315d090",
+      "width": 640,
+      "height": 480,
+      "objects": [
+        {
+          "label": "community",
+          "bbox": [
+            422,
+            249,
+            485,
+            405
+          ],
+          "confidence": 0.90473,
+          "source": "previous_model_suggestion"
+        },
+        {
+          "label": "community",
+          "bbox": [
+            239,
+            256,
+            288,
+            416
+          ],
+          "confidence": 0.84767,
+          "source": "previous_model_suggestion"
+        },
+        {
+          "label": "back",
+          "bbox": [
+            328,
+            244,
+            369,
+            405
+          ],
+          "confidence": 0.50331,
+          "source": "previous_model_suggestion"
+        },
+        {
+          "label": "back",
+          "bbox": [
+            522,
+            248,
+            588,
+            395
+          ],
+          "confidence": 0.45498,
+          "source": "previous_model_suggestion"
+        },
+        {
+          "label": "non_community",
+          "bbox": [
+            139,
+            259,
+            186,
+            357
+          ]
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第1部分/20261121_113308_8a_eg6ch/images/00011_20261121_113721_851089.png",
+      "sha256": "5381fb00b65682373d9e392642df885bad618f6b87bc4cfecd059f998b3a93f8",
+      "width": 640,
+      "height": 480,
+      "objects": [
+        {
+          "label": "community",
+          "bbox": [
+            422,
+            247,
+            485,
+            410
+          ],
+          "confidence": 0.90002,
+          "source": "previous_model_suggestion"
+        },
+        {
+          "label": "non_community",
+          "bbox": [
+            132,
+            256,
+            189,
+            422
+          ],
+          "confidence": 0.87973,
+          "source": "previous_model_suggestion"
+        },
+        {
+          "label": "community",
+          "bbox": [
+            244,
+            250,
+            303,
+            413
+          ],
+          "confidence": 0.77195,
+          "source": "previous_model_suggestion"
+        },
+        {
+          "label": "back",
+          "bbox": [
+            522,
+            248,
+            588,
+            396
+          ],
+          "confidence": 0.63544,
+          "source": "previous_model_suggestion"
+        },
+        {
+          "label": "back",
+          "bbox": [
+            330,
+            257,
+            360,
+            388
+          ]
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第1部分/20261121_113308_8a_eg6ch/images/00012_20261121_113726_945014.png",
+      "sha256": "7eaead14b7c65f72cca47c091fbaa441fefbba4579bc3d991f43e5a76e84823e",
+      "width": 640,
+      "height": 480,
+      "objects": [
+        {
+          "label": "community",
+          "bbox": [
+            422,
+            243,
+            494,
+            412
+          ],
+          "confidence": 0.92841,
+          "source": "previous_model_suggestion"
+        },
+        {
+          "label": "community",
+          "bbox": [
+            240,
+            255,
+            289,
+            417
+          ],
+          "confidence": 0.84021,
+          "source": "previous_model_suggestion"
+        },
+        {
+          "label": "back",
+          "bbox": [
+            523,
+            248,
+            583,
+            401
+          ],
+          "confidence": 0.77043,
+          "source": "previous_model_suggestion"
+        },
+        {
+          "label": "non_community",
+          "bbox": [
+            132,
+            261,
+            174,
+            390
+          ]
+        },
+        {
+          "label": "back",
+          "bbox": [
+            321,
+            254,
+            366,
+            384
+          ]
+        }
+      ],
+      "reviewed": true
+    }
+  ],
+  "model_prelabels": {
+    "model": "/home/mowen/newznzc_ws/people_training/models/people/20261119_142154_292lxvxm",
+    "confidence_threshold": 0.25,
+    "status": "unreviewed_suggestions",
+    "note": "Every suggestion must be checked; add missed mannequins and remove false boxes before review."
+  }
+}

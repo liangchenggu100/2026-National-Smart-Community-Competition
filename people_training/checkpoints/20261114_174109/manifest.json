@@ -1,0 +1,2132 @@
+{
+  "created_at": "2026-11-14T17:42:29.405988+08:00",
+  "scope": "current_recognition_checkpoint_and_navigation_status_snapshot",
+  "file_count": 354,
+  "uncompressed_bytes": 213097510,
+  "files": [
+    {
+      "source": "/home/mowen/newznzc_ws/capture_keyboard.sh",
+      "archive": "files/home/mowen/newznzc_ws/capture_keyboard.sh",
+      "bytes": 2070,
+      "sha256": "d6a1a7748707af45c10c830c22212b87538e31b61df508cd3c3ee41482d38694"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/annotations/AB_parts_20261113_214814_wn6__bov/annotations.json",
+      "archive": "files/home/mowen/newznzc_ws/people_training/annotations/AB_parts_20261113_214814_wn6__bov/annotations.json",
+      "bytes": 60733,
+      "sha256": "a8f31ebc89f823071b5619820677dfc73d9afd088b460f497aae8250886d4325"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/field_reviews/20261113_202418_v1hig60p_00000847.json",
+      "archive": "files/home/mowen/newznzc_ws/people_training/field_reviews/20261113_202418_v1hig60p_00000847.json",
+      "bytes": 1556,
+      "sha256": "64e6c1a16f9740e11e2c738ae1e382dbe6b34bbe40116f0d50577c7341c7699e"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/field_reviews/20261113_203523_nr5s2s3e_A_part1.json",
+      "archive": "files/home/mowen/newznzc_ws/people_training/field_reviews/20261113_203523_nr5s2s3e_A_part1.json",
+      "bytes": 3967,
+      "sha256": "33e602820e824379ba1886c97ab718bd4c0b776ce4cfcd60b2bac51b1ca6d710"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/field_reviews/20261113_211748_ipvogieg_A_part3.json",
+      "archive": "files/home/mowen/newznzc_ws/people_training/field_reviews/20261113_211748_ipvogieg_A_part3.json",
+      "bytes": 4702,
+      "sha256": "acb609a36264840c2213a76e872ed779711bc0124454a50c63b0c480314ed9d1"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/field_reviews/20261113_220658_4jfqvz6p_B_part1.json",
+      "archive": "files/home/mowen/newznzc_ws/people_training/field_reviews/20261113_220658_4jfqvz6p_B_part1.json",
+      "bytes": 5223,
+      "sha256": "db32df313d35bc1ef27da34aace76c9de066e9c38d2ab6511d8d4adab1ff62f0"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/field_reviews/A_front_inventory_20261113_211748_ipvogieg/A001.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/field_reviews/A_front_inventory_20261113_211748_ipvogieg/A001.png",
+      "bytes": 18757,
+      "sha256": "2f00ab05bd2db2400dbc92a559bf044f1e2b45679ff5e89e9b2cdf169ce1cbdf"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/field_reviews/A_front_inventory_20261113_211748_ipvogieg/A002.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/field_reviews/A_front_inventory_20261113_211748_ipvogieg/A002.png",
+      "bytes": 20922,
+      "sha256": "5716da5cdc3b61674ab9d15793cc0e6f0bfaee44c5f2aa1f3f3abb112742c61d"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/field_reviews/A_front_inventory_20261113_211748_ipvogieg/A003.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/field_reviews/A_front_inventory_20261113_211748_ipvogieg/A003.png",
+      "bytes": 32117,
+      "sha256": "620a681e9eac9dcbe19f97e54306c781d281ce902e66fa4bb0fc6c6423dbbc08"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/field_reviews/A_front_inventory_20261113_211748_ipvogieg/A004.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/field_reviews/A_front_inventory_20261113_211748_ipvogieg/A004.png",
+      "bytes": 42233,
+      "sha256": "637d3ae0ac6197bf26d10d97da069a79428348de22e7cbc2c9cc98a0e2af7602"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/field_reviews/A_front_inventory_20261113_211748_ipvogieg/A005.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/field_reviews/A_front_inventory_20261113_211748_ipvogieg/A005.png",
+      "bytes": 35216,
+      "sha256": "76ed3c772bb084bd3cec900187cfa74749e33a8e130a2d43d5d3540adff52364"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/field_reviews/A_front_inventory_20261113_211748_ipvogieg/A006.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/field_reviews/A_front_inventory_20261113_211748_ipvogieg/A006.png",
+      "bytes": 55793,
+      "sha256": "6d1e94e136416d55b56b35efd93e42bb998c682f77502385b6ecdb3e552e1fa4"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/field_reviews/A_front_inventory_20261113_211748_ipvogieg/A007.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/field_reviews/A_front_inventory_20261113_211748_ipvogieg/A007.png",
+      "bytes": 49749,
+      "sha256": "450a831d64d9b72e968e654c1667a592d1be277c2218b2c03cce1edcece66317"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/field_reviews/A_front_inventory_20261113_211748_ipvogieg/A008.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/field_reviews/A_front_inventory_20261113_211748_ipvogieg/A008.png",
+      "bytes": 66707,
+      "sha256": "c37fdca13ce611df0415c1eb70b2bd2096242215a3267a7043474027012adfe8"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/field_reviews/A_front_inventory_20261113_211748_ipvogieg/contact_sheet.jpg",
+      "archive": "files/home/mowen/newznzc_ws/people_training/field_reviews/A_front_inventory_20261113_211748_ipvogieg/contact_sheet.jpg",
+      "bytes": 143150,
+      "sha256": "3c946fe1c58fa6ebd3ef4ddf1ab48b0659593e9f8ee135b84b4fbd15ea5cbb18"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/field_reviews/A_front_inventory_20261113_211748_ipvogieg/inventory.json",
+      "archive": "files/home/mowen/newznzc_ws/people_training/field_reviews/A_front_inventory_20261113_211748_ipvogieg/inventory.json",
+      "bytes": 7608,
+      "sha256": "5055184eae12e117035fc820b4f8427667566e8bcf4731a28ae579e7e37918d4"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/field_reviews/B_part1_front_inventory_20261113_220658_4jfqvz6p/B001.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/field_reviews/B_part1_front_inventory_20261113_220658_4jfqvz6p/B001.png",
+      "bytes": 29426,
+      "sha256": "3ab529b20b11d448c6c3fd1ae0b23b5964dd167589b4a423ae0dc36094d46d25"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/field_reviews/B_part1_front_inventory_20261113_220658_4jfqvz6p/B002.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/field_reviews/B_part1_front_inventory_20261113_220658_4jfqvz6p/B002.png",
+      "bytes": 26973,
+      "sha256": "c24dfaae195bfcfc3a57db7a73963ce1afb3d4beee38d84d803f31c71f8c0b1b"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/field_reviews/B_part1_front_inventory_20261113_220658_4jfqvz6p/B003.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/field_reviews/B_part1_front_inventory_20261113_220658_4jfqvz6p/B003.png",
+      "bytes": 30510,
+      "sha256": "a90ae91bb79a8f1d046d3a7f6fa499bfd2bd54a5302dc7178002a766abfa6a71"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/field_reviews/B_part1_front_inventory_20261113_220658_4jfqvz6p/contact_sheet.jpg",
+      "archive": "files/home/mowen/newznzc_ws/people_training/field_reviews/B_part1_front_inventory_20261113_220658_4jfqvz6p/contact_sheet.jpg",
+      "bytes": 60264,
+      "sha256": "cecd732f08a7434e2920510ef4224e9565df4671d4c3af60c4ddc952a4498a07"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/field_reviews/B_part1_front_inventory_20261113_220658_4jfqvz6p/inventory.json",
+      "archive": "files/home/mowen/newznzc_ws/people_training/field_reviews/B_part1_front_inventory_20261113_220658_4jfqvz6p/inventory.json",
+      "bytes": 2888,
+      "sha256": "2817cb60ea59017380a847f05aee05f2547d9eaab2194a1ef8c0975c33704221"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/latest_people.json",
+      "archive": "files/home/mowen/newznzc_ws/people_training/latest_people.json",
+      "bytes": 1783,
+      "sha256": "806df05e3c1d4982050aa5b9be2337558cd692a5f38b79427bafbc4aa02f8e6a"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_201002_41nnuwkh/live_checks/20261113_202418_v1hig60p/00000847.json",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_201002_41nnuwkh/live_checks/20261113_202418_v1hig60p/00000847.json",
+      "bytes": 669,
+      "sha256": "f501d56ca0ce9b3041fd9c55ff5f38361c3dfb06f2842a6619346a9a45166b71"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_201002_41nnuwkh/live_checks/20261113_202418_v1hig60p/00000847_boxes.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_201002_41nnuwkh/live_checks/20261113_202418_v1hig60p/00000847_boxes.png",
+      "bytes": 509478,
+      "sha256": "a52193547ddee200cda35c0f6f25e76e8fb53f0b71704a7c4c72e2d0af080dcd"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_201002_41nnuwkh/live_checks/20261113_202418_v1hig60p/00000847_raw.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_201002_41nnuwkh/live_checks/20261113_202418_v1hig60p/00000847_raw.png",
+      "bytes": 503203,
+      "sha256": "1590953d9e4bfaaf6f5146fa92522559d9210b6ce79d67b8eb3d660526b58866"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_201002_41nnuwkh/live_checks/20261113_203523_nr5s2s3e/00000109.json",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_201002_41nnuwkh/live_checks/20261113_203523_nr5s2s3e/00000109.json",
+      "bytes": 678,
+      "sha256": "2607d7fb0e3cb2f52895ea5620a18bce8cb8c4bdb39bcf609db8de176e992fdb"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_201002_41nnuwkh/live_checks/20261113_203523_nr5s2s3e/00000109_boxes.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_201002_41nnuwkh/live_checks/20261113_203523_nr5s2s3e/00000109_boxes.png",
+      "bytes": 583826,
+      "sha256": "fb8894a9bf7078f565f2371b60cd84c020ad36da7deb730b9d7f56612b2eaa9c"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_201002_41nnuwkh/live_checks/20261113_203523_nr5s2s3e/00000109_raw.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_201002_41nnuwkh/live_checks/20261113_203523_nr5s2s3e/00000109_raw.png",
+      "bytes": 582737,
+      "sha256": "5b0994b710fca73725876fe1c442d4e354c06af5abb535da3bcfb4b8d0d28a53"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_201002_41nnuwkh/live_checks/20261113_203523_nr5s2s3e/00000534.json",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_201002_41nnuwkh/live_checks/20261113_203523_nr5s2s3e/00000534.json",
+      "bytes": 680,
+      "sha256": "35fa8a7c1569a8b4f67735d6008baf5fb40a1a70e477940bd83397c222046942"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_201002_41nnuwkh/live_checks/20261113_203523_nr5s2s3e/00000534_boxes.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_201002_41nnuwkh/live_checks/20261113_203523_nr5s2s3e/00000534_boxes.png",
+      "bytes": 593393,
+      "sha256": "a9076489aa07746b464bdb01d57ad76c14973cbb273d1ebd67f3fd3e4aa7498b"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_201002_41nnuwkh/live_checks/20261113_203523_nr5s2s3e/00000534_raw.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_201002_41nnuwkh/live_checks/20261113_203523_nr5s2s3e/00000534_raw.png",
+      "bytes": 592354,
+      "sha256": "6e83dd5f2ad3e0301bc04da4abe58f323a7f3df52fe2d3abfef238b33a38851b"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_201002_41nnuwkh/live_checks/20261113_203523_nr5s2s3e/00001383.json",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_201002_41nnuwkh/live_checks/20261113_203523_nr5s2s3e/00001383.json",
+      "bytes": 682,
+      "sha256": "d0fd1ab143d66cbafa35d32a217ce3af52aa7282d9e41b38dbd14713c8d557dd"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_201002_41nnuwkh/live_checks/20261113_203523_nr5s2s3e/00001383_boxes.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_201002_41nnuwkh/live_checks/20261113_203523_nr5s2s3e/00001383_boxes.png",
+      "bytes": 570495,
+      "sha256": "56bb0c0f0ffb42d9eaab99f00d8cb2f8c4da88c147b0fa7b62d3c7a4232c6512"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_201002_41nnuwkh/live_checks/20261113_203523_nr5s2s3e/00001383_raw.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_201002_41nnuwkh/live_checks/20261113_203523_nr5s2s3e/00001383_raw.png",
+      "bytes": 568616,
+      "sha256": "76c7d0d27a7af482c4f539eb1b4279a559a682f4b0d1f65093008a2a406e293d"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_210416_sdoxs9f5/live_checks/20261113_211748_ipvogieg/00000063.json",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_210416_sdoxs9f5/live_checks/20261113_211748_ipvogieg/00000063.json",
+      "bytes": 480,
+      "sha256": "91205a9b5d8e83b34a273eb995a0c0199bbd07f398545620bf3d7c2453774cff"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_210416_sdoxs9f5/live_checks/20261113_211748_ipvogieg/00000063_boxes.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_210416_sdoxs9f5/live_checks/20261113_211748_ipvogieg/00000063_boxes.png",
+      "bytes": 450526,
+      "sha256": "217a413a8e17d174dc62202cddab7783e40f91bd56eadd4a03f1971899817bd6"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_210416_sdoxs9f5/live_checks/20261113_211748_ipvogieg/00000063_raw.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_210416_sdoxs9f5/live_checks/20261113_211748_ipvogieg/00000063_raw.png",
+      "bytes": 444043,
+      "sha256": "62a80b17fa57fade58f903e2f896c5457bcea0648893c97eeccece9cc1afd217"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_210416_sdoxs9f5/live_checks/20261113_211748_ipvogieg/00000403.json",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_210416_sdoxs9f5/live_checks/20261113_211748_ipvogieg/00000403.json",
+      "bytes": 486,
+      "sha256": "629a3555cbe65559cf99e4284702de43bf58b162a12d5fba8c4ea0e17e7bffc4"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_210416_sdoxs9f5/live_checks/20261113_211748_ipvogieg/00000403_boxes.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_210416_sdoxs9f5/live_checks/20261113_211748_ipvogieg/00000403_boxes.png",
+      "bytes": 462495,
+      "sha256": "0f5cab5e25ca2223be2ee922620900e6b38ec36202981be2dc2aa531ed01e2c2"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_210416_sdoxs9f5/live_checks/20261113_211748_ipvogieg/00000403_raw.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_210416_sdoxs9f5/live_checks/20261113_211748_ipvogieg/00000403_raw.png",
+      "bytes": 457300,
+      "sha256": "d5022fc7371ed11efd4e00d65a93b4ab6d93ddcf85135235f44f9f2a8d1781ed"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_210416_sdoxs9f5/live_checks/20261113_211748_ipvogieg/00000619.json",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_210416_sdoxs9f5/live_checks/20261113_211748_ipvogieg/00000619.json",
+      "bytes": 480,
+      "sha256": "b590031389f9311c9a490b36c5d2c4860c1cf057ea670c3e1a49ac10395d47eb"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_210416_sdoxs9f5/live_checks/20261113_211748_ipvogieg/00000619_boxes.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_210416_sdoxs9f5/live_checks/20261113_211748_ipvogieg/00000619_boxes.png",
+      "bytes": 448284,
+      "sha256": "61144bab32085c4202ddd6cb0809c7a9db7b4dc75f251db538149dc9a1d4bf60"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_210416_sdoxs9f5/live_checks/20261113_211748_ipvogieg/00000619_raw.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_210416_sdoxs9f5/live_checks/20261113_211748_ipvogieg/00000619_raw.png",
+      "bytes": 441850,
+      "sha256": "8278915683e09c086daf1233081c928398436e7f4aebd5c72b7460a4185f30f8"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/annotations.json",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/annotations.json",
+      "bytes": 60733,
+      "sha256": "a8f31ebc89f823071b5619820677dfc73d9afd088b460f497aae8250886d4325"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/export_verification/001.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/export_verification/001.png",
+      "bytes": 608290,
+      "sha256": "e9edd674d37b9d7129dd41514f2a539740d534cb9a030d944da3bc81edb66d6e"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/export_verification/007.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/export_verification/007.png",
+      "bytes": 580532,
+      "sha256": "34c8aea837ef1414f0f608d6024a7a1b3c7946b39b89a332c38fbd84c2288f7d"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/export_verification/012.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/export_verification/012.png",
+      "bytes": 581644,
+      "sha256": "f8a62fbe6753389a64107cad1cc3ac62d2b81610ed2867563859b21bd987cd74"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/export_verification/020.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/export_verification/020.png",
+      "bytes": 612303,
+      "sha256": "045242dc0da1a7783e8bdd78640f09d49ed04c95e3dfe830425dfc8b38fab9aa"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/export_verification/021.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/export_verification/021.png",
+      "bytes": 515073,
+      "sha256": "df58967f261aa6f219e1fdb4d44b95d71bbb6ff3974554697831db17a291ee6e"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/export_verification/024.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/export_verification/024.png",
+      "bytes": 514951,
+      "sha256": "ead49abd12089dbcbc95d85cfbe117ce0a07b1024f91e3c39417e699c8d686d2"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/export_verification/033.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/export_verification/033.png",
+      "bytes": 520098,
+      "sha256": "ea67dcf14c043aa058d600d4c384cd1f57c03afb1534ba586ebd9df3d97eed6c"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/export_verification/041.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/export_verification/041.png",
+      "bytes": 516697,
+      "sha256": "290aa93312f4bb5a4af0347e06b288faafafa45f13740fdd3f4f86e28c27c04a"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/export_verification/042.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/export_verification/042.png",
+      "bytes": 482953,
+      "sha256": "011af672c64e2f3f6a2014ed837831bd770cf589f6160577bd07da21332129c8"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/export_verification/062.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/export_verification/062.png",
+      "bytes": 456012,
+      "sha256": "801ef065fe61df9eac3d791bbef69041a77cdd66302349eeec3cd8db3aac0252"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/export_verification/063.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/export_verification/063.png",
+      "bytes": 594951,
+      "sha256": "d0013006ac58365699cfa58ec536a66e096c24f6252438e87daa3f03f139f5ba"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/export_verification/083.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/export_verification/083.png",
+      "bytes": 595942,
+      "sha256": "c9c83797d30ce809537915c14906176ea7cc6d2053f9f1ef0cb4ffbd49d74622"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/export_verification/results.json",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/export_verification/results.json",
+      "bytes": 71738,
+      "sha256": "3672f07d9e466b2c44dd235a9a6e323f44857ba765f49c63660857557ca7921c"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/live_checks/20261113_220658_4jfqvz6p/00000413.json",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/live_checks/20261113_220658_4jfqvz6p/00000413.json",
+      "bytes": 586,
+      "sha256": "52c5d4cc7d75a60c460521c1ce34539c03d0983832713aa398259a6679deedc6"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/live_checks/20261113_220658_4jfqvz6p/00000413_boxes.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/live_checks/20261113_220658_4jfqvz6p/00000413_boxes.png",
+      "bytes": 604030,
+      "sha256": "9b6978ab76d6ae3152078bb5bebec2d7d34606310858cf89c31f150518fc800f"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/live_checks/20261113_220658_4jfqvz6p/00000413_raw.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/live_checks/20261113_220658_4jfqvz6p/00000413_raw.png",
+      "bytes": 604485,
+      "sha256": "8b0c02c45ce9e5702f79cf503e9cbe4ad804d246909d36f2c38f7982704d924a"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/live_checks/20261113_220658_4jfqvz6p/00000647.json",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/live_checks/20261113_220658_4jfqvz6p/00000647.json",
+      "bytes": 586,
+      "sha256": "0dda020f4a9bdd9586d071c93b6dfac849f58e1eaeab902e6e998c7277e38bf9"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/live_checks/20261113_220658_4jfqvz6p/00000647_boxes.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/live_checks/20261113_220658_4jfqvz6p/00000647_boxes.png",
+      "bytes": 602337,
+      "sha256": "2e2bfa19aa4a355ef1c023eef34da8c01795f908b43e29be788935579ea5e606"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/live_checks/20261113_220658_4jfqvz6p/00000647_raw.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/live_checks/20261113_220658_4jfqvz6p/00000647_raw.png",
+      "bytes": 603061,
+      "sha256": "b7c5a44fae0431f3b0671331362c8d88f90a19a1c36a461d88ff30fc2f3d30cf"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/live_checks/20261113_220658_4jfqvz6p/00000866.json",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/live_checks/20261113_220658_4jfqvz6p/00000866.json",
+      "bytes": 494,
+      "sha256": "7e7f6cb0681f7583c92aa79aa30356e11a1a9d1072e15062a5c83ba828ec88ea"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/live_checks/20261113_220658_4jfqvz6p/00000866_boxes.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/live_checks/20261113_220658_4jfqvz6p/00000866_boxes.png",
+      "bytes": 587344,
+      "sha256": "5c26ac6b1b1024bea44e9fd310e54044d43a5277405f5841d7611519b40a5129"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/live_checks/20261113_220658_4jfqvz6p/00000866_raw.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/live_checks/20261113_220658_4jfqvz6p/00000866_raw.png",
+      "bytes": 587394,
+      "sha256": "247b2752138569842ac0c6fe3adb84c882519b5db813fdbc64f67c19533ab715"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/model.json",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/model.json",
+      "bytes": 3010,
+      "sha256": "910afd6987b36358df5549b53c41cc086663e9fce1ad523b01b0a086096a8685"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/model.torchscript.pt",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/model.torchscript.pt",
+      "bytes": 28692797,
+      "sha256": "0d3c386d411892213d60a18f943119103e5692f0ee111b9d4d4e62d39fdd78ba"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/promotion_record.json",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/promotion_record.json",
+      "bytes": 500,
+      "sha256": "000ee1cbce9d94f7c43fb5e3973a60d89cd685d0fbfb55ca80cf4ec065a08719"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/001.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/001.png",
+      "bytes": 608290,
+      "sha256": "e9edd674d37b9d7129dd41514f2a539740d534cb9a030d944da3bc81edb66d6e"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/002.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/002.png",
+      "bytes": 608674,
+      "sha256": "891ba303236749b59a9b1452dce064d4fd1c9fe9a33aa81b2fb4fc3a2c841819"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/003.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/003.png",
+      "bytes": 609872,
+      "sha256": "0c543db54ce9836edf20f3985ef9afa60d68dd2435574dd09541cd42a51a81be"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/004.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/004.png",
+      "bytes": 610766,
+      "sha256": "c5c46a0b1cb868ed2e767988573e992b5a2fe4bd19a048437866848a459343b0"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/005.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/005.png",
+      "bytes": 609011,
+      "sha256": "d1cf1533a6899abb295667b64c8fc4222a4b6ae25aa3877abd0ce261fba9781a"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/006.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/006.png",
+      "bytes": 606944,
+      "sha256": "4dbf38e49fb97cb7e0a1afdeb9c2e29b7aa78b1510acd3e0fd3daa13a85aa242"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/007.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/007.png",
+      "bytes": 580532,
+      "sha256": "34c8aea837ef1414f0f608d6024a7a1b3c7946b39b89a332c38fbd84c2288f7d"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/008.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/008.png",
+      "bytes": 579925,
+      "sha256": "7f199f32948cae95051c883dde87e4408b85a898772111e0035841e54dbdcfc3"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/009.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/009.png",
+      "bytes": 580955,
+      "sha256": "08496d651a326a9b7adb30812bebce3ff041c19d055b1879bc3a798a4970bf85"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/010.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/010.png",
+      "bytes": 581656,
+      "sha256": "5d20ce724f1ed6512180589ddb5c2865d7aa404cad7039efd1b2fb2d2568965b"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/011.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/011.png",
+      "bytes": 582037,
+      "sha256": "f5b115eafa30072ec94311e900ab83cb1e102579b9780b385c1dfcbe84779e30"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/012.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/012.png",
+      "bytes": 581644,
+      "sha256": "f8a62fbe6753389a64107cad1cc3ac62d2b81610ed2867563859b21bd987cd74"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/013.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/013.png",
+      "bytes": 598619,
+      "sha256": "4bbc0a829ef14ebea26c7ff36433853fadd60f9b21fee7835b078cf2dec1d0ed"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/014.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/014.png",
+      "bytes": 598446,
+      "sha256": "3a0d90caf91af08409a7142679e1988d999fa91acfb89faff99bf48f726b0cdc"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/015.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/015.png",
+      "bytes": 599313,
+      "sha256": "802981ee9a52d3cc07499e750f3c050241866d79511c3d61ff9501760e0875c5"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/016.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/016.png",
+      "bytes": 622235,
+      "sha256": "d9ddbd3b05a5b513b3e0e7cfb5f7363f659c4b6b59e3d4a4fd1d85fd8e43c2d6"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/017.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/017.png",
+      "bytes": 626885,
+      "sha256": "985a63b8c2f1f9bed1ece127155d33b675b9205785e999f429f0e9c55545461d"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/018.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/018.png",
+      "bytes": 612219,
+      "sha256": "c49629a43bd8447d4811e0a826d10cfd68f8bd28b1ccd2562aab5044af714af4"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/019.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/019.png",
+      "bytes": 613583,
+      "sha256": "5922067b120dc9693413310d8e691dbaf8bc85c7704e9bbf865df8923ee9911c"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/020.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/020.png",
+      "bytes": 612303,
+      "sha256": "045242dc0da1a7783e8bdd78640f09d49ed04c95e3dfe830425dfc8b38fab9aa"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/021.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/021.png",
+      "bytes": 515073,
+      "sha256": "df58967f261aa6f219e1fdb4d44b95d71bbb6ff3974554697831db17a291ee6e"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/022.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/022.png",
+      "bytes": 520620,
+      "sha256": "330dcac60722cc07bb5f222a9be0a56eab3c72fa9b0f399ba9fa0858d59eab80"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/023.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/023.png",
+      "bytes": 520624,
+      "sha256": "febf8a4e4ee3adc7b9850f3b03350ec7da5929bbb73e82c26e6e0e10df5a6180"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/024.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/024.png",
+      "bytes": 514951,
+      "sha256": "ead49abd12089dbcbc95d85cfbe117ce0a07b1024f91e3c39417e699c8d686d2"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/025.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/025.png",
+      "bytes": 512205,
+      "sha256": "0989b89df82e8fa2b5baa71bb70c323f4882bbd814bf6452e7a5b8290fce1c8b"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/026.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/026.png",
+      "bytes": 485113,
+      "sha256": "9f02740ec00b7c3991843e4f96541eea771c7e5106c93940134c2411fa8c2e38"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/027.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/027.png",
+      "bytes": 512725,
+      "sha256": "b34b4cea64c163e553a8de07d0660705f2813515da41dd818a4f295804fd3bba"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/028.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/028.png",
+      "bytes": 514157,
+      "sha256": "9d89bc65ddff9412d3efca63d0d8908ed45b6aa153e34c36d7829d498334b03c"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/029.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/029.png",
+      "bytes": 514281,
+      "sha256": "b4b0b9894f1a0cf7c4b42774592a2449f8ff46aabfc45c65797c91a3f46bcfd1"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/030.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/030.png",
+      "bytes": 527785,
+      "sha256": "067f113e6fb741040e62e2f07b6e443602e69c821baecbc24d403405ffb0c1c8"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/031.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/031.png",
+      "bytes": 526777,
+      "sha256": "80ad650fd3ddc462c31d2de20d41e2d379fffa6f668df3fdf6fbb015887ef802"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/032.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/032.png",
+      "bytes": 520907,
+      "sha256": "6fbd3588267156910b5e41774963b63cc2561f7df2617a80454a0bd5ec5fdc38"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/033.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/033.png",
+      "bytes": 520098,
+      "sha256": "ea67dcf14c043aa058d600d4c384cd1f57c03afb1534ba586ebd9df3d97eed6c"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/034.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/034.png",
+      "bytes": 512378,
+      "sha256": "e5eb09d188e7ec618b20b4e5d670f4428728419e6f7d5f58e7b34ea995baeab9"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/035.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/035.png",
+      "bytes": 508014,
+      "sha256": "a5787d81a7b7b4a94358c4b8b705252de335004674d6504d38176624650d55de"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/036.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/036.png",
+      "bytes": 515391,
+      "sha256": "c4cb0c8f46c83fcd053f8bd6c7805f044f7b2ebf9b18b2fa3c36986dd93ea0d4"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/037.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/037.png",
+      "bytes": 504489,
+      "sha256": "9ebcad6aded5d08e115b163f095e49aac0311ac4a1c74d5e498c3dc93e201fab"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/038.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/038.png",
+      "bytes": 486660,
+      "sha256": "c3d1d14322b677f8b28959eaa9c37a9d3b32b76cdae13241105aff9cd01cddb2"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/039.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/039.png",
+      "bytes": 497156,
+      "sha256": "4e8bb88793558b3b55fb126172cd66065ea7b1a53cf39fdb157c6524f5668eb0"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/040.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/040.png",
+      "bytes": 516250,
+      "sha256": "af0f3a140d07c171eb7b0edef81faed0ac99a69ed91874ee7b7b981e7277a35b"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/041.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/041.png",
+      "bytes": 516697,
+      "sha256": "290aa93312f4bb5a4af0347e06b288faafafa45f13740fdd3f4f86e28c27c04a"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/042.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/042.png",
+      "bytes": 482953,
+      "sha256": "011af672c64e2f3f6a2014ed837831bd770cf589f6160577bd07da21332129c8"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/043.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/043.png",
+      "bytes": 485684,
+      "sha256": "014ae18181631909b6a5e76a29b0446fcd187de03347fb5eefdf0cb6e594f24a"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/044.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/044.png",
+      "bytes": 476481,
+      "sha256": "71248f552c4ce558785204781c869eeb907d51d3109b2758a379c6f1e2809980"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/045.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/045.png",
+      "bytes": 479093,
+      "sha256": "be6b19d32a23caea12013d35a692343aa40ea4db5c3d8fd9a243beda4ce1f95b"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/046.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/046.png",
+      "bytes": 450447,
+      "sha256": "f46a3135716a3edbea1db26d2da7d30f9de24ba12bc51c5fcbe460dc5a585242"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/047.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/047.png",
+      "bytes": 450731,
+      "sha256": "94fa202baca68f0c6f79ee99154ccbdb083ebccb82b9ed0281094eca4945e91a"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/048.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/048.png",
+      "bytes": 455222,
+      "sha256": "5c312889016639fe110026035182f42b72f9f1b03e319ee9c4e0753d898dc8f3"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/049.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/049.png",
+      "bytes": 454820,
+      "sha256": "79b810b8988bf09cfb9a519e389c390e098b7b400071e7b70e49730aa002e278"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/050.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/050.png",
+      "bytes": 444215,
+      "sha256": "7c2cace55c50233e65c2de693a583e455c0bd3662c01444c532b41f5c0b26032"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/051.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/051.png",
+      "bytes": 451089,
+      "sha256": "0da9ef86baf010f8af6f6f6cc2814e248bc7fcdacdf74d639b3158d60b378c42"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/052.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/052.png",
+      "bytes": 488960,
+      "sha256": "2ea01a5ee9ed337db63b8ac7060c5faaaeef791b8b036c483fb7a948106c26d6"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/053.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/053.png",
+      "bytes": 458905,
+      "sha256": "c74cc1e0f1f8cfab074682b95d8b5158c85ec09e62aba309fa502b103e764f7c"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/054.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/054.png",
+      "bytes": 464657,
+      "sha256": "75b9dd9116880966ff455667183c185708ef4ae7d8b75288d6f64e34ab549ee8"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/055.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/055.png",
+      "bytes": 461826,
+      "sha256": "f80b1b0db3272eaa552a5549e835c696ab17d62ace0adb7eb348e68e0ce2cc9b"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/056.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/056.png",
+      "bytes": 457257,
+      "sha256": "484c48cc1c486692805b2f13fa74f38f48144e3945f87cb6050b1a757ac7deb2"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/057.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/057.png",
+      "bytes": 452656,
+      "sha256": "15fbd03f0ef4adf035b4a05af0a833e210300ec7abc37e90cad5882cbab71306"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/058.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/058.png",
+      "bytes": 467015,
+      "sha256": "3d6da7cfd3850f4f56ea3a6cd0105114c27c18a34d927a2d7fa0d7044e1fdc04"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/059.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/059.png",
+      "bytes": 479376,
+      "sha256": "017b8f1d4fa54a13b6c3099854f2da05d23cb0404cdd7258d3de28cda31feffa"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/060.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/060.png",
+      "bytes": 477823,
+      "sha256": "57023a55ac2a6524eb10cc1f2b9a6a6afdff4ed26708809dd6aeda73324b8be9"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/061.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/061.png",
+      "bytes": 454720,
+      "sha256": "6e376623d31189ea1ec2da7e39938b5b1eae990c75ff98f4e80a2ca37c247d4a"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/062.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/062.png",
+      "bytes": 456012,
+      "sha256": "801ef065fe61df9eac3d791bbef69041a77cdd66302349eeec3cd8db3aac0252"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/063.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/063.png",
+      "bytes": 594951,
+      "sha256": "d0013006ac58365699cfa58ec536a66e096c24f6252438e87daa3f03f139f5ba"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/064.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/064.png",
+      "bytes": 564060,
+      "sha256": "3b4e74eff8f0568c69cf37ee4d3f55e200dc17831310d898aae76527ccb4e1e3"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/065.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/065.png",
+      "bytes": 589302,
+      "sha256": "8ee6e77190c225e54edccc7db6006c4a55c138ef9e8f4a0018ac8c56d0b3bf58"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/066.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/066.png",
+      "bytes": 585615,
+      "sha256": "8f9281a57e7843ebeee944679b1a02b6c400b8c4298cdfe03c405c0a011052ea"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/067.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/067.png",
+      "bytes": 590510,
+      "sha256": "6fd5cd1d437c037e8d5b57a31c8f4478e8b4d974fa24df654d796e56411ff057"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/068.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/068.png",
+      "bytes": 596518,
+      "sha256": "6c8521c9a9103f28ebbbb4468bbdd80117e89f20805c22519d69661cfc421cd5"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/069.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/069.png",
+      "bytes": 571851,
+      "sha256": "abf81c5f2bdae546e4b620e50b528645258abcdab8776cd5b35eb3f0ca1f2dce"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/070.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/070.png",
+      "bytes": 550054,
+      "sha256": "6081c145a9510d8759784cf680a60986253e4b0faaa5669ac0af09882796aa85"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/071.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/071.png",
+      "bytes": 557106,
+      "sha256": "cf84a8d17b435537db038006fdee02302508bbaf210555a00e97780445720075"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/072.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/072.png",
+      "bytes": 600061,
+      "sha256": "2bde2987f43d1dc460fefedfee403e9999a3a5015936b7251062770cb553f606"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/073.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/073.png",
+      "bytes": 596686,
+      "sha256": "94cda02d7ba56284759056bc5a3fb2c91193418d6a08863d685bb50eedb55bc9"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/074.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/074.png",
+      "bytes": 592202,
+      "sha256": "e3954f95baeabf13ba625fd4c729b8296608b41b861cf1e007d6f45d6fb11c3a"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/075.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/075.png",
+      "bytes": 572256,
+      "sha256": "d9c2ed0dc46e7b15a466b2df5d5d3f77d91a83b77585a1d7ddd5dfe17d7397f0"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/076.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/076.png",
+      "bytes": 579602,
+      "sha256": "bf9180d552cd2e712b945c79314a1588c58caa433ec1d4c7dc5c741c373b5c54"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/077.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/077.png",
+      "bytes": 591303,
+      "sha256": "e41e6310d14917c0fb61c408746beedec4f1e20b653f5e13f1dc92ac85a7f13c"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/078.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/078.png",
+      "bytes": 588325,
+      "sha256": "887d14a820ac6a3469edd543babaedce22a1bc2f5b242ee7c52223191005f576"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/079.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/079.png",
+      "bytes": 536271,
+      "sha256": "6139320da2468adbc482bebc9774a88df7cdaa82ad9b32f9ef994b5aefbbcd0f"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/080.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/080.png",
+      "bytes": 500039,
+      "sha256": "70b864f85b5e6e1c395b80cbc10be764ee03a0ce9ddb7ad6f8ae2bd57dcbd243"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/081.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/081.png",
+      "bytes": 591589,
+      "sha256": "abdae1788485106c84ec5769baaab35ea106ffb449c1d6c0b9ef4eeae8864c7d"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/082.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/082.png",
+      "bytes": 596456,
+      "sha256": "c14ae9086c3b8b8e28284a8da3dd89f83e2319ca51eb986387f28322a24e1af6"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/083.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/083.png",
+      "bytes": 595942,
+      "sha256": "c9c83797d30ce809537915c14906176ea7cc6d2053f9f1ef0cb4ffbd49d74622"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/results.json",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/replay_epoch_005/results.json",
+      "bytes": 61849,
+      "sha256": "17ddb1ea4d6b206e89403625397cbca05df6918793279b46355bc6925af9077c"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/saved_camera_regression/01_A_part2.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/saved_camera_regression/01_A_part2.png",
+      "bytes": 509376,
+      "sha256": "1a0eec677f722207c0cd9a590bf0da67e2bd712d158ea5f1a91af7cf4b9ebb83"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/saved_camera_regression/02_A_part1.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/saved_camera_regression/02_A_part1.png",
+      "bytes": 584383,
+      "sha256": "003a9d0fbf9fcbf4e550851465315699287b94f9448d62e85fbc74ae30ef6334"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/saved_camera_regression/03_A_part1.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/saved_camera_regression/03_A_part1.png",
+      "bytes": 593367,
+      "sha256": "fd806409370fd7ecaa6cdb04a61318ede87720d6e78bdeb8c8bdf70694b98230"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/saved_camera_regression/04_A_part1.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/saved_camera_regression/04_A_part1.png",
+      "bytes": 570067,
+      "sha256": "be7296b4b2b07e6a3fe9c2049c2e0aa43b15b81c48ecf815e8aaab5a17b7801e"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/saved_camera_regression/05_A_part3.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/saved_camera_regression/05_A_part3.png",
+      "bytes": 450318,
+      "sha256": "c08c93b5a9f98cccf7ea01e253cce836fead5b55fe9a830b1e012967485b6ba8"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/saved_camera_regression/06_A_part3.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/saved_camera_regression/06_A_part3.png",
+      "bytes": 462436,
+      "sha256": "048ee2a1cc2ce51c1294c626c2f83d4a3ef2bfa07fda7ca07b64f408e9522f71"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/saved_camera_regression/07_A_part3.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/saved_camera_regression/07_A_part3.png",
+      "bytes": 447785,
+      "sha256": "fd63d181c0a612a76baadb18775b70a133dd4d18f5b817c47e6afb5a57a3df3d"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/saved_camera_regression/results.json",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/saved_camera_regression/results.json",
+      "bytes": 8802,
+      "sha256": "29a11e14ceee3f937d913ac1090a174f915776cd2f591c3e806b622aa2aec8a9"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training.jsonl",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training.jsonl",
+      "bytes": 609,
+      "sha256": "d191d2f158d0ae6ebcb2b1223378582e74924683d3871270f01fe52952110565"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_provenance.json",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_provenance.json",
+      "bytes": 3640,
+      "sha256": "2aefe4a204157a45a796287f9741c5468eee75f8f8f046daee2da21caa01c0ce"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/001.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/001.png",
+      "bytes": 608290,
+      "sha256": "e9edd674d37b9d7129dd41514f2a539740d534cb9a030d944da3bc81edb66d6e"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/002.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/002.png",
+      "bytes": 608674,
+      "sha256": "891ba303236749b59a9b1452dce064d4fd1c9fe9a33aa81b2fb4fc3a2c841819"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/003.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/003.png",
+      "bytes": 609872,
+      "sha256": "0c543db54ce9836edf20f3985ef9afa60d68dd2435574dd09541cd42a51a81be"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/004.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/004.png",
+      "bytes": 610766,
+      "sha256": "c5c46a0b1cb868ed2e767988573e992b5a2fe4bd19a048437866848a459343b0"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/005.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/005.png",
+      "bytes": 609011,
+      "sha256": "d1cf1533a6899abb295667b64c8fc4222a4b6ae25aa3877abd0ce261fba9781a"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/006.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/006.png",
+      "bytes": 606944,
+      "sha256": "4dbf38e49fb97cb7e0a1afdeb9c2e29b7aa78b1510acd3e0fd3daa13a85aa242"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/007.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/007.png",
+      "bytes": 580532,
+      "sha256": "34c8aea837ef1414f0f608d6024a7a1b3c7946b39b89a332c38fbd84c2288f7d"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/008.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/008.png",
+      "bytes": 579925,
+      "sha256": "7f199f32948cae95051c883dde87e4408b85a898772111e0035841e54dbdcfc3"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/009.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/009.png",
+      "bytes": 580955,
+      "sha256": "08496d651a326a9b7adb30812bebce3ff041c19d055b1879bc3a798a4970bf85"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/010.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/010.png",
+      "bytes": 581656,
+      "sha256": "5d20ce724f1ed6512180589ddb5c2865d7aa404cad7039efd1b2fb2d2568965b"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/011.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/011.png",
+      "bytes": 582037,
+      "sha256": "f5b115eafa30072ec94311e900ab83cb1e102579b9780b385c1dfcbe84779e30"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/012.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/012.png",
+      "bytes": 581644,
+      "sha256": "f8a62fbe6753389a64107cad1cc3ac62d2b81610ed2867563859b21bd987cd74"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/013.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/013.png",
+      "bytes": 598619,
+      "sha256": "4bbc0a829ef14ebea26c7ff36433853fadd60f9b21fee7835b078cf2dec1d0ed"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/014.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/014.png",
+      "bytes": 598446,
+      "sha256": "3a0d90caf91af08409a7142679e1988d999fa91acfb89faff99bf48f726b0cdc"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/015.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/015.png",
+      "bytes": 599313,
+      "sha256": "802981ee9a52d3cc07499e750f3c050241866d79511c3d61ff9501760e0875c5"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/016.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/016.png",
+      "bytes": 622235,
+      "sha256": "d9ddbd3b05a5b513b3e0e7cfb5f7363f659c4b6b59e3d4a4fd1d85fd8e43c2d6"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/017.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/017.png",
+      "bytes": 626885,
+      "sha256": "985a63b8c2f1f9bed1ece127155d33b675b9205785e999f429f0e9c55545461d"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/018.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/018.png",
+      "bytes": 612219,
+      "sha256": "c49629a43bd8447d4811e0a826d10cfd68f8bd28b1ccd2562aab5044af714af4"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/019.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/019.png",
+      "bytes": 613583,
+      "sha256": "5922067b120dc9693413310d8e691dbaf8bc85c7704e9bbf865df8923ee9911c"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/020.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/020.png",
+      "bytes": 612303,
+      "sha256": "045242dc0da1a7783e8bdd78640f09d49ed04c95e3dfe830425dfc8b38fab9aa"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/021.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/021.png",
+      "bytes": 515073,
+      "sha256": "df58967f261aa6f219e1fdb4d44b95d71bbb6ff3974554697831db17a291ee6e"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/022.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/022.png",
+      "bytes": 520620,
+      "sha256": "330dcac60722cc07bb5f222a9be0a56eab3c72fa9b0f399ba9fa0858d59eab80"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/023.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/023.png",
+      "bytes": 520624,
+      "sha256": "febf8a4e4ee3adc7b9850f3b03350ec7da5929bbb73e82c26e6e0e10df5a6180"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/024.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/024.png",
+      "bytes": 514951,
+      "sha256": "ead49abd12089dbcbc95d85cfbe117ce0a07b1024f91e3c39417e699c8d686d2"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/025.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/025.png",
+      "bytes": 512205,
+      "sha256": "0989b89df82e8fa2b5baa71bb70c323f4882bbd814bf6452e7a5b8290fce1c8b"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/026.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/026.png",
+      "bytes": 485113,
+      "sha256": "9f02740ec00b7c3991843e4f96541eea771c7e5106c93940134c2411fa8c2e38"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/027.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/027.png",
+      "bytes": 512725,
+      "sha256": "b34b4cea64c163e553a8de07d0660705f2813515da41dd818a4f295804fd3bba"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/028.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/028.png",
+      "bytes": 514157,
+      "sha256": "9d89bc65ddff9412d3efca63d0d8908ed45b6aa153e34c36d7829d498334b03c"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/029.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/029.png",
+      "bytes": 514281,
+      "sha256": "b4b0b9894f1a0cf7c4b42774592a2449f8ff46aabfc45c65797c91a3f46bcfd1"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/030.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/030.png",
+      "bytes": 527785,
+      "sha256": "067f113e6fb741040e62e2f07b6e443602e69c821baecbc24d403405ffb0c1c8"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/031.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/031.png",
+      "bytes": 526777,
+      "sha256": "80ad650fd3ddc462c31d2de20d41e2d379fffa6f668df3fdf6fbb015887ef802"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/032.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/032.png",
+      "bytes": 520907,
+      "sha256": "6fbd3588267156910b5e41774963b63cc2561f7df2617a80454a0bd5ec5fdc38"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/033.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/033.png",
+      "bytes": 520098,
+      "sha256": "ea67dcf14c043aa058d600d4c384cd1f57c03afb1534ba586ebd9df3d97eed6c"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/034.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/034.png",
+      "bytes": 512378,
+      "sha256": "e5eb09d188e7ec618b20b4e5d670f4428728419e6f7d5f58e7b34ea995baeab9"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/035.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/035.png",
+      "bytes": 508014,
+      "sha256": "a5787d81a7b7b4a94358c4b8b705252de335004674d6504d38176624650d55de"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/036.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/036.png",
+      "bytes": 515391,
+      "sha256": "c4cb0c8f46c83fcd053f8bd6c7805f044f7b2ebf9b18b2fa3c36986dd93ea0d4"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/037.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/037.png",
+      "bytes": 504489,
+      "sha256": "9ebcad6aded5d08e115b163f095e49aac0311ac4a1c74d5e498c3dc93e201fab"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/038.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/038.png",
+      "bytes": 486660,
+      "sha256": "c3d1d14322b677f8b28959eaa9c37a9d3b32b76cdae13241105aff9cd01cddb2"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/039.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/039.png",
+      "bytes": 497156,
+      "sha256": "4e8bb88793558b3b55fb126172cd66065ea7b1a53cf39fdb157c6524f5668eb0"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/040.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/040.png",
+      "bytes": 516250,
+      "sha256": "af0f3a140d07c171eb7b0edef81faed0ac99a69ed91874ee7b7b981e7277a35b"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/041.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/041.png",
+      "bytes": 516697,
+      "sha256": "290aa93312f4bb5a4af0347e06b288faafafa45f13740fdd3f4f86e28c27c04a"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/042.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/042.png",
+      "bytes": 482953,
+      "sha256": "011af672c64e2f3f6a2014ed837831bd770cf589f6160577bd07da21332129c8"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/043.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/043.png",
+      "bytes": 485684,
+      "sha256": "014ae18181631909b6a5e76a29b0446fcd187de03347fb5eefdf0cb6e594f24a"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/044.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/044.png",
+      "bytes": 476481,
+      "sha256": "71248f552c4ce558785204781c869eeb907d51d3109b2758a379c6f1e2809980"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/045.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/045.png",
+      "bytes": 479093,
+      "sha256": "be6b19d32a23caea12013d35a692343aa40ea4db5c3d8fd9a243beda4ce1f95b"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/046.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/046.png",
+      "bytes": 450447,
+      "sha256": "f46a3135716a3edbea1db26d2da7d30f9de24ba12bc51c5fcbe460dc5a585242"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/047.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/047.png",
+      "bytes": 450731,
+      "sha256": "94fa202baca68f0c6f79ee99154ccbdb083ebccb82b9ed0281094eca4945e91a"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/048.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/048.png",
+      "bytes": 455222,
+      "sha256": "5c312889016639fe110026035182f42b72f9f1b03e319ee9c4e0753d898dc8f3"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/049.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/049.png",
+      "bytes": 454820,
+      "sha256": "79b810b8988bf09cfb9a519e389c390e098b7b400071e7b70e49730aa002e278"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/050.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/050.png",
+      "bytes": 444215,
+      "sha256": "7c2cace55c50233e65c2de693a583e455c0bd3662c01444c532b41f5c0b26032"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/051.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/051.png",
+      "bytes": 451089,
+      "sha256": "0da9ef86baf010f8af6f6f6cc2814e248bc7fcdacdf74d639b3158d60b378c42"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/052.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/052.png",
+      "bytes": 488960,
+      "sha256": "2ea01a5ee9ed337db63b8ac7060c5faaaeef791b8b036c483fb7a948106c26d6"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/053.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/053.png",
+      "bytes": 458905,
+      "sha256": "c74cc1e0f1f8cfab074682b95d8b5158c85ec09e62aba309fa502b103e764f7c"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/054.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/054.png",
+      "bytes": 464657,
+      "sha256": "75b9dd9116880966ff455667183c185708ef4ae7d8b75288d6f64e34ab549ee8"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/055.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/055.png",
+      "bytes": 461826,
+      "sha256": "f80b1b0db3272eaa552a5549e835c696ab17d62ace0adb7eb348e68e0ce2cc9b"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/056.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/056.png",
+      "bytes": 457257,
+      "sha256": "484c48cc1c486692805b2f13fa74f38f48144e3945f87cb6050b1a757ac7deb2"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/057.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/057.png",
+      "bytes": 452656,
+      "sha256": "15fbd03f0ef4adf035b4a05af0a833e210300ec7abc37e90cad5882cbab71306"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/058.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/058.png",
+      "bytes": 467015,
+      "sha256": "3d6da7cfd3850f4f56ea3a6cd0105114c27c18a34d927a2d7fa0d7044e1fdc04"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/059.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/059.png",
+      "bytes": 479376,
+      "sha256": "017b8f1d4fa54a13b6c3099854f2da05d23cb0404cdd7258d3de28cda31feffa"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/060.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/060.png",
+      "bytes": 477823,
+      "sha256": "57023a55ac2a6524eb10cc1f2b9a6a6afdff4ed26708809dd6aeda73324b8be9"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/061.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/061.png",
+      "bytes": 454720,
+      "sha256": "6e376623d31189ea1ec2da7e39938b5b1eae990c75ff98f4e80a2ca37c247d4a"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/062.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/062.png",
+      "bytes": 456012,
+      "sha256": "801ef065fe61df9eac3d791bbef69041a77cdd66302349eeec3cd8db3aac0252"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/063.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/063.png",
+      "bytes": 594951,
+      "sha256": "d0013006ac58365699cfa58ec536a66e096c24f6252438e87daa3f03f139f5ba"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/064.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/064.png",
+      "bytes": 564060,
+      "sha256": "3b4e74eff8f0568c69cf37ee4d3f55e200dc17831310d898aae76527ccb4e1e3"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/065.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/065.png",
+      "bytes": 589302,
+      "sha256": "8ee6e77190c225e54edccc7db6006c4a55c138ef9e8f4a0018ac8c56d0b3bf58"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/066.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/066.png",
+      "bytes": 585615,
+      "sha256": "8f9281a57e7843ebeee944679b1a02b6c400b8c4298cdfe03c405c0a011052ea"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/067.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/067.png",
+      "bytes": 590510,
+      "sha256": "6fd5cd1d437c037e8d5b57a31c8f4478e8b4d974fa24df654d796e56411ff057"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/068.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/068.png",
+      "bytes": 596518,
+      "sha256": "6c8521c9a9103f28ebbbb4468bbdd80117e89f20805c22519d69661cfc421cd5"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/069.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/069.png",
+      "bytes": 571851,
+      "sha256": "abf81c5f2bdae546e4b620e50b528645258abcdab8776cd5b35eb3f0ca1f2dce"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/070.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/070.png",
+      "bytes": 550054,
+      "sha256": "6081c145a9510d8759784cf680a60986253e4b0faaa5669ac0af09882796aa85"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/071.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/071.png",
+      "bytes": 557106,
+      "sha256": "cf84a8d17b435537db038006fdee02302508bbaf210555a00e97780445720075"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/072.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/072.png",
+      "bytes": 600061,
+      "sha256": "2bde2987f43d1dc460fefedfee403e9999a3a5015936b7251062770cb553f606"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/073.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/073.png",
+      "bytes": 596686,
+      "sha256": "94cda02d7ba56284759056bc5a3fb2c91193418d6a08863d685bb50eedb55bc9"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/074.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/074.png",
+      "bytes": 592202,
+      "sha256": "e3954f95baeabf13ba625fd4c729b8296608b41b861cf1e007d6f45d6fb11c3a"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/075.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/075.png",
+      "bytes": 572256,
+      "sha256": "d9c2ed0dc46e7b15a466b2df5d5d3f77d91a83b77585a1d7ddd5dfe17d7397f0"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/076.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/076.png",
+      "bytes": 579602,
+      "sha256": "bf9180d552cd2e712b945c79314a1588c58caa433ec1d4c7dc5c741c373b5c54"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/077.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/077.png",
+      "bytes": 591303,
+      "sha256": "e41e6310d14917c0fb61c408746beedec4f1e20b653f5e13f1dc92ac85a7f13c"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/078.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/078.png",
+      "bytes": 588325,
+      "sha256": "887d14a820ac6a3469edd543babaedce22a1bc2f5b242ee7c52223191005f576"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/079.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/079.png",
+      "bytes": 536271,
+      "sha256": "6139320da2468adbc482bebc9774a88df7cdaa82ad9b32f9ef994b5aefbbcd0f"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/080.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/080.png",
+      "bytes": 500039,
+      "sha256": "70b864f85b5e6e1c395b80cbc10be764ee03a0ce9ddb7ad6f8ae2bd57dcbd243"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/081.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/081.png",
+      "bytes": 591589,
+      "sha256": "abdae1788485106c84ec5769baaab35ea106ffb449c1d6c0b9ef4eeae8864c7d"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/082.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/082.png",
+      "bytes": 596456,
+      "sha256": "c14ae9086c3b8b8e28284a8da3dd89f83e2319ca51eb986387f28322a24e1af6"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/083.png",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/083.png",
+      "bytes": 595942,
+      "sha256": "c9c83797d30ce809537915c14906176ea7cc6d2053f9f1ef0cb4ffbd49d74622"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/results.json",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/training_replay/results.json",
+      "bytes": 61857,
+      "sha256": "e8d1fefe50986404ee47a363fd7d0843a2127c48f02e976633e80776394bf26c"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/weights.pt",
+      "archive": "files/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/weights.pt",
+      "bytes": 28300935,
+      "sha256": "8cfd7d338361d24671c6d48f832dcc3780df6beac8e292621d97c24070945bb8"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/preview_a.sh",
+      "archive": "files/home/mowen/newznzc_ws/people_training/preview_a.sh",
+      "bytes": 807,
+      "sha256": "5797008db216d0b780fa9831c6b620f556696153a5bd4ea596fd4bc84b2a63e0"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/preview_people.sh",
+      "archive": "files/home/mowen/newznzc_ws/people_training/preview_people.sh",
+      "bytes": 682,
+      "sha256": "d5706863c46f787d1ca9855a70445da5c4b530f43245b7a323b632e39bfa3669"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/train_a_joint.py",
+      "archive": "files/home/mowen/newznzc_ws/people_training/train_a_joint.py",
+      "bytes": 14554,
+      "sha256": "3f12891a1fbef9a55168ccca462998cb44628a8a3edd908b97611087df7529e6"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/verify_latest_a.py",
+      "archive": "files/home/mowen/newznzc_ws/people_training/verify_latest_a.py",
+      "bytes": 8149,
+      "sha256": "d6b0f6e552eeff38f40cd1d581d20153073a7b2acc1193aaf075c7f65ac716f7"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/people_training/verify_saved_camera.py",
+      "archive": "files/home/mowen/newznzc_ws/people_training/verify_saved_camera.py",
+      "bytes": 5294,
+      "sha256": "41e635aac55692f2aa18037804b873358005ce998a564bc10b880658c86fd186"
+    },
+    {
+      "source": "/home/mowen/桌面/newznzc_ws/other/00_可行方案_20261111.md",
+      "archive": "files/home/mowen/桌面/newznzc_ws/other/00_可行方案_20261111.md",
+      "bytes": 60482,
+      "sha256": "234b8443e84b26d816d6d71ff76aea1da4cd315128326814fd52f679ab7b957e"
+    },
+    {
+      "source": "/home/mowen/桌面/newznzc_ws/other/01_competition_requirements.md",
+      "archive": "files/home/mowen/桌面/newznzc_ws/other/01_competition_requirements.md",
+      "bytes": 10176,
+      "sha256": "0579a5a51c5726e2dded2ce8860acccc0c9b5fd769400364f6c04ec00ff54a8c"
+    },
+    {
+      "source": "/home/mowen/桌面/newznzc_ws/other/TEAM_PROGRESS.md",
+      "archive": "files/home/mowen/桌面/newznzc_ws/other/TEAM_PROGRESS.md",
+      "bytes": 35074,
+      "sha256": "6901f355665e03d819b2847ea7a4e94a4067a8bd4c687fc345669c2368f0fa5c"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第2部分/20261113_192910_pdg3ude0/images/00001_20261113_193120_724001.png",
+      "archive": "files/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第2部分/20261113_192910_pdg3ude0/images/00001_20261113_193120_724001.png",
+      "bytes": 509022,
+      "sha256": "1a742fc2da8478a201b198a30bc4a62b5d62115f2876bf13994ad04d29d34fb2"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第2部分/20261113_192910_pdg3ude0/images/00002_20261113_193144_456553.png",
+      "archive": "files/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第2部分/20261113_192910_pdg3ude0/images/00002_20261113_193144_456553.png",
+      "bytes": 514992,
+      "sha256": "d2746e59448ff250498365266d34b75d09a603d95fc787bb849b66d6b0633e19"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第2部分/20261113_192910_pdg3ude0/images/00003_20261113_193148_566799.png",
+      "archive": "files/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第2部分/20261113_192910_pdg3ude0/images/00003_20261113_193148_566799.png",
+      "bytes": 514999,
+      "sha256": "80bef204c6ab1df4bc26aedf4fecaa242acd29d3d14642e7d0b4d3cccf5d3013"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第2部分/20261113_192910_pdg3ude0/images/00004_20261113_193324_568753.png",
+      "archive": "files/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第2部分/20261113_192910_pdg3ude0/images/00004_20261113_193324_568753.png",
+      "bytes": 510094,
+      "sha256": "74dcc99d8f43db34d38d95c91245f50d8fc8dc69a72d3e00e0e5351814b01574"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第2部分/20261113_192910_pdg3ude0/images/00005_20261113_193352_169379.png",
+      "archive": "files/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第2部分/20261113_192910_pdg3ude0/images/00005_20261113_193352_169379.png",
+      "bytes": 508714,
+      "sha256": "f80abec759001df2063e431b1776ffa24010b336568abde019fb6395ff8cb461"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第2部分/20261113_192910_pdg3ude0/images/00006_20261113_193408_695243.png",
+      "archive": "files/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第2部分/20261113_192910_pdg3ude0/images/00006_20261113_193408_695243.png",
+      "bytes": 479164,
+      "sha256": "7e3bb07f823bb64a80d1bb8c4645df548bb20c3308d5494abbe21b03e8c61520"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第2部分/20261113_192910_pdg3ude0/images/00007_20261113_193432_261054.png",
+      "archive": "files/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第2部分/20261113_192910_pdg3ude0/images/00007_20261113_193432_261054.png",
+      "bytes": 508515,
+      "sha256": "ab792bf09330e2c23a0549d74666b553c5a0a12975892f21fc11cd1507135129"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第2部分/20261113_192910_pdg3ude0/images/00008_20261113_193543_017233.png",
+      "archive": "files/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第2部分/20261113_192910_pdg3ude0/images/00008_20261113_193543_017233.png",
+      "bytes": 509519,
+      "sha256": "328a44069e600dcba985195675c06b92533fa65f00bae7c5e83aa812d2f6b707"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第2部分/20261113_192910_pdg3ude0/images/00009_20261113_193552_473837.png",
+      "archive": "files/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第2部分/20261113_192910_pdg3ude0/images/00009_20261113_193552_473837.png",
+      "bytes": 509792,
+      "sha256": "897867bb9008bcdc5765c441903215b33ce1d4aa661c5610a8a4c5525332da13"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第2部分/20261113_192910_pdg3ude0/images/00010_20261113_193711_915410.png",
+      "archive": "files/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第2部分/20261113_192910_pdg3ude0/images/00010_20261113_193711_915410.png",
+      "bytes": 523262,
+      "sha256": "21d0478199a67ceef7fd52abcba4a506e75e01ead8c5bff00f5df5c0c04a7d88"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第2部分/20261113_192910_pdg3ude0/images/00011_20261113_193726_118630.png",
+      "archive": "files/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第2部分/20261113_192910_pdg3ude0/images/00011_20261113_193726_118630.png",
+      "bytes": 523626,
+      "sha256": "0c71566bc2ee42837b9ac3615b5f4fc82073133a651568d672c122f282204089"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第2部分/20261113_192910_pdg3ude0/images/00012_20261113_193741_571578.png",
+      "archive": "files/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第2部分/20261113_192910_pdg3ude0/images/00012_20261113_193741_571578.png",
+      "bytes": 517427,
+      "sha256": "c97bd1180d29b2536b930ad354a7c586ea0a5a286d33a8a467f029f6671a10a6"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第2部分/20261113_192910_pdg3ude0/images/00013_20261113_193810_620920.png",
+      "archive": "files/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第2部分/20261113_192910_pdg3ude0/images/00013_20261113_193810_620920.png",
+      "bytes": 515169,
+      "sha256": "efc8c33a25030975b20c90f188002f7764ec628de63aca2fcac6fd15bcbb847c"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第2部分/20261113_192910_pdg3ude0/images/00014_20261113_193815_868777.png",
+      "archive": "files/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第2部分/20261113_192910_pdg3ude0/images/00014_20261113_193815_868777.png",
+      "bytes": 507661,
+      "sha256": "069ab6c116905c8b3bd5a0cb2439a0ffee9f9c9f01bbf37928f197841df4cdad"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第2部分/20261113_192910_pdg3ude0/images/00015_20261113_193822_065189.png",
+      "archive": "files/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第2部分/20261113_192910_pdg3ude0/images/00015_20261113_193822_065189.png",
+      "bytes": 503545,
+      "sha256": "e72faf19c45f03436a7f522bbea01e46eb85931a9eb700c1508ea185e740efcf"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第2部分/20261113_192910_pdg3ude0/images/00016_20261113_193824_789686.png",
+      "archive": "files/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第2部分/20261113_192910_pdg3ude0/images/00016_20261113_193824_789686.png",
+      "bytes": 510161,
+      "sha256": "ad6c86ce632076650e5e2b9dbfd1103e6ccb14143ca02232e9cf96bef28eda52"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第2部分/20261113_192910_pdg3ude0/images/00017_20261113_193828_965632.png",
+      "archive": "files/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第2部分/20261113_192910_pdg3ude0/images/00017_20261113_193828_965632.png",
+      "bytes": 499830,
+      "sha256": "f2558605f86df83f22499f175620a0e2d0f3148798d5eb9a4eef12d57fc34649"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第2部分/20261113_192910_pdg3ude0/images/00018_20261113_193831_793477.png",
+      "archive": "files/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第2部分/20261113_192910_pdg3ude0/images/00018_20261113_193831_793477.png",
+      "bytes": 479474,
+      "sha256": "3de1d0996a66afada556c87f0cc02821c2c63e42a48a86157b86436348e51bd9"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第2部分/20261113_192910_pdg3ude0/images/00019_20261113_193835_193914.png",
+      "archive": "files/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第2部分/20261113_192910_pdg3ude0/images/00019_20261113_193835_193914.png",
+      "bytes": 490658,
+      "sha256": "d6d3d75712d0e8b59fccaa5595b9e083fc72f32531f82576aea14f37ec700c08"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第2部分/20261113_192910_pdg3ude0/images/00020_20261113_193840_373276.png",
+      "archive": "files/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第2部分/20261113_192910_pdg3ude0/images/00020_20261113_193840_373276.png",
+      "bytes": 511328,
+      "sha256": "46ec92bb9394c82ceb520f1a09a8b24827006128e00db3b87f2e5cb996da5530"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第2部分/20261113_192910_pdg3ude0/images/00021_20261113_193846_738594.png",
+      "archive": "files/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第2部分/20261113_192910_pdg3ude0/images/00021_20261113_193846_738594.png",
+      "bytes": 511617,
+      "sha256": "ba44b864fa05fc93c077349011ebdbc82cf8a035d21365b0caa2da13f6370071"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第3部分/20261113_204615_m6fde06k/images/00001_20261113_204704_137051.png",
+      "archive": "files/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第3部分/20261113_204615_m6fde06k/images/00001_20261113_204704_137051.png",
+      "bytes": 478048,
+      "sha256": "acb8bddfd5252a9ba3c19850b2d867cfc12b0f702291183b1aca0f98d5188b24"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第3部分/20261113_204615_m6fde06k/images/00002_20261113_204709_992533.png",
+      "archive": "files/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第3部分/20261113_204615_m6fde06k/images/00002_20261113_204709_992533.png",
+      "bytes": 480620,
+      "sha256": "442f6cd8467a16758c08f16e563e883ab211d4a0ad6d28e03dbe2bcb5f7fecb2"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第3部分/20261113_204615_m6fde06k/images/00003_20261113_204712_751636.png",
+      "archive": "files/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第3部分/20261113_204615_m6fde06k/images/00003_20261113_204712_751636.png",
+      "bytes": 471184,
+      "sha256": "304999ba3ba35412db25ee8c5366747033a6bcffe43a42eb027256f62a1373b7"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第3部分/20261113_204615_m6fde06k/images/00004_20261113_204715_512104.png",
+      "archive": "files/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第3部分/20261113_204615_m6fde06k/images/00004_20261113_204715_512104.png",
+      "bytes": 473691,
+      "sha256": "96e5ec3097639ac05049ca2dafa96db70e4a71017d8af5b9072c30ff361499d6"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第3部分/20261113_204615_m6fde06k/images/00005_20261113_204718_472306.png",
+      "archive": "files/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第3部分/20261113_204615_m6fde06k/images/00005_20261113_204718_472306.png",
+      "bytes": 444192,
+      "sha256": "b7c7a392c9d1c6b26ad32baa97581b7d956f6dae181f284896e4739bd54e1b3a"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第3部分/20261113_204615_m6fde06k/images/00006_20261113_204721_803797.png",
+      "archive": "files/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第3部分/20261113_204615_m6fde06k/images/00006_20261113_204721_803797.png",
+      "bytes": 445063,
+      "sha256": "140c12cc1329c436bdc5dacfc4f2de9ea884ca9a9d807b724828f33f421bbefc"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第3部分/20261113_204615_m6fde06k/images/00007_20261113_204727_093119.png",
+      "archive": "files/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第3部分/20261113_204615_m6fde06k/images/00007_20261113_204727_093119.png",
+      "bytes": 447938,
+      "sha256": "b92b9d7051addd8d3ba24d7176d694a58d3e33d518a12c87dacee8ee1de8335a"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第3部分/20261113_204615_m6fde06k/images/00008_20261113_204732_508682.png",
+      "archive": "files/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第3部分/20261113_204615_m6fde06k/images/00008_20261113_204732_508682.png",
+      "bytes": 448500,
+      "sha256": "0922e6fc3b3237dc79db076eb4b28f06fd9db9c33f7ebbbc706e8f7a9db012fd"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第3部分/20261113_204615_m6fde06k/images/00009_20261113_204736_648136.png",
+      "archive": "files/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第3部分/20261113_204615_m6fde06k/images/00009_20261113_204736_648136.png",
+      "bytes": 437143,
+      "sha256": "cecf61b4a8659a86f14f82df284a13eda4beaaddf078ab12f7da66573fd0a9fc"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第3部分/20261113_204615_m6fde06k/images/00010_20261113_204740_824101.png",
+      "archive": "files/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第3部分/20261113_204615_m6fde06k/images/00010_20261113_204740_824101.png",
+      "bytes": 444025,
+      "sha256": "cac6386f1d69d9a4c00776000aafcbe4bf5175196d341d595383ee772a2b65b2"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第3部分/20261113_204615_m6fde06k/images/00011_20261113_204745_781572.png",
+      "archive": "files/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第3部分/20261113_204615_m6fde06k/images/00011_20261113_204745_781572.png",
+      "bytes": 482775,
+      "sha256": "db1ceb5523e4ca5cf5d53af06c41a0d6d311c0ce7455217e5bcc661f865fdb5b"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第3部分/20261113_204615_m6fde06k/images/00012_20261113_204749_507410.png",
+      "archive": "files/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第3部分/20261113_204615_m6fde06k/images/00012_20261113_204749_507410.png",
+      "bytes": 452423,
+      "sha256": "b018dd5f7f313f620c7b2aff118126ddf85c6eaa1251b49e30ddbd6bbdab213e"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第3部分/20261113_204615_m6fde06k/images/00013_20261113_204755_333324.png",
+      "archive": "files/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第3部分/20261113_204615_m6fde06k/images/00013_20261113_204755_333324.png",
+      "bytes": 459536,
+      "sha256": "d4f913e8203bc7726f7d5519f8089c4fad4633d925f8345ff0738b466d1f7fd5"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第3部分/20261113_204615_m6fde06k/images/00014_20261113_204757_417680.png",
+      "archive": "files/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第3部分/20261113_204615_m6fde06k/images/00014_20261113_204757_417680.png",
+      "bytes": 455936,
+      "sha256": "b2101c1da226a671f696ed13a4c5c51e299fafd9e948c9dfe002a801df74a810"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第3部分/20261113_204615_m6fde06k/images/00015_20261113_204759_237206.png",
+      "archive": "files/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第3部分/20261113_204615_m6fde06k/images/00015_20261113_204759_237206.png",
+      "bytes": 451460,
+      "sha256": "ef63352fc799382950f79f0a6e01c3e235ffadefd72ac7d7e97c742872dfada7"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第3部分/20261113_204615_m6fde06k/images/00016_20261113_204802_301262.png",
+      "archive": "files/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第3部分/20261113_204615_m6fde06k/images/00016_20261113_204802_301262.png",
+      "bytes": 446435,
+      "sha256": "79729fb3000eadcd8e7c7b3d0991e0a4f28fde91fb3f6987cbd4b57fa394d15d"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第3部分/20261113_204615_m6fde06k/images/00017_20261113_204805_564865.png",
+      "archive": "files/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第3部分/20261113_204615_m6fde06k/images/00017_20261113_204805_564865.png",
+      "bytes": 461722,
+      "sha256": "35e02a8b7f1fe42c0fd26192ff4d9bd3838ded2b00c45a27eeadea3cacb22333"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第3部分/20261113_204615_m6fde06k/images/00018_20261113_204808_965460.png",
+      "archive": "files/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第3部分/20261113_204615_m6fde06k/images/00018_20261113_204808_965460.png",
+      "bytes": 473050,
+      "sha256": "df0fc88676046895aa6e0ac7d5c214535bc4837a947523e958a4a8e95af96195"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第3部分/20261113_204615_m6fde06k/images/00019_20261113_204813_746737.png",
+      "archive": "files/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第3部分/20261113_204615_m6fde06k/images/00019_20261113_204813_746737.png",
+      "bytes": 472549,
+      "sha256": "438b65fd2fee8980bb4753bd68d829995e4f5a0d95811644f6f9c19f2d0d147a"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第3部分/20261113_204615_m6fde06k/images/00020_20261113_204816_772775.png",
+      "archive": "files/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第3部分/20261113_204615_m6fde06k/images/00020_20261113_204816_772775.png",
+      "bytes": 448523,
+      "sha256": "fbedae26ef5824868033341c44d613c30dc0d99d02bffeba8848cd4de1b484ba"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第3部分/20261113_204615_m6fde06k/images/00021_20261113_204821_789200.png",
+      "archive": "files/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第3部分/20261113_204615_m6fde06k/images/00021_20261113_204821_789200.png",
+      "bytes": 449932,
+      "sha256": "67075c0930196b5177b6a9a0e38bafa887d42b169451fb9e6edc682a3a6320f3"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/B街区/第1部分/20261113_213502_176v8mgl/images/00001_20261113_213647_559360.png",
+      "archive": "files/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/B街区/第1部分/20261113_213502_176v8mgl/images/00001_20261113_213647_559360.png",
+      "bytes": 594893,
+      "sha256": "41312df958b8ecdedcb39e48d97cf07bc7c7c22244a29d484257f3c257fa5e9e"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/B街区/第1部分/20261113_213502_176v8mgl/images/00002_20261113_213707_415586.png",
+      "archive": "files/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/B街区/第1部分/20261113_213502_176v8mgl/images/00002_20261113_213707_415586.png",
+      "bytes": 563177,
+      "sha256": "630a784279e4f3a8f3960b6411e0fcff1dcb3286f22a7ab4f26f0c6924d67977"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/B街区/第1部分/20261113_213502_176v8mgl/images/00003_20261113_213710_007711.png",
+      "archive": "files/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/B街区/第1部分/20261113_213502_176v8mgl/images/00003_20261113_213710_007711.png",
+      "bytes": 589520,
+      "sha256": "5e063e054a1b3c12b53e4b3db9b5427b353e67d367dc804ab15e0f42a6c01bef"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/B街区/第1部分/20261113_213502_176v8mgl/images/00004_20261113_213714_822750.png",
+      "archive": "files/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/B街区/第1部分/20261113_213502_176v8mgl/images/00004_20261113_213714_822750.png",
+      "bytes": 586310,
+      "sha256": "9f4274140163e673f5dd291be3d5ba8ae09194c70fe6df90cd2a1194dad2e563"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/B街区/第1部分/20261113_213502_176v8mgl/images/00005_20261113_213717_414788.png",
+      "archive": "files/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/B街区/第1部分/20261113_213502_176v8mgl/images/00005_20261113_213717_414788.png",
+      "bytes": 591215,
+      "sha256": "18de76e2c9190f79233f5e41c5297b215fc1ba0423204f762c9eadfaa35eb90e"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/B街区/第1部分/20261113_213502_176v8mgl/images/00006_20261113_213719_703782.png",
+      "archive": "files/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/B街区/第1部分/20261113_213502_176v8mgl/images/00006_20261113_213719_703782.png",
+      "bytes": 596206,
+      "sha256": "828db474bf9677102b499e69eefc178c08317cf2ef455450a3283d3d57bee6ea"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/B街区/第1部分/20261113_213502_176v8mgl/images/00007_20261113_213724_787215.png",
+      "archive": "files/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/B街区/第1部分/20261113_213502_176v8mgl/images/00007_20261113_213724_787215.png",
+      "bytes": 571960,
+      "sha256": "886851f83256b3e6a16827059a6ac55b5e7f3e713dd2c145b391ef41bd6f7807"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/B街区/第1部分/20261113_213502_176v8mgl/images/00008_20261113_213727_478790.png",
+      "archive": "files/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/B街区/第1部分/20261113_213502_176v8mgl/images/00008_20261113_213727_478790.png",
+      "bytes": 548404,
+      "sha256": "a81ba61acacc929b351d2644aa9926dbc62b6669ca91e6f43f2667393df89bdf"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/B街区/第1部分/20261113_213502_176v8mgl/images/00009_20261113_213731_688199.png",
+      "archive": "files/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/B街区/第1部分/20261113_213502_176v8mgl/images/00009_20261113_213731_688199.png",
+      "bytes": 556345,
+      "sha256": "dc4035c649d33802e5dd6fca8de5bb33c82a09b06c5285711b935040607cfb8d"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/B街区/第1部分/20261113_213502_176v8mgl/images/00010_20261113_213734_952625.png",
+      "archive": "files/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/B街区/第1部分/20261113_213502_176v8mgl/images/00010_20261113_213734_952625.png",
+      "bytes": 600230,
+      "sha256": "6e4fc4c868282c095cb74f6a5b5b0416e5838f27ea5a21aa646cd6f5a2d9a66d"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/B街区/第1部分/20261113_213502_176v8mgl/images/00011_20261113_213737_844075.png",
+      "archive": "files/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/B街区/第1部分/20261113_213502_176v8mgl/images/00011_20261113_213737_844075.png",
+      "bytes": 597222,
+      "sha256": "f48a0d9dd2c80e439cbbc05e5a83733a110219efc7a72da32131bc040b29dbe0"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/B街区/第1部分/20261113_213502_176v8mgl/images/00012_20261113_213740_876976.png",
+      "archive": "files/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/B街区/第1部分/20261113_213502_176v8mgl/images/00012_20261113_213740_876976.png",
+      "bytes": 593184,
+      "sha256": "f9626abe8704255be0ac184d487dadd0f93514c55d2b0577db0029601837d82e"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/B街区/第1部分/20261113_213502_176v8mgl/images/00013_20261113_213744_408230.png",
+      "archive": "files/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/B街区/第1部分/20261113_213502_176v8mgl/images/00013_20261113_213744_408230.png",
+      "bytes": 571262,
+      "sha256": "2fe09abe0beadc0f6e91529f82a390363a73e6535a128b0f7a451e73875ca70e"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/B街区/第1部分/20261113_213502_176v8mgl/images/00014_20261113_213746_228796.png",
+      "archive": "files/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/B街区/第1部分/20261113_213502_176v8mgl/images/00014_20261113_213746_228796.png",
+      "bytes": 579089,
+      "sha256": "ee29ae0bf16f8ee3c9fbbfe4eff35794009703446acdac7b438c444a6e11a669"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/B街区/第1部分/20261113_213502_176v8mgl/images/00015_20261113_213750_940980.png",
+      "archive": "files/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/B街区/第1部分/20261113_213502_176v8mgl/images/00015_20261113_213750_940980.png",
+      "bytes": 591859,
+      "sha256": "6d55f3f08c8fd6233769633cc0785bf39ea23586184e0fef4635f35118215dd8"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/B街区/第1部分/20261113_213502_176v8mgl/images/00016_20261113_213755_448031.png",
+      "archive": "files/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/B街区/第1部分/20261113_213502_176v8mgl/images/00016_20261113_213755_448031.png",
+      "bytes": 589079,
+      "sha256": "e790abf1a5100b0e66dfbd228e5040019670b4b6fa60614435c3df03b3e0056b"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/B街区/第1部分/20261113_213502_176v8mgl/images/00017_20261113_213759_420473.png",
+      "archive": "files/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/B街区/第1部分/20261113_213502_176v8mgl/images/00017_20261113_213759_420473.png",
+      "bytes": 534651,
+      "sha256": "8f14252b9d300bee6f161ea0017d95bda12f287c2b9d1015429c28eeb85ec7fb"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/B街区/第1部分/20261113_213502_176v8mgl/images/00018_20261113_213803_428261.png",
+      "archive": "files/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/B街区/第1部分/20261113_213502_176v8mgl/images/00018_20261113_213803_428261.png",
+      "bytes": 496501,
+      "sha256": "b109dca9c56078a1fa0e3f26e9b6f6324b6fe0f6bb361e5ab038af5340fd6324"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/B街区/第1部分/20261113_213502_176v8mgl/images/00019_20261113_213807_973717.png",
+      "archive": "files/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/B街区/第1部分/20261113_213502_176v8mgl/images/00019_20261113_213807_973717.png",
+      "bytes": 592487,
+      "sha256": "5bf6156fd7461582d2766a81d9be80294ea5fceeb535cf5ee7d2b63800e4f9de"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/B街区/第1部分/20261113_213502_176v8mgl/images/00020_20261113_213812_349548.png",
+      "archive": "files/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/B街区/第1部分/20261113_213502_176v8mgl/images/00020_20261113_213812_349548.png",
+      "bytes": 596801,
+      "sha256": "c8f489c42cfb25a7a6c2854648d0aefa01ad60c27eec9366ac3ac37327550cc1"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/B街区/第1部分/20261113_213502_176v8mgl/images/00021_20261113_213819_249679.png",
+      "archive": "files/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/B街区/第1部分/20261113_213502_176v8mgl/images/00021_20261113_213819_249679.png",
+      "bytes": 596563,
+      "sha256": "d8a9e807b15553a299c891f300e8e7e196945e1de0e0d4cd3ec929c53c308ce4"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/people_labels/20261112_203453_esl_xn7s/annotations.json",
+      "archive": "files/home/mowen/newznzc_ws/src/competition/datasets/people_labels/20261112_203453_esl_xn7s/annotations.json",
+      "bytes": 10857,
+      "sha256": "27efff0463ae4a455300698c2de5f69e3d6484a8f278b7b3043b505d7e6743c6"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/people_labels/20261113_192910_pdg3ude0/annotations.json",
+      "archive": "files/home/mowen/newznzc_ws/src/competition/datasets/people_labels/20261113_192910_pdg3ude0/annotations.json",
+      "bytes": 11449,
+      "sha256": "62487109a5e5385ba5f5a1cbf69f0461c8d7be842147b6f206e3cad04d753649"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/people_labels/20261113_204615_m6fde06k/annotations.json",
+      "archive": "files/home/mowen/newznzc_ws/src/competition/datasets/people_labels/20261113_204615_m6fde06k/annotations.json",
+      "bytes": 10177,
+      "sha256": "573588a55514bbf4ad662a4dd4636e8ba1bc4ca51738f095e0b1909e0ef37009"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/people_labels/20261113_213502_176v8mgl/annotations.json",
+      "archive": "files/home/mowen/newznzc_ws/src/competition/datasets/people_labels/20261113_213502_176v8mgl/annotations.json",
+      "bytes": 10609,
+      "sha256": "32fa2e9655c6c3ad5f4f9922eefc9f3eafe4527d3ec1f604180937c6b4862611"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/street_A/20261112_203453_esl_xn7s/images/00001_20261112_203456_954434.png",
+      "archive": "files/home/mowen/newznzc_ws/src/competition/datasets/street_A/20261112_203453_esl_xn7s/images/00001_20261112_203456_954434.png",
+      "bytes": 606506,
+      "sha256": "e72897a40b426bf7c7fbb62fb73ccc400b216ff49b4d96bc833cc1efb46cced6"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/street_A/20261112_203453_esl_xn7s/images/00002_20261112_203457_490837.png",
+      "archive": "files/home/mowen/newznzc_ws/src/competition/datasets/street_A/20261112_203453_esl_xn7s/images/00002_20261112_203457_490837.png",
+      "bytes": 607100,
+      "sha256": "157cddc8cb7ff102151b45352f00aee8f47be988ef68294229a4d3725c43aa1f"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/street_A/20261112_203453_esl_xn7s/images/00003_20261112_203458_738693.png",
+      "archive": "files/home/mowen/newznzc_ws/src/competition/datasets/street_A/20261112_203453_esl_xn7s/images/00003_20261112_203458_738693.png",
+      "bytes": 608906,
+      "sha256": "2675df9e20b31b9a1a63e8d8406fcee79cd20ae51c74928060607dfa53566930"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/street_A/20261112_203453_esl_xn7s/images/00004_20261112_203459_207772.png",
+      "archive": "files/home/mowen/newznzc_ws/src/competition/datasets/street_A/20261112_203453_esl_xn7s/images/00004_20261112_203459_207772.png",
+      "bytes": 609463,
+      "sha256": "22868abe0d40bb0e407578908ea067cde681d3c22e1d8564aebaa9780fe9c23f"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/street_A/20261112_203453_esl_xn7s/images/00005_20261112_203459_673149.png",
+      "archive": "files/home/mowen/newznzc_ws/src/competition/datasets/street_A/20261112_203453_esl_xn7s/images/00005_20261112_203459_673149.png",
+      "bytes": 607895,
+      "sha256": "a40a15dd9bbb4bb4796f02e128b9d1eb4e3fc48673e148d6f0ff894b1af736ee"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/street_A/20261112_203453_esl_xn7s/images/00006_20261112_203459_883096.png",
+      "archive": "files/home/mowen/newznzc_ws/src/competition/datasets/street_A/20261112_203453_esl_xn7s/images/00006_20261112_203459_883096.png",
+      "bytes": 605927,
+      "sha256": "0cc320d837074f520e11e5f38d3fe3199acf67c081b8db2b0ccb89a2e298435b"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/street_A/20261112_203453_esl_xn7s/images/00007_20261112_203516_267449.png",
+      "archive": "files/home/mowen/newznzc_ws/src/competition/datasets/street_A/20261112_203453_esl_xn7s/images/00007_20261112_203516_267449.png",
+      "bytes": 578770,
+      "sha256": "a309aa032bc8bc255a08787dfb8c5afc6610f47629dd5c52e20c877da347bf19"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/street_A/20261112_203453_esl_xn7s/images/00008_20261112_203516_745373.png",
+      "archive": "files/home/mowen/newznzc_ws/src/competition/datasets/street_A/20261112_203453_esl_xn7s/images/00008_20261112_203516_745373.png",
+      "bytes": 578240,
+      "sha256": "7018ffc0fd0ec04acc1db88dce44407c317c731c87d2ca7a672e188403776196"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/street_A/20261112_203453_esl_xn7s/images/00009_20261112_203547_065449.png",
+      "archive": "files/home/mowen/newznzc_ws/src/competition/datasets/street_A/20261112_203453_esl_xn7s/images/00009_20261112_203547_065449.png",
+      "bytes": 578803,
+      "sha256": "7596e870bd5de6b0c2b075d8dcc8fd0d0cb26624863715c96ba7066a5f88378c"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/street_A/20261112_203453_esl_xn7s/images/00010_20261112_203548_601021.png",
+      "archive": "files/home/mowen/newznzc_ws/src/competition/datasets/street_A/20261112_203453_esl_xn7s/images/00010_20261112_203548_601021.png",
+      "bytes": 580241,
+      "sha256": "0addc6bb2ebf74690b8f609fc351c803d5fa8f878b7ce78a650d3539699b9cd1"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/street_A/20261112_203453_esl_xn7s/images/00011_20261112_203550_096815.png",
+      "archive": "files/home/mowen/newznzc_ws/src/competition/datasets/street_A/20261112_203453_esl_xn7s/images/00011_20261112_203550_096815.png",
+      "bytes": 580041,
+      "sha256": "90d6885d0f5fd94f28abd34ece1e6f09abbd96352ed643a80b9d9207730b9a0f"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/street_A/20261112_203453_esl_xn7s/images/00012_20261112_203553_431157.png",
+      "archive": "files/home/mowen/newznzc_ws/src/competition/datasets/street_A/20261112_203453_esl_xn7s/images/00012_20261112_203553_431157.png",
+      "bytes": 579644,
+      "sha256": "ea9363c98da34712edb2afce51db0fe44ca445d783fa376d6e991ab6483061ec"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/street_A/20261112_203453_esl_xn7s/images/00013_20261112_203609_882608.png",
+      "archive": "files/home/mowen/newznzc_ws/src/competition/datasets/street_A/20261112_203453_esl_xn7s/images/00013_20261112_203609_882608.png",
+      "bytes": 597494,
+      "sha256": "6bac74d5cd7e912faf60695ca2a31852889763ccedc4f72479dcffdd00577eee"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/street_A/20261112_203453_esl_xn7s/images/00014_20261112_203610_450012.png",
+      "archive": "files/home/mowen/newznzc_ws/src/competition/datasets/street_A/20261112_203453_esl_xn7s/images/00014_20261112_203610_450012.png",
+      "bytes": 597734,
+      "sha256": "1806a2452dbce200bd7991f1593c54324ba902dcce1a8f29fd6ee31c288a622b"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/street_A/20261112_203453_esl_xn7s/images/00015_20261112_203611_204076.png",
+      "archive": "files/home/mowen/newznzc_ws/src/competition/datasets/street_A/20261112_203453_esl_xn7s/images/00015_20261112_203611_204076.png",
+      "bytes": 598333,
+      "sha256": "ec10c1ed5f191d582a5ba3dc7a9706802cdd81ba1d3277cb0a30c7986770d41c"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/street_A/20261112_203453_esl_xn7s/images/00016_20261112_203626_753248.png",
+      "archive": "files/home/mowen/newznzc_ws/src/competition/datasets/street_A/20261112_203453_esl_xn7s/images/00016_20261112_203626_753248.png",
+      "bytes": 623986,
+      "sha256": "d7cc9b039b1dc1383e65f6347abbe7e681ea0c37381de3853a1cf2a37cd59b1a"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/street_A/20261112_203453_esl_xn7s/images/00017_20261112_203627_258492.png",
+      "archive": "files/home/mowen/newznzc_ws/src/competition/datasets/street_A/20261112_203453_esl_xn7s/images/00017_20261112_203627_258492.png",
+      "bytes": 628357,
+      "sha256": "f21be3f8365cfe4339aa74b26e0faadd70b62fcdd576638c5fb66c4415a67b5a"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/street_A/20261112_203453_esl_xn7s/images/00018_20261112_203648_193234.png",
+      "archive": "files/home/mowen/newznzc_ws/src/competition/datasets/street_A/20261112_203453_esl_xn7s/images/00018_20261112_203648_193234.png",
+      "bytes": 611506,
+      "sha256": "06f34f446b1c2f1cdc6d62fe3be9425d188aaeaa34d41e09ca7db1b1ebdd4061"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/street_A/20261112_203453_esl_xn7s/images/00019_20261112_203648_526740.png",
+      "archive": "files/home/mowen/newznzc_ws/src/competition/datasets/street_A/20261112_203453_esl_xn7s/images/00019_20261112_203648_526740.png",
+      "bytes": 613041,
+      "sha256": "d9bff51979171062af0cf06839acbc048832e6e0ec3252b8b4616ed677fb8b31"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/street_A/20261112_203453_esl_xn7s/images/00020_20261112_203648_836714.png",
+      "archive": "files/home/mowen/newznzc_ws/src/competition/datasets/street_A/20261112_203453_esl_xn7s/images/00020_20261112_203648_836714.png",
+      "bytes": 611764,
+      "sha256": "b99648b5a213f2b83f8e715cc82fe701cd66f0d86a6a90c712ce7db2c8ee7b20"
+    },
+    {
+      "source": "/home/mowen/桌面/newznzc_ws/src/competition/logs/20261112_173315_i0oEbR_run.json",
+      "archive": "files/home/mowen/桌面/newznzc_ws/src/competition/logs/20261112_173315_i0oEbR_run.json",
+      "bytes": 51452,
+      "sha256": "904e5419a8fc76da570329b1c0ea18aa26c7776710fb8cf4608fa10f9b2466d7"
+    },
+    {
+      "source": "/home/mowen/桌面/newznzc_ws/src/competition/routes/guosai_extra.yaml",
+      "archive": "files/home/mowen/桌面/newznzc_ws/src/competition/routes/guosai_extra.yaml",
+      "bytes": 314,
+      "sha256": "56622bbd6193058f17aef63996c6336d7b6305e625d0d1b6d170162db9aab5e7"
+    },
+    {
+      "source": "/home/mowen/桌面/newznzc_ws/src/competition/routes/route_1.yaml",
+      "archive": "files/home/mowen/桌面/newznzc_ws/src/competition/routes/route_1.yaml",
+      "bytes": 590,
+      "sha256": "e5a9890363b418ef149b38953053bada1701334b0c8a12fafab4e6845c469d48"
+    },
+    {
+      "source": "/home/mowen/桌面/newznzc_ws/src/competition/run.sh",
+      "archive": "files/home/mowen/桌面/newznzc_ws/src/competition/run.sh",
+      "bytes": 5875,
+      "sha256": "c5b7fbeae44b2e22fa1952cb358ae27558ba41eebec471f4b8f79227f93b5543"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/src/competition/scripts/mission.py",
+      "archive": "files/home/mowen/newznzc_ws/src/competition/scripts/mission.py",
+      "bytes": 21548,
+      "sha256": "e9f97d06c3a790f21825262a10f6a579a199df9852dcad32d26e2415bd70e9bc"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/src/competition/scripts/mission_io.py",
+      "archive": "files/home/mowen/newznzc_ws/src/competition/scripts/mission_io.py",
+      "bytes": 5132,
+      "sha256": "540e98130c9db2c93f9ca89378d35504c93a9d743f125ce9b2b93df6274cab1c"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/src/competition/scripts/omni_core.py",
+      "archive": "files/home/mowen/newznzc_ws/src/competition/scripts/omni_core.py",
+      "bytes": 28954,
+      "sha256": "1760b0f31c0272d1f06276d96e7699eb5c6015eb41b56ddd5a62d4aed4df6841"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/src/competition/scripts/omni_run.py",
+      "archive": "files/home/mowen/newznzc_ws/src/competition/scripts/omni_run.py",
+      "bytes": 8514,
+      "sha256": "3e394a7a4cd4fbc2e2d226b1f3fb6ce0834b5a0841a4874e1ac70ddf54b8b9de"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/src/competition/scripts/people_label.py",
+      "archive": "files/home/mowen/newznzc_ws/src/competition/scripts/people_label.py",
+      "bytes": 7530,
+      "sha256": "7063c880112c228cd5d0179730ca5df665f4d0542a1d50b2b71a1267faf1b918"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/src/competition/scripts/people_local.py",
+      "archive": "files/home/mowen/newznzc_ws/src/competition/scripts/people_local.py",
+      "bytes": 21953,
+      "sha256": "b40f32ef9358bf571460cfc585a01685b010476bc3c2ae50ee1e675688523eea"
+    },
+    {
+      "source": "/home/mowen/newznzc_ws/src/competition/scripts/people_yolov5_compat.py",
+      "archive": "files/home/mowen/newznzc_ws/src/competition/scripts/people_yolov5_compat.py",
+      "bytes": 20446,
+      "sha256": "2ae38c0806b895bd0534b531ddbd6b3872ed93b887ca5f793a147bfaee095e9d"
+    }
+  ]
+}

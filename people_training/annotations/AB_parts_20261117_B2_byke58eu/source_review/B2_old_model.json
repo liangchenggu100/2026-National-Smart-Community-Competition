@@ -1,0 +1,1570 @@
+{
+  "scope": "B2_new_user_labeled_images_before_training_label_review_not_validation",
+  "model": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5",
+  "results": [
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/B街区/第2部分/20261117_101528_uel8ew8s/images/00001_20261117_101906_533257.png",
+      "expected_user_boxes": [
+        {
+          "label": "community",
+          "bbox": [
+            173,
+            257,
+            266,
+            450
+          ]
+        },
+        {
+          "label": "community",
+          "bbox": [
+            341,
+            240,
+            437,
+            458
+          ]
+        },
+        {
+          "label": "community",
+          "bbox": [
+            522,
+            240,
+            607,
+            456
+          ]
+        }
+      ],
+      "found": [
+        {
+          "label": "community",
+          "confidence": 0.9387626647949219,
+          "bbox": [
+            336.79,
+            250.82,
+            434.16,
+            465.73
+          ]
+        },
+        {
+          "label": "community",
+          "confidence": 0.9271939396858215,
+          "bbox": [
+            167.24,
+            251.04,
+            262.59,
+            460.21
+          ]
+        },
+        {
+          "label": "community",
+          "confidence": 0.9269558787345886,
+          "bbox": [
+            512.58,
+            240.63,
+            608.78,
+            456.76
+          ]
+        },
+        {
+          "label": "back",
+          "confidence": 0.3220033645629883,
+          "bbox": [
+            299.91,
+            272.26,
+            347.98,
+            403.42
+          ]
+        }
+      ],
+      "inference_ms": 285.46526099989933
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/B街区/第2部分/20261117_101528_uel8ew8s/images/00002_20261117_101911_239653.png",
+      "expected_user_boxes": [
+        {
+          "label": "community",
+          "bbox": [
+            75,
+            251,
+            202,
+            474
+          ]
+        },
+        {
+          "label": "community",
+          "bbox": [
+            300,
+            232,
+            401,
+            474
+          ]
+        },
+        {
+          "label": "community",
+          "bbox": [
+            497,
+            234,
+            600,
+            474
+          ]
+        }
+      ],
+      "found": [
+        {
+          "label": "community",
+          "confidence": 0.9297083616256714,
+          "bbox": [
+            496.76,
+            235.93,
+            599.85,
+            472.54
+          ]
+        },
+        {
+          "label": "community",
+          "confidence": 0.9186206459999084,
+          "bbox": [
+            291.03,
+            238.69,
+            396.61,
+            476.97
+          ]
+        },
+        {
+          "label": "community",
+          "confidence": 0.9027653336524963,
+          "bbox": [
+            74.77,
+            241.97,
+            186.85,
+            466.27
+          ]
+        },
+        {
+          "label": "back",
+          "confidence": 0.2670256197452545,
+          "bbox": [
+            253.45,
+            275.52,
+            295.59,
+            397.52
+          ]
+        }
+      ],
+      "inference_ms": 1834.276890000183
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/B街区/第2部分/20261117_101528_uel8ew8s/images/00003_20261117_101914_640019.png",
+      "expected_user_boxes": [
+        {
+          "label": "community",
+          "bbox": [
+            159,
+            271,
+            243,
+            444
+          ]
+        },
+        {
+          "label": "community",
+          "bbox": [
+            299,
+            256,
+            380,
+            434
+          ]
+        },
+        {
+          "label": "community",
+          "bbox": [
+            436,
+            261,
+            506,
+            431
+          ]
+        }
+      ],
+      "found": [
+        {
+          "label": "community",
+          "confidence": 0.9057555198669434,
+          "bbox": [
+            303.2,
+            261.61,
+            376.78,
+            432.64
+          ]
+        },
+        {
+          "label": "community",
+          "confidence": 0.8878337740898132,
+          "bbox": [
+            168.71,
+            269.52,
+            238.65,
+            426.68
+          ]
+        },
+        {
+          "label": "community",
+          "confidence": 0.8709843754768372,
+          "bbox": [
+            437.77,
+            258.28,
+            500.29,
+            421.55
+          ]
+        }
+      ],
+      "inference_ms": 118.08679299974756
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/B街区/第2部分/20261117_101528_uel8ew8s/images/00004_20261117_101919_925073.png",
+      "expected_user_boxes": [
+        {
+          "label": "community",
+          "bbox": [
+            167,
+            251,
+            259,
+            450
+          ]
+        },
+        {
+          "label": "community",
+          "bbox": [
+            316,
+            257,
+            401,
+            430
+          ]
+        },
+        {
+          "label": "community",
+          "bbox": [
+            424,
+            255,
+            491,
+            415
+          ]
+        }
+      ],
+      "found": [
+        {
+          "label": "community",
+          "confidence": 0.9296951293945312,
+          "bbox": [
+            321.97,
+            255.44,
+            396.32,
+            433.32
+          ]
+        },
+        {
+          "label": "community",
+          "confidence": 0.9179862141609192,
+          "bbox": [
+            164.71,
+            253.82,
+            258.38,
+            451.7
+          ]
+        },
+        {
+          "label": "community",
+          "confidence": 0.9047562479972839,
+          "bbox": [
+            429.19,
+            254.36,
+            493.82,
+            418.49
+          ]
+        }
+      ],
+      "inference_ms": 118.38326199995208
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/B街区/第2部分/20261117_101528_uel8ew8s/images/00005_20261117_101930_224470.png",
+      "expected_user_boxes": [
+        {
+          "label": "community",
+          "bbox": [
+            31,
+            234,
+            181,
+            473
+          ]
+        },
+        {
+          "label": "community",
+          "bbox": [
+            285,
+            247,
+            383,
+            474
+          ]
+        },
+        {
+          "label": "community",
+          "bbox": [
+            443,
+            250,
+            511,
+            461
+          ]
+        }
+      ],
+      "found": [
+        {
+          "label": "community",
+          "confidence": 0.94516921043396,
+          "bbox": [
+            45.05,
+            236.83,
+            173.08,
+            471.89
+          ]
+        },
+        {
+          "label": "community",
+          "confidence": 0.9368152022361755,
+          "bbox": [
+            282.6,
+            245.72,
+            383.42,
+            480
+          ]
+        },
+        {
+          "label": "community",
+          "confidence": 0.9364935159683228,
+          "bbox": [
+            434.5,
+            248.24,
+            520.82,
+            455.66
+          ]
+        }
+      ],
+      "inference_ms": 119.28316000012273
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/B街区/第2部分/20261117_101528_uel8ew8s/images/00006_20261117_101934_196478.png",
+      "expected_user_boxes": [
+        {
+          "label": "community",
+          "bbox": [
+            5,
+            201,
+            194,
+            474
+          ]
+        },
+        {
+          "label": "community",
+          "bbox": [
+            324,
+            213,
+            452,
+            474
+          ]
+        },
+        {
+          "label": "community",
+          "bbox": [
+            505,
+            220,
+            599,
+            474
+          ]
+        }
+      ],
+      "found": [
+        {
+          "label": "community",
+          "confidence": 0.9376676082611084,
+          "bbox": [
+            329.85,
+            216.27,
+            440.6,
+            470.67
+          ]
+        },
+        {
+          "label": "community",
+          "confidence": 0.9336298108100891,
+          "bbox": [
+            511.14,
+            226.82,
+            605.38,
+            467.99
+          ]
+        },
+        {
+          "label": "community",
+          "confidence": 0.9177750945091248,
+          "bbox": [
+            25.64,
+            202.0,
+            179.92,
+            464.55
+          ]
+        }
+      ],
+      "inference_ms": 115.5684300001667
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/B街区/第2部分/20261117_101528_uel8ew8s/images/00007_20261117_101938_571306.png",
+      "expected_user_boxes": [
+        {
+          "label": "community",
+          "bbox": [
+            52,
+            232,
+            193,
+            473
+          ]
+        },
+        {
+          "label": "community",
+          "bbox": [
+            302,
+            217,
+            429,
+            471
+          ]
+        },
+        {
+          "label": "community",
+          "bbox": [
+            519,
+            216,
+            610,
+            474
+          ]
+        }
+      ],
+      "found": [
+        {
+          "label": "community",
+          "confidence": 0.9486030340194702,
+          "bbox": [
+            309.65,
+            221.54,
+            417.38,
+            465.57
+          ]
+        },
+        {
+          "label": "community",
+          "confidence": 0.9380683898925781,
+          "bbox": [
+            512.03,
+            216.7,
+            616.49,
+            469.77
+          ]
+        },
+        {
+          "label": "community",
+          "confidence": 0.9006258845329285,
+          "bbox": [
+            58.43,
+            230.49,
+            179.97,
+            467.74
+          ]
+        }
+      ],
+      "inference_ms": 121.28446999986409
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/B街区/第2部分/20261117_101528_uel8ew8s/images/00008_20261117_101946_448005.png",
+      "expected_user_boxes": [
+        {
+          "label": "community",
+          "bbox": [
+            91,
+            255,
+            208,
+            474
+          ]
+        },
+        {
+          "label": "community",
+          "bbox": [
+            305,
+            250,
+            406,
+            474
+          ]
+        },
+        {
+          "label": "community",
+          "bbox": [
+            469,
+            248,
+            564,
+            465
+          ]
+        }
+      ],
+      "found": [
+        {
+          "label": "community",
+          "confidence": 0.9490762948989868,
+          "bbox": [
+            472.54,
+            246.75,
+            561.94,
+            462.19
+          ]
+        },
+        {
+          "label": "community",
+          "confidence": 0.9442247152328491,
+          "bbox": [
+            298.5,
+            249.78,
+            401.0,
+            480
+          ]
+        },
+        {
+          "label": "community",
+          "confidence": 0.8897897601127625,
+          "bbox": [
+            98.61,
+            249.95,
+            209.62,
+            478.08
+          ]
+        }
+      ],
+      "inference_ms": 120.15460500015251
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/B街区/第2部分/20261117_101528_uel8ew8s/images/00009_20261117_102000_248541.png",
+      "expected_user_boxes": [
+        {
+          "label": "community",
+          "bbox": [
+            168,
+            231,
+            230,
+            411
+          ]
+        },
+        {
+          "label": "community",
+          "bbox": [
+            280,
+            211,
+            362,
+            434
+          ]
+        },
+        {
+          "label": "community",
+          "bbox": [
+            461,
+            200,
+            557,
+            454
+          ]
+        },
+        {
+          "label": "back",
+          "bbox": [
+            396,
+            243,
+            429,
+            343
+          ]
+        },
+        {
+          "label": "back",
+          "bbox": [
+            71,
+            270,
+            93,
+            317
+          ]
+        },
+        {
+          "label": "back",
+          "bbox": [
+            37,
+            271,
+            64,
+            318
+          ]
+        }
+      ],
+      "found": [
+        {
+          "label": "community",
+          "confidence": 0.9260168671607971,
+          "bbox": [
+            454.83,
+            201.95,
+            555.67,
+            447.97
+          ]
+        },
+        {
+          "label": "community",
+          "confidence": 0.910190761089325,
+          "bbox": [
+            280.78,
+            211.79,
+            363.09,
+            430.45
+          ]
+        },
+        {
+          "label": "community",
+          "confidence": 0.8716689348220825,
+          "bbox": [
+            157.13,
+            223.29,
+            240.25,
+            408.67
+          ]
+        },
+        {
+          "label": "back",
+          "confidence": 0.3592139482498169,
+          "bbox": [
+            375.65,
+            231.04,
+            427.23,
+            353.37
+          ]
+        }
+      ],
+      "inference_ms": 124.63753400015776
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/B街区/第2部分/20261117_101528_uel8ew8s/images/00010_20261117_102005_564800.png",
+      "expected_user_boxes": [
+        {
+          "label": "community",
+          "bbox": [
+            46,
+            243,
+            129,
+            467
+          ]
+        },
+        {
+          "label": "community",
+          "bbox": [
+            193,
+            231,
+            285,
+            474
+          ]
+        },
+        {
+          "label": "community",
+          "bbox": [
+            402,
+            208,
+            508,
+            474
+          ]
+        },
+        {
+          "label": "back",
+          "bbox": [
+            329,
+            268,
+            360,
+            380
+          ]
+        },
+        {
+          "label": "back",
+          "bbox": [
+            271,
+            260,
+            302,
+            402
+          ]
+        }
+      ],
+      "found": [
+        {
+          "label": "community",
+          "confidence": 0.9448159337043762,
+          "bbox": [
+            185.5,
+            229.08,
+            282.1,
+            479.74
+          ]
+        },
+        {
+          "label": "community",
+          "confidence": 0.9254846572875977,
+          "bbox": [
+            41.64,
+            248.57,
+            133.87,
+            463.85
+          ]
+        },
+        {
+          "label": "community",
+          "confidence": 0.8980884552001953,
+          "bbox": [
+            393.68,
+            216.1,
+            508.0,
+            470.27
+          ]
+        },
+        {
+          "label": "back",
+          "confidence": 0.7124749422073364,
+          "bbox": [
+            327.15,
+            264.7,
+            361.35,
+            370.31
+          ]
+        }
+      ],
+      "inference_ms": 117.1430929998678
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/B街区/第2部分/20261117_101528_uel8ew8s/images/00011_20261117_102011_188874.png",
+      "expected_user_boxes": [
+        {
+          "label": "community",
+          "bbox": [
+            85,
+            241,
+            173,
+            464
+          ]
+        },
+        {
+          "label": "community",
+          "bbox": [
+            248,
+            223,
+            355,
+            474
+          ]
+        },
+        {
+          "label": "community",
+          "bbox": [
+            480,
+            201,
+            618,
+            474
+          ]
+        },
+        {
+          "label": "back",
+          "bbox": [
+            356,
+            266,
+            394,
+            380
+          ]
+        }
+      ],
+      "found": [
+        {
+          "label": "community",
+          "confidence": 0.9496825337409973,
+          "bbox": [
+            481.99,
+            207.13,
+            613.73,
+            468.55
+          ]
+        },
+        {
+          "label": "community",
+          "confidence": 0.9463202357292175,
+          "bbox": [
+            243.97,
+            224.13,
+            350.66,
+            480
+          ]
+        },
+        {
+          "label": "community",
+          "confidence": 0.9174262285232544,
+          "bbox": [
+            69.77,
+            240.65,
+            172.44,
+            461.25
+          ]
+        },
+        {
+          "label": "back",
+          "confidence": 0.7596195936203003,
+          "bbox": [
+            348.59,
+            255.3,
+            389.96,
+            382.35
+          ]
+        }
+      ],
+      "inference_ms": 126.99705300019559
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/B街区/第2部分/20261117_101528_uel8ew8s/images/00012_20261117_102019_937683.png",
+      "expected_user_boxes": [
+        {
+          "label": "community",
+          "bbox": [
+            31,
+            231,
+            161,
+            474
+          ]
+        },
+        {
+          "label": "community",
+          "bbox": [
+            272,
+            220,
+            383,
+            474
+          ]
+        },
+        {
+          "label": "community",
+          "bbox": [
+            479,
+            216,
+            597,
+            474
+          ]
+        },
+        {
+          "label": "back",
+          "bbox": [
+            226,
+            262,
+            254,
+            411
+          ]
+        }
+      ],
+      "found": [
+        {
+          "label": "community",
+          "confidence": 0.9569821953773499,
+          "bbox": [
+            261.68,
+            226.1,
+            371.74,
+            473.82
+          ]
+        },
+        {
+          "label": "community",
+          "confidence": 0.9307138919830322,
+          "bbox": [
+            34.5,
+            239.37,
+            152.21,
+            468.27
+          ]
+        },
+        {
+          "label": "community",
+          "confidence": 0.9216564893722534,
+          "bbox": [
+            481.09,
+            217.55,
+            593.22,
+            476.28
+          ]
+        }
+      ],
+      "inference_ms": 118.81006200019328
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/B街区/第2部分/20261117_101528_uel8ew8s/images/00013_20261117_102042_190275.png",
+      "expected_user_boxes": [
+        {
+          "label": "community",
+          "bbox": [
+            218,
+            259,
+            300,
+            426
+          ]
+        },
+        {
+          "label": "community",
+          "bbox": [
+            360,
+            248,
+            440,
+            432
+          ]
+        },
+        {
+          "label": "community",
+          "bbox": [
+            521,
+            241,
+            601,
+            437
+          ]
+        }
+      ],
+      "found": [
+        {
+          "label": "community",
+          "confidence": 0.9327895045280457,
+          "bbox": [
+            513.08,
+            236.4,
+            604.68,
+            439.7
+          ]
+        },
+        {
+          "label": "community",
+          "confidence": 0.928010106086731,
+          "bbox": [
+            359.76,
+            252.56,
+            443.57,
+            439.1
+          ]
+        },
+        {
+          "label": "community",
+          "confidence": 0.9246842861175537,
+          "bbox": [
+            224.91,
+            257.88,
+            301.55,
+            426.87
+          ]
+        }
+      ],
+      "inference_ms": 128.9995709998948
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/B街区/第2部分/20261117_101528_uel8ew8s/images/00014_20261117_102045_689989.png",
+      "expected_user_boxes": [
+        {
+          "label": "community",
+          "bbox": [
+            116,
+            268,
+            184,
+            425
+          ]
+        },
+        {
+          "label": "community",
+          "bbox": [
+            239,
+            261,
+            312,
+            423
+          ]
+        },
+        {
+          "label": "community",
+          "bbox": [
+            383,
+            250,
+            449,
+            425
+          ]
+        }
+      ],
+      "found": [
+        {
+          "label": "community",
+          "confidence": 0.9039851427078247,
+          "bbox": [
+            243.92,
+            259.49,
+            315.24,
+            433.72
+          ]
+        },
+        {
+          "label": "community",
+          "confidence": 0.8904786705970764,
+          "bbox": [
+            379.06,
+            253.29,
+            451.0,
+            419.17
+          ]
+        },
+        {
+          "label": "community",
+          "confidence": 0.8832792639732361,
+          "bbox": [
+            114.63,
+            261.31,
+            177.22,
+            424.06
+          ]
+        }
+      ],
+      "inference_ms": 119.65265200024078
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/B街区/第2部分/20261117_101528_uel8ew8s/images/00015_20261117_102054_756756.png",
+      "expected_user_boxes": [
+        {
+          "label": "community",
+          "bbox": [
+            172,
+            240,
+            283,
+            474
+          ]
+        },
+        {
+          "label": "community",
+          "bbox": [
+            353,
+            232,
+            459,
+            457
+          ]
+        },
+        {
+          "label": "community",
+          "bbox": [
+            517,
+            240,
+            592,
+            437
+          ]
+        }
+      ],
+      "found": [
+        {
+          "label": "community",
+          "confidence": 0.9406541585922241,
+          "bbox": [
+            359.91,
+            236.79,
+            458.89,
+            459.58
+          ]
+        },
+        {
+          "label": "community",
+          "confidence": 0.9294949769973755,
+          "bbox": [
+            510.04,
+            238.04,
+            598.02,
+            435.89
+          ]
+        },
+        {
+          "label": "community",
+          "confidence": 0.9271700978279114,
+          "bbox": [
+            168.39,
+            241.24,
+            277.69,
+            468.64
+          ]
+        }
+      ],
+      "inference_ms": 121.8498590001218
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/B街区/第2部分/20261117_101528_uel8ew8s/images/00016_20261117_102059_121253.png",
+      "expected_user_boxes": [
+        {
+          "label": "community",
+          "bbox": [
+            56,
+            220,
+            224,
+            472
+          ]
+        },
+        {
+          "label": "community",
+          "bbox": [
+            304,
+            225,
+            444,
+            465
+          ]
+        },
+        {
+          "label": "community",
+          "bbox": [
+            500,
+            221,
+            601,
+            473
+          ]
+        }
+      ],
+      "found": [
+        {
+          "label": "community",
+          "confidence": 0.9452787041664124,
+          "bbox": [
+            513.19,
+            224.29,
+            607.05,
+            464.7
+          ]
+        },
+        {
+          "label": "community",
+          "confidence": 0.942611813545227,
+          "bbox": [
+            329.94,
+            221.87,
+            440.6,
+            473.8
+          ]
+        },
+        {
+          "label": "community",
+          "confidence": 0.9332030415534973,
+          "bbox": [
+            61.81,
+            224.68,
+            205.38,
+            468.15
+          ]
+        }
+      ],
+      "inference_ms": 120.03818999983196
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/B街区/第2部分/20261117_101528_uel8ew8s/images/00017_20261117_102102_793070.png",
+      "expected_user_boxes": [
+        {
+          "label": "community",
+          "bbox": [
+            55,
+            228,
+            205,
+            474
+          ]
+        },
+        {
+          "label": "community",
+          "bbox": [
+            307,
+            226,
+            447,
+            474
+          ]
+        },
+        {
+          "label": "community",
+          "bbox": [
+            503,
+            225,
+            598,
+            465
+          ]
+        }
+      ],
+      "found": [
+        {
+          "label": "community",
+          "confidence": 0.9555374979972839,
+          "bbox": [
+            313.64,
+            226.42,
+            427.33,
+            478.56
+          ]
+        },
+        {
+          "label": "community",
+          "confidence": 0.9547653198242188,
+          "bbox": [
+            500.01,
+            232.13,
+            597.62,
+            465.7
+          ]
+        },
+        {
+          "label": "community",
+          "confidence": 0.9173520803451538,
+          "bbox": [
+            65.06,
+            224.37,
+            198.67,
+            468.53
+          ]
+        }
+      ],
+      "inference_ms": 118.4703669996452
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/B街区/第2部分/20261117_101528_uel8ew8s/images/00018_20261117_102108_481346.png",
+      "expected_user_boxes": [
+        {
+          "label": "community",
+          "bbox": [
+            97,
+            242,
+            221,
+            474
+          ]
+        },
+        {
+          "label": "community",
+          "bbox": [
+            320,
+            223,
+            424,
+            474
+          ]
+        }
+      ],
+      "found": [
+        {
+          "label": "community",
+          "confidence": 0.9335560202598572,
+          "bbox": [
+            313.01,
+            224.47,
+            423.32,
+            470.16
+          ]
+        },
+        {
+          "label": "community",
+          "confidence": 0.9155725240707397,
+          "bbox": [
+            544.58,
+            213.14,
+            640,
+            478.77
+          ]
+        },
+        {
+          "label": "community",
+          "confidence": 0.8842350244522095,
+          "bbox": [
+            105.38,
+            237.21,
+            213.71,
+            469.53
+          ]
+        },
+        {
+          "label": "back",
+          "confidence": 0.744346022605896,
+          "bbox": [
+            274.14,
+            261.3,
+            312.35,
+            413.61
+          ]
+        }
+      ],
+      "inference_ms": 114.99520300003496
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/B街区/第2部分/20261117_101528_uel8ew8s/images/00019_20261117_102112_788986.png",
+      "expected_user_boxes": [
+        {
+          "label": "community",
+          "bbox": [
+            80,
+            255,
+            190,
+            474
+          ]
+        },
+        {
+          "label": "community",
+          "bbox": [
+            276,
+            240,
+            371,
+            468
+          ]
+        },
+        {
+          "label": "community",
+          "bbox": [
+            452,
+            232,
+            560,
+            471
+          ]
+        }
+      ],
+      "found": [
+        {
+          "label": "community",
+          "confidence": 0.9443867206573486,
+          "bbox": [
+            460.5,
+            235.36,
+            554.75,
+            461.03
+          ]
+        },
+        {
+          "label": "community",
+          "confidence": 0.9158768653869629,
+          "bbox": [
+            281.56,
+            237.38,
+            375.91,
+            468.05
+          ]
+        },
+        {
+          "label": "community",
+          "confidence": 0.9091779589653015,
+          "bbox": [
+            72.92,
+            247.8,
+            179.27,
+            468.6
+          ]
+        },
+        {
+          "label": "back",
+          "confidence": 0.5112197399139404,
+          "bbox": [
+            233.59,
+            271.54,
+            276.23,
+            396.27
+          ]
+        }
+      ],
+      "inference_ms": 120.01996299977691
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/B街区/第2部分/20261117_101528_uel8ew8s/images/00020_20261117_102117_332922.png",
+      "expected_user_boxes": [
+        {
+          "label": "community",
+          "bbox": [
+            2,
+            221,
+            146,
+            474
+          ]
+        },
+        {
+          "label": "community",
+          "bbox": [
+            267,
+            203,
+            395,
+            474
+          ]
+        },
+        {
+          "label": "community",
+          "bbox": [
+            515,
+            206,
+            632,
+            474
+          ]
+        }
+      ],
+      "found": [
+        {
+          "label": "community",
+          "confidence": 0.9094082117080688,
+          "bbox": [
+            524.11,
+            214.96,
+            632.89,
+            475.58
+          ]
+        },
+        {
+          "label": "community",
+          "confidence": 0.9013752937316895,
+          "bbox": [
+            269.64,
+            216.45,
+            386.9,
+            464.86
+          ]
+        },
+        {
+          "label": "community",
+          "confidence": 0.9000493884086609,
+          "bbox": [
+            3.36,
+            229.83,
+            143.86,
+            475.42
+          ]
+        }
+      ],
+      "inference_ms": 122.81490899977143
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/B街区/第2部分/20261117_101528_uel8ew8s/images/00021_20261117_102132_123058.png",
+      "expected_user_boxes": [
+        {
+          "label": "community",
+          "bbox": [
+            28,
+            231,
+            181,
+            470
+          ]
+        },
+        {
+          "label": "community",
+          "bbox": [
+            277,
+            216,
+            400,
+            465
+          ]
+        },
+        {
+          "label": "community",
+          "bbox": [
+            517,
+            212,
+            623,
+            474
+          ]
+        }
+      ],
+      "found": [
+        {
+          "label": "community",
+          "confidence": 0.9413236379623413,
+          "bbox": [
+            512.64,
+            217.12,
+            629.84,
+            478.0
+          ]
+        },
+        {
+          "label": "community",
+          "confidence": 0.9392356276512146,
+          "bbox": [
+            283.65,
+            226.88,
+            401.67,
+            466.3
+          ]
+        },
+        {
+          "label": "community",
+          "confidence": 0.939033567905426,
+          "bbox": [
+            45.36,
+            234.02,
+            171.58,
+            466.66
+          ]
+        }
+      ],
+      "inference_ms": 119.0372659998502
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/B街区/第2部分/20261117_101528_uel8ew8s/images/00022_20261117_102141_434364.png",
+      "expected_user_boxes": [
+        {
+          "label": "community",
+          "bbox": [
+            131,
+            262,
+            238,
+            474
+          ]
+        },
+        {
+          "label": "community",
+          "bbox": [
+            331,
+            246,
+            419,
+            474
+          ]
+        },
+        {
+          "label": "community",
+          "bbox": [
+            521,
+            243,
+            607,
+            474
+          ]
+        }
+      ],
+      "found": [
+        {
+          "label": "community",
+          "confidence": 0.924582302570343,
+          "bbox": [
+            509.92,
+            243.26,
+            606.99,
+            467.4
+          ]
+        },
+        {
+          "label": "community",
+          "confidence": 0.9143703579902649,
+          "bbox": [
+            325.02,
+            249.68,
+            418.93,
+            480
+          ]
+        },
+        {
+          "label": "community",
+          "confidence": 0.9015069007873535,
+          "bbox": [
+            135.65,
+            254.07,
+            234.83,
+            474.04
+          ]
+        },
+        {
+          "label": "back",
+          "confidence": 0.5862494111061096,
+          "bbox": [
+            271.15,
+            273.84,
+            318.36,
+            412.23
+          ]
+        }
+      ],
+      "inference_ms": 118.58027800008131
+    }
+  ]
+}

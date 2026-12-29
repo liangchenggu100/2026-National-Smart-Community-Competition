@@ -1,0 +1,17 @@
+{
+  "work": "/tmp/people_B2_train_20261117_t33e_oru",
+  "annotations": "/home/mowen/newznzc_ws/people_training/annotations/AB_parts_20261117_B2_byke58eu/annotations.json",
+  "warm_start": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5",
+  "candidate_latest": "candidate_people_B2_20261117.json",
+  "images": 105,
+  "classes": {
+    "community": 253,
+    "non_community": 39,
+    "back": 137
+  },
+  "new_counts": {
+    "community": 66,
+    "back": 46
+  },
+  "training_copy_adjustments_added": 40
+}

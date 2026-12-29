@@ -1,0 +1,160 @@
+{
+  "scope": "new_B1_saved_results_and_B2_collection_check_not_B2_recognition_accuracy",
+  "B1": {
+    "live_session": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/live_checks/20261117_103258_p6879dn2",
+    "frames": 3,
+    "results": [
+      {
+        "result": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/live_checks/20261117_103258_p6879dn2/00000888.json",
+        "raw": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/live_checks/20261117_103258_p6879dn2/00000888_raw.png",
+        "boxes": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/live_checks/20261117_103258_p6879dn2/00000888_boxes.png",
+        "counts": {
+          "community": 2,
+          "non_community": 1,
+          "back": 0
+        },
+        "detections": [
+          {
+            "label": "community",
+            "confidence": 0.9406417608261108,
+            "bbox": [
+              511.1,
+              247.44,
+              625.02,
+              453.61
+            ]
+          },
+          {
+            "label": "community",
+            "confidence": 0.9360959529876709,
+            "bbox": [
+              29.49,
+              270.9,
+              106.36,
+              466.43
+            ]
+          },
+          {
+            "label": "non_community",
+            "confidence": 0.9223051071166992,
+            "bbox": [
+              307.21,
+              256.11,
+              396.76,
+              458.76
+            ]
+          }
+        ],
+        "inference_ms": 119.35075400015194
+      },
+      {
+        "result": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/live_checks/20261117_103258_p6879dn2/00001317.json",
+        "raw": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/live_checks/20261117_103258_p6879dn2/00001317_raw.png",
+        "boxes": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/live_checks/20261117_103258_p6879dn2/00001317_boxes.png",
+        "counts": {
+          "community": 2,
+          "non_community": 1,
+          "back": 0
+        },
+        "detections": [
+          {
+            "label": "community",
+            "confidence": 0.9346848130226135,
+            "bbox": [
+              96.62,
+              264.53,
+              159.4,
+              437.01
+            ]
+          },
+          {
+            "label": "community",
+            "confidence": 0.9290883541107178,
+            "bbox": [
+              540.12,
+              237.16,
+              639.0,
+              441.9
+            ]
+          },
+          {
+            "label": "non_community",
+            "confidence": 0.9064604640007019,
+            "bbox": [
+              334.26,
+              253.33,
+              416.97,
+              442.9
+            ]
+          }
+        ],
+        "inference_ms": 118.65418599973054
+      },
+      {
+        "result": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/live_checks/20261117_103258_p6879dn2/00001533.json",
+        "raw": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/live_checks/20261117_103258_p6879dn2/00001533_raw.png",
+        "boxes": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/live_checks/20261117_103258_p6879dn2/00001533_boxes.png",
+        "counts": {
+          "community": 2,
+          "non_community": 1,
+          "back": 0
+        },
+        "detections": [
+          {
+            "label": "community",
+            "confidence": 0.9462563395500183,
+            "bbox": [
+              96.55,
+              262.69,
+              172.32,
+              450.12
+            ]
+          },
+          {
+            "label": "community",
+            "confidence": 0.9298446774482727,
+            "bbox": [
+              530.62,
+              240.64,
+              615.5,
+              416.7
+            ]
+          },
+          {
+            "label": "non_community",
+            "confidence": 0.8959711194038391,
+            "bbox": [
+              356.64,
+              250.29,
+              436.55,
+              428.39
+            ]
+          }
+        ],
+        "inference_ms": 118.6769290002303
+      }
+    ],
+    "visual_check": "All three saved frames show the three foreground mannequins boxed once each, two community and one non_community, consistent with the previous user-provided B1 classes. This is the same-layout retest, not a general accuracy estimate.",
+    "status": "three_saved_frames_visual_check_passed",
+    "training_inclusion": "not_added_to_training"
+  },
+  "B2": {
+    "session": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/B街区/第2部分/20261117_101528_uel8ew8s",
+    "tag": "street_B_part_2",
+    "status": "completed",
+    "images": 22,
+    "readable_images": 22,
+    "distinct_image_hashes": 22,
+    "dimensions": {
+      "640x480": 22
+    },
+    "annotation_status": "unlabeled",
+    "trained_in_current_model": false,
+    "annotation_output": "/home/mowen/newznzc_ws/people_training/annotations/B_part_2_20261117_101528_uel8ew8s/annotations.json",
+    "annotation_prepare_check": "22/22 images accepted by existing labeling tool; no labels or guesses saved",
+    "exact_hash_duplicates_of_old_83": 0
+  },
+  "protected_files": 37,
+  "protected_changed": [],
+  "model_unchanged": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5"
+}

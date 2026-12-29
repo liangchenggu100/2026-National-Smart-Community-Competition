@@ -1,0 +1,6 @@
+{"job_id": "001_street_A_1_0", "tag": "street_A_1", "status": "ok", "elapsed_s": 7.265, "error": null, "event": "job_done", "timestamp": 1795631742.221474}
+{"job_id": "001_street_A_1_1", "tag": "street_A_1", "status": "ok", "elapsed_s": 6.564, "error": null, "event": "job_done", "timestamp": 1795631748.7891095}
+{"job_id": "001_street_A_1_2", "tag": "street_A_1", "status": "ok", "elapsed_s": 3.536, "error": null, "event": "job_done", "timestamp": 1795631752.329236}
+{"job_id": "001_street_A_1_3", "tag": "street_A_1", "status": "ok", "elapsed_s": 4.11, "error": null, "event": "job_done", "timestamp": 1795631756.4432213}
+{"job_id": "001_street_A_1_4", "tag": "street_A_1", "status": "ok", "elapsed_s": 3.579, "error": null, "event": "job_done", "timestamp": 1795631760.0255773}
+{"job_id": "001_street_A_1_5", "tag": "street_A_1", "status": "ok", "elapsed_s": 4.355, "error": null, "event": "job_done", "timestamp": 1795631764.3842726}

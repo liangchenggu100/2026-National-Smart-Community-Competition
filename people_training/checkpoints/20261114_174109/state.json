@@ -1,0 +1,129 @@
+{
+  "created_at": "2026-11-14T17:42:29.405988+08:00",
+  "recognition": {
+    "model": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5",
+    "annotations": "/home/mowen/newznzc_ws/people_training/annotations/AB_parts_20261113_214814_wn6__bov/annotations.json",
+    "district": "A+B",
+    "districts": [
+      "A",
+      "B"
+    ],
+    "parts": {
+      "A": [
+        1,
+        2,
+        3
+      ],
+      "B": [
+        1
+      ]
+    },
+    "parts_by_district": {
+      "A": [
+        1,
+        2,
+        3
+      ],
+      "B": [
+        1
+      ]
+    },
+    "status": "export_verified_training_replay_only",
+    "verification": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/export_verification/results.json",
+    "saved_camera_regression": {
+      "scope": "replay_of_previously_reviewed_saved_camera_frames_same_layout_not_new_live_test",
+      "report": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/saved_camera_regression/results.json",
+      "passed_images": 7
+    },
+    "new_live_B_part1_test_pending": false,
+    "automatic_cross_view_deduplication_implemented": false,
+    "original_A_model_preserved": "/home/mowen/newznzc_ws/people_training/models/people/20261113_210416_sdoxs9f5",
+    "field_tests": {
+      "B_part_1": {
+        "status": "three_saved_frames_visual_check_passed",
+        "scope": "three_saved_camera_frames_same_layout_visual_check_not_independent_dataset",
+        "review": "/home/mowen/newznzc_ws/people_training/field_reviews/20261113_220658_4jfqvz6p_B_part1.json",
+        "frames": 3,
+        "front_counts_per_frame": {
+          "community": 2,
+          "non_community": 1
+        }
+      }
+    },
+    "manual_front_inventories": {
+      "B_part_1": {
+        "report": "/home/mowen/newznzc_ws/people_training/field_reviews/B_part1_front_inventory_20261113_220658_4jfqvz6p/inventory.json",
+        "contact_sheet": "/home/mowen/newznzc_ws/people_training/field_reviews/B_part1_front_inventory_20261113_220658_4jfqvz6p/contact_sheet.jpg",
+        "observed_counts": {
+          "community": 2,
+          "non_community": 1
+        },
+        "observed_total": 3,
+        "whole_B_front_coverage_confirmed": false
+      }
+    }
+  },
+  "image_counts": {
+    "A": {
+      "1": 20,
+      "2": 21,
+      "3": 21
+    },
+    "B": {
+      "1": 21
+    },
+    "total": 83
+  },
+  "navigation": {
+    "national_full_cruise_complete": false,
+    "latest_trial": {
+      "speed": 0.42,
+      "turn": 1.25,
+      "low_speed_steer": true,
+      "pause": 0,
+      "cross_track_speed_cap": 0.35,
+      "driving_wz_cap": "min(0.25, abs(vx)*0.17/0.35)",
+      "control_hz": 20,
+      "steering_prediction_s": 1.0,
+      "stop_prediction_s": 0.4,
+      "slow_cross_threshold_m": 0.04
+    },
+    "latest_trial_real_vehicle_verified": false,
+    "latest_trial_offline_checks": "previously_passed_not_rerun_for_status_checkpoint",
+    "ros_fake_car": "previous_socket_EPERM_not_passed",
+    "latest_vehicle_run": {
+      "path": "/home/mowen/桌面/newznzc_ws/src/competition/logs/20261112_173315_i0oEbR_run.json",
+      "started_at": "2026-11-12 17:32:40",
+      "total_s": 34.65,
+      "point_count": 5,
+      "speed": 0.42,
+      "turn": 1.25,
+      "end_error_cm": 8.7,
+      "predates_low_speed_steer": true
+    },
+    "route_2_exists": false,
+    "project_path": "/home/mowen/桌面/newznzc_ws",
+    "legacy_absolute_startup_paths_need_check": true,
+    "ros_fake_car_policy": {
+      "required": false,
+      "do_not_retry": true,
+      "source": "user_explicit_instruction_2026-11-14",
+      "prior_outcome": "socket_EPERM_not_passed",
+      "future_validation": [
+        "appropriate_offline_checks",
+        "short_route_real_vehicle_validation"
+      ]
+    },
+    "slow_cross_provenance": {
+      "inherited_from": "2026-11-11",
+      "evidence": "TEAM_PROGRESS.md 2026-11-11 15:48; pre-change Git c6eb232 DriveParams.slow_cross",
+      "meaning": "speed_reduction_threshold_not_steering_activation_threshold",
+      "new_measurement": false,
+      "validated_as_optimal_at_0_42_m_s": false,
+      "speed_gate_uses": "stop_pose_cross_track_prediction",
+      "steering_uses": "one_second_steer_pose_prediction_when_low_speed_steer_enabled"
+    }
+  },
+  "updated_at": "2026-11-14T17:46:33.329487+08:00",
+  "archive_note": "snapshot.tar.gz is the immutable 17:42 historical snapshot; this state includes later user instructions."
+}

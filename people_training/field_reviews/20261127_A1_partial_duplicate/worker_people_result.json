@@ -1,0 +1,233 @@
+{
+  "run_dir": "/home/mowen/newznzc_ws/people_training/field_reviews/20261127_A1_partial_duplicate/worker_replay/20261128_130106",
+  "result": {
+    "status": "ok",
+    "sentence": "A街区第1点社区3人，非社区0人；A街区无违停",
+    "annotated": [
+      "annotated/001_street_A_1_result.jpg"
+    ],
+    "data": {
+      "street": "A",
+      "people_recognized": true,
+      "community_count": 3,
+      "non_community_count": 0,
+      "frames": [
+        {
+          "community": 3,
+          "non_community": 0,
+          "detections": [
+            {
+              "label": "community",
+              "bbox": [
+                39.38,
+                216.09,
+                116.17,
+                380.13
+              ],
+              "confidence": 0.9374556541442871
+            },
+            {
+              "label": "community",
+              "bbox": [
+                468.3,
+                217.71,
+                528.68,
+                371.56
+              ],
+              "confidence": 0.930196225643158
+            },
+            {
+              "label": "community",
+              "bbox": [
+                253.12,
+                207.33,
+                324.48,
+                377.12
+              ],
+              "confidence": 0.9121264219284058
+            },
+            {
+              "label": "back",
+              "bbox": [
+                546.58,
+                219.12,
+                583.09,
+                356.52
+              ],
+              "confidence": 0.8663310408592224
+            },
+            {
+              "label": "back",
+              "bbox": [
+                605.87,
+                203.01,
+                640,
+                366.67
+              ],
+              "confidence": 0.8197709918022156
+            },
+            {
+              "label": "back",
+              "bbox": [
+                356.27,
+                223.01,
+                418.41,
+                375.43
+              ],
+              "confidence": 0.8138444423675537
+            },
+            {
+              "label": "back",
+              "bbox": [
+                145.45,
+                218.98,
+                208.17,
+                373.51
+              ],
+              "confidence": 0.6435407996177673
+            }
+          ],
+          "elapsed_ms": 287.94,
+          "vehicle_check": {
+            "status": "not_needed",
+            "excluded": []
+          }
+        },
+        {
+          "community": 3,
+          "non_community": 0,
+          "detections": [
+            {
+              "label": "community",
+              "bbox": [
+                38.7,
+                216.13,
+                116.71,
+                380.39
+              ],
+              "confidence": 0.9372715950012207
+            },
+            {
+              "label": "community",
+              "bbox": [
+                468.48,
+                217.97,
+                528.52,
+                371.44
+              ],
+              "confidence": 0.9213509559631348
+            },
+            {
+              "label": "community",
+              "bbox": [
+                253.65,
+                207.25,
+                324.96,
+                377.69
+              ],
+              "confidence": 0.9157876372337341
+            },
+            {
+              "label": "back",
+              "bbox": [
+                601.25,
+                217.79,
+                640,
+                369.05
+              ],
+              "confidence": 0.8875554203987122
+            },
+            {
+              "label": "back",
+              "bbox": [
+                361.1,
+                218.82,
+                415.26,
+                378.92
+              ],
+              "confidence": 0.8631702065467834
+            },
+            {
+              "label": "back",
+              "bbox": [
+                546.28,
+                219.01,
+                584.11,
+                356.63
+              ],
+              "confidence": 0.836723268032074
+            },
+            {
+              "label": "back",
+              "bbox": [
+                148.87,
+                227.87,
+                220.28,
+                371.05
+              ],
+              "confidence": 0.6803145408630371
+            }
+          ],
+          "elapsed_ms": 1818.86,
+          "vehicle_check": {
+            "status": "not_needed",
+            "excluded": []
+          }
+        }
+      ],
+      "representative_frame": 0,
+      "confidence_threshold": 0.5,
+      "deduplication": "same horizontal column per frame",
+      "vehicle_confusion_filter": "low-score non-community box must almost fully match a high-score vehicle; partial occlusion retained",
+      "cross_view_deduplication": "not performed; point counts are summed",
+      "street_vehicle": {
+        "point": 1,
+        "frame_counts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "counting_rule": {
+          "minimum_bottom_fraction": 0.75,
+          "scope": "street counting region only; no width/aspect filter or count cap",
+          "selection_scope": "138 development/training images only; independent field acceptance pending",
+          "nms_iou": 0.25
+        },
+        "street": "A",
+        "frames": [
+          {
+            "count": 0,
+            "detections": [],
+            "ignored_background": 0
+          },
+          {
+            "count": 0,
+            "detections": [],
+            "ignored_background": 0
+          },
+          {
+            "count": 0,
+            "detections": [],
+            "ignored_background": 0
+          },
+          {
+            "count": 0,
+            "detections": [],
+            "ignored_background": 0
+          },
+          {
+            "count": 0,
+            "detections": [],
+            "ignored_background": 0
+          }
+        ],
+        "vehicle_count": 0,
+        "model": "/home/mowen/newznzc_ws/vision_training/models/bike_presence/20261123_172556_ovk19b_b",
+        "representative_frame": 0
+      }
+    }
+  },
+  "scope": "actual worker people path with original unchanged vehicle result; no broadcast or upload"
+}

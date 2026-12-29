@@ -1,0 +1,77 @@
+{
+  "scope": "three_new_saved_camera_frames_same_B3_physical_layout_not_independent_new_arrangement",
+  "reviewed_at": "2026-11-19T14:36:36+08:00",
+  "model": "/home/mowen/newznzc_ws/people_training/models/people/20261119_142154_292lxvxm",
+  "frames": 3,
+  "distinct_raw_hashes": 3,
+  "exact_training_image_overlap": 0,
+  "front_count_and_box_checks_passed": 3,
+  "front_correct_boxes": 12,
+  "front_expected_boxes": 12,
+  "all_class_counts_match_frames": 2,
+  "back_false_positive_frames": 1,
+  "automatic_cross_view_deduplication_verified": false,
+  "independent_new_arrangement_accuracy_established": false,
+  "records": [
+    {
+      "frame": "00000616",
+      "raw": "/home/mowen/newznzc_ws/people_training/models/people/20261119_142154_292lxvxm/live_checks/20261119_143336_a9190f85/00000616_raw.png",
+      "raw_sha256": "eb72e9d2213457755b08d5ecffb0862d3d0f49838d2598d6e900f6dd19abf4ab",
+      "boxes": "/home/mowen/newznzc_ws/people_training/models/people/20261119_142154_292lxvxm/live_checks/20261119_143336_a9190f85/00000616_boxes.png",
+      "detections": "/home/mowen/newznzc_ws/people_training/models/people/20261119_142154_292lxvxm/live_checks/20261119_143336_a9190f85/00000616.json",
+      "manual_counts": {
+        "community": 4,
+        "non_community": 0,
+        "back": 1
+      },
+      "predicted_counts": {
+        "community": 4,
+        "non_community": 0,
+        "back": 2
+      },
+      "front_count_and_boxes_match": true,
+      "all_class_count_match": false,
+      "manual_review": "Four front community figures correctly boxed. One white back is correctly boxed; a second back box [361.22,262.08,396.26,384.30] falls on the third front community figure and is false positive."
+    },
+    {
+      "frame": "00000821",
+      "raw": "/home/mowen/newznzc_ws/people_training/models/people/20261119_142154_292lxvxm/live_checks/20261119_143336_a9190f85/00000821_raw.png",
+      "raw_sha256": "8c3d5c7e5d4c86afa0331216837010907cdc76a07acc5592cf842e2b18aa3af1",
+      "boxes": "/home/mowen/newznzc_ws/people_training/models/people/20261119_142154_292lxvxm/live_checks/20261119_143336_a9190f85/00000821_boxes.png",
+      "detections": "/home/mowen/newznzc_ws/people_training/models/people/20261119_142154_292lxvxm/live_checks/20261119_143336_a9190f85/00000821.json",
+      "manual_counts": {
+        "community": 4,
+        "non_community": 0,
+        "back": 2
+      },
+      "predicted_counts": {
+        "community": 4,
+        "non_community": 0,
+        "back": 2
+      },
+      "front_count_and_boxes_match": true,
+      "all_class_count_match": true,
+      "manual_review": "Four front community figures and both white back figures visually match the boxes."
+    },
+    {
+      "frame": "00000933",
+      "raw": "/home/mowen/newznzc_ws/people_training/models/people/20261119_142154_292lxvxm/live_checks/20261119_143336_a9190f85/00000933_raw.png",
+      "raw_sha256": "6015617645a7ac468a03017a980516e853256a9eeec8623daba7451aafd96fd3",
+      "boxes": "/home/mowen/newznzc_ws/people_training/models/people/20261119_142154_292lxvxm/live_checks/20261119_143336_a9190f85/00000933_boxes.png",
+      "detections": "/home/mowen/newznzc_ws/people_training/models/people/20261119_142154_292lxvxm/live_checks/20261119_143336_a9190f85/00000933.json",
+      "manual_counts": {
+        "community": 4,
+        "non_community": 0,
+        "back": 4
+      },
+      "predicted_counts": {
+        "community": 4,
+        "non_community": 0,
+        "back": 4
+      },
+      "front_count_and_boxes_match": true,
+      "all_class_count_match": true,
+      "manual_review": "Four front community figures and four white back figures visible (one left, three far right). Back count matches; the two far-right back boxes overlap and their boundaries are imprecise."
+    }
+  ]
+}
