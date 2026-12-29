@@ -1,0 +1,3092 @@
+{
+  "format": "independent_detection_boxes_v1",
+  "task": "bike_state",
+  "labels": [
+    "normal",
+    "fallen"
+  ],
+  "dataset_revision": "20261123_old46_plus_new37_parking_only",
+  "source_groups": [
+    "20261116_151640_m7xqcgb1_original_two_normal_one_fallen",
+    "20261116_181019_jtcgjvu1_side_all_normal",
+    "close_pose_pair_back_up",
+    "close_pose_pair_different_sides",
+    "close_three_upright"
+  ],
+  "label_basis": "Original 28 images: user identified two normal/one fallen; four correction images: user confirmed all three normal; individual visible vehicle stance and full boxes reviewed",
+  "limitations": [
+    "All 46 images used for development correction training; not independent testing.",
+    "Previous side-view 4 and close-overlap 9 images, plus latest 5 images, explicitly used for correction training.",
+    "One physical vehicle has one full visible body box; do not label front wheel or body part as a separate vehicle.",
+    "No fixed number, left/right position, bounding-box aspect-ratio rule or blanket overlap merging.",
+    "Same few vehicle styles and indoor scenes; new viewpoints, severe occlusion, empty scenes and styles need independent validation.",
+    "Development training images only, no independent test.",
+    "Several severely truncated boundary vehicles, stance reviewed using neighboring views of the same arrangement."
+  ],
+  "images": [
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261116_151640_m7xqcgb1/images/00001_20261116_151754_366337.png",
+      "sha256": "f9ca9185ea80e1230b2446f45451a738898400a30ff5d856cb148a04164bb56b",
+      "width": 640,
+      "height": 480,
+      "reviewed": true,
+      "objects": [
+        {
+          "label": "normal",
+          "bbox": [
+            92,
+            285,
+            220,
+            467
+          ],
+          "truncated": false
+        },
+        {
+          "label": "normal",
+          "bbox": [
+            336,
+            283,
+            430,
+            470
+          ],
+          "truncated": false
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            513,
+            311,
+            640,
+            445
+          ],
+          "truncated": true
+        }
+      ],
+      "reviewed_by": "Codex_original_stance_and_overlay_review_20261116",
+      "source_group": "20261116_151640_m7xqcgb1_original_two_normal_one_fallen"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261116_151640_m7xqcgb1/images/00002_20261116_151835_595338.png",
+      "sha256": "971394e07bb33e8b3d98f10c8b6833b5c238b2380be667c1604d152944a843a5",
+      "width": 640,
+      "height": 480,
+      "reviewed": true,
+      "objects": [
+        {
+          "label": "normal",
+          "bbox": [
+            0,
+            285,
+            158,
+            445
+          ],
+          "truncated": true
+        },
+        {
+          "label": "normal",
+          "bbox": [
+            269,
+            282,
+            365,
+            462
+          ],
+          "truncated": false
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            428,
+            316,
+            611,
+            472
+          ],
+          "truncated": false
+        }
+      ],
+      "reviewed_by": "Codex_original_stance_and_overlay_review_20261116",
+      "source_group": "20261116_151640_m7xqcgb1_original_two_normal_one_fallen"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261116_151640_m7xqcgb1/images/00003_20261116_151850_194582.png",
+      "sha256": "13d9c6e9d87a966e00f0ce6b1c6cf7109c784fbd8a50737779a7fb91ec6539c8",
+      "width": 640,
+      "height": 480,
+      "reviewed": true,
+      "objects": [
+        {
+          "label": "normal",
+          "bbox": [
+            0,
+            284,
+            162,
+            473
+          ],
+          "truncated": true
+        },
+        {
+          "label": "normal",
+          "bbox": [
+            251,
+            278,
+            349,
+            473
+          ],
+          "truncated": false
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            407,
+            345,
+            599,
+            480
+          ],
+          "truncated": true
+        }
+      ],
+      "reviewed_by": "Codex_original_stance_and_overlay_review_20261116",
+      "source_group": "20261116_151640_m7xqcgb1_original_two_normal_one_fallen"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261116_151640_m7xqcgb1/images/00004_20261116_151912_930059.png",
+      "sha256": "477f7941cdf224d7475aefe481f0436702b9cbb9e1a24ae6ea9438aac1a764c5",
+      "width": 640,
+      "height": 480,
+      "reviewed": true,
+      "objects": [
+        {
+          "label": "normal",
+          "bbox": [
+            79,
+            294,
+            163,
+            440
+          ],
+          "truncated": false
+        },
+        {
+          "label": "normal",
+          "bbox": [
+            271,
+            292,
+            335,
+            440
+          ],
+          "truncated": false
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            356,
+            346,
+            482,
+            421
+          ],
+          "truncated": false
+        }
+      ],
+      "reviewed_by": "Codex_original_stance_and_overlay_review_20261116",
+      "source_group": "20261116_151640_m7xqcgb1_original_two_normal_one_fallen"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261116_151640_m7xqcgb1/images/00005_20261116_151921_572517.png",
+      "sha256": "d6d6a54eef9b8bba86a8750499de90f559d1544f02e6aaa300ebde1abf7ebf4c",
+      "width": 640,
+      "height": 480,
+      "reviewed": true,
+      "objects": [
+        {
+          "label": "normal",
+          "bbox": [
+            158,
+            284,
+            230,
+            444
+          ],
+          "truncated": false
+        },
+        {
+          "label": "normal",
+          "bbox": [
+            346,
+            281,
+            415,
+            436
+          ],
+          "truncated": false
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            437,
+            333,
+            591,
+            420
+          ],
+          "truncated": false
+        }
+      ],
+      "reviewed_by": "Codex_original_stance_and_overlay_review_20261116",
+      "source_group": "20261116_151640_m7xqcgb1_original_two_normal_one_fallen"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261116_151640_m7xqcgb1/images/00006_20261116_151936_169958.png",
+      "sha256": "543a91f9a570d8599e4612d33a86f6de45dc0cc58915157ddba842da76d80a52",
+      "width": 640,
+      "height": 480,
+      "reviewed": true,
+      "objects": [
+        {
+          "label": "normal",
+          "bbox": [
+            236,
+            285,
+            302,
+            441
+          ],
+          "truncated": false
+        },
+        {
+          "label": "normal",
+          "bbox": [
+            342,
+            283,
+            420,
+            445
+          ],
+          "truncated": false
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            437,
+            338,
+            586,
+            423
+          ],
+          "truncated": false
+        }
+      ],
+      "reviewed_by": "Codex_original_stance_and_overlay_review_20261116",
+      "source_group": "20261116_151640_m7xqcgb1_original_two_normal_one_fallen"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261116_151640_m7xqcgb1/images/00007_20261116_151939_226095.png",
+      "sha256": "7e3d88fe063839c22fff1ed19f4ab85eadc6dae237250ba40c7c23e97d1e68a4",
+      "width": 640,
+      "height": 480,
+      "reviewed": true,
+      "objects": [
+        {
+          "label": "normal",
+          "bbox": [
+            134,
+            286,
+            221,
+            470
+          ],
+          "truncated": false
+        },
+        {
+          "label": "normal",
+          "bbox": [
+            273,
+            283,
+            358,
+            467
+          ],
+          "truncated": false
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            383,
+            345,
+            566,
+            440
+          ],
+          "truncated": false
+        }
+      ],
+      "reviewed_by": "Codex_original_stance_and_overlay_review_20261116",
+      "source_group": "20261116_151640_m7xqcgb1_original_two_normal_one_fallen"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261116_151640_m7xqcgb1/images/00008_20261116_151943_324448.png",
+      "sha256": "4c478eee6206ec7c9cbc8663f6895f8d73ac61f5ea113e397394abb81ee697f2",
+      "width": 640,
+      "height": 480,
+      "reviewed": true,
+      "objects": [
+        {
+          "label": "normal",
+          "bbox": [
+            113,
+            284,
+            229,
+            463
+          ],
+          "truncated": false
+        },
+        {
+          "label": "normal",
+          "bbox": [
+            245,
+            280,
+            341,
+            472
+          ],
+          "truncated": false
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            369,
+            345,
+            562,
+            479
+          ],
+          "truncated": false
+        }
+      ],
+      "reviewed_by": "Codex_original_stance_and_overlay_review_20261116",
+      "source_group": "20261116_151640_m7xqcgb1_original_two_normal_one_fallen"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261116_151640_m7xqcgb1/images/00009_20261116_151959_174107.png",
+      "sha256": "4448c468f29bea433773297027f58b625c7fe7ac5fdb5b78a2a57e30fced6792",
+      "width": 640,
+      "height": 480,
+      "reviewed": true,
+      "objects": [
+        {
+          "label": "normal",
+          "bbox": [
+            113,
+            284,
+            229,
+            467
+          ],
+          "truncated": false
+        },
+        {
+          "label": "normal",
+          "bbox": [
+            244,
+            283,
+            341,
+            477
+          ],
+          "truncated": false
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            400,
+            349,
+            586,
+            480
+          ],
+          "truncated": true
+        }
+      ],
+      "reviewed_by": "Codex_original_stance_and_overlay_review_20261116",
+      "source_group": "20261116_151640_m7xqcgb1_original_two_normal_one_fallen"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261116_151640_m7xqcgb1/images/00010_20261116_152004_098092.png",
+      "sha256": "80a531783a01d33a67cdc0ec0746fa5aef5b991fd5bc49cb96fff43c1d66890b",
+      "width": 640,
+      "height": 480,
+      "reviewed": true,
+      "objects": [
+        {
+          "label": "normal",
+          "bbox": [
+            77,
+            284,
+            201,
+            431
+          ],
+          "truncated": false
+        },
+        {
+          "label": "normal",
+          "bbox": [
+            173,
+            283,
+            286,
+            443
+          ],
+          "truncated": false
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            315,
+            350,
+            483,
+            466
+          ],
+          "truncated": false
+        }
+      ],
+      "reviewed_by": "Codex_original_stance_and_overlay_review_20261116",
+      "source_group": "20261116_151640_m7xqcgb1_original_two_normal_one_fallen"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261116_151640_m7xqcgb1/images/00011_20261116_152006_559347.png",
+      "sha256": "8a931ed612d6a479b4e9d9ccc904d77da859864dd9f1e352e5fe93016af0c398",
+      "width": 640,
+      "height": 480,
+      "reviewed": true,
+      "objects": [
+        {
+          "label": "normal",
+          "bbox": [
+            135,
+            282,
+            266,
+            438
+          ],
+          "truncated": false
+        },
+        {
+          "label": "normal",
+          "bbox": [
+            219,
+            282,
+            335,
+            448
+          ],
+          "truncated": false
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            357,
+            349,
+            533,
+            473
+          ],
+          "truncated": false
+        }
+      ],
+      "reviewed_by": "Codex_original_stance_and_overlay_review_20261116",
+      "source_group": "20261116_151640_m7xqcgb1_original_two_normal_one_fallen"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261116_151640_m7xqcgb1/images/00012_20261116_152018_156913.png",
+      "sha256": "45c4b1837e32a3a5bca6e69200258ff290f78a6600942ecaf17bf31aae711dbb",
+      "width": 640,
+      "height": 480,
+      "reviewed": true,
+      "objects": [
+        {
+          "label": "normal",
+          "bbox": [
+            172,
+            278,
+            249,
+            472
+          ],
+          "truncated": false
+        },
+        {
+          "label": "normal",
+          "bbox": [
+            314,
+            277,
+            393,
+            463
+          ],
+          "truncated": false
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            407,
+            338,
+            578,
+            440
+          ],
+          "truncated": false
+        }
+      ],
+      "reviewed_by": "Codex_original_stance_and_overlay_review_20261116",
+      "source_group": "20261116_151640_m7xqcgb1_original_two_normal_one_fallen"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261116_151640_m7xqcgb1/images/00013_20261116_152022_865105.png",
+      "sha256": "7de24e5e6c0d55bd9efdfa9811a5d5280e444e2fdc9cfbbeb4b8c01f6332586b",
+      "width": 640,
+      "height": 480,
+      "reviewed": true,
+      "objects": [
+        {
+          "label": "normal",
+          "bbox": [
+            172,
+            277,
+            255,
+            480
+          ],
+          "truncated": true
+        },
+        {
+          "label": "normal",
+          "bbox": [
+            309,
+            276,
+            404,
+            466
+          ],
+          "truncated": false
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            398,
+            333,
+            586,
+            452
+          ],
+          "truncated": false
+        }
+      ],
+      "reviewed_by": "Codex_original_stance_and_overlay_review_20261116",
+      "source_group": "20261116_151640_m7xqcgb1_original_two_normal_one_fallen"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261116_151640_m7xqcgb1/images/00014_20261116_152028_881485.png",
+      "sha256": "524e5bade51c014dd4ab43d57eb8fa41ab1bd2ccc742a8c16629e4e5b76aa600",
+      "width": 640,
+      "height": 480,
+      "reviewed": true,
+      "objects": [
+        {
+          "label": "normal",
+          "bbox": [
+            79,
+            279,
+            187,
+            480
+          ],
+          "truncated": true
+        },
+        {
+          "label": "normal",
+          "bbox": [
+            263,
+            278,
+            366,
+            480
+          ],
+          "truncated": true
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            380,
+            337,
+            606,
+            480
+          ],
+          "truncated": true
+        }
+      ],
+      "reviewed_by": "Codex_original_stance_and_overlay_review_20261116",
+      "source_group": "20261116_151640_m7xqcgb1_original_two_normal_one_fallen"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261116_151640_m7xqcgb1/images/00015_20261116_152041_635609.png",
+      "sha256": "c86d1501997e0009c027edfce4e0d74c91b5fdc43bea4afc05095bf55463a981",
+      "width": 640,
+      "height": 480,
+      "reviewed": true,
+      "objects": [
+        {
+          "label": "normal",
+          "bbox": [
+            169,
+            277,
+            256,
+            480
+          ],
+          "truncated": true
+        },
+        {
+          "label": "normal",
+          "bbox": [
+            304,
+            275,
+            400,
+            453
+          ],
+          "truncated": false
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            392,
+            324,
+            578,
+            442
+          ],
+          "truncated": false
+        }
+      ],
+      "reviewed_by": "Codex_original_stance_and_overlay_review_20261116",
+      "source_group": "20261116_151640_m7xqcgb1_original_two_normal_one_fallen"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261116_151640_m7xqcgb1/images/00016_20261116_152052_890843.png",
+      "sha256": "8a9a1179cc4e68a3837ad2104ab5a84bfa1f25b32690d785bc9c509b27fddfea",
+      "width": 640,
+      "height": 480,
+      "reviewed": true,
+      "objects": [
+        {
+          "label": "normal",
+          "bbox": [
+            201,
+            279,
+            274,
+            448
+          ],
+          "truncated": false
+        },
+        {
+          "label": "normal",
+          "bbox": [
+            318,
+            277,
+            394,
+            446
+          ],
+          "truncated": false
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            423,
+            333,
+            586,
+            450
+          ],
+          "truncated": false
+        }
+      ],
+      "reviewed_by": "Codex_original_stance_and_overlay_review_20261116",
+      "source_group": "20261116_151640_m7xqcgb1_original_two_normal_one_fallen"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261116_151640_m7xqcgb1/images/00017_20261116_152102_787357.png",
+      "sha256": "1fec9d6f1e0a86040ebb5354e778e23dc87496576afe9bea81b1641104ef59fe",
+      "width": 640,
+      "height": 480,
+      "reviewed": true,
+      "objects": [
+        {
+          "label": "normal",
+          "bbox": [
+            184,
+            287,
+            264,
+            467
+          ],
+          "truncated": false
+        },
+        {
+          "label": "normal",
+          "bbox": [
+            304,
+            284,
+            380,
+            467
+          ],
+          "truncated": false
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            405,
+            309,
+            556,
+            468
+          ],
+          "truncated": false
+        }
+      ],
+      "reviewed_by": "Codex_original_stance_and_overlay_review_20261116",
+      "source_group": "20261116_151640_m7xqcgb1_original_two_normal_one_fallen"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261116_151640_m7xqcgb1/images/00018_20261116_152105_967732.png",
+      "sha256": "475c9a6cdad5f12d214a1f8c09df1ca0b48cf54659da7e726306df5fe33d8cfe",
+      "width": 640,
+      "height": 480,
+      "reviewed": true,
+      "objects": [
+        {
+          "label": "normal",
+          "bbox": [
+            194,
+            286,
+            271,
+            458
+          ],
+          "truncated": false
+        },
+        {
+          "label": "normal",
+          "bbox": [
+            300,
+            284,
+            379,
+            453
+          ],
+          "truncated": false
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            395,
+            311,
+            538,
+            459
+          ],
+          "truncated": false
+        }
+      ],
+      "reviewed_by": "Codex_original_stance_and_overlay_review_20261116",
+      "source_group": "20261116_151640_m7xqcgb1_original_two_normal_one_fallen"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261116_151640_m7xqcgb1/images/00019_20261116_152109_994885.png",
+      "sha256": "2add1c339dfff60d8c49af247d382d5e58db58641cf3e9a286536ca69f66c0d7",
+      "width": 640,
+      "height": 480,
+      "reviewed": true,
+      "objects": [
+        {
+          "label": "normal",
+          "bbox": [
+            40,
+            286,
+            141,
+            457
+          ],
+          "truncated": false
+        },
+        {
+          "label": "normal",
+          "bbox": [
+            159,
+            284,
+            243,
+            460
+          ],
+          "truncated": false
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            263,
+            311,
+            389,
+            451
+          ],
+          "truncated": false
+        }
+      ],
+      "reviewed_by": "Codex_original_stance_and_overlay_review_20261116",
+      "source_group": "20261116_151640_m7xqcgb1_original_two_normal_one_fallen"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261116_151640_m7xqcgb1/images/00020_20261116_152113_763098.png",
+      "sha256": "681a82ab7ed797b453cedfa91e132b41f624763fb3e41f25a92013efc851c58c",
+      "width": 640,
+      "height": 480,
+      "reviewed": true,
+      "objects": [
+        {
+          "label": "normal",
+          "bbox": [
+            0,
+            285,
+            136,
+            458
+          ],
+          "truncated": true
+        },
+        {
+          "label": "normal",
+          "bbox": [
+            133,
+            284,
+            234,
+            466
+          ],
+          "truncated": false
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            254,
+            312,
+            394,
+            467
+          ],
+          "truncated": false
+        }
+      ],
+      "reviewed_by": "Codex_original_stance_and_overlay_review_20261116",
+      "source_group": "20261116_151640_m7xqcgb1_original_two_normal_one_fallen"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261116_151640_m7xqcgb1/images/00021_20261116_152120_387659.png",
+      "sha256": "2aac4c2e62d29f7a74e6b33b693b81c6231e97a91d1406675aa4be95c70c8ebf",
+      "width": 640,
+      "height": 480,
+      "reviewed": true,
+      "objects": [
+        {
+          "label": "normal",
+          "bbox": [
+            239,
+            280,
+            312,
+            454
+          ],
+          "truncated": false
+        },
+        {
+          "label": "normal",
+          "bbox": [
+            361,
+            278,
+            437,
+            456
+          ],
+          "truncated": false
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            458,
+            310,
+            607,
+            449
+          ],
+          "truncated": false
+        }
+      ],
+      "reviewed_by": "Codex_original_stance_and_overlay_review_20261116",
+      "source_group": "20261116_151640_m7xqcgb1_original_two_normal_one_fallen"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261116_151640_m7xqcgb1/images/00022_20261116_152129_560392.png",
+      "sha256": "4404c09b0c98518570e425b2f3212da74c327ce499168e30287a69433d1943ca",
+      "width": 640,
+      "height": 480,
+      "reviewed": true,
+      "objects": [
+        {
+          "label": "normal",
+          "bbox": [
+            324,
+            279,
+            404,
+            455
+          ],
+          "truncated": false
+        },
+        {
+          "label": "normal",
+          "bbox": [
+            432,
+            277,
+            534,
+            451
+          ],
+          "truncated": false
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            530,
+            306,
+            640,
+            428
+          ],
+          "truncated": true
+        }
+      ],
+      "reviewed_by": "Codex_original_stance_and_overlay_review_20261116",
+      "source_group": "20261116_151640_m7xqcgb1_original_two_normal_one_fallen"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261116_151640_m7xqcgb1/images/00023_20261116_152136_228937.png",
+      "sha256": "bab036df5084d8fb597245a30f6f1b83ac8596aeaf83a5fbf4f9a5dae3e62cd5",
+      "width": 640,
+      "height": 480,
+      "reviewed": true,
+      "objects": [
+        {
+          "label": "normal",
+          "bbox": [
+            201,
+            282,
+            281,
+            464
+          ],
+          "truncated": false
+        },
+        {
+          "label": "normal",
+          "bbox": [
+            329,
+            279,
+            410,
+            461
+          ],
+          "truncated": false
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            426,
+            312,
+            597,
+            449
+          ],
+          "truncated": false
+        }
+      ],
+      "reviewed_by": "Codex_original_stance_and_overlay_review_20261116",
+      "source_group": "20261116_151640_m7xqcgb1_original_two_normal_one_fallen"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261116_151640_m7xqcgb1/images/00024_20261116_152144_877337.png",
+      "sha256": "14454c70faa09fd2c771b880e7f918b212990518f9adec5a3d8c776a6095f871",
+      "width": 640,
+      "height": 480,
+      "reviewed": true,
+      "objects": [
+        {
+          "label": "normal",
+          "bbox": [
+            82,
+            286,
+            161,
+            425
+          ],
+          "truncated": false
+        },
+        {
+          "label": "normal",
+          "bbox": [
+            311,
+            282,
+            379,
+            429
+          ],
+          "truncated": false
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            452,
+            311,
+            592,
+            429
+          ],
+          "truncated": false
+        }
+      ],
+      "reviewed_by": "Codex_original_stance_and_overlay_review_20261116",
+      "source_group": "20261116_151640_m7xqcgb1_original_two_normal_one_fallen"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261116_151640_m7xqcgb1/images/00025_20261116_152146_680977.png",
+      "sha256": "f6f67017a2947584ff8a55d7967b91cdb684ef7210d4fe4076b7345b96b56492",
+      "width": 640,
+      "height": 480,
+      "reviewed": true,
+      "objects": [
+        {
+          "label": "normal",
+          "bbox": [
+            30,
+            285,
+            132,
+            435
+          ],
+          "truncated": false
+        },
+        {
+          "label": "normal",
+          "bbox": [
+            306,
+            278,
+            382,
+            460
+          ],
+          "truncated": false
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            471,
+            305,
+            636,
+            451
+          ],
+          "truncated": false
+        }
+      ],
+      "reviewed_by": "Codex_original_stance_and_overlay_review_20261116",
+      "source_group": "20261116_151640_m7xqcgb1_original_two_normal_one_fallen"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261116_151640_m7xqcgb1/images/00026_20261116_152153_727960.png",
+      "sha256": "63a1f73fc307b0bd50c84d21f76044d93fd6a229404ac0c18e65c3556be857c9",
+      "width": 640,
+      "height": 480,
+      "reviewed": true,
+      "objects": [
+        {
+          "label": "normal",
+          "bbox": [
+            0,
+            285,
+            111,
+            429
+          ],
+          "truncated": true
+        },
+        {
+          "label": "normal",
+          "bbox": [
+            237,
+            279,
+            319,
+            460
+          ],
+          "truncated": false
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            403,
+            305,
+            594,
+            454
+          ],
+          "truncated": false
+        }
+      ],
+      "reviewed_by": "Codex_original_stance_and_overlay_review_20261116",
+      "source_group": "20261116_151640_m7xqcgb1_original_two_normal_one_fallen"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261116_151640_m7xqcgb1/images/00027_20261116_152210_646666.png",
+      "sha256": "af8ff44da91dd8251efa852e0eed5e6a27043ff707e8f752ede1f8b6173066f2",
+      "width": 640,
+      "height": 480,
+      "reviewed": true,
+      "objects": [
+        {
+          "label": "normal",
+          "bbox": [
+            55,
+            281,
+            145,
+            455
+          ],
+          "truncated": false
+        },
+        {
+          "label": "normal",
+          "bbox": [
+            316,
+            278,
+            392,
+            455
+          ],
+          "truncated": false
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            476,
+            302,
+            640,
+            446
+          ],
+          "truncated": true
+        }
+      ],
+      "reviewed_by": "Codex_original_stance_and_overlay_review_20261116",
+      "source_group": "20261116_151640_m7xqcgb1_original_two_normal_one_fallen"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261116_151640_m7xqcgb1/images/00028_20261116_152215_762438.png",
+      "sha256": "c3f444a4692aa5f0573cdf0b8b0ce2c0b983ddbb78b8434659878827581dbbab",
+      "width": 640,
+      "height": 480,
+      "reviewed": true,
+      "objects": [
+        {
+          "label": "normal",
+          "bbox": [
+            0,
+            285,
+            111,
+            452
+          ],
+          "truncated": true
+        },
+        {
+          "label": "normal",
+          "bbox": [
+            306,
+            278,
+            385,
+            455
+          ],
+          "truncated": false
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            479,
+            302,
+            640,
+            449
+          ],
+          "truncated": true
+        }
+      ],
+      "reviewed_by": "Codex_original_stance_and_overlay_review_20261116",
+      "source_group": "20261116_151640_m7xqcgb1_original_two_normal_one_fallen"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/vision_training/checks/bike_state/20261116_181019_jtcgjvu1/0001_181025_957775_raw.png",
+      "sha256": "b28ab460afcb14f2fb2e2505244db36334975b4f01814b7df244733a08815fdf",
+      "width": 640,
+      "height": 480,
+      "reviewed": true,
+      "reviewed_by": "Codex_visual_review_user_confirmed_all_three_normal_20261116",
+      "source_group": "20261116_181019_jtcgjvu1_side_all_normal",
+      "previous_use": "manual_live_check_now_added_to_training",
+      "objects": [
+        {
+          "label": "normal",
+          "bbox": [
+            101,
+            303,
+            194,
+            396
+          ],
+          "truncated": false,
+          "annotation_method": "user_confirmed_all_upright_and_Codex_visual_full_vehicle_review"
+        },
+        {
+          "label": "normal",
+          "bbox": [
+            208,
+            298,
+            313,
+            406
+          ],
+          "truncated": false,
+          "annotation_method": "user_confirmed_all_upright_and_Codex_visual_full_vehicle_review"
+        },
+        {
+          "label": "normal",
+          "bbox": [
+            377,
+            292,
+            479,
+            438
+          ],
+          "truncated": false,
+          "annotation_method": "user_confirmed_all_upright_and_Codex_visual_full_vehicle_review"
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/vision_training/checks/bike_state/20261116_181019_jtcgjvu1/0002_181035_927951_raw.png",
+      "sha256": "930b669246a9f4ffec3b912aa2b998331f2ef757893cc09e98a476f0bbb7ea15",
+      "width": 640,
+      "height": 480,
+      "reviewed": true,
+      "reviewed_by": "Codex_visual_review_user_confirmed_all_three_normal_20261116",
+      "source_group": "20261116_181019_jtcgjvu1_side_all_normal",
+      "previous_use": "manual_live_check_now_added_to_training",
+      "objects": [
+        {
+          "label": "normal",
+          "bbox": [
+            101,
+            303,
+            194,
+            396
+          ],
+          "truncated": false,
+          "annotation_method": "user_confirmed_all_upright_and_Codex_visual_full_vehicle_review"
+        },
+        {
+          "label": "normal",
+          "bbox": [
+            208,
+            298,
+            313,
+            406
+          ],
+          "truncated": false,
+          "annotation_method": "user_confirmed_all_upright_and_Codex_visual_full_vehicle_review"
+        },
+        {
+          "label": "normal",
+          "bbox": [
+            377,
+            292,
+            479,
+            438
+          ],
+          "truncated": false,
+          "annotation_method": "user_confirmed_all_upright_and_Codex_visual_full_vehicle_review"
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/vision_training/checks/bike_state/20261116_181019_jtcgjvu1/0003_181145_671655_raw.png",
+      "sha256": "328de025db1c81e687cb6bb5acb002749455fe1760e4f70f3aed5f4c235006f7",
+      "width": 640,
+      "height": 480,
+      "reviewed": true,
+      "reviewed_by": "Codex_visual_review_user_confirmed_all_three_normal_20261116",
+      "source_group": "20261116_181019_jtcgjvu1_side_all_normal",
+      "previous_use": "manual_live_check_now_added_to_training",
+      "objects": [
+        {
+          "label": "normal",
+          "bbox": [
+            101,
+            303,
+            194,
+            396
+          ],
+          "truncated": false,
+          "annotation_method": "user_confirmed_all_upright_and_Codex_visual_full_vehicle_review"
+        },
+        {
+          "label": "normal",
+          "bbox": [
+            208,
+            298,
+            313,
+            406
+          ],
+          "truncated": false,
+          "annotation_method": "user_confirmed_all_upright_and_Codex_visual_full_vehicle_review"
+        },
+        {
+          "label": "normal",
+          "bbox": [
+            377,
+            292,
+            479,
+            438
+          ],
+          "truncated": false,
+          "annotation_method": "user_confirmed_all_upright_and_Codex_visual_full_vehicle_review"
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/vision_training/checks/bike_state/20261116_181019_jtcgjvu1/0004_181152_426502_raw.png",
+      "sha256": "97dc5fb2151d85bf16cf3b887e9ee934b793087009cf17e31de9976e3d66c4dd",
+      "width": 640,
+      "height": 480,
+      "reviewed": true,
+      "reviewed_by": "Codex_visual_review_user_confirmed_all_three_normal_20261116",
+      "source_group": "20261116_181019_jtcgjvu1_side_all_normal",
+      "previous_use": "manual_live_check_now_added_to_training",
+      "objects": [
+        {
+          "label": "normal",
+          "bbox": [
+            101,
+            303,
+            194,
+            396
+          ],
+          "truncated": false,
+          "annotation_method": "user_confirmed_all_upright_and_Codex_visual_full_vehicle_review"
+        },
+        {
+          "label": "normal",
+          "bbox": [
+            208,
+            298,
+            313,
+            406
+          ],
+          "truncated": false,
+          "annotation_method": "user_confirmed_all_upright_and_Codex_visual_full_vehicle_review"
+        },
+        {
+          "label": "normal",
+          "bbox": [
+            377,
+            292,
+            479,
+            438
+          ],
+          "truncated": false,
+          "annotation_method": "user_confirmed_all_upright_and_Codex_visual_full_vehicle_review"
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/vision_training/checks/bike_state/20261116_184056_liwneijn/0001_184242_592163_raw.png",
+      "sha256": "b7de6f32d797278bc1ca2d2e05eb445051367f291faa50ad9c85b952c8f0e38c",
+      "width": 640,
+      "height": 480,
+      "reviewed": true,
+      "source_group": "close_pose_pair_back_up",
+      "previous_use": "saved_live_error_or_control_check_now_training_correction",
+      "objects": [
+        {
+          "label": "normal",
+          "bbox": [
+            284,
+            299,
+            364,
+            380
+          ],
+          "annotation_method": "manual_visible_individual_vehicle_review_no_group_boxes"
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            351,
+            334,
+            459,
+            394
+          ],
+          "annotation_method": "manual_visible_individual_vehicle_review_no_group_boxes"
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            415,
+            337,
+            546,
+            405
+          ],
+          "annotation_method": "manual_visible_individual_vehicle_review_no_group_boxes"
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/vision_training/checks/bike_state/20261116_184056_liwneijn/0002_184251_486990_raw.png",
+      "sha256": "1eab77fd22cba6561502854d3ed3c618cfb2da0456776a663d4e7153689849b4",
+      "width": 640,
+      "height": 480,
+      "reviewed": true,
+      "source_group": "close_pose_pair_back_up",
+      "previous_use": "saved_live_error_or_control_check_now_training_correction",
+      "objects": [
+        {
+          "label": "normal",
+          "bbox": [
+            284,
+            299,
+            364,
+            380
+          ],
+          "annotation_method": "manual_visible_individual_vehicle_review_no_group_boxes"
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            351,
+            334,
+            459,
+            394
+          ],
+          "annotation_method": "manual_visible_individual_vehicle_review_no_group_boxes"
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            415,
+            337,
+            546,
+            405
+          ],
+          "annotation_method": "manual_visible_individual_vehicle_review_no_group_boxes"
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/vision_training/checks/bike_state/20261116_184056_liwneijn/0003_184252_401914_raw.png",
+      "sha256": "ec6decd3a7b48603287f3717c934c737cbe2b91b4291f7f82c5ff0970a75df4c",
+      "width": 640,
+      "height": 480,
+      "reviewed": true,
+      "source_group": "close_pose_pair_back_up",
+      "previous_use": "saved_live_error_or_control_check_now_training_correction",
+      "objects": [
+        {
+          "label": "normal",
+          "bbox": [
+            284,
+            299,
+            364,
+            380
+          ],
+          "annotation_method": "manual_visible_individual_vehicle_review_no_group_boxes"
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            351,
+            334,
+            459,
+            394
+          ],
+          "annotation_method": "manual_visible_individual_vehicle_review_no_group_boxes"
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            415,
+            337,
+            546,
+            405
+          ],
+          "annotation_method": "manual_visible_individual_vehicle_review_no_group_boxes"
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/vision_training/checks/bike_state/20261116_184056_liwneijn/0004_184253_024652_raw.png",
+      "sha256": "627e205c3c68cd1113f721f923714cbe2efa79cc5a5ef308eb302d1832bab701",
+      "width": 640,
+      "height": 480,
+      "reviewed": true,
+      "source_group": "close_pose_pair_back_up",
+      "previous_use": "saved_live_error_or_control_check_now_training_correction",
+      "objects": [
+        {
+          "label": "normal",
+          "bbox": [
+            284,
+            299,
+            364,
+            380
+          ],
+          "annotation_method": "manual_visible_individual_vehicle_review_no_group_boxes"
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            351,
+            334,
+            459,
+            394
+          ],
+          "annotation_method": "manual_visible_individual_vehicle_review_no_group_boxes"
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            415,
+            337,
+            546,
+            405
+          ],
+          "annotation_method": "manual_visible_individual_vehicle_review_no_group_boxes"
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/vision_training/checks/bike_state/20261116_184056_liwneijn/0005_184253_523934_raw.png",
+      "sha256": "b4e2b8ee0b724b5ec353ab4217d3ef33a683f58424d4c45dd6ccba57d7210278",
+      "width": 640,
+      "height": 480,
+      "reviewed": true,
+      "source_group": "close_pose_pair_back_up",
+      "previous_use": "saved_live_error_or_control_check_now_training_correction",
+      "objects": [
+        {
+          "label": "normal",
+          "bbox": [
+            284,
+            299,
+            364,
+            380
+          ],
+          "annotation_method": "manual_visible_individual_vehicle_review_no_group_boxes"
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            351,
+            334,
+            459,
+            394
+          ],
+          "annotation_method": "manual_visible_individual_vehicle_review_no_group_boxes"
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            415,
+            337,
+            546,
+            405
+          ],
+          "annotation_method": "manual_visible_individual_vehicle_review_no_group_boxes"
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/vision_training/checks/bike_state/20261116_184056_liwneijn/0006_184308_868276_raw.png",
+      "sha256": "28a52d85a4318c1108b0f0b5560b45fa088a7621f796e12afe6332c32d89af91",
+      "width": 640,
+      "height": 480,
+      "reviewed": true,
+      "source_group": "close_pose_pair_different_sides",
+      "previous_use": "saved_live_error_or_control_check_now_training_correction",
+      "objects": [
+        {
+          "label": "normal",
+          "bbox": [
+            284,
+            299,
+            365,
+            380
+          ],
+          "annotation_method": "manual_visible_individual_vehicle_review_no_group_boxes"
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            336,
+            334,
+            437,
+            392
+          ],
+          "annotation_method": "manual_visible_individual_vehicle_review_no_group_boxes"
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            413,
+            336,
+            547,
+            406
+          ],
+          "annotation_method": "manual_visible_individual_vehicle_review_no_group_boxes"
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/vision_training/checks/bike_state/20261116_184056_liwneijn/0007_184310_068500_raw.png",
+      "sha256": "190f5f0993998628b43169f9beb2e1e35297e80cb96e6316cc13ed83fbe17122",
+      "width": 640,
+      "height": 480,
+      "reviewed": true,
+      "source_group": "close_pose_pair_different_sides",
+      "previous_use": "saved_live_error_or_control_check_now_training_correction",
+      "objects": [
+        {
+          "label": "normal",
+          "bbox": [
+            284,
+            299,
+            365,
+            380
+          ],
+          "annotation_method": "manual_visible_individual_vehicle_review_no_group_boxes"
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            336,
+            334,
+            437,
+            392
+          ],
+          "annotation_method": "manual_visible_individual_vehicle_review_no_group_boxes"
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            413,
+            336,
+            547,
+            406
+          ],
+          "annotation_method": "manual_visible_individual_vehicle_review_no_group_boxes"
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/vision_training/checks/bike_state/20261116_184056_liwneijn/0008_184311_124651_raw.png",
+      "sha256": "10fad937b664b259127a82b697a4ba8589a28663168e47dc35544517d56f05fa",
+      "width": 640,
+      "height": 480,
+      "reviewed": true,
+      "source_group": "close_pose_pair_different_sides",
+      "previous_use": "saved_live_error_or_control_check_now_training_correction",
+      "objects": [
+        {
+          "label": "normal",
+          "bbox": [
+            284,
+            299,
+            365,
+            380
+          ],
+          "annotation_method": "manual_visible_individual_vehicle_review_no_group_boxes"
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            336,
+            334,
+            437,
+            392
+          ],
+          "annotation_method": "manual_visible_individual_vehicle_review_no_group_boxes"
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            413,
+            336,
+            547,
+            406
+          ],
+          "annotation_method": "manual_visible_individual_vehicle_review_no_group_boxes"
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/vision_training/checks/bike_state/20261116_184412_1er1123d/0001_184448_745211_raw.png",
+      "sha256": "5051d36b863f6b4671966acf4a8009da3c3c32db5ab7d2e7d9c90a9277ec1ac8",
+      "width": 640,
+      "height": 480,
+      "reviewed": true,
+      "source_group": "close_three_upright",
+      "previous_use": "saved_live_error_or_control_check_now_training_correction",
+      "objects": [
+        {
+          "label": "normal",
+          "bbox": [
+            284,
+            300,
+            368,
+            381
+          ],
+          "annotation_method": "manual_visible_individual_vehicle_review_no_group_boxes"
+        },
+        {
+          "label": "normal",
+          "bbox": [
+            338,
+            299,
+            418,
+            391
+          ],
+          "annotation_method": "manual_visible_individual_vehicle_review_no_group_boxes"
+        },
+        {
+          "label": "normal",
+          "bbox": [
+            389,
+            296,
+            489,
+            402
+          ],
+          "annotation_method": "manual_visible_individual_vehicle_review_no_group_boxes"
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/vision_training/checks/bike_state/20261116_194308_hsqa8wzx/0001_194416_901636_raw.png",
+      "sha256": "fe964e24d6923f774c1c77014f5d0dae1d10a7694e15983dfc125ebab8a9713b",
+      "width": 640,
+      "height": 480,
+      "reviewed": true,
+      "reviewed_by": "Codex_original_pixels_and_full_body_overlay_20261116",
+      "source_group": "20261116_194308_front_side_1n2f",
+      "objects": [
+        {
+          "label": "normal",
+          "bbox": [
+            162,
+            303,
+            248,
+            398
+          ],
+          "annotation_method": "visually_reviewed_full_visible_vehicle"
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            241,
+            343,
+            371,
+            408
+          ],
+          "annotation_method": "visually_reviewed_full_visible_vehicle"
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            386,
+            350,
+            529,
+            429
+          ],
+          "annotation_method": "visually_reviewed_full_visible_vehicle"
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/vision_training/checks/bike_state/20261116_194308_hsqa8wzx/0002_194423_351667_raw.png",
+      "sha256": "ca5489fe216564d094b121610e2eaffd34358fe6adf3ce9d3ccb7160605e67eb",
+      "width": 640,
+      "height": 480,
+      "reviewed": true,
+      "reviewed_by": "Codex_original_pixels_and_full_body_overlay_20261116",
+      "source_group": "20261116_194308_front_side_1n2f",
+      "objects": [
+        {
+          "label": "normal",
+          "bbox": [
+            162,
+            303,
+            249,
+            398
+          ],
+          "annotation_method": "visually_reviewed_full_visible_vehicle"
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            241,
+            343,
+            371,
+            408
+          ],
+          "annotation_method": "visually_reviewed_full_visible_vehicle"
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            386,
+            350,
+            532,
+            429
+          ],
+          "annotation_method": "visually_reviewed_full_visible_vehicle"
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/vision_training/checks/bike_state/20261116_194308_hsqa8wzx/0003_194436_812896_raw.png",
+      "sha256": "7920d78bb54a0cdf3b700b902628087a387c326930426964d79946e014e2705b",
+      "width": 640,
+      "height": 480,
+      "reviewed": true,
+      "reviewed_by": "Codex_original_pixels_and_full_body_overlay_20261116",
+      "source_group": "20261116_194308_side_1n2f",
+      "objects": [
+        {
+          "label": "normal",
+          "bbox": [
+            55,
+            302,
+            141,
+            442
+          ],
+          "annotation_method": "visually_reviewed_full_visible_vehicle"
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            196,
+            350,
+            342,
+            441
+          ],
+          "annotation_method": "visually_reviewed_full_visible_vehicle"
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            412,
+            350,
+            563,
+            442
+          ],
+          "annotation_method": "visually_reviewed_full_visible_vehicle"
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/vision_training/checks/bike_state/20261116_194308_hsqa8wzx/0004_194437_796379_raw.png",
+      "sha256": "e7f7b72538a3faba18048628e4edf1f6b3ff5582a7e223f6b244b1e448d539a2",
+      "width": 640,
+      "height": 480,
+      "reviewed": true,
+      "reviewed_by": "Codex_original_pixels_and_full_body_overlay_20261116",
+      "source_group": "20261116_194308_side_1n2f",
+      "objects": [
+        {
+          "label": "normal",
+          "bbox": [
+            55,
+            302,
+            141,
+            442
+          ],
+          "annotation_method": "visually_reviewed_full_visible_vehicle"
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            196,
+            350,
+            344,
+            441
+          ],
+          "annotation_method": "visually_reviewed_full_visible_vehicle"
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            412,
+            350,
+            563,
+            442
+          ],
+          "annotation_method": "visually_reviewed_full_visible_vehicle"
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/vision_training/checks/bike_state/20261116_194308_hsqa8wzx/0005_194610_690821_raw.png",
+      "sha256": "260343aeb15b5ca6e39b29abe1fd412e6e17d7dcbd3976aa8871228c03580604",
+      "width": 640,
+      "height": 480,
+      "reviewed": true,
+      "reviewed_by": "Codex_original_pixels_and_full_body_overlay_20261116",
+      "source_group": "20261116_194308_close_2n1f",
+      "objects": [
+        {
+          "label": "normal",
+          "bbox": [
+            184,
+            301,
+            278,
+            401
+          ],
+          "annotation_method": "visually_reviewed_full_visible_vehicle"
+        },
+        {
+          "label": "normal",
+          "bbox": [
+            258,
+            299,
+            338,
+            409
+          ],
+          "annotation_method": "visually_reviewed_full_visible_vehicle"
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            325,
+            350,
+            460,
+            440
+          ],
+          "annotation_method": "visually_reviewed_full_visible_vehicle"
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_202154_6znehwlk/images/00001_20261123_202748_363765.png",
+      "sha256": "27d4a21a5b028e8a75092648d21d41982d834e08cf797497b3724f23c27c7fb7",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_202154_6znehwlk",
+      "objects": [],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection, not user-confirmed boxes",
+      "review_basis": "Actual visible stance and full visible vehicle body; boundary fragments checked against neighboring views, not scene labels or fixed counts."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_204823_r72tr83n/images/00001_20261123_204925_324281.png",
+      "sha256": "2bf63cdeeede52f49956a349f64a5379d61a8fd5d53a79256eb00d4213c19782",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_204823_r72tr83n",
+      "objects": [],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection, not user-confirmed boxes",
+      "review_basis": "Actual visible stance and full visible vehicle body; boundary fragments checked against neighboring views, not scene labels or fixed counts."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_204823_r72tr83n/images/00002_20261123_204928_245697.png",
+      "sha256": "c9c654cf512f85fb104458531cb9f5313b5f4dd7cfad17675033eece6da7c501",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_204823_r72tr83n",
+      "objects": [],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection, not user-confirmed boxes",
+      "review_basis": "Actual visible stance and full visible vehicle body; boundary fragments checked against neighboring views, not scene labels or fixed counts."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_204823_r72tr83n/images/00003_20261123_204933_022295.png",
+      "sha256": "cb0990f2938e8de161f2b58bcc818e838bd4e53dd0460aa51e941b0aa6399359",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_204823_r72tr83n",
+      "objects": [],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection, not user-confirmed boxes",
+      "review_basis": "Actual visible stance and full visible vehicle body; boundary fragments checked against neighboring views, not scene labels or fixed counts."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_204823_r72tr83n/images/00004_20261123_204935_381368.png",
+      "sha256": "438350685b3666c14a8606eb7b9b380ec20b2337bdd27cde596eee336b8cca55",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_204823_r72tr83n",
+      "objects": [],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection, not user-confirmed boxes",
+      "review_basis": "Actual visible stance and full visible vehicle body; boundary fragments checked against neighboring views, not scene labels or fixed counts."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_204823_r72tr83n/images/00005_20261123_204938_385197.png",
+      "sha256": "b1fecb029a63168b506c09cd23f9bd0c9731a887f88b10080e51edeb39b19777",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_204823_r72tr83n",
+      "objects": [],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection, not user-confirmed boxes",
+      "review_basis": "Actual visible stance and full visible vehicle body; boundary fragments checked against neighboring views, not scene labels or fixed counts."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_204823_r72tr83n/images/00006_20261123_204940_160111.png",
+      "sha256": "4ae4d20e21d7d6efe0618c89aae43223ad48f00f2a35a97e93f0fcba8bb55fe6",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_204823_r72tr83n",
+      "objects": [],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection, not user-confirmed boxes",
+      "review_basis": "Actual visible stance and full visible vehicle body; boundary fragments checked against neighboring views, not scene labels or fixed counts."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_205026_q2l086kp/images/00001_20261123_205030_878984.png",
+      "sha256": "a7079dcb6ebcb643011e4e2568ac435abeebeadd113325c774ef45cd2f330307",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_205026_q2l086kp",
+      "objects": [
+        {
+          "label": "normal",
+          "bbox": [
+            239,
+            294,
+            319,
+            474
+          ],
+          "truncated": false
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection, not user-confirmed boxes",
+      "review_basis": "Actual visible stance and full visible vehicle body; boundary fragments checked against neighboring views, not scene labels or fixed counts."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_205026_q2l086kp/images/00002_20261123_205036_648343.png",
+      "sha256": "434b620860be48e997150748e1d974b8b1f2ac408865ceb068fa0a3884c8e0dd",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_205026_q2l086kp",
+      "objects": [
+        {
+          "label": "normal",
+          "bbox": [
+            33,
+            304,
+            119,
+            462
+          ],
+          "truncated": false
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection, not user-confirmed boxes",
+      "review_basis": "Actual visible stance and full visible vehicle body; boundary fragments checked against neighboring views, not scene labels or fixed counts."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_205026_q2l086kp/images/00003_20261123_205041_112165.png",
+      "sha256": "2fc07d38ea2dd8e3036f77de0df88365e4b281a871fe9ddc3f4fa41479c9d31b",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_205026_q2l086kp",
+      "objects": [
+        {
+          "label": "normal",
+          "bbox": [
+            209,
+            307,
+            290,
+            461
+          ],
+          "truncated": false
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection, not user-confirmed boxes",
+      "review_basis": "Actual visible stance and full visible vehicle body; boundary fragments checked against neighboring views, not scene labels or fixed counts."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_205026_q2l086kp/images/00004_20261123_205045_588597.png",
+      "sha256": "3dd12fc69e365ab77685b5a4fe5978194e2d0c9dbb3d4f72daa9d25ff4487265",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_205026_q2l086kp",
+      "objects": [
+        {
+          "label": "normal",
+          "bbox": [
+            507,
+            301,
+            602,
+            462
+          ],
+          "truncated": false
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection, not user-confirmed boxes",
+      "review_basis": "Actual visible stance and full visible vehicle body; boundary fragments checked against neighboring views, not scene labels or fixed counts."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_205026_q2l086kp/images/00005_20261123_205050_604699.png",
+      "sha256": "49746689c7d1bdc8bf981ffd927c3e4a8def4f656824946086dc41237ac5ff1b",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_205026_q2l086kp",
+      "objects": [
+        {
+          "label": "normal",
+          "bbox": [
+            365,
+            304,
+            445,
+            453
+          ],
+          "truncated": false
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection, not user-confirmed boxes",
+      "review_basis": "Actual visible stance and full visible vehicle body; boundary fragments checked against neighboring views, not scene labels or fixed counts."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_205026_q2l086kp/images/00006_20261123_205055_484461.png",
+      "sha256": "6359ed90177efcb6579fb8262ed102d95a9cca412e688eb68cd917828d0d0d8a",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_205026_q2l086kp",
+      "objects": [
+        {
+          "label": "normal",
+          "bbox": [
+            206,
+            302,
+            291,
+            478
+          ],
+          "truncated": false
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection, not user-confirmed boxes",
+      "review_basis": "Actual visible stance and full visible vehicle body; boundary fragments checked against neighboring views, not scene labels or fixed counts."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_205111_84nchf48/images/00001_20261123_205118_946679.png",
+      "sha256": "e6a30f115c839708e5d92dd47e3dc613da3c73a8e1abd24ff1be92f8cb66584f",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_205111_84nchf48",
+      "objects": [
+        {
+          "label": "fallen",
+          "bbox": [
+            147,
+            363,
+            308,
+            466
+          ],
+          "truncated": false
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection, not user-confirmed boxes",
+      "review_basis": "Actual visible stance and full visible vehicle body; boundary fragments checked against neighboring views, not scene labels or fixed counts."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_205111_84nchf48/images/00002_20261123_205122_146947.png",
+      "sha256": "afa8e4f8d729b8eeff33b7dc1ffffcbeb5e1384e15e299a8a687439f58ee14a3",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_205111_84nchf48",
+      "objects": [
+        {
+          "label": "fallen",
+          "bbox": [
+            41,
+            365,
+            199,
+            463
+          ],
+          "truncated": false
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection, not user-confirmed boxes",
+      "review_basis": "Actual visible stance and full visible vehicle body; boundary fragments checked against neighboring views, not scene labels or fixed counts."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_205111_84nchf48/images/00003_20261123_205125_548179.png",
+      "sha256": "bd3170590fb2f91194a7e8d547b3d90becba78c247e3a3b3d58d820de71df521",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_205111_84nchf48",
+      "objects": [
+        {
+          "label": "fallen",
+          "bbox": [
+            394,
+            354,
+            566,
+            458
+          ],
+          "truncated": false
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection, not user-confirmed boxes",
+      "review_basis": "Actual visible stance and full visible vehicle body; boundary fragments checked against neighboring views, not scene labels or fixed counts."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_205111_84nchf48/images/00004_20261123_205134_331768.png",
+      "sha256": "8fd9b9bc4cbff424ff1977502161685cde2271086deb3f949756c9479d968311",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_205111_84nchf48",
+      "objects": [
+        {
+          "label": "fallen",
+          "bbox": [
+            324,
+            364,
+            485,
+            454
+          ],
+          "truncated": false
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection, not user-confirmed boxes",
+      "review_basis": "Actual visible stance and full visible vehicle body; boundary fragments checked against neighboring views, not scene labels or fixed counts."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_205111_84nchf48/images/00005_20261123_205138_672077.png",
+      "sha256": "46eec0b08317a3470cd717b94dd1339dfe38183d0ed2b474c1b647851bafaca6",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_205111_84nchf48",
+      "objects": [
+        {
+          "label": "fallen",
+          "bbox": [
+            434,
+            354,
+            605,
+            457
+          ],
+          "truncated": false
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection, not user-confirmed boxes",
+      "review_basis": "Actual visible stance and full visible vehicle body; boundary fragments checked against neighboring views, not scene labels or fixed counts."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_205111_84nchf48/images/00006_20261123_205140_729041.png",
+      "sha256": "08cf776928ba66e1141405ae6f8087b89485e72c5418a1068e7b0b147758d69b",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_205111_84nchf48",
+      "objects": [
+        {
+          "label": "fallen",
+          "bbox": [
+            282,
+            363,
+            432,
+            451
+          ],
+          "truncated": false
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection, not user-confirmed boxes",
+      "review_basis": "Actual visible stance and full visible vehicle body; boundary fragments checked against neighboring views, not scene labels or fixed counts."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_205157_zr32bztg/images/00001_20261123_205204_745212.png",
+      "sha256": "a2e802eeae7d59b23b40eac0ad897a34a4257c6259dfcae3b57107ecc8c0bad2",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_205157_zr32bztg",
+      "objects": [
+        {
+          "label": "fallen",
+          "bbox": [
+            369,
+            356,
+            537,
+            454
+          ],
+          "truncated": false
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection, not user-confirmed boxes",
+      "review_basis": "Actual visible stance and full visible vehicle body; boundary fragments checked against neighboring views, not scene labels or fixed counts."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_205157_zr32bztg/images/00002_20261123_205206_597537.png",
+      "sha256": "5c9df523ba6737b0aa6cf02ce714519613c0073b9a4f422db7dae37281365ced",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_205157_zr32bztg",
+      "objects": [
+        {
+          "label": "fallen",
+          "bbox": [
+            115,
+            372,
+            306,
+            480
+          ],
+          "truncated": true,
+          "review_note": "Visible vehicle body at image boundary; stance checked visually including neighboring views of the same placement."
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection, not user-confirmed boxes",
+      "review_basis": "Actual visible stance and full visible vehicle body; boundary fragments checked against neighboring views, not scene labels or fixed counts."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_205157_zr32bztg/images/00003_20261123_205207_741444.png",
+      "sha256": "034c8131cd52dff8f70550589f58523453ab9c1c981f1d8ff1059e2ea27dfbed",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_205157_zr32bztg",
+      "objects": [
+        {
+          "label": "fallen",
+          "bbox": [
+            69,
+            377,
+            276,
+            480
+          ],
+          "truncated": true,
+          "review_note": "Visible vehicle body at image boundary; stance checked visually including neighboring views of the same placement."
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection, not user-confirmed boxes",
+      "review_basis": "Actual visible stance and full visible vehicle body; boundary fragments checked against neighboring views, not scene labels or fixed counts."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_205157_zr32bztg/images/00004_20261123_205209_458249.png",
+      "sha256": "36a6ae8809a088edf40ad54cd0f849e1758b7f77a5abcac36d0b5fc248e8bab5",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_205157_zr32bztg",
+      "objects": [
+        {
+          "label": "fallen",
+          "bbox": [
+            358,
+            376,
+            565,
+            480
+          ],
+          "truncated": true,
+          "review_note": "Visible vehicle body at image boundary; stance checked visually including neighboring views of the same placement."
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection, not user-confirmed boxes",
+      "review_basis": "Actual visible stance and full visible vehicle body; boundary fragments checked against neighboring views, not scene labels or fixed counts."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_205157_zr32bztg/images/00005_20261123_205210_267225.png",
+      "sha256": "479ea4676bfd327f858f7ba61b8ac1923f28dbcacb3cf9ef9c3e5de1d361bb9c",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_205157_zr32bztg",
+      "objects": [
+        {
+          "label": "fallen",
+          "bbox": [
+            487,
+            370,
+            640,
+            480
+          ],
+          "truncated": true,
+          "review_note": "Visible vehicle body at image boundary; stance checked visually including neighboring views of the same placement."
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection, not user-confirmed boxes",
+      "review_basis": "Actual visible stance and full visible vehicle body; boundary fragments checked against neighboring views, not scene labels or fixed counts."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_205157_zr32bztg/images/00006_20261123_205211_646960.png",
+      "sha256": "26d6a720f979a9c1676a351227a889cc49a0625c6bf4c74101b756dc6db86dad",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_205157_zr32bztg",
+      "objects": [
+        {
+          "label": "fallen",
+          "bbox": [
+            360,
+            383,
+            573,
+            480
+          ],
+          "truncated": true,
+          "review_note": "Visible vehicle body at image boundary; stance checked visually including neighboring views of the same placement."
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection, not user-confirmed boxes",
+      "review_basis": "Actual visible stance and full visible vehicle body; boundary fragments checked against neighboring views, not scene labels or fixed counts."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_205256_mp981jn9/images/00001_20261123_205300_075522.png",
+      "sha256": "5ea618a6bef9d1ab2681235215788be302807dbbef65acbb13ea7435d1f25053",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_205256_mp981jn9",
+      "objects": [
+        {
+          "label": "normal",
+          "bbox": [
+            17,
+            308,
+            122,
+            453
+          ],
+          "truncated": false
+        },
+        {
+          "label": "normal",
+          "bbox": [
+            250,
+            286,
+            323,
+            442
+          ],
+          "truncated": false
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            426,
+            357,
+            594,
+            453
+          ],
+          "truncated": false
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection, not user-confirmed boxes",
+      "review_basis": "Actual visible stance and full visible vehicle body; boundary fragments checked against neighboring views, not scene labels or fixed counts."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_205256_mp981jn9/images/00002_20261123_205302_633426.png",
+      "sha256": "062fda0cf50e0e4f24b34e9180ed1961c07657fda97d45873b8589d99bc89f57",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_205256_mp981jn9",
+      "objects": [
+        {
+          "label": "fallen",
+          "bbox": [
+            0,
+            373,
+            75,
+            435
+          ],
+          "truncated": true,
+          "review_note": "Visible vehicle body at image boundary; stance checked visually including neighboring views of the same placement."
+        },
+        {
+          "label": "normal",
+          "bbox": [
+            160,
+            297,
+            242,
+            447
+          ],
+          "truncated": false
+        },
+        {
+          "label": "normal",
+          "bbox": [
+            351,
+            282,
+            445,
+            429
+          ],
+          "truncated": false
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            497,
+            344,
+            640,
+            420
+          ],
+          "truncated": true,
+          "review_note": "Visible vehicle body at image boundary; stance checked visually including neighboring views of the same placement."
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection, not user-confirmed boxes",
+      "review_basis": "Actual visible stance and full visible vehicle body; boundary fragments checked against neighboring views, not scene labels or fixed counts."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_205256_mp981jn9/images/00003_20261123_205310_170658.png",
+      "sha256": "6c7d62eed6d03d4896f04070969f75466e3555728c0343c019c1017230418807",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_205256_mp981jn9",
+      "objects": [
+        {
+          "label": "fallen",
+          "bbox": [
+            0,
+            372,
+            199,
+            454
+          ],
+          "truncated": true,
+          "review_note": "Visible vehicle body at image boundary; stance checked visually including neighboring views of the same placement."
+        },
+        {
+          "label": "normal",
+          "bbox": [
+            263,
+            299,
+            359,
+            429
+          ],
+          "truncated": false
+        },
+        {
+          "label": "normal",
+          "bbox": [
+            408,
+            280,
+            522,
+            405
+          ],
+          "truncated": false
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            537,
+            333,
+            640,
+            393
+          ],
+          "truncated": true,
+          "review_note": "Visible vehicle body at image boundary; stance checked visually including neighboring views of the same placement."
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection, not user-confirmed boxes",
+      "review_basis": "Actual visible stance and full visible vehicle body; boundary fragments checked against neighboring views, not scene labels or fixed counts."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_205256_mp981jn9/images/00004_20261123_205335_856017.png",
+      "sha256": "eface07728bcf6a380dab8d2fa6ced819105329e38aee08200e8efb8bd6957fd",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_205256_mp981jn9",
+      "objects": [
+        {
+          "label": "fallen",
+          "bbox": [
+            0,
+            352,
+            156,
+            410
+          ],
+          "truncated": true,
+          "review_note": "Visible vehicle body at image boundary; stance checked visually including neighboring views of the same placement."
+        },
+        {
+          "label": "normal",
+          "bbox": [
+            141,
+            309,
+            231,
+            421
+          ],
+          "truncated": false
+        },
+        {
+          "label": "normal",
+          "bbox": [
+            290,
+            294,
+            368,
+            430
+          ],
+          "truncated": false
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            430,
+            374,
+            625,
+            473
+          ],
+          "truncated": false
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection, not user-confirmed boxes",
+      "review_basis": "Actual visible stance and full visible vehicle body; boundary fragments checked against neighboring views, not scene labels or fixed counts."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_205256_mp981jn9/images/00005_20261123_205409_044586.png",
+      "sha256": "e1872b3b1b9ff85f5581c0dc63956c063d8562321bc67994da442ad4f780001e",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_205256_mp981jn9",
+      "objects": [
+        {
+          "label": "fallen",
+          "bbox": [
+            0,
+            365,
+            169,
+            455
+          ],
+          "truncated": true,
+          "review_note": "Visible vehicle body at image boundary; stance checked visually including neighboring views of the same placement."
+        },
+        {
+          "label": "normal",
+          "bbox": [
+            154,
+            311,
+            256,
+            458
+          ],
+          "truncated": false
+        },
+        {
+          "label": "normal",
+          "bbox": [
+            270,
+            305,
+            363,
+            474
+          ],
+          "truncated": false
+        },
+        {
+          "label": "normal",
+          "bbox": [
+            375,
+            281,
+            455,
+            475
+          ],
+          "truncated": false
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            605,
+            380,
+            640,
+            480
+          ],
+          "truncated": true,
+          "review_note": "Visible vehicle body at image boundary; stance checked visually including neighboring views of the same placement."
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection, not user-confirmed boxes",
+      "review_basis": "Actual visible stance and full visible vehicle body; boundary fragments checked against neighboring views, not scene labels or fixed counts."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_205256_mp981jn9/images/00006_20261123_205412_849574.png",
+      "sha256": "01d415529836074c581757b864c005b63c0450f6d62af4095da82fc4479e852a",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_205256_mp981jn9",
+      "objects": [
+        {
+          "label": "fallen",
+          "bbox": [
+            0,
+            388,
+            169,
+            480
+          ],
+          "truncated": true,
+          "review_note": "Visible vehicle body at image boundary; stance checked visually including neighboring views of the same placement."
+        },
+        {
+          "label": "normal",
+          "bbox": [
+            206,
+            311,
+            293,
+            464
+          ],
+          "truncated": false
+        },
+        {
+          "label": "normal",
+          "bbox": [
+            323,
+            307,
+            417,
+            463
+          ],
+          "truncated": false
+        },
+        {
+          "label": "normal",
+          "bbox": [
+            400,
+            285,
+            519,
+            449
+          ],
+          "truncated": false
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            542,
+            365,
+            640,
+            415
+          ],
+          "truncated": true,
+          "review_note": "Visible vehicle body at image boundary; stance checked visually including neighboring views of the same placement."
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection, not user-confirmed boxes",
+      "review_basis": "Actual visible stance and full visible vehicle body; boundary fragments checked against neighboring views, not scene labels or fixed counts."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_205427_jas7qf16/images/00001_20261123_205428_538143.png",
+      "sha256": "c6a98ddcbbec13dac9c258024032d4575ed5e262d8a7a1f47374d5d6ee6f8bca",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_205427_jas7qf16",
+      "objects": [
+        {
+          "label": "fallen",
+          "bbox": [
+            0,
+            383,
+            143,
+            480
+          ],
+          "truncated": true,
+          "review_note": "Visible vehicle body at image boundary; stance checked visually including neighboring views of the same placement."
+        },
+        {
+          "label": "normal",
+          "bbox": [
+            203,
+            309,
+            285,
+            465
+          ],
+          "truncated": false
+        },
+        {
+          "label": "normal",
+          "bbox": [
+            324,
+            304,
+            421,
+            465
+          ],
+          "truncated": false
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            435,
+            359,
+            625,
+            442
+          ],
+          "truncated": false
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            550,
+            353,
+            640,
+            410
+          ],
+          "truncated": true,
+          "review_note": "Visible vehicle body at image boundary; stance checked visually including neighboring views of the same placement."
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection, not user-confirmed boxes",
+      "review_basis": "Actual visible stance and full visible vehicle body; boundary fragments checked against neighboring views, not scene labels or fixed counts."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_205427_jas7qf16/images/00002_20261123_205430_421588.png",
+      "sha256": "22e060707c31c7e5b74c51a8cea75d1a71c9a836e52aa7d2bfdc2be5fb90f70c",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_205427_jas7qf16",
+      "objects": [
+        {
+          "label": "normal",
+          "bbox": [
+            57,
+            309,
+            151,
+            465
+          ],
+          "truncated": false
+        },
+        {
+          "label": "normal",
+          "bbox": [
+            205,
+            306,
+            301,
+            473
+          ],
+          "truncated": false
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            329,
+            362,
+            547,
+            445
+          ],
+          "truncated": false
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            459,
+            344,
+            625,
+            400
+          ],
+          "truncated": false
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection, not user-confirmed boxes",
+      "review_basis": "Actual visible stance and full visible vehicle body; boundary fragments checked against neighboring views, not scene labels or fixed counts."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_205427_jas7qf16/images/00003_20261123_205439_509390.png",
+      "sha256": "68218c4eee1e02f6bf9fa893bfb2d639ab8f247af0c17d49e52ac3ef24470460",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_205427_jas7qf16",
+      "objects": [
+        {
+          "label": "fallen",
+          "bbox": [
+            0,
+            380,
+            69,
+            413
+          ],
+          "truncated": true,
+          "review_note": "Visible vehicle body at image boundary; stance checked visually including neighboring views of the same placement."
+        },
+        {
+          "label": "normal",
+          "bbox": [
+            66,
+            310,
+            154,
+            441
+          ],
+          "truncated": false
+        },
+        {
+          "label": "normal",
+          "bbox": [
+            174,
+            307,
+            243,
+            440
+          ],
+          "truncated": false
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            278,
+            356,
+            423,
+            441
+          ],
+          "truncated": false
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            447,
+            355,
+            614,
+            430
+          ],
+          "truncated": false
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection, not user-confirmed boxes",
+      "review_basis": "Actual visible stance and full visible vehicle body; boundary fragments checked against neighboring views, not scene labels or fixed counts."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_205427_jas7qf16/images/00004_20261123_205451_998351.png",
+      "sha256": "752bc6fb45054e4af3c59bc2127a8de31f9fc7a7be943d5fd29b2ac02872f2bf",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_205427_jas7qf16",
+      "objects": [
+        {
+          "label": "fallen",
+          "bbox": [
+            62,
+            365,
+            239,
+            452
+          ],
+          "truncated": false
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            220,
+            373,
+            331,
+            445
+          ],
+          "truncated": false
+        },
+        {
+          "label": "normal",
+          "bbox": [
+            354,
+            305,
+            427,
+            453
+          ],
+          "truncated": false
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            458,
+            357,
+            640,
+            461
+          ],
+          "truncated": true,
+          "review_note": "Visible vehicle body at image boundary; stance checked visually including neighboring views of the same placement."
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection, not user-confirmed boxes",
+      "review_basis": "Actual visible stance and full visible vehicle body; boundary fragments checked against neighboring views, not scene labels or fixed counts."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_205427_jas7qf16/images/00005_20261123_205516_752039.png",
+      "sha256": "d7442f656aff447bab5c9d66b75def71ea5b95f372f7a5a44e8b291c2b9e3fc8",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_205427_jas7qf16",
+      "objects": [
+        {
+          "label": "fallen",
+          "bbox": [
+            0,
+            394,
+            138,
+            470
+          ],
+          "truncated": true,
+          "review_note": "Visible vehicle body at image boundary; stance checked visually including neighboring views of the same placement."
+        },
+        {
+          "label": "normal",
+          "bbox": [
+            175,
+            313,
+            250,
+            461
+          ],
+          "truncated": false
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            272,
+            362,
+            440,
+            441
+          ],
+          "truncated": false
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            443,
+            353,
+            592,
+            411
+          ],
+          "truncated": false
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection, not user-confirmed boxes",
+      "review_basis": "Actual visible stance and full visible vehicle body; boundary fragments checked against neighboring views, not scene labels or fixed counts."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_205427_jas7qf16/images/00006_20261123_205523_304221.png",
+      "sha256": "cdfc1c8c60337a77d4fdc81a3e913b3a904f942f2d03602bf515e7fd359b3e63",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_205427_jas7qf16",
+      "objects": [
+        {
+          "label": "fallen",
+          "bbox": [
+            0,
+            369,
+            152,
+            444
+          ],
+          "truncated": true,
+          "review_note": "Visible vehicle body at image boundary; stance checked visually including neighboring views of the same placement."
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            137,
+            380,
+            247,
+            445
+          ],
+          "truncated": false
+        },
+        {
+          "label": "normal",
+          "bbox": [
+            239,
+            311,
+            323,
+            454
+          ],
+          "truncated": false
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            359,
+            364,
+            540,
+            471
+          ],
+          "truncated": false
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            592,
+            384,
+            640,
+            447
+          ],
+          "truncated": true,
+          "review_note": "Visible vehicle body at image boundary; stance checked visually including neighboring views of the same placement."
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection, not user-confirmed boxes",
+      "review_basis": "Actual visible stance and full visible vehicle body; boundary fragments checked against neighboring views, not scene labels or fixed counts."
+    }
+  ],
+  "source_annotations": [
+    "/home/mowen/newznzc_ws/vision_training/models/bike_state/20261116_195945_creo7djb/annotations.json",
+    "/home/mowen/newznzc_ws/vision_training/annotations/parking_new_vehicle_20261123/new_37.json"
+  ]
+}

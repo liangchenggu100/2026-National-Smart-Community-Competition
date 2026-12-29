@@ -1,0 +1,4104 @@
+{
+  "scope": "held-out font faces with slight geometric/noise changes; not independent font families or field accuracy",
+  "correct": 511,
+  "total": 512,
+  "rows": [
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "帝",
+      "candidate": "帝",
+      "similarity": 0.9367077350616455,
+      "margin": 0.05304843187332153,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "宰",
+      "candidate": "宰",
+      "similarity": 0.9616096615791321,
+      "margin": 0.062195420265197754,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "凸",
+      "candidate": "凸",
+      "similarity": 0.9523093700408936,
+      "margin": 0.21846961975097656,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "烙",
+      "candidate": "烙",
+      "similarity": 0.9410139322280884,
+      "margin": 0.08857917785644531,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "展",
+      "candidate": "展",
+      "similarity": 0.9671732187271118,
+      "margin": 0.11979782581329346,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "副",
+      "candidate": "副",
+      "similarity": 0.9006639719009399,
+      "margin": 0.058543503284454346,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "楂",
+      "candidate": "楂",
+      "similarity": 0.9675224423408508,
+      "margin": 0.08516591787338257,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "郑",
+      "candidate": "郑",
+      "similarity": 0.9029844999313354,
+      "margin": 0.11264461278915405,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "浸",
+      "candidate": "浸",
+      "similarity": 0.9292774796485901,
+      "margin": 0.08936536312103271,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "跆",
+      "candidate": "跆",
+      "similarity": 0.9497299194335938,
+      "margin": 0.06298679113388062,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "鸿",
+      "candidate": "鸿",
+      "similarity": 0.9389827251434326,
+      "margin": 0.13279765844345093,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "结",
+      "candidate": "结",
+      "similarity": 0.9467573165893555,
+      "margin": 0.0990559458732605,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "鼎",
+      "candidate": "鼎",
+      "similarity": 0.9624884724617004,
+      "margin": 0.17984527349472046,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "干",
+      "candidate": "干",
+      "similarity": 0.9297797679901123,
+      "margin": 0.06511175632476807,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "旧",
+      "candidate": "旧",
+      "similarity": 0.9762789011001587,
+      "margin": 0.15158581733703613,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "煜",
+      "candidate": "煜",
+      "similarity": 0.9442612528800964,
+      "margin": 0.08960992097854614,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "枪",
+      "candidate": "枪",
+      "similarity": 0.9384540915489197,
+      "margin": 0.04309505224227905,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "丕",
+      "candidate": "丕",
+      "similarity": 0.9390904903411865,
+      "margin": 0.12498283386230469,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "禄",
+      "candidate": "禄",
+      "similarity": 0.9650648236274719,
+      "margin": 0.11037522554397583,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "搏",
+      "candidate": "搏",
+      "similarity": 0.9686826467514038,
+      "margin": 0.040081799030303955,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "始",
+      "candidate": "始",
+      "similarity": 0.9679355621337891,
+      "margin": 0.1161888837814331,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "卡",
+      "candidate": "卡",
+      "similarity": 0.9309446215629578,
+      "margin": 0.19978761672973633,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "越",
+      "candidate": "越",
+      "similarity": 0.9577929973602295,
+      "margin": 0.1091609001159668,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "龙",
+      "candidate": "龙",
+      "similarity": 0.9133596420288086,
+      "margin": 0.13298457860946655,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "涝",
+      "candidate": "涝",
+      "similarity": 0.9424477219581604,
+      "margin": 0.14862024784088135,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "凹",
+      "candidate": "凹",
+      "similarity": 0.951042652130127,
+      "margin": 0.11020350456237793,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "瞪",
+      "candidate": "瞪",
+      "similarity": 0.9538754820823669,
+      "margin": 0.11089682579040527,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "柜",
+      "candidate": "柜",
+      "similarity": 0.9650536775588989,
+      "margin": 0.06683230400085449,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "郡",
+      "candidate": "郡",
+      "similarity": 0.9567369818687439,
+      "margin": 0.09723418951034546,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "襟",
+      "candidate": "襟",
+      "similarity": 0.9291413426399231,
+      "margin": 0.11336290836334229,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "膳",
+      "candidate": "膳",
+      "similarity": 0.9619596004486084,
+      "margin": 0.0961570143699646,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "香",
+      "candidate": "香",
+      "similarity": 0.9672214984893799,
+      "margin": 0.09350228309631348,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "串",
+      "candidate": "串",
+      "similarity": 0.9629316926002502,
+      "margin": 0.07848268747329712,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "己",
+      "candidate": "己",
+      "similarity": 0.9352657794952393,
+      "margin": 0.026941120624542236,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "谱",
+      "candidate": "谱",
+      "similarity": 0.9445048570632935,
+      "margin": 0.08116269111633301,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "瘙",
+      "candidate": "瘙",
+      "similarity": 0.968489944934845,
+      "margin": 0.12328386306762695,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "淞",
+      "candidate": "淞",
+      "similarity": 0.9218894839286804,
+      "margin": 0.15654397010803223,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "脐",
+      "candidate": "脐",
+      "similarity": 0.926319420337677,
+      "margin": 0.04554873704910278,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "趣",
+      "candidate": "趣",
+      "similarity": 0.9484559893608093,
+      "margin": 0.11176091432571411,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "馅",
+      "candidate": "馅",
+      "similarity": 0.9585928320884705,
+      "margin": 0.08064812421798706,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "袭",
+      "candidate": "袭",
+      "similarity": 0.9688314199447632,
+      "margin": 0.11659640073776245,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "盐",
+      "candidate": "盐",
+      "similarity": 0.9658940434455872,
+      "margin": 0.220706045627594,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "伽",
+      "candidate": "伽",
+      "similarity": 0.9572785496711731,
+      "margin": 0.09481340646743774,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "泳",
+      "candidate": "泳",
+      "similarity": 0.9628220200538635,
+      "margin": 0.17673730850219727,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "牛",
+      "candidate": "牛",
+      "similarity": 0.9702615737915039,
+      "margin": 0.10962808132171631,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "暇",
+      "candidate": "暇",
+      "similarity": 0.8916839957237244,
+      "margin": 0.02547931671142578,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "碍",
+      "candidate": "碍",
+      "similarity": 0.965344250202179,
+      "margin": 0.13045257329940796,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "朝",
+      "candidate": "朝",
+      "similarity": 0.9412457346916199,
+      "margin": 0.1118578314781189,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "秩",
+      "candidate": "秩",
+      "similarity": 0.9342429041862488,
+      "margin": 0.06274056434631348,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "敏",
+      "candidate": "敏",
+      "similarity": 0.9588125348091125,
+      "margin": 0.09253501892089844,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "陛",
+      "candidate": "陛",
+      "similarity": 0.9493264555931091,
+      "margin": 0.13996726274490356,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "袖",
+      "candidate": "袖",
+      "similarity": 0.9527899622917175,
+      "margin": 0.07628858089447021,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "斜",
+      "candidate": "斜",
+      "similarity": 0.9567869901657104,
+      "margin": 0.182728111743927,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "牌",
+      "candidate": "牌",
+      "similarity": 0.975166916847229,
+      "margin": 0.06807172298431396,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "遏",
+      "candidate": "遏",
+      "similarity": 0.9264419078826904,
+      "margin": 0.0711817741394043,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "量",
+      "candidate": "量",
+      "similarity": 0.9675273299217224,
+      "margin": 0.07542204856872559,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "懈",
+      "candidate": "懈",
+      "similarity": 0.9449881315231323,
+      "margin": 0.11045998334884644,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "谏",
+      "candidate": "谏",
+      "similarity": 0.9516034722328186,
+      "margin": 0.10224008560180664,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "蝴",
+      "candidate": "蝴",
+      "similarity": 0.9326595067977905,
+      "margin": 0.06325304508209229,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "绠",
+      "candidate": "绠",
+      "similarity": 0.9754918217658997,
+      "margin": 0.1397750973701477,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "羚",
+      "candidate": "羚",
+      "similarity": 0.9477638602256775,
+      "margin": 0.13510608673095703,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "复",
+      "candidate": "复",
+      "similarity": 0.9384944438934326,
+      "margin": 0.10162389278411865,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "笋",
+      "candidate": "笋",
+      "similarity": 0.9709224104881287,
+      "margin": 0.12871497869491577,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "过",
+      "candidate": "过",
+      "similarity": 0.9239048361778259,
+      "margin": 0.12156206369400024,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "咖",
+      "candidate": "咖",
+      "similarity": 0.9802395105361938,
+      "margin": 0.08631420135498047,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "荆",
+      "candidate": "荆",
+      "similarity": 0.963737964630127,
+      "margin": 0.1003108024597168,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "殡",
+      "candidate": "殡",
+      "similarity": 0.9601479768753052,
+      "margin": 0.12237465381622314,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "弥",
+      "candidate": "弥",
+      "similarity": 0.9530331492424011,
+      "margin": 0.1301175355911255,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "缆",
+      "candidate": "缆",
+      "similarity": 0.9516898989677429,
+      "margin": 0.1322663426399231,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "颊",
+      "candidate": "颊",
+      "similarity": 0.9515805244445801,
+      "margin": 0.09028202295303345,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "汗",
+      "candidate": "汗",
+      "similarity": 0.9135253429412842,
+      "margin": 0.04849898815155029,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "藩",
+      "candidate": "藩",
+      "similarity": 0.9562657475471497,
+      "margin": 0.10366922616958618,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "沌",
+      "candidate": "沌",
+      "similarity": 0.9621274471282959,
+      "margin": 0.12525469064712524,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "噶",
+      "candidate": "噶",
+      "similarity": 0.9516764283180237,
+      "margin": 0.08793586492538452,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "勤",
+      "candidate": "勤",
+      "similarity": 0.9456974267959595,
+      "margin": 0.050672829151153564,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "斋",
+      "candidate": "斋",
+      "similarity": 0.9704578518867493,
+      "margin": 0.1422557830810547,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "柚",
+      "candidate": "柚",
+      "similarity": 0.9379920363426208,
+      "margin": 0.06258833408355713,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "拆",
+      "candidate": "拆",
+      "similarity": 0.9464673399925232,
+      "margin": 0.06636720895767212,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "登",
+      "candidate": "登",
+      "similarity": 0.9349624514579773,
+      "margin": 0.18681591749191284,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "议",
+      "candidate": "议",
+      "similarity": 0.9428777098655701,
+      "margin": 0.08398288488388062,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "美",
+      "candidate": "美",
+      "similarity": 0.976674497127533,
+      "margin": 0.14585161209106445,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "疼",
+      "candidate": "疼",
+      "similarity": 0.9515942335128784,
+      "margin": 0.17831683158874512,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "函",
+      "candidate": "函",
+      "similarity": 0.9564121961593628,
+      "margin": 0.14526349306106567,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "疹",
+      "candidate": "疹",
+      "similarity": 0.9517622590065002,
+      "margin": 0.1890941858291626,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "膨",
+      "candidate": "膨",
+      "similarity": 0.9689361453056335,
+      "margin": 0.17948395013809204,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "悔",
+      "candidate": "悔",
+      "similarity": 0.9747007489204407,
+      "margin": 0.05767768621444702,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "耗",
+      "candidate": "耗",
+      "similarity": 0.9579366445541382,
+      "margin": 0.17171061038970947,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "哇",
+      "candidate": "哇",
+      "similarity": 0.9416384696960449,
+      "margin": 0.09049642086029053,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "焚",
+      "candidate": "焚",
+      "similarity": 0.9430586695671082,
+      "margin": 0.13018327951431274,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "薄",
+      "candidate": "薄",
+      "similarity": 0.9702798128128052,
+      "margin": 0.07943969964981079,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "颤",
+      "candidate": "颤",
+      "similarity": 0.9243186116218567,
+      "margin": 0.08132964372634888,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "姆",
+      "candidate": "姆",
+      "similarity": 0.932736873626709,
+      "margin": 0.09503084421157837,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "绍",
+      "candidate": "绍",
+      "similarity": 0.9623870253562927,
+      "margin": 0.12084060907363892,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "崎",
+      "candidate": "崎",
+      "similarity": 0.9756729602813721,
+      "margin": 0.050092995166778564,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "蜗",
+      "candidate": "蜗",
+      "similarity": 0.9185826182365417,
+      "margin": 0.026282012462615967,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "绾",
+      "candidate": "绾",
+      "similarity": 0.9740960597991943,
+      "margin": 0.10924595594406128,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "哥",
+      "candidate": "哥",
+      "similarity": 0.9667726755142212,
+      "margin": 0.14904606342315674,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "浅",
+      "candidate": "浅",
+      "similarity": 0.9317213296890259,
+      "margin": 0.14621692895889282,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "艰",
+      "candidate": "艰",
+      "similarity": 0.9643704891204834,
+      "margin": 0.15626102685928345,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "麟",
+      "candidate": "麟",
+      "similarity": 0.9485579133033752,
+      "margin": 0.07179027795791626,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "沅",
+      "candidate": "沅",
+      "similarity": 0.9653371572494507,
+      "margin": 0.10270553827285767,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "屏",
+      "candidate": "屏",
+      "similarity": 0.9321874976158142,
+      "margin": 0.13865959644317627,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "滩",
+      "candidate": "滩",
+      "similarity": 0.9576825499534607,
+      "margin": 0.13189572095870972,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "穆",
+      "candidate": "穆",
+      "similarity": 0.9234718680381775,
+      "margin": 0.11272788047790527,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "拣",
+      "candidate": "拣",
+      "similarity": 0.9529309272766113,
+      "margin": 0.07525622844696045,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "守",
+      "candidate": "守",
+      "similarity": 0.9585239887237549,
+      "margin": 0.18139338493347168,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "姜",
+      "candidate": "姜",
+      "similarity": 0.9646780490875244,
+      "margin": 0.116757333278656,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "淅",
+      "candidate": "淅",
+      "similarity": 0.9632666110992432,
+      "margin": 0.06447833776473999,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "蚊",
+      "candidate": "蚊",
+      "similarity": 0.957188606262207,
+      "margin": 0.0557742714881897,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "群",
+      "candidate": "群",
+      "similarity": 0.9289649128913879,
+      "margin": 0.12717139720916748,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "不",
+      "candidate": "不",
+      "similarity": 0.9576564431190491,
+      "margin": 0.18451815843582153,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "脑",
+      "candidate": "脑",
+      "similarity": 0.9486944079399109,
+      "margin": 0.09749877452850342,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "遐",
+      "candidate": "遐",
+      "similarity": 0.9534674286842346,
+      "margin": 0.13268637657165527,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "淮",
+      "candidate": "淮",
+      "similarity": 0.9166813492774963,
+      "margin": 0.08717656135559082,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "俐",
+      "candidate": "俐",
+      "similarity": 0.9455910921096802,
+      "margin": 0.11993241310119629,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "置",
+      "candidate": "置",
+      "similarity": 0.9706699252128601,
+      "margin": 0.0903201699256897,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "茬",
+      "candidate": "茬",
+      "similarity": 0.9298261404037476,
+      "margin": 0.089560866355896,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "偶",
+      "candidate": "偶",
+      "similarity": 0.9635860919952393,
+      "margin": 0.12307417392730713,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "札",
+      "candidate": "札",
+      "similarity": 0.9256727695465088,
+      "margin": 0.11606699228286743,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "奇",
+      "candidate": "奇",
+      "similarity": 0.970512330532074,
+      "margin": 0.16906899213790894,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "二",
+      "candidate": "二",
+      "similarity": 0.9649695754051208,
+      "margin": 0.16724056005477905,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "侦",
+      "candidate": "侦",
+      "similarity": 0.96270352602005,
+      "margin": 0.13202208280563354,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "荔",
+      "candidate": "荔",
+      "similarity": 0.949988603591919,
+      "margin": 0.16529077291488647,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "霞",
+      "candidate": "霞",
+      "similarity": 0.9688277244567871,
+      "margin": 0.1242377758026123,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "毗",
+      "candidate": "毗",
+      "similarity": 0.9622911214828491,
+      "margin": 0.07689744234085083,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "供",
+      "candidate": "供",
+      "similarity": 0.9677140712738037,
+      "margin": 0.11235445737838745,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "箔",
+      "candidate": "箔",
+      "similarity": 0.9553186893463135,
+      "margin": 0.13724082708358765,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "朱",
+      "candidate": "朱",
+      "similarity": 0.9639012813568115,
+      "margin": 0.05199635028839111,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "胞",
+      "candidate": "胞",
+      "similarity": 0.9659133553504944,
+      "margin": 0.07978880405426025,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "蒂",
+      "candidate": "蒂",
+      "similarity": 0.9545324444770813,
+      "margin": 0.09314382076263428,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "荫",
+      "candidate": "荫",
+      "similarity": 0.9456949830055237,
+      "margin": 0.0922858715057373,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "工",
+      "candidate": "工",
+      "similarity": 0.8912116885185242,
+      "margin": 0.14385664463043213,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "萎",
+      "candidate": "萎",
+      "similarity": 0.9704394936561584,
+      "margin": 0.09919655323028564,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "氯",
+      "candidate": "氯",
+      "similarity": 0.9479464888572693,
+      "margin": 0.10979020595550537,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "匮",
+      "candidate": "匮",
+      "similarity": 0.9706611633300781,
+      "margin": 0.13738417625427246,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "晚",
+      "candidate": "晚",
+      "similarity": 0.9637097716331482,
+      "margin": 0.12078124284744263,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "烫",
+      "candidate": "烫",
+      "similarity": 0.9379948973655701,
+      "margin": 0.2073633074760437,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "鳗",
+      "candidate": "鳗",
+      "similarity": 0.9395962953567505,
+      "margin": 0.10488295555114746,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "亳",
+      "candidate": "亳",
+      "similarity": 0.9540643095970154,
+      "margin": 0.04515242576599121,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "甲",
+      "candidate": "甲",
+      "similarity": 0.9426789283752441,
+      "margin": 0.12077099084854126,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "插",
+      "candidate": "插",
+      "similarity": 0.9542758464813232,
+      "margin": 0.08385318517684937,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "疲",
+      "candidate": "疲",
+      "similarity": 0.9648134112358093,
+      "margin": 0.122017502784729,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "蒋",
+      "candidate": "蒋",
+      "similarity": 0.9238696694374084,
+      "margin": 0.13614660501480103,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "湘",
+      "candidate": "湘",
+      "similarity": 0.9717055559158325,
+      "margin": 0.11992710828781128,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "湖",
+      "candidate": "湖",
+      "similarity": 0.942952036857605,
+      "margin": 0.07850289344787598,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "区",
+      "candidate": "区",
+      "similarity": 0.917044460773468,
+      "margin": 0.18520069122314453,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "撰",
+      "candidate": "撰",
+      "similarity": 0.9436494708061218,
+      "margin": 0.09543013572692871,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "李",
+      "candidate": "李",
+      "similarity": 0.9391027092933655,
+      "margin": 0.13942134380340576,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "像",
+      "candidate": "像",
+      "similarity": 0.9450270533561707,
+      "margin": 0.12317198514938354,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "散",
+      "candidate": "散",
+      "similarity": 0.9385098814964294,
+      "margin": 0.0598752498626709,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "祖",
+      "candidate": "祖",
+      "similarity": 0.9676071405410767,
+      "margin": 0.09317934513092041,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "庄",
+      "candidate": "庄",
+      "similarity": 0.945178210735321,
+      "margin": 0.12580084800720215,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "的",
+      "candidate": "的",
+      "similarity": 0.9559351205825806,
+      "margin": 0.11968010663986206,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "石",
+      "candidate": "石",
+      "similarity": 0.9075745344161987,
+      "margin": 0.1614719033241272,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "凰",
+      "candidate": "凰",
+      "similarity": 0.9627186059951782,
+      "margin": 0.1041334867477417,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "蝶",
+      "candidate": "蝶",
+      "similarity": 0.9541032910346985,
+      "margin": 0.07970952987670898,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "柔",
+      "candidate": "柔",
+      "similarity": 0.9635706543922424,
+      "margin": 0.15325796604156494,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "忻",
+      "candidate": "忻",
+      "similarity": 0.9229921698570251,
+      "margin": 0.09435814619064331,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "吗",
+      "candidate": "吗",
+      "similarity": 0.9357212781906128,
+      "margin": 0.10436791181564331,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "砾",
+      "candidate": "砾",
+      "similarity": 0.9606823921203613,
+      "margin": 0.13767540454864502,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "此",
+      "candidate": "此",
+      "similarity": 0.9478896856307983,
+      "margin": 0.17979216575622559,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "茸",
+      "candidate": "茸",
+      "similarity": 0.9590381979942322,
+      "margin": 0.10824614763259888,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "涯",
+      "candidate": "涯",
+      "similarity": 0.9292473196983337,
+      "margin": 0.11628329753875732,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "殖",
+      "candidate": "殖",
+      "similarity": 0.9466127753257751,
+      "margin": 0.13394886255264282,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "卯",
+      "candidate": "卯",
+      "similarity": 0.9391700625419617,
+      "margin": 0.02321869134902954,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "弹",
+      "candidate": "弹",
+      "similarity": 0.9577473402023315,
+      "margin": 0.13068252801895142,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "快",
+      "candidate": "快",
+      "similarity": 0.9235568642616272,
+      "margin": 0.06977242231369019,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "商",
+      "candidate": "商",
+      "similarity": 0.9535725712776184,
+      "margin": 0.12281477451324463,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "峥",
+      "candidate": "峥",
+      "similarity": 0.9683437943458557,
+      "margin": 0.11079907417297363,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "件",
+      "candidate": "件",
+      "similarity": 0.9666979312896729,
+      "margin": 0.09494489431381226,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "淄",
+      "candidate": "淄",
+      "similarity": 0.9568862318992615,
+      "margin": 0.15623730421066284,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "爸",
+      "candidate": "爸",
+      "similarity": 0.9326169490814209,
+      "margin": 0.11348998546600342,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "涤",
+      "candidate": "涤",
+      "similarity": 0.9639914631843567,
+      "margin": 0.1624898910522461,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "援",
+      "candidate": "援",
+      "similarity": 0.9415149688720703,
+      "margin": 0.07484138011932373,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "幽",
+      "candidate": "幽",
+      "similarity": 0.9472192525863647,
+      "margin": 0.19338196516036987,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "曲",
+      "candidate": "曲",
+      "similarity": 0.9461824893951416,
+      "margin": 0.09724754095077515,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "沭",
+      "candidate": "沭",
+      "similarity": 0.965708315372467,
+      "margin": 0.04293578863143921,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "必",
+      "candidate": "必",
+      "similarity": 0.9481281638145447,
+      "margin": 0.19267922639846802,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "靓",
+      "candidate": "靓",
+      "similarity": 0.97623211145401,
+      "margin": 0.1330634355545044,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "丙",
+      "candidate": "丙",
+      "similarity": 0.9193893074989319,
+      "margin": 0.08622944355010986,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "泊",
+      "candidate": "泊",
+      "similarity": 0.9358496069908142,
+      "margin": 0.09568232297897339,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "晕",
+      "candidate": "晕",
+      "similarity": 0.9414201974868774,
+      "margin": 0.08561050891876221,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "倒",
+      "candidate": "倒",
+      "similarity": 0.958696722984314,
+      "margin": 0.15061867237091064,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "呢",
+      "candidate": "呢",
+      "similarity": 0.9641461968421936,
+      "margin": 0.025474607944488525,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "坑",
+      "candidate": "坑",
+      "similarity": 0.9618920087814331,
+      "margin": 0.10134798288345337,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "关",
+      "candidate": "关",
+      "similarity": 0.8802237510681152,
+      "margin": 0.07114070653915405,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "汾",
+      "candidate": "汾",
+      "similarity": 0.927759051322937,
+      "margin": 0.14527875185012817,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "煞",
+      "candidate": "煞",
+      "similarity": 0.9697060585021973,
+      "margin": 0.10988706350326538,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "艳",
+      "candidate": "艳",
+      "similarity": 0.9667226672172546,
+      "margin": 0.1647854447364807,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "畏",
+      "candidate": "畏",
+      "similarity": 0.9740873575210571,
+      "margin": 0.164503276348114,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "莺",
+      "candidate": "莺",
+      "similarity": 0.9439505338668823,
+      "margin": 0.1133887767791748,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "想",
+      "candidate": "想",
+      "similarity": 0.9202542304992676,
+      "margin": 0.10320818424224854,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "刻",
+      "candidate": "刻",
+      "similarity": 0.9566528797149658,
+      "margin": 0.12063544988632202,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "顾",
+      "candidate": "顾",
+      "similarity": 0.9745720624923706,
+      "margin": 0.10728228092193604,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "莘",
+      "candidate": "莘",
+      "similarity": 0.9556435346603394,
+      "margin": 0.056511878967285156,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "肢",
+      "candidate": "肢",
+      "similarity": 0.9523519277572632,
+      "margin": 0.09853190183639526,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "瑾",
+      "candidate": "瑾",
+      "similarity": 0.9675807952880859,
+      "margin": 0.08342337608337402,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "淋",
+      "candidate": "淋",
+      "similarity": 0.9350985884666443,
+      "margin": 0.12799769639968872,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "凤",
+      "candidate": "凤",
+      "similarity": 0.944512128829956,
+      "margin": 0.09400546550750732,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "富",
+      "candidate": "富",
+      "similarity": 0.9261292219161987,
+      "margin": 0.06310814619064331,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "跤",
+      "candidate": "跤",
+      "similarity": 0.9291754961013794,
+      "margin": 0.07221603393554688,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "又",
+      "candidate": "又",
+      "similarity": 0.9670173525810242,
+      "margin": 0.035116493701934814,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "他",
+      "candidate": "他",
+      "similarity": 0.9578085541725159,
+      "margin": 0.12063175439834595,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "虾",
+      "candidate": "虾",
+      "similarity": 0.8999517560005188,
+      "margin": 0.12317049503326416,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "端",
+      "candidate": "端",
+      "similarity": 0.9706078767776489,
+      "margin": 0.06913673877716064,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "译",
+      "candidate": "译",
+      "similarity": 0.9664903283119202,
+      "margin": 0.11132097244262695,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "笑",
+      "candidate": "笑",
+      "similarity": 0.9235750436782837,
+      "margin": 0.10176098346710205,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "惜",
+      "candidate": "惜",
+      "similarity": 0.9584106802940369,
+      "margin": 0.06252539157867432,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "司",
+      "candidate": "司",
+      "similarity": 0.9330540299415588,
+      "margin": 0.1291905641555786,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "乓",
+      "candidate": "乓",
+      "similarity": 0.9426702857017517,
+      "margin": 0.06747013330459595,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "涿",
+      "candidate": "涿",
+      "similarity": 0.9346773624420166,
+      "margin": 0.13275349140167236,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "扑",
+      "candidate": "扑",
+      "similarity": 0.9585151672363281,
+      "margin": 0.07944345474243164,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "槛",
+      "candidate": "槛",
+      "similarity": 0.9616919159889221,
+      "margin": 0.12441051006317139,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "云",
+      "candidate": "云",
+      "similarity": 0.909986674785614,
+      "margin": 0.16078251600265503,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "掏",
+      "candidate": "掏",
+      "similarity": 0.9639890789985657,
+      "margin": 0.10861629247665405,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "轿",
+      "candidate": "轿",
+      "similarity": 0.95942622423172,
+      "margin": 0.08174794912338257,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "邱",
+      "candidate": "邱",
+      "similarity": 0.9462483525276184,
+      "margin": 0.11373662948608398,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "讯",
+      "candidate": "讯",
+      "similarity": 0.9454387426376343,
+      "margin": 0.07354635000228882,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "诱",
+      "candidate": "诱",
+      "similarity": 0.9374459981918335,
+      "margin": 0.1115688681602478,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "蕾",
+      "candidate": "蕾",
+      "similarity": 0.973734974861145,
+      "margin": 0.10094177722930908,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "屁",
+      "candidate": "屁",
+      "similarity": 0.9513657689094543,
+      "margin": 0.09252065420150757,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "布",
+      "candidate": "布",
+      "similarity": 0.964818000793457,
+      "margin": 0.1453074812889099,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "盯",
+      "candidate": "盯",
+      "similarity": 0.9267663359642029,
+      "margin": 0.0728752613067627,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "冲",
+      "candidate": "冲",
+      "similarity": 0.9541295170783997,
+      "margin": 0.19374310970306396,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "娲",
+      "candidate": "娲",
+      "similarity": 0.9569052457809448,
+      "margin": 0.09574323892593384,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "幸",
+      "candidate": "幸",
+      "similarity": 0.9485716223716736,
+      "margin": 0.05060780048370361,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "叱",
+      "candidate": "叱",
+      "similarity": 0.8938932418823242,
+      "margin": 0.16477233171463013,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "夕",
+      "candidate": "夕",
+      "similarity": 0.9497044682502747,
+      "margin": 0.18743151426315308,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "遵",
+      "candidate": "遵",
+      "similarity": 0.9487082958221436,
+      "margin": 0.09288161993026733,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "何",
+      "candidate": "何",
+      "similarity": 0.963559091091156,
+      "margin": 0.10773414373397827,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "操",
+      "candidate": "操",
+      "similarity": 0.8984496593475342,
+      "margin": 0.03597545623779297,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "冠",
+      "candidate": "冠",
+      "similarity": 0.9760430455207825,
+      "margin": 0.20810770988464355,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "瞻",
+      "candidate": "瞻",
+      "similarity": 0.9589279890060425,
+      "margin": 0.07984417676925659,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "乔",
+      "candidate": "乔",
+      "similarity": 0.9497740268707275,
+      "margin": 0.11591595411300659,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "酵",
+      "candidate": "酵",
+      "similarity": 0.9612105488777161,
+      "margin": 0.10161173343658447,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "倭",
+      "candidate": "倭",
+      "similarity": 0.944279670715332,
+      "margin": 0.12329208850860596,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "畿",
+      "candidate": "畿",
+      "similarity": 0.9359204173088074,
+      "margin": 0.17214208841323853,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "丧",
+      "candidate": "丧",
+      "similarity": 0.9684485197067261,
+      "margin": 0.17321348190307617,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "斩",
+      "candidate": "斩",
+      "similarity": 0.8997860550880432,
+      "margin": 0.08148372173309326,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "讨",
+      "candidate": "讨",
+      "similarity": 0.9488981366157532,
+      "margin": 0.1526094675064087,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "族",
+      "candidate": "族",
+      "similarity": 0.9057095050811768,
+      "margin": 0.08516174554824829,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "俭",
+      "candidate": "俭",
+      "similarity": 0.9682334065437317,
+      "margin": 0.14362084865570068,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "倚",
+      "candidate": "倚",
+      "similarity": 0.9570716023445129,
+      "margin": 0.11607825756072998,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "吻",
+      "candidate": "吻",
+      "similarity": 0.9586921334266663,
+      "margin": 0.13400745391845703,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "杠",
+      "candidate": "杠",
+      "similarity": 0.920306921005249,
+      "margin": 0.07090038061141968,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "痊",
+      "candidate": "痊",
+      "similarity": 0.9695261120796204,
+      "margin": 0.12581396102905273,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "临",
+      "candidate": "临",
+      "similarity": 0.9240673184394836,
+      "margin": 0.14645373821258545,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "弊",
+      "candidate": "弊",
+      "similarity": 0.9671297669410706,
+      "margin": 0.18627023696899414,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "天",
+      "candidate": "天",
+      "similarity": 0.9402773380279541,
+      "margin": 0.09582597017288208,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "帮",
+      "candidate": "帮",
+      "similarity": 0.9321715235710144,
+      "margin": 0.14701324701309204,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "发",
+      "candidate": "发",
+      "similarity": 0.9624247550964355,
+      "margin": 0.20055651664733887,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "贱",
+      "candidate": "贱",
+      "similarity": 0.9361981153488159,
+      "margin": 0.0769500732421875,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "媲",
+      "candidate": "媲",
+      "similarity": 0.953072190284729,
+      "margin": 0.11566126346588135,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "霉",
+      "candidate": "霉",
+      "similarity": 0.9482568502426147,
+      "margin": 0.09622514247894287,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "咀",
+      "candidate": "咀",
+      "similarity": 0.9399037957191467,
+      "margin": 0.040481746196746826,
+      "correct": true
+    },
+    {
+      "font": "NotoSansCJK-Light.ttc",
+      "truth": "埔",
+      "candidate": "埔",
+      "similarity": 0.9620702266693115,
+      "margin": 0.08891403675079346,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "帝",
+      "candidate": "帝",
+      "similarity": 0.959456205368042,
+      "margin": 0.08260095119476318,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "宰",
+      "candidate": "宰",
+      "similarity": 0.9325284361839294,
+      "margin": 0.06793075799942017,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "凸",
+      "candidate": "凸",
+      "similarity": 0.9611985087394714,
+      "margin": 0.17637240886688232,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "烙",
+      "candidate": "烙",
+      "similarity": 0.9533498287200928,
+      "margin": 0.06370162963867188,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "展",
+      "candidate": "展",
+      "similarity": 0.9421756863594055,
+      "margin": 0.10981923341751099,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "副",
+      "candidate": "副",
+      "similarity": 0.9227267503738403,
+      "margin": 0.0706322193145752,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "楂",
+      "candidate": "楂",
+      "similarity": 0.979759693145752,
+      "margin": 0.08233588933944702,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "郑",
+      "candidate": "郑",
+      "similarity": 0.9370163679122925,
+      "margin": 0.0856940746307373,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "浸",
+      "candidate": "浸",
+      "similarity": 0.9712560176849365,
+      "margin": 0.11578607559204102,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "跆",
+      "candidate": "跆",
+      "similarity": 0.9479149580001831,
+      "margin": 0.08563387393951416,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "鸿",
+      "candidate": "鸿",
+      "similarity": 0.9599071741104126,
+      "margin": 0.09913140535354614,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "结",
+      "candidate": "结",
+      "similarity": 0.9656453728675842,
+      "margin": 0.09764349460601807,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "鼎",
+      "candidate": "鼎",
+      "similarity": 0.9579486846923828,
+      "margin": 0.1441349983215332,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "干",
+      "candidate": "干",
+      "similarity": 0.9433017373085022,
+      "margin": 0.04026883840560913,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "旧",
+      "candidate": "旧",
+      "similarity": 0.9478862285614014,
+      "margin": 0.10751456022262573,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "煜",
+      "candidate": "煜",
+      "similarity": 0.9012808203697205,
+      "margin": 0.05233752727508545,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "枪",
+      "candidate": "枪",
+      "similarity": 0.9761738181114197,
+      "margin": 0.052965402603149414,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "丕",
+      "candidate": "丕",
+      "similarity": 0.9559430480003357,
+      "margin": 0.08512985706329346,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "禄",
+      "candidate": "禄",
+      "similarity": 0.9031807780265808,
+      "margin": 0.05668950080871582,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "搏",
+      "candidate": "搏",
+      "similarity": 0.9525696039199829,
+      "margin": 0.03214466571807861,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "始",
+      "candidate": "始",
+      "similarity": 0.9762795567512512,
+      "margin": 0.11582297086715698,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "卡",
+      "candidate": "卡",
+      "similarity": 0.9752508997917175,
+      "margin": 0.20744264125823975,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "越",
+      "candidate": "越",
+      "similarity": 0.9696762561798096,
+      "margin": 0.10517436265945435,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "龙",
+      "candidate": "龙",
+      "similarity": 0.9226822257041931,
+      "margin": 0.0911858081817627,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "涝",
+      "candidate": "涝",
+      "similarity": 0.9695712924003601,
+      "margin": 0.10549771785736084,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "凹",
+      "candidate": "凹",
+      "similarity": 0.9380273818969727,
+      "margin": 0.07451474666595459,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "瞪",
+      "candidate": "瞪",
+      "similarity": 0.9529147744178772,
+      "margin": 0.08467799425125122,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "柜",
+      "candidate": "柜",
+      "similarity": 0.9467892050743103,
+      "margin": 0.060253798961639404,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "郡",
+      "candidate": "郡",
+      "similarity": 0.9588025808334351,
+      "margin": 0.05630087852478027,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "襟",
+      "candidate": "襟",
+      "similarity": 0.951759397983551,
+      "margin": 0.09809821844100952,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "膳",
+      "candidate": "膳",
+      "similarity": 0.9271051287651062,
+      "margin": 0.0663878321647644,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "香",
+      "candidate": "香",
+      "similarity": 0.9256376624107361,
+      "margin": 0.05536776781082153,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "串",
+      "candidate": "串",
+      "similarity": 0.9737104773521423,
+      "margin": 0.11142849922180176,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "己",
+      "candidate": "己",
+      "similarity": 0.9430147409439087,
+      "margin": 0.027129650115966797,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "谱",
+      "candidate": "谱",
+      "similarity": 0.962619960308075,
+      "margin": 0.09553468227386475,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "瘙",
+      "candidate": "瘙",
+      "similarity": 0.9462729096412659,
+      "margin": 0.09537607431411743,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "淞",
+      "candidate": "淞",
+      "similarity": 0.9646333456039429,
+      "margin": 0.14836043119430542,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "脐",
+      "candidate": "脐",
+      "similarity": 0.9420795440673828,
+      "margin": 0.06230902671813965,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "趣",
+      "candidate": "趣",
+      "similarity": 0.9618907570838928,
+      "margin": 0.10689818859100342,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "馅",
+      "candidate": "馅",
+      "similarity": 0.9530177712440491,
+      "margin": 0.09015560150146484,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "袭",
+      "candidate": "袭",
+      "similarity": 0.9629120826721191,
+      "margin": 0.1226540207862854,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "盐",
+      "candidate": "盐",
+      "similarity": 0.9868882298469543,
+      "margin": 0.1848481297492981,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "伽",
+      "candidate": "伽",
+      "similarity": 0.9636228680610657,
+      "margin": 0.07236838340759277,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "泳",
+      "candidate": "泳",
+      "similarity": 0.9532952308654785,
+      "margin": 0.12817728519439697,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "牛",
+      "candidate": "牛",
+      "similarity": 0.9413736462593079,
+      "margin": 0.06099504232406616,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "暇",
+      "candidate": "暇",
+      "similarity": 0.9704696536064148,
+      "margin": 0.08746832609176636,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "碍",
+      "candidate": "碍",
+      "similarity": 0.9519509077072144,
+      "margin": 0.10139358043670654,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "朝",
+      "candidate": "朝",
+      "similarity": 0.9155954718589783,
+      "margin": 0.07981002330780029,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "秩",
+      "candidate": "秩",
+      "similarity": 0.955105721950531,
+      "margin": 0.05498844385147095,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "敏",
+      "candidate": "敏",
+      "similarity": 0.9668022394180298,
+      "margin": 0.08563542366027832,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "陛",
+      "candidate": "陛",
+      "similarity": 0.9455232620239258,
+      "margin": 0.10865211486816406,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "袖",
+      "candidate": "袖",
+      "similarity": 0.9552280306816101,
+      "margin": 0.05473726987838745,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "斜",
+      "candidate": "斜",
+      "similarity": 0.9539870619773865,
+      "margin": 0.14257830381393433,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "牌",
+      "candidate": "牌",
+      "similarity": 0.9802838563919067,
+      "margin": 0.055337727069854736,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "遏",
+      "candidate": "遏",
+      "similarity": 0.9589688181877136,
+      "margin": 0.07431626319885254,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "量",
+      "candidate": "量",
+      "similarity": 0.9674384593963623,
+      "margin": 0.11427080631256104,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "懈",
+      "candidate": "懈",
+      "similarity": 0.9452263712882996,
+      "margin": 0.09826892614364624,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "谏",
+      "candidate": "谏",
+      "similarity": 0.9467905163764954,
+      "margin": 0.08506262302398682,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "蝴",
+      "candidate": "蝴",
+      "similarity": 0.9519933462142944,
+      "margin": 0.06620925664901733,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "绠",
+      "candidate": "绠",
+      "similarity": 0.9494926929473877,
+      "margin": 0.10729080438613892,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "羚",
+      "candidate": "羚",
+      "similarity": 0.9305130243301392,
+      "margin": 0.08536630868911743,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "复",
+      "candidate": "复",
+      "similarity": 0.9549206495285034,
+      "margin": 0.09484082460403442,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "笋",
+      "candidate": "笋",
+      "similarity": 0.9670417904853821,
+      "margin": 0.14413702487945557,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "过",
+      "candidate": "过",
+      "similarity": 0.9747909307479858,
+      "margin": 0.13221657276153564,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "咖",
+      "candidate": "咖",
+      "similarity": 0.9797640442848206,
+      "margin": 0.07233774662017822,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "荆",
+      "candidate": "荆",
+      "similarity": 0.9528698325157166,
+      "margin": 0.07681059837341309,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "殡",
+      "candidate": "殡",
+      "similarity": 0.9738291501998901,
+      "margin": 0.1186416745185852,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "弥",
+      "candidate": "弥",
+      "similarity": 0.9699224829673767,
+      "margin": 0.1324591040611267,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "缆",
+      "candidate": "缆",
+      "similarity": 0.9784197807312012,
+      "margin": 0.1147574782371521,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "颊",
+      "candidate": "颊",
+      "similarity": 0.9689232110977173,
+      "margin": 0.10383039712905884,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "汗",
+      "candidate": "汗",
+      "similarity": 0.9442746043205261,
+      "margin": 0.06053262948989868,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "藩",
+      "candidate": "藩",
+      "similarity": 0.9598371982574463,
+      "margin": 0.08776086568832397,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "沌",
+      "candidate": "沌",
+      "similarity": 0.9305476546287537,
+      "margin": 0.0616949200630188,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "噶",
+      "candidate": "噶",
+      "similarity": 0.9734456539154053,
+      "margin": 0.08053070306777954,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "勤",
+      "candidate": "勤",
+      "similarity": 0.9712526202201843,
+      "margin": 0.06212317943572998,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "斋",
+      "candidate": "斋",
+      "similarity": 0.9562592506408691,
+      "margin": 0.14022868871688843,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "柚",
+      "candidate": "柚",
+      "similarity": 0.9739280939102173,
+      "margin": 0.04724675416946411,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "拆",
+      "candidate": "拆",
+      "similarity": 0.9548758268356323,
+      "margin": 0.05981040000915527,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "登",
+      "candidate": "登",
+      "similarity": 0.964235782623291,
+      "margin": 0.19379520416259766,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "议",
+      "candidate": "议",
+      "similarity": 0.9662424325942993,
+      "margin": 0.11268353462219238,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "美",
+      "candidate": "美",
+      "similarity": 0.9557434916496277,
+      "margin": 0.10531467199325562,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "疼",
+      "candidate": "疼",
+      "similarity": 0.9684239029884338,
+      "margin": 0.17428791522979736,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "函",
+      "candidate": "函",
+      "similarity": 0.9682020545005798,
+      "margin": 0.12344968318939209,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "疹",
+      "candidate": "疹",
+      "similarity": 0.9730907082557678,
+      "margin": 0.17554610967636108,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "膨",
+      "candidate": "膨",
+      "similarity": 0.9654350876808167,
+      "margin": 0.10304147005081177,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "悔",
+      "candidate": "悔",
+      "similarity": 0.9448423981666565,
+      "margin": 0.03648477792739868,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "耗",
+      "candidate": "耗",
+      "similarity": 0.9565312266349792,
+      "margin": 0.11358463764190674,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "哇",
+      "candidate": "哇",
+      "similarity": 0.9534672498703003,
+      "margin": 0.06469166278839111,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "焚",
+      "candidate": "焚",
+      "similarity": 0.9489152431488037,
+      "margin": 0.11239349842071533,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "薄",
+      "candidate": "薄",
+      "similarity": 0.9628258943557739,
+      "margin": 0.09002125263214111,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "颤",
+      "candidate": "颤",
+      "similarity": 0.9538919925689697,
+      "margin": 0.08908599615097046,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "姆",
+      "candidate": "姆",
+      "similarity": 0.9462278485298157,
+      "margin": 0.08815234899520874,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "绍",
+      "candidate": "绍",
+      "similarity": 0.9587312340736389,
+      "margin": 0.09958624839782715,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "崎",
+      "candidate": "崎",
+      "similarity": 0.97409588098526,
+      "margin": 0.04749155044555664,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "蜗",
+      "candidate": "蜗",
+      "similarity": 0.9645176529884338,
+      "margin": 0.06162238121032715,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "绾",
+      "candidate": "绾",
+      "similarity": 0.9554732441902161,
+      "margin": 0.08394891023635864,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "哥",
+      "candidate": "哥",
+      "similarity": 0.9627313017845154,
+      "margin": 0.17484217882156372,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "浅",
+      "candidate": "浅",
+      "similarity": 0.9658868908882141,
+      "margin": 0.1288207769393921,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "艰",
+      "candidate": "艰",
+      "similarity": 0.9526156783103943,
+      "margin": 0.11276900768280029,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "麟",
+      "candidate": "麟",
+      "similarity": 0.9795058369636536,
+      "margin": 0.10809201002120972,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "沅",
+      "candidate": "沅",
+      "similarity": 0.9679264426231384,
+      "margin": 0.0963171124458313,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "屏",
+      "candidate": "屏",
+      "similarity": 0.9225299954414368,
+      "margin": 0.11920434236526489,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "滩",
+      "candidate": "滩",
+      "similarity": 0.9726376533508301,
+      "margin": 0.1089773178100586,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "穆",
+      "candidate": "穆",
+      "similarity": 0.9858242869377136,
+      "margin": 0.14821577072143555,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "拣",
+      "candidate": "拣",
+      "similarity": 0.9405723810195923,
+      "margin": 0.04635697603225708,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "守",
+      "candidate": "守",
+      "similarity": 0.9221171736717224,
+      "margin": 0.1888170838356018,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "姜",
+      "candidate": "姜",
+      "similarity": 0.9693998694419861,
+      "margin": 0.1209293007850647,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "淅",
+      "candidate": "淅",
+      "similarity": 0.9691324830055237,
+      "margin": 0.04326915740966797,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "蚊",
+      "candidate": "蚊",
+      "similarity": 0.9525129199028015,
+      "margin": 0.02676558494567871,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "群",
+      "candidate": "群",
+      "similarity": 0.961920976638794,
+      "margin": 0.1158800721168518,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "不",
+      "candidate": "不",
+      "similarity": 0.9207872748374939,
+      "margin": 0.10635221004486084,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "脑",
+      "candidate": "脑",
+      "similarity": 0.955380380153656,
+      "margin": 0.07078689336776733,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "遐",
+      "candidate": "遐",
+      "similarity": 0.9804755449295044,
+      "margin": 0.10319101810455322,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "淮",
+      "candidate": "淮",
+      "similarity": 0.9622431993484497,
+      "margin": 0.035044729709625244,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "俐",
+      "candidate": "俐",
+      "similarity": 0.9714725613594055,
+      "margin": 0.10246407985687256,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "置",
+      "candidate": "置",
+      "similarity": 0.9590089321136475,
+      "margin": 0.12052261829376221,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "茬",
+      "candidate": "茬",
+      "similarity": 0.9881084561347961,
+      "margin": 0.11347353458404541,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "偶",
+      "candidate": "偶",
+      "similarity": 0.9631340503692627,
+      "margin": 0.09330546855926514,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "札",
+      "candidate": "札",
+      "similarity": 0.9283976554870605,
+      "margin": 0.09380275011062622,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "奇",
+      "candidate": "奇",
+      "similarity": 0.9667849540710449,
+      "margin": 0.15491163730621338,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "二",
+      "candidate": "二",
+      "similarity": 0.9750723838806152,
+      "margin": 0.35030031204223633,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "侦",
+      "candidate": "侦",
+      "similarity": 0.9702602028846741,
+      "margin": 0.08358734846115112,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "荔",
+      "candidate": "荔",
+      "similarity": 0.9624698162078857,
+      "margin": 0.16671442985534668,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "霞",
+      "candidate": "霞",
+      "similarity": 0.9807465672492981,
+      "margin": 0.12349075078964233,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "毗",
+      "candidate": "毗",
+      "similarity": 0.952919065952301,
+      "margin": 0.059852659702301025,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "供",
+      "candidate": "供",
+      "similarity": 0.9826499223709106,
+      "margin": 0.09784048795700073,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "箔",
+      "candidate": "箔",
+      "similarity": 0.9314039945602417,
+      "margin": 0.11230480670928955,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "朱",
+      "candidate": "朱",
+      "similarity": 0.9581202268600464,
+      "margin": 0.06892210245132446,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "胞",
+      "candidate": "胞",
+      "similarity": 0.959656298160553,
+      "margin": 0.068309485912323,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "蒂",
+      "candidate": "蒂",
+      "similarity": 0.9730314016342163,
+      "margin": 0.13522672653198242,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "荫",
+      "candidate": "荫",
+      "similarity": 0.9742762446403503,
+      "margin": 0.06436377763748169,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "工",
+      "candidate": "工",
+      "similarity": 0.9486954808235168,
+      "margin": 0.1837857961654663,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "萎",
+      "candidate": "萎",
+      "similarity": 0.9733438491821289,
+      "margin": 0.12955200672149658,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "氯",
+      "candidate": "氯",
+      "similarity": 0.9434671998023987,
+      "margin": 0.07875370979309082,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "匮",
+      "candidate": "匮",
+      "similarity": 0.9702959060668945,
+      "margin": 0.10692822933197021,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "晚",
+      "candidate": "晚",
+      "similarity": 0.9603545665740967,
+      "margin": 0.09097075462341309,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "烫",
+      "candidate": "烫",
+      "similarity": 0.9756395816802979,
+      "margin": 0.19950878620147705,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "鳗",
+      "candidate": "鳗",
+      "similarity": 0.9498710632324219,
+      "margin": 0.07545965909957886,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "亳",
+      "candidate": "亳",
+      "similarity": 0.9606885313987732,
+      "margin": 0.03306156396865845,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "甲",
+      "candidate": "甲",
+      "similarity": 0.918390691280365,
+      "margin": 0.10187256336212158,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "插",
+      "candidate": "插",
+      "similarity": 0.9533160328865051,
+      "margin": 0.06098663806915283,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "疲",
+      "candidate": "疲",
+      "similarity": 0.9663404226303101,
+      "margin": 0.10382223129272461,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "蒋",
+      "candidate": "蒋",
+      "similarity": 0.9521160125732422,
+      "margin": 0.12358808517456055,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "湘",
+      "candidate": "湘",
+      "similarity": 0.9711096286773682,
+      "margin": 0.08212679624557495,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "湖",
+      "candidate": "湖",
+      "similarity": 0.9560779929161072,
+      "margin": 0.058380126953125,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "区",
+      "candidate": "区",
+      "similarity": 0.9757939577102661,
+      "margin": 0.19796979427337646,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "撰",
+      "candidate": "撰",
+      "similarity": 0.9618595838546753,
+      "margin": 0.10726219415664673,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "李",
+      "candidate": "李",
+      "similarity": 0.9436987638473511,
+      "margin": 0.08304977416992188,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "像",
+      "candidate": "像",
+      "similarity": 0.9849830269813538,
+      "margin": 0.08431822061538696,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "散",
+      "candidate": "散",
+      "similarity": 0.9659059047698975,
+      "margin": 0.0736234188079834,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "祖",
+      "candidate": "祖",
+      "similarity": 0.9686738848686218,
+      "margin": 0.08207422494888306,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "庄",
+      "candidate": "庄",
+      "similarity": 0.9365756511688232,
+      "margin": 0.10613948106765747,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "的",
+      "candidate": "的",
+      "similarity": 0.9564446806907654,
+      "margin": 0.11517655849456787,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "石",
+      "candidate": "石",
+      "similarity": 0.9701234102249146,
+      "margin": 0.1697809100151062,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "凰",
+      "candidate": "凰",
+      "similarity": 0.9735328555107117,
+      "margin": 0.1519871950149536,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "蝶",
+      "candidate": "蝶",
+      "similarity": 0.9733419418334961,
+      "margin": 0.08038991689682007,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "柔",
+      "candidate": "柔",
+      "similarity": 0.939255952835083,
+      "margin": 0.10090738534927368,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "忻",
+      "candidate": "忻",
+      "similarity": 0.9460467100143433,
+      "margin": 0.058155179023742676,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "吗",
+      "candidate": "吗",
+      "similarity": 0.9788209795951843,
+      "margin": 0.08877432346343994,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "砾",
+      "candidate": "砾",
+      "similarity": 0.9707915186882019,
+      "margin": 0.11398816108703613,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "此",
+      "candidate": "此",
+      "similarity": 0.929066002368927,
+      "margin": 0.10144311189651489,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "茸",
+      "candidate": "茸",
+      "similarity": 0.9283540844917297,
+      "margin": 0.12873977422714233,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "涯",
+      "candidate": "涯",
+      "similarity": 0.9450728893280029,
+      "margin": 0.08636593818664551,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "殖",
+      "candidate": "殖",
+      "similarity": 0.9488268494606018,
+      "margin": 0.09713619947433472,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "卯",
+      "candidate": "卯",
+      "similarity": 0.9663634300231934,
+      "margin": 0.02699822187423706,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "弹",
+      "candidate": "弹",
+      "similarity": 0.9652714729309082,
+      "margin": 0.12245750427246094,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "快",
+      "candidate": "快",
+      "similarity": 0.9713557958602905,
+      "margin": 0.06793785095214844,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "商",
+      "candidate": "商",
+      "similarity": 0.9840806126594543,
+      "margin": 0.11745089292526245,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "峥",
+      "candidate": "峥",
+      "similarity": 0.9705552458763123,
+      "margin": 0.10281354188919067,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "件",
+      "candidate": "件",
+      "similarity": 0.9578842520713806,
+      "margin": 0.09249866008758545,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "淄",
+      "candidate": "淄",
+      "similarity": 0.9698411822319031,
+      "margin": 0.13802504539489746,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "爸",
+      "candidate": "爸",
+      "similarity": 0.9712797999382019,
+      "margin": 0.17463284730911255,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "涤",
+      "candidate": "涤",
+      "similarity": 0.9771921634674072,
+      "margin": 0.14578956365585327,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "援",
+      "candidate": "援",
+      "similarity": 0.9647608399391174,
+      "margin": 0.08888566493988037,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "幽",
+      "candidate": "幽",
+      "similarity": 0.9831095933914185,
+      "margin": 0.17167484760284424,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "曲",
+      "candidate": "曲",
+      "similarity": 0.9747391939163208,
+      "margin": 0.12120217084884644,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "沭",
+      "candidate": "沭",
+      "similarity": 0.926715612411499,
+      "margin": 0.027076780796051025,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "必",
+      "candidate": "必",
+      "similarity": 0.9615456461906433,
+      "margin": 0.17858844995498657,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "靓",
+      "candidate": "靓",
+      "similarity": 0.9579548835754395,
+      "margin": 0.08406656980514526,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "丙",
+      "candidate": "丙",
+      "similarity": 0.9505568742752075,
+      "margin": 0.08144712448120117,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "泊",
+      "candidate": "泊",
+      "similarity": 0.9377641677856445,
+      "margin": 0.06427979469299316,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "晕",
+      "candidate": "晕",
+      "similarity": 0.9495260119438171,
+      "margin": 0.12558621168136597,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "倒",
+      "candidate": "倒",
+      "similarity": 0.9799705147743225,
+      "margin": 0.10015881061553955,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "呢",
+      "candidate": "昵",
+      "similarity": 0.9453786015510559,
+      "margin": 0.003964364528656006,
+      "correct": false
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "坑",
+      "candidate": "坑",
+      "similarity": 0.9545883536338806,
+      "margin": 0.09789502620697021,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "关",
+      "candidate": "关",
+      "similarity": 0.9450817108154297,
+      "margin": 0.09848260879516602,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "汾",
+      "candidate": "汾",
+      "similarity": 0.9752681851387024,
+      "margin": 0.10941773653030396,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "煞",
+      "candidate": "煞",
+      "similarity": 0.9439722895622253,
+      "margin": 0.09734660387039185,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "艳",
+      "candidate": "艳",
+      "similarity": 0.9541065692901611,
+      "margin": 0.0933908224105835,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "畏",
+      "candidate": "畏",
+      "similarity": 0.9321995377540588,
+      "margin": 0.1370949149131775,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "莺",
+      "candidate": "莺",
+      "similarity": 0.9612312316894531,
+      "margin": 0.13846170902252197,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "想",
+      "candidate": "想",
+      "similarity": 0.9557214975357056,
+      "margin": 0.09227174520492554,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "刻",
+      "candidate": "刻",
+      "similarity": 0.9660700559616089,
+      "margin": 0.11606931686401367,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "顾",
+      "candidate": "顾",
+      "similarity": 0.9682954549789429,
+      "margin": 0.061116158962249756,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "莘",
+      "candidate": "莘",
+      "similarity": 0.9072614312171936,
+      "margin": 0.08252471685409546,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "肢",
+      "candidate": "肢",
+      "similarity": 0.9443633556365967,
+      "margin": 0.06724464893341064,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "瑾",
+      "candidate": "瑾",
+      "similarity": 0.9701145887374878,
+      "margin": 0.0817994475364685,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "淋",
+      "candidate": "淋",
+      "similarity": 0.9595799446105957,
+      "margin": 0.11665362119674683,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "凤",
+      "candidate": "凤",
+      "similarity": 0.9043455123901367,
+      "margin": 0.04127079248428345,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "富",
+      "candidate": "富",
+      "similarity": 0.967639148235321,
+      "margin": 0.0805201530456543,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "跤",
+      "candidate": "跤",
+      "similarity": 0.9636476039886475,
+      "margin": 0.09006655216217041,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "又",
+      "candidate": "又",
+      "similarity": 0.9734479784965515,
+      "margin": 0.060743749141693115,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "他",
+      "candidate": "他",
+      "similarity": 0.9535988569259644,
+      "margin": 0.0767856240272522,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "虾",
+      "candidate": "虾",
+      "similarity": 0.9344449639320374,
+      "margin": 0.1107778549194336,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "端",
+      "candidate": "端",
+      "similarity": 0.9777340292930603,
+      "margin": 0.08392196893692017,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "译",
+      "candidate": "译",
+      "similarity": 0.9587563276290894,
+      "margin": 0.06479638814926147,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "笑",
+      "candidate": "笑",
+      "similarity": 0.969478189945221,
+      "margin": 0.14088189601898193,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "惜",
+      "candidate": "惜",
+      "similarity": 0.9825755953788757,
+      "margin": 0.046222031116485596,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "司",
+      "candidate": "司",
+      "similarity": 0.9602380990982056,
+      "margin": 0.15119916200637817,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "乓",
+      "candidate": "乓",
+      "similarity": 0.9192938208580017,
+      "margin": 0.03901374340057373,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "涿",
+      "candidate": "涿",
+      "similarity": 0.9592070579528809,
+      "margin": 0.1251535415649414,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "扑",
+      "candidate": "扑",
+      "similarity": 0.9508868455886841,
+      "margin": 0.08453583717346191,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "槛",
+      "candidate": "槛",
+      "similarity": 0.9347846508026123,
+      "margin": 0.049591243267059326,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "云",
+      "candidate": "云",
+      "similarity": 0.9718393087387085,
+      "margin": 0.2127261757850647,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "掏",
+      "candidate": "掏",
+      "similarity": 0.9376817345619202,
+      "margin": 0.04792976379394531,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "轿",
+      "candidate": "轿",
+      "similarity": 0.9712800979614258,
+      "margin": 0.08587521314620972,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "邱",
+      "candidate": "邱",
+      "similarity": 0.9802930951118469,
+      "margin": 0.10973179340362549,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "讯",
+      "candidate": "讯",
+      "similarity": 0.9633064866065979,
+      "margin": 0.07737100124359131,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "诱",
+      "candidate": "诱",
+      "similarity": 0.9628698825836182,
+      "margin": 0.11161428689956665,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "蕾",
+      "candidate": "蕾",
+      "similarity": 0.9274991154670715,
+      "margin": 0.08746606111526489,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "屁",
+      "candidate": "屁",
+      "similarity": 0.9588931202888489,
+      "margin": 0.10579514503479004,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "布",
+      "candidate": "布",
+      "similarity": 0.9646417498588562,
+      "margin": 0.1658497452735901,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "盯",
+      "candidate": "盯",
+      "similarity": 0.9413495063781738,
+      "margin": 0.02360302209854126,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "冲",
+      "candidate": "冲",
+      "similarity": 0.9628920555114746,
+      "margin": 0.11523693799972534,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "娲",
+      "candidate": "娲",
+      "similarity": 0.9603025913238525,
+      "margin": 0.07456958293914795,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "幸",
+      "candidate": "幸",
+      "similarity": 0.9739888906478882,
+      "margin": 0.08969974517822266,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "叱",
+      "candidate": "叱",
+      "similarity": 0.9484643936157227,
+      "margin": 0.16430366039276123,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "夕",
+      "candidate": "夕",
+      "similarity": 0.9640529751777649,
+      "margin": 0.1637149453163147,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "遵",
+      "candidate": "遵",
+      "similarity": 0.9535913467407227,
+      "margin": 0.07513964176177979,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "何",
+      "candidate": "何",
+      "similarity": 0.9573914408683777,
+      "margin": 0.03913372755050659,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "操",
+      "candidate": "操",
+      "similarity": 0.9476994872093201,
+      "margin": 0.07135999202728271,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "冠",
+      "candidate": "冠",
+      "similarity": 0.973328173160553,
+      "margin": 0.13615024089813232,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "瞻",
+      "candidate": "瞻",
+      "similarity": 0.9460338354110718,
+      "margin": 0.05031704902648926,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "乔",
+      "candidate": "乔",
+      "similarity": 0.9719879031181335,
+      "margin": 0.133772611618042,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "酵",
+      "candidate": "酵",
+      "similarity": 0.9565949440002441,
+      "margin": 0.07520532608032227,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "倭",
+      "candidate": "倭",
+      "similarity": 0.9565463662147522,
+      "margin": 0.11242163181304932,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "畿",
+      "candidate": "畿",
+      "similarity": 0.9402625560760498,
+      "margin": 0.1556774377822876,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "丧",
+      "candidate": "丧",
+      "similarity": 0.960283637046814,
+      "margin": 0.1735735535621643,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "斩",
+      "candidate": "斩",
+      "similarity": 0.9456398487091064,
+      "margin": 0.09034109115600586,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "讨",
+      "candidate": "讨",
+      "similarity": 0.931030809879303,
+      "margin": 0.10713624954223633,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "族",
+      "candidate": "族",
+      "similarity": 0.9459472894668579,
+      "margin": 0.09617072343826294,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "俭",
+      "candidate": "俭",
+      "similarity": 0.9546534419059753,
+      "margin": 0.10619419813156128,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "倚",
+      "candidate": "倚",
+      "similarity": 0.9746771454811096,
+      "margin": 0.10831087827682495,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "吻",
+      "candidate": "吻",
+      "similarity": 0.9623991847038269,
+      "margin": 0.10934150218963623,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "杠",
+      "candidate": "杠",
+      "similarity": 0.9635818004608154,
+      "margin": 0.06209975481033325,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "痊",
+      "candidate": "痊",
+      "similarity": 0.9721566438674927,
+      "margin": 0.10992574691772461,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "临",
+      "candidate": "临",
+      "similarity": 0.9766691327095032,
+      "margin": 0.13957417011260986,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "弊",
+      "candidate": "弊",
+      "similarity": 0.9757544994354248,
+      "margin": 0.17277634143829346,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "天",
+      "candidate": "天",
+      "similarity": 0.9810836911201477,
+      "margin": 0.06651955842971802,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "帮",
+      "candidate": "帮",
+      "similarity": 0.9621768593788147,
+      "margin": 0.12595051527023315,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "发",
+      "candidate": "发",
+      "similarity": 0.961799144744873,
+      "margin": 0.1915772557258606,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "贱",
+      "candidate": "贱",
+      "similarity": 0.9630564451217651,
+      "margin": 0.10972428321838379,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "媲",
+      "candidate": "媲",
+      "similarity": 0.9459078311920166,
+      "margin": 0.08406299352645874,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "霉",
+      "candidate": "霉",
+      "similarity": 0.9100337624549866,
+      "margin": 0.07761263847351074,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "咀",
+      "candidate": "咀",
+      "similarity": 0.9518899917602539,
+      "margin": 0.04698759317398071,
+      "correct": true
+    },
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "埔",
+      "candidate": "埔",
+      "similarity": 0.9535783529281616,
+      "margin": 0.07014524936676025,
+      "correct": true
+    }
+  ],
+  "templates_sha256": "dad1a0c9b1754b5d2c88f46d6f450a4862004731a18ae872a30de24335716134"
+}

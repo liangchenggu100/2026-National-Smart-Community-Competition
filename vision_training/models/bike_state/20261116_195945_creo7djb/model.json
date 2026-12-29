@@ -1,0 +1,52 @@
+{
+  "format": "independent_yolov5s_frozen_head_v1",
+  "task": "bike_state",
+  "labels": [
+    "normal",
+    "fallen"
+  ],
+  "source_weights": "/home/mowen/newznzc_ws/src/competition/models/base/yolov5s.pt",
+  "source_weights_sha256": "8b3b748c1e592ddd8868022e8732fde20025197328490623cc16c6f24d0782ee",
+  "image_size": 640,
+  "epochs": 200,
+  "status": "complete",
+  "independent_test": false,
+  "images": 46,
+  "boxes": {
+    "normal": 85,
+    "fallen": 53
+  },
+  "variants": [
+    "original",
+    "horizontal_flip",
+    "small_scale_translation_brightness"
+  ],
+  "method": "frozen COCO YOLOv5s features; new task-specific detection head",
+  "limitations": [
+    "All 46 images used for development correction training; not independent testing.",
+    "Previous side-view 4 and close-overlap 9 images, plus latest 5 images, explicitly used for correction training.",
+    "One physical vehicle has one full visible body box; do not label front wheel or body part as a separate vehicle.",
+    "No fixed number, left/right position, bounding-box aspect-ratio rule or blanket overlap merging.",
+    "Same few vehicle styles and indoor scenes; new viewpoints, severe occlusion, empty scenes and styles need independent validation."
+  ],
+  "torch_version": "1.10.1+cu102",
+  "learning_rate": 0.001,
+  "resumed_from": {
+    "model": "/home/mowen/newznzc_ws/vision_training/models/bike_state/20261116_195230_ll5gbu8i",
+    "weights_sha256": "64600bc0d65e213c546ab59a3f3ef2f841400f582e0b1ac7e27f142a9e6932a6",
+    "previous_epochs": 350
+  },
+  "cumulative_epochs": 550,
+  "confidence": 0.6,
+  "nms_iou": 0.45,
+  "nms_method": "class_agnostic",
+  "preprocessing": "square letterbox 114; uint8 BGR to RGB float32 CHW/255",
+  "confidence_selection_scope": "all_46_development_training_images_no_independent_accuracy",
+  "elapsed_s": 372.28108101700013,
+  "replay_images_all_match": 46,
+  "replay_matched_boxes": 138,
+  "training_confidence": 0.4,
+  "final_replay_directory": "final_training_replay",
+  "final_export_verification_directory": "final_export_verification",
+  "confidence_selection_reason": "At .40 a remaining body-part false box scores .5347; minimum true matched vehicle score .7524 across 46 images. At .60 all 138 physical vehicle boxes match with no extras. Future unseen weak detections may be rejected; new independent views required."
+}
