@@ -1,0 +1,48 @@
+{
+  "format": "independent_yolov5s_frozen_head_v1",
+  "task": "bike_state",
+  "labels": [
+    "normal",
+    "fallen"
+  ],
+  "source_weights": "/home/mowen/newznzc_ws/src/competition/models/base/yolov5s.pt",
+  "source_weights_sha256": "8b3b748c1e592ddd8868022e8732fde20025197328490623cc16c6f24d0782ee",
+  "image_size": 640,
+  "epochs": 150,
+  "status": "complete",
+  "independent_test": false,
+  "images": 46,
+  "boxes": {
+    "normal": 85,
+    "fallen": 53
+  },
+  "variants": [
+    "original",
+    "horizontal_flip",
+    "small_scale_translation_brightness"
+  ],
+  "method": "frozen COCO YOLOv5s features; new task-specific detection head",
+  "limitations": [
+    "All 46 images used for development correction training; not independent testing.",
+    "Previous side-view 4 and close-overlap 9 images, plus latest 5 images, explicitly used for correction training.",
+    "One physical vehicle has one full visible body box; do not label front wheel or body part as a separate vehicle.",
+    "No fixed number, left/right position, bounding-box aspect-ratio rule or blanket overlap merging.",
+    "Same few vehicle styles and indoor scenes; new viewpoints, severe occlusion, empty scenes and styles need independent validation."
+  ],
+  "torch_version": "1.10.1+cu102",
+  "learning_rate": 0.001,
+  "resumed_from": {
+    "model": "/home/mowen/newznzc_ws/vision_training/models/bike_state/20261116_185735_2tfotq1f",
+    "weights_sha256": "1258bd106d1cfa7ba540588f5fa216fffc73baffd9e075b86a561592f3ceb086",
+    "previous_epochs": 200
+  },
+  "cumulative_epochs": 350,
+  "confidence": 0.4,
+  "nms_iou": 0.45,
+  "nms_method": "class_agnostic",
+  "preprocessing": "square letterbox 114; uint8 BGR to RGB float32 CHW/255",
+  "confidence_selection_scope": "development_training_replay_only",
+  "elapsed_s": 298.87159651700017,
+  "replay_images_all_match": 44,
+  "replay_matched_boxes": 138
+}

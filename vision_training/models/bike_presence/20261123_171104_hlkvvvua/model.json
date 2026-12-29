@@ -1,0 +1,43 @@
+{
+  "format": "independent_yolov5s_frozen_head_v1",
+  "task": "bike_presence",
+  "labels": [
+    "non_motor_vehicle"
+  ],
+  "source_weights": "/home/mowen/newznzc_ws/src/competition/models/base/yolov5s.pt",
+  "source_weights_sha256": "8b3b748c1e592ddd8868022e8732fde20025197328490623cc16c6f24d0782ee",
+  "image_size": 640,
+  "epochs": 100,
+  "status": "complete",
+  "independent_test": false,
+  "images": 138,
+  "boxes": {
+    "non_motor_vehicle": 119
+  },
+  "variants": [
+    "original",
+    "horizontal_flip",
+    "small_scale_translation_brightness"
+  ],
+  "method": "frozen COCO YOLOv5s features; new task-specific detection head",
+  "limitations": [
+    "Development/training replay only; no nonempty independent-test session has been collected.",
+    "Many new bikes touch the lower image edge; rectangles cover visible extent only.",
+    "Labels refer to the street counting region, not every vehicle in the entire image.",
+    "New boxes visually reviewed by Codex, not manually confirmed by user."
+  ],
+  "torch_version": "1.10.1+cu102",
+  "learning_rate": 0.002,
+  "resumed_from": null,
+  "cumulative_epochs": 100,
+  "confidence": 0.25,
+  "nms_iou": 0.45,
+  "nms_method": "class_agnostic",
+  "preprocessing": "square letterbox 114; uint8 BGR to RGB float32 CHW/255",
+  "confidence_selection_scope": "development_training_replay_only",
+  "single_class_scoring": "constant sigmoid(10) class gate; YOLO nc=1 has no class loss",
+  "publish_default_requested": false,
+  "elapsed_s": 788.6668814140003,
+  "replay_images_all_match": 118,
+  "replay_matched_boxes": 114
+}

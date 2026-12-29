@@ -1,0 +1,50 @@
+{
+  "task": "bike_state",
+  "detections": [
+    {
+      "label": "normal",
+      "confidence": 0.9683277606964111,
+      "bbox": [
+        245.66,
+        296.37,
+        338.11,
+        408.5
+      ]
+    },
+    {
+      "label": "fallen",
+      "confidence": 0.9643258452415466,
+      "bbox": [
+        327.26,
+        348.4,
+        460.08,
+        439.85
+      ]
+    },
+    {
+      "label": "normal",
+      "confidence": 0.9553630352020264,
+      "bbox": [
+        183.42,
+        296.35,
+        278.73,
+        402.61
+      ]
+    }
+  ],
+  "counts": {
+    "normal": 2,
+    "fallen": 1
+  },
+  "elapsed_s": 0.30546758200034674,
+  "independent_accuracy_established": false,
+  "status_counts": {
+    "normal": 2,
+    "fallen": 1,
+    "uncertain": 0
+  },
+  "state_conflict_handling": "only_opposite_state_near_concentric_pair_returns_uncertain_no_extra_same_state_merge",
+  "model_directory": "/home/mowen/newznzc_ws/vision_training/models/bike_state/20261116_195945_creo7djb",
+  "source_image": "/home/mowen/newznzc_ws/vision_training/checks/bike_state/20261116_194308_hsqa8wzx/0005_194610_690821_raw.png",
+  "source_sha256": "260343aeb15b5ca6e39b29abe1fd412e6e17d7dcbd3976aa8871228c03580604"
+}

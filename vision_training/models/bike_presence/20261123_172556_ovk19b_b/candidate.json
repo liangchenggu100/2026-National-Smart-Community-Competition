@@ -1,0 +1,5 @@
+{
+  "model": "/home/mowen/newznzc_ws/vision_training/models/bike_presence/20261123_172556_ovk19b_b",
+  "status": "complete_training_replay_only",
+  "independent_test": false
+}

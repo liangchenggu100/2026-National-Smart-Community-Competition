@@ -1,0 +1,51 @@
+{
+  "format": "independent_yolov5s_frozen_head_v1",
+  "task": "bike_state",
+  "labels": [
+    "normal",
+    "fallen"
+  ],
+  "source_weights": "/home/mowen/newznzc_ws/src/competition/models/base/yolov5s.pt",
+  "source_weights_sha256": "8b3b748c1e592ddd8868022e8732fde20025197328490623cc16c6f24d0782ee",
+  "image_size": 416,
+  "epochs": 100,
+  "status": "complete",
+  "independent_test": false,
+  "images": 28,
+  "boxes": {
+    "normal": 56,
+    "fallen": 28
+  },
+  "variants": [
+    "original",
+    "horizontal_flip",
+    "small_scale_translation_brightness"
+  ],
+  "method": "frozen COCO YOLOv5s features; new task-specific detection head",
+  "limitations": [
+    "all 28 images used for first local training; no independent test",
+    "one capture session, same three vehicle models",
+    "fallen vehicle only on right in originals; horizontal flip augmentation is not independent scene coverage",
+    "missing empty parking area and other vehicle styles/positions"
+  ],
+  "torch_version": "1.10.1+cu102",
+  "elapsed_s": 68.89623974999995,
+  "replay_images_all_match": 28,
+  "replay_matched_boxes": 84,
+  "confidence": 0.4,
+  "nms_iou": 0.45,
+  "nms_method": "class_agnostic",
+  "replay_report": "final_training_replay/results.json",
+  "export_verification_report": "final_export_verification/results.json",
+  "preprocessing": "square letterbox 114; uint8 BGR to RGB float32 CHW/255",
+  "confidence_selection_scope": "development_training_replay_only",
+  "input_shape": [
+    1,
+    3,
+    416,
+    416
+  ],
+  "fixed_input": true,
+  "detector_source_sha256": "8f28398ab72620bc0ba0cb8c8b1ca8ad337241cd510c2104321dc87a97e0076e",
+  "torchscript_sha256": "5a69584ee407ff01b4ee68b847195a0eac95367c57d4d22fa384142fe5f4a3c9"
+}

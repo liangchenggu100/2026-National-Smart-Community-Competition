@@ -1,0 +1,50 @@
+{
+  "task": "bike_state",
+  "detections": [
+    {
+      "label": "normal",
+      "confidence": 0.9354200959205627,
+      "bbox": [
+        0,
+        283.51,
+        112.37,
+        434.79
+      ]
+    },
+    {
+      "label": "normal",
+      "confidence": 0.9299076795578003,
+      "bbox": [
+        226.01,
+        280.31,
+        309.0,
+        457.07
+      ]
+    },
+    {
+      "label": "fallen",
+      "confidence": 0.8554704785346985,
+      "bbox": [
+        398.94,
+        306.46,
+        556.68,
+        465.57
+      ]
+    }
+  ],
+  "counts": {
+    "normal": 2,
+    "fallen": 1
+  },
+  "elapsed_s": 0.7317771109992464,
+  "independent_accuracy_established": false,
+  "status_counts": {
+    "normal": 2,
+    "fallen": 1,
+    "uncertain": 0
+  },
+  "state_conflict_handling": "only_opposite_state_near_concentric_pair_returns_uncertain_no_extra_same_state_merge",
+  "model_directory": "/home/mowen/newznzc_ws/vision_training/models/bike_state/20261116_185735_2tfotq1f",
+  "source_image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261116_151640_m7xqcgb1/images/00026_20261116_152153_727960.png",
+  "source_sha256": "63a1f73fc307b0bd50c84d21f76044d93fd6a229404ac0c18e65c3556be857c9"
+}

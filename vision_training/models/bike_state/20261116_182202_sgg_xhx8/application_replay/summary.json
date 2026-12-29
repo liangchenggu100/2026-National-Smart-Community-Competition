@@ -1,0 +1,73 @@
+{
+  "scope": "training_correction_application_replay_not_independent_test",
+  "images": 32,
+  "all_counts_match": 32,
+  "old_scene_correct": 28,
+  "correction_scene_correct": 4,
+  "corrections_previous_saved_results": [
+    {
+      "source_image": "/home/mowen/newznzc_ws/vision_training/checks/bike_state/20261116_181019_jtcgjvu1/0001_181025_957775_raw.png",
+      "before_counts": {
+        "normal": 3,
+        "fallen": 1
+      },
+      "expected_counts": {
+        "normal": 3,
+        "fallen": 0
+      },
+      "after_counts": {
+        "normal": 3,
+        "fallen": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "source_image": "/home/mowen/newznzc_ws/vision_training/checks/bike_state/20261116_181019_jtcgjvu1/0002_181035_927951_raw.png",
+      "before_counts": {
+        "normal": 2,
+        "fallen": 2
+      },
+      "expected_counts": {
+        "normal": 3,
+        "fallen": 0
+      },
+      "after_counts": {
+        "normal": 3,
+        "fallen": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "source_image": "/home/mowen/newznzc_ws/vision_training/checks/bike_state/20261116_181019_jtcgjvu1/0003_181145_671655_raw.png",
+      "before_counts": {
+        "normal": 3,
+        "fallen": 1
+      },
+      "expected_counts": {
+        "normal": 3,
+        "fallen": 0
+      },
+      "after_counts": {
+        "normal": 3,
+        "fallen": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "source_image": "/home/mowen/newznzc_ws/vision_training/checks/bike_state/20261116_181019_jtcgjvu1/0004_181152_426502_raw.png",
+      "before_counts": {
+        "normal": 3,
+        "fallen": 1
+      },
+      "expected_counts": {
+        "normal": 3,
+        "fallen": 0
+      },
+      "after_counts": {
+        "normal": 3,
+        "fallen": 0,
+        "uncertain": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "scope": "development_only_not_independent_test",
+  "confidence": 0.6,
+  "min_true_confidence_at_040": 0.752429187297821,
+  "max_false_confidence_at_040": 0.5346826314926147,
+  "images": 46,
+  "matched_physical_vehicles": 138,
+  "postprocessing_changed": false,
+  "nms_iou": 0.45,
+  "limitation": "No new-scene or unseen-style recall score established; this threshold is for this model only."
+}

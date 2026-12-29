@@ -1,0 +1,58 @@
+{
+  "task": "bike_state",
+  "detections": [
+    {
+      "label": "fallen",
+      "confidence": 0.8962245583534241,
+      "bbox": [
+        369.04,
+        350.46,
+        535.04,
+        476.49
+      ]
+    },
+    {
+      "label": "normal",
+      "confidence": 0.7757524847984314,
+      "bbox": [
+        131.64,
+        280.53,
+        249.78,
+        436.69
+      ]
+    },
+    {
+      "label": "normal",
+      "confidence": 0.7180541753768921,
+      "bbox": [
+        202.65,
+        282.55,
+        335.96,
+        447.15
+      ]
+    }
+  ],
+  "counts": {
+    "fallen": 1,
+    "normal": 2
+  },
+  "elapsed_s": 0.14330927999981213,
+  "independent_accuracy_established": false,
+  "status_counts": {
+    "normal": 2,
+    "fallen": 1,
+    "uncertain": 0
+  },
+  "state_conflict_handling": "near_concentric_contained_boxes_merged_conflicting_states_return_uncertain",
+  "model_directory": "/home/mowen/newznzc_ws/vision_training/models/bike_state/20261116_182202_sgg_xhx8",
+  "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261116_151640_m7xqcgb1/images/00011_20261116_152006_559347.png",
+  "source_sha256": "8a931ed612d6a479b4e9d9ccc904d77da859864dd9f1e352e5fe93016af0c398",
+  "expected_counts": {
+    "normal": 2,
+    "fallen": 1,
+    "uncertain": 0
+  },
+  "counts_match": true,
+  "scope": "training_correction_application_replay_not_independent_test",
+  "source_image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261116_151640_m7xqcgb1/images/00011_20261116_152006_559347.png"
+}

@@ -1,0 +1,57 @@
+{
+  "task": "bike_state",
+  "detections": [
+    {
+      "label": "normal",
+      "confidence": 0.9453340768814087,
+      "bbox": [
+        102.15,
+        303.22,
+        193.99,
+        396.21
+      ]
+    },
+    {
+      "label": "normal",
+      "confidence": 0.9195654392242432,
+      "bbox": [
+        378.29,
+        290.18,
+        477.22,
+        436.64
+      ]
+    },
+    {
+      "label": "normal",
+      "confidence": 0.9158414006233215,
+      "bbox": [
+        207.65,
+        295.31,
+        311.91,
+        406.58
+      ]
+    }
+  ],
+  "counts": {
+    "normal": 3
+  },
+  "elapsed_s": 0.13865947300291737,
+  "independent_accuracy_established": false,
+  "status_counts": {
+    "normal": 3,
+    "fallen": 0,
+    "uncertain": 0
+  },
+  "state_conflict_handling": "near_concentric_contained_boxes_merged_conflicting_states_return_uncertain",
+  "model_directory": "/home/mowen/newznzc_ws/vision_training/models/bike_state/20261116_182202_sgg_xhx8",
+  "image": "/home/mowen/newznzc_ws/vision_training/checks/bike_state/20261116_181019_jtcgjvu1/0001_181025_957775_raw.png",
+  "source_sha256": "b28ab460afcb14f2fb2e2505244db36334975b4f01814b7df244733a08815fdf",
+  "expected_counts": {
+    "normal": 3,
+    "fallen": 0,
+    "uncertain": 0
+  },
+  "counts_match": true,
+  "scope": "training_correction_application_replay_not_independent_test",
+  "source_image": "/home/mowen/newznzc_ws/vision_training/checks/bike_state/20261116_181019_jtcgjvu1/0001_181025_957775_raw.png"
+}
