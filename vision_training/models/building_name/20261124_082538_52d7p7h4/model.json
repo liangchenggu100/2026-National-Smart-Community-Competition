@@ -1,0 +1,83 @@
+{
+  "names": [
+    "天悦大厦",
+    "明辉大厦",
+    "星河大厦",
+    "金茂大厦",
+    "华盛大厦",
+    "瑞丰大厦",
+    "嘉禾大厦",
+    "恒安大厦",
+    "宏远大厦",
+    "华府大厦",
+    "云鼎大厦",
+    "盛景大厦",
+    "锦程大厦",
+    "启明大厦",
+    "鸿瑞大厦",
+    "嘉和大厦",
+    "华鑫大厦",
+    "锦华大厦",
+    "锦绣大厦",
+    "华庭大厦",
+    "瑞景大厦",
+    "金辉大厦",
+    "宏泰大厦",
+    "云锦大厦"
+  ],
+  "input_size": [
+    112,
+    36
+  ],
+  "minimum_score": 0.65,
+  "minimum_margin": 0.25,
+  "annotations": "/home/mowen/newznzc_ws/vision_training/annotations/building_names_20261123/annotations.json",
+  "annotations_sha256": "d2d65fcf1ce787e8d0a5d18700040ea3b0e15794274305a0ee27e29e3495386a",
+  "observations": {
+    "恒安大厦": 9,
+    "嘉禾大厦": 7,
+    "华府大厦": 4,
+    "盛景大厦": 7,
+    "明辉大厦": 6,
+    "星河大厦": 8,
+    "华盛大厦": 10,
+    "天悦大厦": 8,
+    "瑞丰大厦": 8,
+    "金茂大厦": 9,
+    "宏远大厦": 11,
+    "锦程大厦": 6,
+    "启明大厦": 7,
+    "华鑫大厦": 6,
+    "嘉和大厦": 10,
+    "鸿瑞大厦": 9,
+    "锦华大厦": 12,
+    "云鼎大厦": 9,
+    "瑞景大厦": 5,
+    "宏泰大厦": 7,
+    "锦绣大厦": 8,
+    "金辉大厦": 7,
+    "华庭大厦": 10,
+    "云锦大厦": 12
+  },
+  "images": 195,
+  "training_crops": 1768,
+  "epochs": 15,
+  "corrections": [
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/runs/20261124_073633/raw/006_building_A_0.jpg",
+      "sha256": "82f6d446e455cc772bf9d56be09483c91431d24497f63b7b03c337053b0109fe",
+      "building_name": "嘉禾大厦"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/runs/20261124_073633/raw/008_building_C_0.jpg",
+      "sha256": "8eb98f5ab34ba21409442cbc946d970c190b2b97f9cdb2696101ef4aef917cba",
+      "building_name": "金辉大厦"
+    }
+  ],
+  "field_review": "/home/mowen/newznzc_ws/vision_training/annotations/building_names_20261123/name_review_20261124_field.json",
+  "resumed_from": "/home/mowen/newznzc_ws/vision_training/models/building_name/20261123_204308_r0thw620",
+  "manual_box_replay_correct": 195,
+  "max_reload_logit_error": 0.0,
+  "elapsed_s": 64.90242024000054,
+  "independent_test": false
+}

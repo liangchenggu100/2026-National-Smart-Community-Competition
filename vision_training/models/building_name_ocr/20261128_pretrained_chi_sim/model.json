@@ -1,0 +1,16 @@
+{
+  "format": "building_name_chinese_ocr_v1",
+  "backend": "tesseract_lstm_chi_sim",
+  "traineddata": "/usr/share/tesseract-ocr/4.00/tessdata/chi_sim.traineddata",
+  "traineddata_sha256": "a5fcb6f0db1e1d6d8522f39db4e848f05984669172e584e8d76b6b3141e1f730",
+  "han_characters_in_installed_vocabulary": 3899,
+  "prefix": "any two observed Han characters; no building name list",
+  "suffix": "大厦; must be read from the image",
+  "minimum_score": 0.8,
+  "ocr_timeout_s": 1.2,
+  "required_variant_votes": 2,
+  "status": "pretrained_reference_candidate",
+  "trained_in_this_task": false,
+  "official_primary_school_character_list_verified": false,
+  "note": "Uses existing general Chinese OCR weights, not a newly trained or field-accepted model."
+}

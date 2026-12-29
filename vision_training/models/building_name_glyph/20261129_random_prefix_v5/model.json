@@ -1,0 +1,55 @@
+{
+  "format": "building_name_han_glyph_v1",
+  "character_model": "/home/mowen/newznzc_ws/vision_training/models/building_characters/20261128_common_han_sc_v2",
+  "prefix_characters": 2,
+  "suffix": "大厦",
+  "output_first_candidate": true,
+  "minimum_suffix_similarity": 0.72,
+  "dictionary_name_matching": false,
+  "score_is_probability": false,
+  "status": "selected_default_offline_development_replay_field_pending",
+  "training_in_this_change": false,
+  "deployment": "candidate_not_default",
+  "ocr_refinement": {
+    "enabled": true,
+    "ambiguous_margin": 0.04,
+    "timeout_s": 0.3,
+    "minimum_view_score": 0.45,
+    "minimum_best_view_score": 0.65,
+    "minimum_glyph_similarity": 0.8,
+    "maximum_glyph_gap": 0.05,
+    "traineddata": "/usr/share/tesseract-ocr/4.00/tessdata/chi_sim.traineddata",
+    "crop_consensus": {
+      "enabled": true,
+      "minimum_line_score": 0.48,
+      "minimum_votes": 3,
+      "minimum_similarity": 0.82,
+      "minimum_gain": 0.01
+    }
+  },
+  "leading_crop_refinement": {
+    "enabled": true,
+    "minimum_similarity": 0.8,
+    "minimum_gain": 0.03,
+    "minimum_margin": 0.015
+  },
+  "evaluations": {
+    "saved_development_images": 88,
+    "previous_correct": 86,
+    "candidate_correct": 87,
+    "regressions": 0,
+    "fire_counts_unchanged": 88,
+    "random_synthetic_combinations": 32,
+    "random_synthetic_correct": 32,
+    "mission_style_three_frame_jobs": 3,
+    "mission_style_jobs_correct": 3,
+    "mission_style_fire_counts_consistent": 3,
+    "mission_style_max_seconds_4_repetitions": 2.6126,
+    "ocr_timeout_s": 0.3,
+    "field_validation": false,
+    "mission_style_median_seconds_4_repetitions": 2.2576,
+    "mission_style_latency_target_2_5s_met_in_all_repetitions": false
+  },
+  "verification_report": "/home/mowen/newznzc_ws/vision_training/checks/building_random_characters_20261128/existing_characters_refine_20261128/field_evaluation.json",
+  "character_inventory_count": 3899
+}

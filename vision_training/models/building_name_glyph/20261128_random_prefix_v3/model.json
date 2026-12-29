@@ -1,0 +1,31 @@
+{
+  "format": "building_name_han_glyph_v1",
+  "character_model": "/home/mowen/newznzc_ws/vision_training/models/building_characters/20261128_common_han_sc_v2",
+  "prefix_characters": 2,
+  "suffix": "大厦",
+  "output_first_candidate": true,
+  "minimum_suffix_similarity": 0.72,
+  "dictionary_name_matching": false,
+  "score_is_probability": false,
+  "status": "selected_default_offline_replay_not_field_accepted",
+  "training_in_this_change": false,
+  "deployment": "selected_by_latest_building_fire_reader",
+  "evaluations": {
+    "same_capture_frames_correct": 6,
+    "same_capture_frames_total": 6,
+    "historical_development_correct": 72,
+    "historical_development_total": 76,
+    "not_independent_field_acceptance": true
+  },
+  "ocr_refinement": {
+    "enabled": true,
+    "ambiguous_margin": 0.04,
+    "timeout_s": 0.6,
+    "minimum_view_score": 0.45,
+    "minimum_best_view_score": 0.65,
+    "minimum_glyph_similarity": 0.8,
+    "maximum_glyph_gap": 0.05,
+    "traineddata": "/usr/share/tesseract-ocr/4.00/tessdata/chi_sim.traineddata"
+  },
+  "verification_report": "/home/mowen/newznzc_ws/vision_training/checks/building_random_characters_20261128/optimization/refined_full_pipeline_evaluation.json"
+}

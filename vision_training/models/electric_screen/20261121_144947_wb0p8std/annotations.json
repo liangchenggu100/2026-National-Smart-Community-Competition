@@ -1,0 +1,698 @@
+{
+  "format": "independent_detection_boxes_v1",
+  "task": "electric_screen",
+  "labels": [
+    "screen"
+  ],
+  "images": [
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/电表/20261119_162714_r3hjjt13/images/00001_20261119_162826_476945.png",
+      "reviewed": true,
+      "sha256": "08f1714c1a080a7b4c14459d98d369417e26a579fdc090c05fb4f645cc8c2ca5",
+      "width": 640,
+      "height": 480,
+      "objects": [
+        {
+          "label": "screen",
+          "bbox": [
+            310,
+            218,
+            405,
+            271
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/电表/20261119_162714_r3hjjt13/images/00002_20261119_162845_189519.png",
+      "reviewed": true,
+      "sha256": "dcecf637fb4737246dae44635d706b11b1a810f4430aedb1ed581f4572b4679f",
+      "width": 640,
+      "height": 480,
+      "objects": [
+        {
+          "label": "screen",
+          "bbox": [
+            440,
+            210,
+            545,
+            259
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/电表/20261119_162714_r3hjjt13/images/00003_20261119_162932_922174.png",
+      "reviewed": true,
+      "sha256": "233972ba27b8955433de3ac4009195b27996d8cb18b7b0ff92587d7b8a383f7b",
+      "width": 640,
+      "height": 480,
+      "objects": [
+        {
+          "label": "screen",
+          "bbox": [
+            343,
+            183,
+            457,
+            243
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/电表/20261119_162714_r3hjjt13/images/00004_20261119_163006_223606.png",
+      "reviewed": true,
+      "sha256": "c802680f6c29325f9cf5ea5a3c6e67955dbaf9ed349ef530b0b786edad27cbf1",
+      "width": 640,
+      "height": 480,
+      "objects": [
+        {
+          "label": "screen",
+          "bbox": [
+            200,
+            195,
+            297,
+            258
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/电表/20261119_162714_r3hjjt13/images/00005_20261119_163014_321374.png",
+      "reviewed": true,
+      "sha256": "595615568e578539024330c33288f728e4863bf552861b67db1416acf9407406",
+      "width": 640,
+      "height": 480,
+      "objects": [
+        {
+          "label": "screen",
+          "bbox": [
+            443,
+            130,
+            599,
+            221
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/电表/20261119_162714_r3hjjt13/images/00006_20261119_163140_337971.png",
+      "reviewed": true,
+      "sha256": "9b129ba6915b3a61e4733a7e7e2bd8941fdb2008e5afe2139bf884d7435ccf02",
+      "width": 640,
+      "height": 480,
+      "objects": [
+        {
+          "label": "screen",
+          "bbox": [
+            286,
+            168,
+            421,
+            234
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/电表/20261119_162714_r3hjjt13/images/00007_20261119_163146_381888.png",
+      "reviewed": true,
+      "sha256": "efb2ccf4039a22f476f2d8e7fd643cb294589d619bc11772e42f1bc6bba0a41b",
+      "width": 640,
+      "height": 480,
+      "objects": [
+        {
+          "label": "screen",
+          "bbox": [
+            360,
+            187,
+            472,
+            252
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/电表/20261119_162714_r3hjjt13/images/00008_20261119_163152_073634.png",
+      "reviewed": true,
+      "sha256": "8c8b079842a24f3990d28b5bb2341f494f127a4000270e3697ef75077d06337d",
+      "width": 640,
+      "height": 480,
+      "objects": [
+        {
+          "label": "screen",
+          "bbox": [
+            209,
+            170,
+            361,
+            249
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/电表/20261119_162714_r3hjjt13/images/00009_20261119_163200_061354.png",
+      "reviewed": true,
+      "sha256": "8630cd33d8558d79bfd664ef211301f4a6712768c01ef486cc99249d1cf42e74",
+      "width": 640,
+      "height": 480,
+      "objects": [
+        {
+          "label": "screen",
+          "bbox": [
+            281,
+            177,
+            421,
+            252
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/电表/20261119_162714_r3hjjt13/images/00010_20261119_163503_902935.png",
+      "reviewed": true,
+      "sha256": "63bc7028c1d5d25e4c7811e09e60ffecc2f3bc0614c4e4a62481bef0d91b32d7",
+      "width": 640,
+      "height": 480,
+      "objects": [
+        {
+          "label": "screen",
+          "bbox": [
+            265,
+            170,
+            413,
+            244
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/电表/20261119_162714_r3hjjt13/images/00011_20261119_163605_212028.png",
+      "reviewed": true,
+      "sha256": "e87623c26bda0f096340073d18aac9cba6a800d3e84e099d6bd5175663b24e1f",
+      "width": 640,
+      "height": 480,
+      "objects": [
+        {
+          "label": "screen",
+          "bbox": [
+            417,
+            186,
+            542,
+            261
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/电表/20261119_162714_r3hjjt13/images/00012_20261119_163610_173408.png",
+      "reviewed": true,
+      "sha256": "534a39274dbe044fb8049c3f2cb56470864a3c304c04f9201849045fbcf851df",
+      "width": 640,
+      "height": 480,
+      "objects": [
+        {
+          "label": "screen",
+          "bbox": [
+            246,
+            177,
+            357,
+            259
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/电表/20261119_162714_r3hjjt13/images/00013_20261119_163705_070874.png",
+      "reviewed": true,
+      "sha256": "ff4348c6d89ca836e3d091b65d3c61bd8c42a7161097fb9f8d0f95d75fc1d051",
+      "width": 640,
+      "height": 480,
+      "objects": [
+        {
+          "label": "screen",
+          "bbox": [
+            244,
+            175,
+            365,
+            231
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/电表/20261119_162714_r3hjjt13/images/00014_20261119_163746_032458.png",
+      "reviewed": true,
+      "sha256": "6c33c9d4d33498a0213ab0e038f63cbd3e903a976aaae1642ba3367e28cc844f",
+      "width": 640,
+      "height": 480,
+      "objects": [
+        {
+          "label": "screen",
+          "bbox": [
+            257,
+            177,
+            374,
+            243
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/电表/20261119_162714_r3hjjt13/images/00015_20261119_163753_403863.png",
+      "reviewed": true,
+      "sha256": "f20a73fc17208beba0599e98a2811ac2605fa511204fa7951a9a81341b3baae5",
+      "width": 640,
+      "height": 480,
+      "objects": [
+        {
+          "label": "screen",
+          "bbox": [
+            414,
+            174,
+            550,
+            235
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/电表/20261119_162714_r3hjjt13/images/00016_20261119_163757_676191.png",
+      "reviewed": true,
+      "sha256": "8d03a9d8d6d4d1ede2505a96db9f68be83d5e97456bf4b48586e554b3d13a1b8",
+      "width": 640,
+      "height": 480,
+      "objects": [
+        {
+          "label": "screen",
+          "bbox": [
+            272,
+            150,
+            421,
+            232
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/电表/20261119_162714_r3hjjt13/images/00017_20261119_163807_569334.png",
+      "reviewed": true,
+      "sha256": "6b1880ae83b3ee35ea57c2bbad47d9c008caff3e69c32d590f8b4d2267092537",
+      "width": 640,
+      "height": 480,
+      "objects": [
+        {
+          "label": "screen",
+          "bbox": [
+            299,
+            128,
+            476,
+            210
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/电表/20261119_162714_r3hjjt13/images/00018_20261119_163824_940255.png",
+      "reviewed": true,
+      "sha256": "cb245823ae1ed05a17b44aa4f9efc2d768b7f0e748680b5c7cd05a567ae34742",
+      "width": 640,
+      "height": 480,
+      "objects": [
+        {
+          "label": "screen",
+          "bbox": [
+            169,
+            121,
+            347,
+            225
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/电表/20261119_162714_r3hjjt13/images/00019_20261119_163848_065316.png",
+      "reviewed": true,
+      "sha256": "ef4ecfa781c7af6f8d99da51aa7a40c34f030d592898967693a006bbc0a80197",
+      "width": 640,
+      "height": 480,
+      "objects": [
+        {
+          "label": "screen",
+          "bbox": [
+            312,
+            170,
+            443,
+            232
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/电表/20261119_162714_r3hjjt13/images/00020_20261119_163854_966860.png",
+      "reviewed": true,
+      "sha256": "07a64dec3d3ebcd8ed6b878e2e62a826ecc8b7d930ff59c682fe815d531419fd",
+      "width": 640,
+      "height": 480,
+      "objects": [
+        {
+          "label": "screen",
+          "bbox": [
+            428,
+            187,
+            537,
+            234
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/电表/20261121_132553_fe066eyr/images/00001_20261121_132617_812434.png",
+      "reviewed": true,
+      "sha256": "9d050a9bb0af75ac6371763393635f7db995101e0f13215baaf5651c3aca41c8",
+      "width": 640,
+      "height": 480,
+      "objects": [
+        {
+          "label": "screen",
+          "bbox": [
+            335,
+            169,
+            471,
+            231
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/电表/20261121_132553_fe066eyr/images/00002_20261121_132620_889640.png",
+      "reviewed": true,
+      "sha256": "13c11ae30b80281266f3fd0a5ffa6d01f8685e2f412cb7861cfaee4fa76a71ca",
+      "width": 640,
+      "height": 480,
+      "objects": [
+        {
+          "label": "screen",
+          "bbox": [
+            102,
+            166,
+            235,
+            249
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/电表/20261121_132553_fe066eyr/images/00003_20261121_132709_666844.png",
+      "reviewed": true,
+      "sha256": "7cb871e074df8127f017db3147318bf5fb126799d282971d4ba51a23eadaa4e4",
+      "width": 640,
+      "height": 480,
+      "objects": [
+        {
+          "label": "screen",
+          "bbox": [
+            342,
+            161,
+            479,
+            225
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/电表/20261121_132553_fe066eyr/images/00004_20261121_132713_627140.png",
+      "reviewed": true,
+      "sha256": "0980f7efe4d26104346a4a7aed27fa26b8c0f2b6f7806c2d23082fb4a202315f",
+      "width": 640,
+      "height": 480,
+      "objects": [
+        {
+          "label": "screen",
+          "bbox": [
+            341,
+            160,
+            479,
+            228
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/电表/20261121_132553_fe066eyr/images/00005_20261121_132718_451315.png",
+      "reviewed": true,
+      "sha256": "0fd697920db9ffc7950514410ca804eff9ec50ef762fae5c705587cadafaff25",
+      "width": 640,
+      "height": 480,
+      "objects": [
+        {
+          "label": "screen",
+          "bbox": [
+            453,
+            150,
+            618,
+            222
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/电表/20261121_132553_fe066eyr/images/00006_20261121_132815_697522.png",
+      "reviewed": true,
+      "sha256": "3fac380ad761661c8901fdc98c02520b40f7d5a5dd8c3b19a82c563ab77462a4",
+      "width": 640,
+      "height": 480,
+      "objects": [
+        {
+          "label": "screen",
+          "bbox": [
+            188,
+            160,
+            302,
+            250
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/电表/20261121_132553_fe066eyr/images/00007_20261121_132902_403191.png",
+      "reviewed": true,
+      "sha256": "16866b94a839ff4eeafc6c15f28392ccf1cb9035b1002503438dded3fe2bec38",
+      "width": 640,
+      "height": 480,
+      "objects": [
+        {
+          "label": "screen",
+          "bbox": [
+            302,
+            166,
+            445,
+            231
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/电表/20261121_132553_fe066eyr/images/00008_20261121_132913_849517.png",
+      "reviewed": true,
+      "sha256": "a72e955c05c650368694c3dbc7c68c6983db953683fe51ac621174caf995fad7",
+      "width": 640,
+      "height": 480,
+      "objects": [
+        {
+          "label": "screen",
+          "bbox": [
+            426,
+            188,
+            543,
+            244
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/电表/20261121_132553_fe066eyr/images/00009_20261121_132926_326901.png",
+      "reviewed": true,
+      "sha256": "15b7fcd15ccaf18902b4f2730ee62f2af45dc1cfce0683cc8694babdb910a090",
+      "width": 640,
+      "height": 480,
+      "objects": [
+        {
+          "label": "screen",
+          "bbox": [
+            225,
+            146,
+            370,
+            243
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/电表/20261121_132553_fe066eyr/images/00010_20261121_132950_002460.png",
+      "reviewed": true,
+      "sha256": "dfd100f0a06af0ae028c22f05b7cc1b83c2154129caea1fa3d428bd2a9c200e3",
+      "width": 640,
+      "height": 480,
+      "objects": [
+        {
+          "label": "screen",
+          "bbox": [
+            130,
+            160,
+            274,
+            236
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/电表/20261121_132553_fe066eyr/images/00011_20261121_132953_998647.png",
+      "reviewed": true,
+      "sha256": "49482e1e19cce524a29ce9a0cd251c5e5f9b9a7be602acb6b524611d55c8052c",
+      "width": 640,
+      "height": 480,
+      "objects": [
+        {
+          "label": "screen",
+          "bbox": [
+            295,
+            142,
+            455,
+            221
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/电表/20261121_132553_fe066eyr/images/00012_20261121_132958_858373.png",
+      "reviewed": true,
+      "sha256": "ff5256d275ccdbb3e34cc1bef46d49ac533c2a3fb5d10bcaa6f7ae3e02548dd9",
+      "width": 640,
+      "height": 480,
+      "objects": [
+        {
+          "label": "screen",
+          "bbox": [
+            401,
+            115,
+            556,
+            205
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/电表/20261121_132553_fe066eyr/images/00013_20261121_133023_753778.png",
+      "reviewed": true,
+      "sha256": "094fa086268d2affecfda70304a8db8c7d315732fd4aac0b73a50f4df083b689",
+      "width": 640,
+      "height": 480,
+      "objects": [
+        {
+          "label": "screen",
+          "bbox": [
+            266,
+            108,
+            436,
+            199
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/电表/20261121_132553_fe066eyr/images/00014_20261121_133031_697822.png",
+      "reviewed": true,
+      "sha256": "60ff8f05787f1176d8c8059acf3d7daf2c59c44f2e494134702df48c4b3129e9",
+      "width": 640,
+      "height": 480,
+      "objects": [
+        {
+          "label": "screen",
+          "bbox": [
+            306,
+            150,
+            430,
+            222
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/电表/20261121_132553_fe066eyr/images/00015_20261121_133038_131230.png",
+      "reviewed": true,
+      "sha256": "056bbaba1b3b78708aeceb07a86e41e032ec44bd2cb0b782b6ee84656f6af348",
+      "width": 640,
+      "height": 480,
+      "objects": [
+        {
+          "label": "screen",
+          "bbox": [
+            259,
+            112,
+            403,
+            214
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/电表/20261121_132553_fe066eyr/images/00016_20261121_133055_432573.png",
+      "reviewed": true,
+      "sha256": "a4718ff791c7ef7e354a18cc9e86e015b6041e529a47f236331a27c732ab78c6",
+      "width": 640,
+      "height": 480,
+      "objects": [
+        {
+          "label": "screen",
+          "bbox": [
+            333,
+            101,
+            530,
+            204
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/电表/20261121_132553_fe066eyr/images/00017_20261121_133112_193547.png",
+      "reviewed": true,
+      "sha256": "bc5f7f12506fb8dc51730dcb0d16abe7bb581e487a790af4eea1c2fae83007a7",
+      "width": 640,
+      "height": 480,
+      "objects": [
+        {
+          "label": "screen",
+          "bbox": [
+            314,
+            150,
+            465,
+            213
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/电表/20261121_132553_fe066eyr/images/00018_20261121_133120_578980.png",
+      "reviewed": true,
+      "sha256": "6774ec8136f9d376812b083943148270d50aa70456b45fc2611cd7fcb439f039",
+      "width": 640,
+      "height": 480,
+      "objects": [
+        {
+          "label": "screen",
+          "bbox": [
+            399,
+            145,
+            545,
+            222
+          ]
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "仅包含一种电表外观和两个采集场次。",
+    "标注框对应OCR使用的数字显示区域，不是整台电表。",
+    "当前无无电表/无屏幕负样本；检测结果仅作开发候选。"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "format": "building_name_han_glyph_v1",
+  "character_model": "/home/mowen/newznzc_ws/vision_training/models/building_characters/20261128_multiscale_v3",
+  "prefix_characters": 2,
+  "suffix": "大厦",
+  "output_first_candidate": true,
+  "minimum_suffix_similarity": 0.72,
+  "dictionary_name_matching": false,
+  "score_is_probability": false,
+  "status": "candidate",
+  "training_in_this_change": false,
+  "localization_font_count": 4
+}

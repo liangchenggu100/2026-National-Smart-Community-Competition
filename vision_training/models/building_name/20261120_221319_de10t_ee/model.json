@@ -1,0 +1,98 @@
+{
+  "names": [
+    "天悦大厦",
+    "明辉大厦",
+    "星河大厦",
+    "金茂大厦",
+    "华盛大厦",
+    "瑞丰大厦",
+    "嘉禾大厦",
+    "恒安大厦",
+    "宏远大厦",
+    "华府大厦",
+    "云鼎大厦",
+    "盛景大厦",
+    "锦程大厦",
+    "启明大厦",
+    "鸿瑞大厦",
+    "嘉和大厦",
+    "华鑫大厦",
+    "锦华大厦",
+    "锦绣大厦",
+    "华庭大厦",
+    "瑞景大厦",
+    "金辉大厦",
+    "宏泰大厦",
+    "云锦大厦"
+  ],
+  "input_size": [
+    112,
+    36
+  ],
+  "minimum_score": 0.65,
+  "minimum_margin": 0.25,
+  "annotations": "/home/mowen/newznzc_ws/vision_training/annotations/building_fire_ABC_20261120/annotations.json",
+  "annotations_sha256": "ad5cc68072aa07d6f9a9f338510ed916cda09a9b183d7ab46eb1a17f9cbd66a8",
+  "observations": {
+    "恒安大厦": 4,
+    "嘉禾大厦": 3,
+    "华府大厦": 3,
+    "盛景大厦": 2,
+    "明辉大厦": 1,
+    "星河大厦": 3,
+    "华盛大厦": 4,
+    "天悦大厦": 3,
+    "瑞丰大厦": 3,
+    "金茂大厦": 3,
+    "宏远大厦": 5,
+    "锦程大厦": 2,
+    "启明大厦": 3,
+    "华鑫大厦": 2,
+    "嘉和大厦": 3,
+    "鸿瑞大厦": 2,
+    "锦华大厦": 5,
+    "云鼎大厦": 4,
+    "瑞景大厦": 1,
+    "宏泰大厦": 3,
+    "锦绣大厦": 4,
+    "金辉大厦": 3,
+    "华庭大厦": 3,
+    "云锦大厦": 7
+  },
+  "images": 76,
+  "training_crops": 1882,
+  "epochs": 15,
+  "corrections": [
+    {
+      "image": "/home/mowen/newznzc_ws/vision_training/checks/building_fire/20261120_220121_0djln9qg/0001_220205_292397_raw.png",
+      "sha256": "344eb37ff806b3dab276f100556143b8a3a749d557bc5abb7c495da2dbf27bd5",
+      "building_name": "金茂大厦"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/vision_training/checks/building_fire/20261120_220121_0djln9qg/0003_220242_810684_raw.png",
+      "sha256": "6766afa6dd3f69392552e361e9ca0f3224fb68f3cf635f28c7dfd0646e5d0607",
+      "building_name": "金茂大厦"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/vision_training/checks/building_fire/20261120_220121_0djln9qg/0005_220316_510329_raw.png",
+      "sha256": "39df2bbe961a4b13488effeb8de3f9e0fa33821985ae2793f6bad5fd3dc9f2c0",
+      "building_name": "云锦大厦"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/vision_training/checks/building_fire/20261120_220121_0djln9qg/0008_220442_106525_raw.png",
+      "sha256": "e6cc4fdf407df77ee988791756213e9ccd93d575b0e7c7432481ce3fd5ae8fa0",
+      "building_name": "瑞丰大厦"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/vision_training/checks/building_fire/20261120_220121_0djln9qg/0009_220513_493790_raw.png",
+      "sha256": "d9b68b97c7ad454453b58beee2a862f247928894ab32e791ced9b819680c9eac",
+      "building_name": "瑞丰大厦"
+    }
+  ],
+  "field_review": "/home/mowen/newznzc_ws/vision_training/annotations/building_name_live_20261120/annotations.json",
+  "resumed_from": "/home/mowen/newznzc_ws/vision_training/models/building_name/20261120_135035_38ulusdd",
+  "manual_box_replay_correct": 76,
+  "max_reload_logit_error": 0.0,
+  "elapsed_s": 52.23664714999995,
+  "independent_test": false
+}
