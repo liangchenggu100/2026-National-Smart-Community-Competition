@@ -1,0 +1,904 @@
+{
+  "scope": "2 views per group held out from crop training; same physical stickers and capture sessions",
+  "counts": {
+    "bin_type": {
+      "correct": 48,
+      "expected": 48,
+      "rejected": 0
+    },
+    "lid_state_observed": {
+      "correct": 48,
+      "expected": 48,
+      "rejected": 0
+    },
+    "waste_name": {
+      "correct": 48,
+      "expected": 51,
+      "rejected": 3
+    }
+  },
+  "results": [
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_205135_hanct053/images/00004_20261121_210203_321392.png",
+      "attribute": "bin_type",
+      "expected": "hazardous_bin",
+      "predicted": "hazardous_bin"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_205135_hanct053/images/00004_20261121_210203_321392.png",
+      "attribute": "lid_state_observed",
+      "expected": "open",
+      "predicted": "open"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_205135_hanct053/images/00004_20261121_210203_321392.png",
+      "attribute": "waste_name",
+      "expected": "纽扣电池",
+      "predicted": "纽扣电池"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_205135_hanct053/images/00004_20261121_210203_321392.png",
+      "attribute": "bin_type",
+      "expected": "recyclable_bin",
+      "predicted": "recyclable_bin"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_205135_hanct053/images/00004_20261121_210203_321392.png",
+      "attribute": "lid_state_observed",
+      "expected": "open",
+      "predicted": "open"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_205135_hanct053/images/00004_20261121_210203_321392.png",
+      "attribute": "waste_name",
+      "expected": "塑料瓶",
+      "predicted": "塑料瓶"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_205135_hanct053/images/00004_20261121_210203_321392.png",
+      "attribute": "bin_type",
+      "expected": "kitchen_bin",
+      "predicted": "kitchen_bin"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_205135_hanct053/images/00004_20261121_210203_321392.png",
+      "attribute": "lid_state_observed",
+      "expected": "closed",
+      "predicted": "closed"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_205135_hanct053/images/00004_20261121_210203_321392.png",
+      "attribute": "waste_name",
+      "expected": "果核",
+      "predicted": "果核"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_205135_hanct053/images/00004_20261121_210203_321392.png",
+      "attribute": "bin_type",
+      "expected": "other_bin",
+      "predicted": "other_bin"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_205135_hanct053/images/00004_20261121_210203_321392.png",
+      "attribute": "lid_state_observed",
+      "expected": "closed",
+      "predicted": "closed"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_205135_hanct053/images/00004_20261121_210203_321392.png",
+      "attribute": "waste_name",
+      "expected": "烟头",
+      "predicted": "烟头"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_205135_hanct053/images/00008_20261121_210316_440447.png",
+      "attribute": "bin_type",
+      "expected": "other_bin",
+      "predicted": "other_bin"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_205135_hanct053/images/00008_20261121_210316_440447.png",
+      "attribute": "lid_state_observed",
+      "expected": "open",
+      "predicted": "open"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_205135_hanct053/images/00008_20261121_210316_440447.png",
+      "attribute": "waste_name",
+      "expected": "烟头",
+      "predicted": "烟头"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_205135_hanct053/images/00008_20261121_210316_440447.png",
+      "attribute": "bin_type",
+      "expected": "recyclable_bin",
+      "predicted": "recyclable_bin"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_205135_hanct053/images/00008_20261121_210316_440447.png",
+      "attribute": "lid_state_observed",
+      "expected": "closed",
+      "predicted": "closed"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_205135_hanct053/images/00008_20261121_210316_440447.png",
+      "attribute": "waste_name",
+      "expected": "塑料瓶",
+      "predicted": "塑料瓶"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_205135_hanct053/images/00008_20261121_210316_440447.png",
+      "attribute": "bin_type",
+      "expected": "kitchen_bin",
+      "predicted": "kitchen_bin"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_205135_hanct053/images/00008_20261121_210316_440447.png",
+      "attribute": "lid_state_observed",
+      "expected": "open",
+      "predicted": "open"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_205135_hanct053/images/00008_20261121_210316_440447.png",
+      "attribute": "waste_name",
+      "expected": "果核",
+      "predicted": "果核"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_205135_hanct053/images/00008_20261121_210316_440447.png",
+      "attribute": "bin_type",
+      "expected": "hazardous_bin",
+      "predicted": "hazardous_bin"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_205135_hanct053/images/00008_20261121_210316_440447.png",
+      "attribute": "lid_state_observed",
+      "expected": "closed",
+      "predicted": "closed"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_205135_hanct053/images/00008_20261121_210316_440447.png",
+      "attribute": "waste_name",
+      "expected": "纽扣电池",
+      "predicted": "纽扣电池"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_222653__33orjxg/images/00004_20261121_222851_326886.png",
+      "attribute": "bin_type",
+      "expected": "recyclable_bin",
+      "predicted": "recyclable_bin"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_222653__33orjxg/images/00004_20261121_222851_326886.png",
+      "attribute": "lid_state_observed",
+      "expected": "open",
+      "predicted": "open"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_222653__33orjxg/images/00004_20261121_222851_326886.png",
+      "attribute": "waste_name",
+      "expected": "报纸/纸张",
+      "predicted": "报纸/纸张"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_222653__33orjxg/images/00004_20261121_222851_326886.png",
+      "attribute": "bin_type",
+      "expected": "hazardous_bin",
+      "predicted": "hazardous_bin"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_222653__33orjxg/images/00004_20261121_222851_326886.png",
+      "attribute": "lid_state_observed",
+      "expected": "closed",
+      "predicted": "closed"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_222653__33orjxg/images/00004_20261121_222851_326886.png",
+      "attribute": "waste_name",
+      "expected": "荧光灯",
+      "predicted": "荧光灯"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_222653__33orjxg/images/00004_20261121_222851_326886.png",
+      "attribute": "bin_type",
+      "expected": "other_bin",
+      "predicted": "other_bin"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_222653__33orjxg/images/00004_20261121_222851_326886.png",
+      "attribute": "lid_state_observed",
+      "expected": "closed",
+      "predicted": "closed"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_222653__33orjxg/images/00004_20261121_222851_326886.png",
+      "attribute": "waste_name",
+      "expected": "用过纸巾",
+      "predicted": "用过纸巾"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_222653__33orjxg/images/00004_20261121_222851_326886.png",
+      "attribute": "bin_type",
+      "expected": "kitchen_bin",
+      "predicted": "kitchen_bin"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_222653__33orjxg/images/00004_20261121_222851_326886.png",
+      "attribute": "lid_state_observed",
+      "expected": "open",
+      "predicted": "open"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_222653__33orjxg/images/00004_20261121_222851_326886.png",
+      "attribute": "waste_name",
+      "expected": "鱼骨",
+      "predicted": "鱼骨"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_222653__33orjxg/images/00008_20261121_222930_621513.png",
+      "attribute": "bin_type",
+      "expected": "recyclable_bin",
+      "predicted": "recyclable_bin"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_222653__33orjxg/images/00008_20261121_222930_621513.png",
+      "attribute": "lid_state_observed",
+      "expected": "closed",
+      "predicted": "closed"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_222653__33orjxg/images/00008_20261121_222930_621513.png",
+      "attribute": "waste_name",
+      "expected": "报纸/纸张",
+      "predicted": "报纸/纸张"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_222653__33orjxg/images/00008_20261121_222930_621513.png",
+      "attribute": "bin_type",
+      "expected": "hazardous_bin",
+      "predicted": "hazardous_bin"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_222653__33orjxg/images/00008_20261121_222930_621513.png",
+      "attribute": "lid_state_observed",
+      "expected": "open",
+      "predicted": "open"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_222653__33orjxg/images/00008_20261121_222930_621513.png",
+      "attribute": "waste_name",
+      "expected": "荧光灯",
+      "predicted": "荧光灯"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_222653__33orjxg/images/00008_20261121_222930_621513.png",
+      "attribute": "bin_type",
+      "expected": "other_bin",
+      "predicted": "other_bin"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_222653__33orjxg/images/00008_20261121_222930_621513.png",
+      "attribute": "lid_state_observed",
+      "expected": "open",
+      "predicted": "open"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_222653__33orjxg/images/00008_20261121_222930_621513.png",
+      "attribute": "waste_name",
+      "expected": "用过纸巾",
+      "predicted": "用过纸巾"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_222653__33orjxg/images/00008_20261121_222930_621513.png",
+      "attribute": "bin_type",
+      "expected": "kitchen_bin",
+      "predicted": "kitchen_bin"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_222653__33orjxg/images/00008_20261121_222930_621513.png",
+      "attribute": "lid_state_observed",
+      "expected": "closed",
+      "predicted": "closed"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_222653__33orjxg/images/00008_20261121_222930_621513.png",
+      "attribute": "waste_name",
+      "expected": "鱼骨",
+      "predicted": "鱼骨"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_223135_1_for3x2/images/00004_20261121_223332_535893.png",
+      "attribute": "bin_type",
+      "expected": "kitchen_bin",
+      "predicted": "kitchen_bin"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_223135_1_for3x2/images/00004_20261121_223332_535893.png",
+      "attribute": "lid_state_observed",
+      "expected": "closed",
+      "predicted": "closed"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_223135_1_for3x2/images/00004_20261121_223332_535893.png",
+      "attribute": "waste_name",
+      "expected": "菜叶",
+      "predicted": "菜叶"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_223135_1_for3x2/images/00004_20261121_223332_535893.png",
+      "attribute": "bin_type",
+      "expected": "other_bin",
+      "predicted": "other_bin"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_223135_1_for3x2/images/00004_20261121_223332_535893.png",
+      "attribute": "lid_state_observed",
+      "expected": "open",
+      "predicted": "open"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_223135_1_for3x2/images/00004_20261121_223332_535893.png",
+      "attribute": "waste_name",
+      "expected": "破陶瓷",
+      "predicted": "破陶瓷"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_223135_1_for3x2/images/00004_20261121_223332_535893.png",
+      "attribute": "bin_type",
+      "expected": "hazardous_bin",
+      "predicted": "hazardous_bin"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_223135_1_for3x2/images/00004_20261121_223332_535893.png",
+      "attribute": "lid_state_observed",
+      "expected": "closed",
+      "predicted": "closed"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_223135_1_for3x2/images/00004_20261121_223332_535893.png",
+      "attribute": "waste_name",
+      "expected": "废胶卷",
+      "predicted": "废胶卷"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_223135_1_for3x2/images/00004_20261121_223332_535893.png",
+      "attribute": "bin_type",
+      "expected": "recyclable_bin",
+      "predicted": "recyclable_bin"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_223135_1_for3x2/images/00004_20261121_223332_535893.png",
+      "attribute": "lid_state_observed",
+      "expected": "open",
+      "predicted": "open"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_223135_1_for3x2/images/00004_20261121_223332_535893.png",
+      "attribute": "waste_name",
+      "expected": "玻璃瓶",
+      "predicted": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_223135_1_for3x2/images/00008_20261121_223424_050203.png",
+      "attribute": "bin_type",
+      "expected": "other_bin",
+      "predicted": "other_bin"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_223135_1_for3x2/images/00008_20261121_223424_050203.png",
+      "attribute": "lid_state_observed",
+      "expected": "closed",
+      "predicted": "closed"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_223135_1_for3x2/images/00008_20261121_223424_050203.png",
+      "attribute": "waste_name",
+      "expected": "破陶瓷",
+      "predicted": "破陶瓷"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_223135_1_for3x2/images/00008_20261121_223424_050203.png",
+      "attribute": "bin_type",
+      "expected": "recyclable_bin",
+      "predicted": "recyclable_bin"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_223135_1_for3x2/images/00008_20261121_223424_050203.png",
+      "attribute": "lid_state_observed",
+      "expected": "closed",
+      "predicted": "closed"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_223135_1_for3x2/images/00008_20261121_223424_050203.png",
+      "attribute": "waste_name",
+      "expected": "玻璃瓶",
+      "predicted": "玻璃瓶"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_223135_1_for3x2/images/00008_20261121_223424_050203.png",
+      "attribute": "bin_type",
+      "expected": "hazardous_bin",
+      "predicted": "hazardous_bin"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_223135_1_for3x2/images/00008_20261121_223424_050203.png",
+      "attribute": "lid_state_observed",
+      "expected": "open",
+      "predicted": "open"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_223135_1_for3x2/images/00008_20261121_223424_050203.png",
+      "attribute": "waste_name",
+      "expected": "废胶卷",
+      "predicted": "废胶卷"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_223135_1_for3x2/images/00008_20261121_223424_050203.png",
+      "attribute": "bin_type",
+      "expected": "kitchen_bin",
+      "predicted": "kitchen_bin"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_223135_1_for3x2/images/00008_20261121_223424_050203.png",
+      "attribute": "lid_state_observed",
+      "expected": "open",
+      "predicted": "open"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_223135_1_for3x2/images/00008_20261121_223424_050203.png",
+      "attribute": "waste_name",
+      "expected": "菜叶",
+      "predicted": "菜叶"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_223536_523_l1jf/images/00004_20261121_223947_685726.png",
+      "attribute": "bin_type",
+      "expected": "hazardous_bin",
+      "predicted": "hazardous_bin"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_223536_523_l1jf/images/00004_20261121_223947_685726.png",
+      "attribute": "lid_state_observed",
+      "expected": "open",
+      "predicted": "open"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_223536_523_l1jf/images/00004_20261121_223947_685726.png",
+      "attribute": "waste_name",
+      "expected": "油漆",
+      "predicted": "油漆"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_223536_523_l1jf/images/00004_20261121_223947_685726.png",
+      "attribute": "bin_type",
+      "expected": "recyclable_bin",
+      "predicted": "recyclable_bin"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_223536_523_l1jf/images/00004_20261121_223947_685726.png",
+      "attribute": "lid_state_observed",
+      "expected": "closed",
+      "predicted": "closed"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_223536_523_l1jf/images/00004_20261121_223947_685726.png",
+      "attribute": "waste_name",
+      "expected": "易拉罐",
+      "predicted": "易拉罐"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_223536_523_l1jf/images/00004_20261121_223947_685726.png",
+      "attribute": "bin_type",
+      "expected": "kitchen_bin",
+      "predicted": "kitchen_bin"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_223536_523_l1jf/images/00004_20261121_223947_685726.png",
+      "attribute": "lid_state_observed",
+      "expected": "open",
+      "predicted": "open"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_223536_523_l1jf/images/00004_20261121_223947_685726.png",
+      "attribute": "waste_name",
+      "expected": "面包",
+      "predicted": "面包"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_223536_523_l1jf/images/00004_20261121_223947_685726.png",
+      "attribute": "bin_type",
+      "expected": "other_bin",
+      "predicted": "other_bin"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_223536_523_l1jf/images/00004_20261121_223947_685726.png",
+      "attribute": "lid_state_observed",
+      "expected": "closed",
+      "predicted": "closed"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_223536_523_l1jf/images/00004_20261121_223947_685726.png",
+      "attribute": "waste_name",
+      "expected": "贝壳",
+      "predicted": "贝壳"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_223536_523_l1jf/images/00008_20261121_224011_250294.png",
+      "attribute": "bin_type",
+      "expected": "recyclable_bin",
+      "predicted": "recyclable_bin"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_223536_523_l1jf/images/00008_20261121_224011_250294.png",
+      "attribute": "lid_state_observed",
+      "expected": "open",
+      "predicted": "open"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_223536_523_l1jf/images/00008_20261121_224011_250294.png",
+      "attribute": "waste_name",
+      "expected": "易拉罐",
+      "predicted": "易拉罐"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_223536_523_l1jf/images/00008_20261121_224011_250294.png",
+      "attribute": "bin_type",
+      "expected": "other_bin",
+      "predicted": "other_bin"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_223536_523_l1jf/images/00008_20261121_224011_250294.png",
+      "attribute": "lid_state_observed",
+      "expected": "open",
+      "predicted": "open"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_223536_523_l1jf/images/00008_20261121_224011_250294.png",
+      "attribute": "waste_name",
+      "expected": "贝壳",
+      "predicted": "贝壳"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_223536_523_l1jf/images/00008_20261121_224011_250294.png",
+      "attribute": "bin_type",
+      "expected": "hazardous_bin",
+      "predicted": "hazardous_bin"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_223536_523_l1jf/images/00008_20261121_224011_250294.png",
+      "attribute": "lid_state_observed",
+      "expected": "closed",
+      "predicted": "closed"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_223536_523_l1jf/images/00008_20261121_224011_250294.png",
+      "attribute": "waste_name",
+      "expected": "油漆",
+      "predicted": "油漆"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_223536_523_l1jf/images/00008_20261121_224011_250294.png",
+      "attribute": "bin_type",
+      "expected": "kitchen_bin",
+      "predicted": "kitchen_bin"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_223536_523_l1jf/images/00008_20261121_224011_250294.png",
+      "attribute": "lid_state_observed",
+      "expected": "closed",
+      "predicted": "closed"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_223536_523_l1jf/images/00008_20261121_224011_250294.png",
+      "attribute": "waste_name",
+      "expected": "面包",
+      "predicted": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_224046_1n6mpauk/images/00004_20261121_224241_199302.png",
+      "attribute": "bin_type",
+      "expected": "other_bin",
+      "predicted": "other_bin"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_224046_1n6mpauk/images/00004_20261121_224241_199302.png",
+      "attribute": "lid_state_observed",
+      "expected": "open",
+      "predicted": "open"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_224046_1n6mpauk/images/00004_20261121_224241_199302.png",
+      "attribute": "waste_name",
+      "expected": "用过的一次性筷子",
+      "predicted": "用过的一次性筷子"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_224046_1n6mpauk/images/00004_20261121_224241_199302.png",
+      "attribute": "bin_type",
+      "expected": "recyclable_bin",
+      "predicted": "recyclable_bin"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_224046_1n6mpauk/images/00004_20261121_224241_199302.png",
+      "attribute": "lid_state_observed",
+      "expected": "closed",
+      "predicted": "closed"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_224046_1n6mpauk/images/00004_20261121_224241_199302.png",
+      "attribute": "waste_name",
+      "expected": "旧衣物",
+      "predicted": "旧衣物"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_224046_1n6mpauk/images/00004_20261121_224241_199302.png",
+      "attribute": "bin_type",
+      "expected": "hazardous_bin",
+      "predicted": "hazardous_bin"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_224046_1n6mpauk/images/00004_20261121_224241_199302.png",
+      "attribute": "lid_state_observed",
+      "expected": "open",
+      "predicted": "open"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_224046_1n6mpauk/images/00004_20261121_224241_199302.png",
+      "attribute": "waste_name",
+      "expected": "药片",
+      "predicted": "药片"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_224046_1n6mpauk/images/00004_20261121_224241_199302.png",
+      "attribute": "bin_type",
+      "expected": "kitchen_bin",
+      "predicted": "kitchen_bin"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_224046_1n6mpauk/images/00004_20261121_224241_199302.png",
+      "attribute": "lid_state_observed",
+      "expected": "closed",
+      "predicted": "closed"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_224046_1n6mpauk/images/00004_20261121_224241_199302.png",
+      "attribute": "waste_name",
+      "expected": "茶渣",
+      "predicted": "茶渣"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_224046_1n6mpauk/images/00008_20261121_224331_497193.png",
+      "attribute": "bin_type",
+      "expected": "recyclable_bin",
+      "predicted": "recyclable_bin"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_224046_1n6mpauk/images/00008_20261121_224331_497193.png",
+      "attribute": "lid_state_observed",
+      "expected": "open",
+      "predicted": "open"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_224046_1n6mpauk/images/00008_20261121_224331_497193.png",
+      "attribute": "waste_name",
+      "expected": "旧衣物",
+      "predicted": "旧衣物"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_224046_1n6mpauk/images/00008_20261121_224331_497193.png",
+      "attribute": "bin_type",
+      "expected": "kitchen_bin",
+      "predicted": "kitchen_bin"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_224046_1n6mpauk/images/00008_20261121_224331_497193.png",
+      "attribute": "lid_state_observed",
+      "expected": "open",
+      "predicted": "open"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_224046_1n6mpauk/images/00008_20261121_224331_497193.png",
+      "attribute": "waste_name",
+      "expected": "茶渣",
+      "predicted": "茶渣"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_224046_1n6mpauk/images/00008_20261121_224331_497193.png",
+      "attribute": "bin_type",
+      "expected": "other_bin",
+      "predicted": "other_bin"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_224046_1n6mpauk/images/00008_20261121_224331_497193.png",
+      "attribute": "lid_state_observed",
+      "expected": "closed",
+      "predicted": "closed"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_224046_1n6mpauk/images/00008_20261121_224331_497193.png",
+      "attribute": "waste_name",
+      "expected": "用过的一次性筷子",
+      "predicted": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_224046_1n6mpauk/images/00008_20261121_224331_497193.png",
+      "attribute": "bin_type",
+      "expected": "hazardous_bin",
+      "predicted": "hazardous_bin"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_224046_1n6mpauk/images/00008_20261121_224331_497193.png",
+      "attribute": "lid_state_observed",
+      "expected": "closed",
+      "predicted": "closed"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_224046_1n6mpauk/images/00008_20261121_224331_497193.png",
+      "attribute": "waste_name",
+      "expected": "药片",
+      "predicted": "药片"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_224352_l9i805jp/images/00004_20261121_224705_240140.png",
+      "attribute": "bin_type",
+      "expected": "kitchen_bin",
+      "predicted": "kitchen_bin"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_224352_l9i805jp/images/00004_20261121_224705_240140.png",
+      "attribute": "lid_state_observed",
+      "expected": "open",
+      "predicted": "open"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_224352_l9i805jp/images/00004_20261121_224705_240140.png",
+      "attribute": "waste_name",
+      "expected": "剩饭",
+      "predicted": "剩饭"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_224352_l9i805jp/images/00004_20261121_224705_240140.png",
+      "attribute": "bin_type",
+      "expected": "recyclable_bin",
+      "predicted": "recyclable_bin"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_224352_l9i805jp/images/00004_20261121_224705_240140.png",
+      "attribute": "lid_state_observed",
+      "expected": "closed",
+      "predicted": "closed"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_224352_l9i805jp/images/00004_20261121_224705_240140.png",
+      "attribute": "waste_name",
+      "expected": "纸箱",
+      "predicted": "纸箱"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_224352_l9i805jp/images/00004_20261121_224705_240140.png",
+      "attribute": "bin_type",
+      "expected": "other_bin",
+      "predicted": "other_bin"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_224352_l9i805jp/images/00004_20261121_224705_240140.png",
+      "attribute": "lid_state_observed",
+      "expected": "open",
+      "predicted": "open"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_224352_l9i805jp/images/00004_20261121_224705_240140.png",
+      "attribute": "waste_name",
+      "expected": "废弃眼镜",
+      "predicted": "废弃眼镜"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_224352_l9i805jp/images/00004_20261121_224705_240140.png",
+      "attribute": "bin_type",
+      "expected": "hazardous_bin",
+      "predicted": "hazardous_bin"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_224352_l9i805jp/images/00004_20261121_224705_240140.png",
+      "attribute": "lid_state_observed",
+      "expected": "closed",
+      "predicted": "closed"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_224352_l9i805jp/images/00004_20261121_224705_240140.png",
+      "attribute": "waste_name",
+      "expected": "水银温度计",
+      "predicted": "水银温度计"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_224352_l9i805jp/images/00008_20261121_224802_803992.png",
+      "attribute": "bin_type",
+      "expected": "other_bin",
+      "predicted": "other_bin"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_224352_l9i805jp/images/00008_20261121_224802_803992.png",
+      "attribute": "lid_state_observed",
+      "expected": "closed",
+      "predicted": "closed"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_224352_l9i805jp/images/00008_20261121_224802_803992.png",
+      "attribute": "waste_name",
+      "expected": "废弃眼镜",
+      "predicted": "废弃眼镜"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_224352_l9i805jp/images/00008_20261121_224802_803992.png",
+      "attribute": "bin_type",
+      "expected": "hazardous_bin",
+      "predicted": "hazardous_bin"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_224352_l9i805jp/images/00008_20261121_224802_803992.png",
+      "attribute": "lid_state_observed",
+      "expected": "open",
+      "predicted": "open"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_224352_l9i805jp/images/00008_20261121_224802_803992.png",
+      "attribute": "waste_name",
+      "expected": "水银温度计",
+      "predicted": "水银温度计"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_224352_l9i805jp/images/00008_20261121_224802_803992.png",
+      "attribute": "bin_type",
+      "expected": "recyclable_bin",
+      "predicted": "recyclable_bin"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_224352_l9i805jp/images/00008_20261121_224802_803992.png",
+      "attribute": "lid_state_observed",
+      "expected": "open",
+      "predicted": "open"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_224352_l9i805jp/images/00008_20261121_224802_803992.png",
+      "attribute": "waste_name",
+      "expected": "纸箱",
+      "predicted": "纸箱"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_224352_l9i805jp/images/00008_20261121_224802_803992.png",
+      "attribute": "bin_type",
+      "expected": "kitchen_bin",
+      "predicted": "kitchen_bin"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_224352_l9i805jp/images/00008_20261121_224802_803992.png",
+      "attribute": "lid_state_observed",
+      "expected": "closed",
+      "predicted": "closed"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_224352_l9i805jp/images/00008_20261121_224802_803992.png",
+      "attribute": "waste_name",
+      "expected": "剩饭",
+      "predicted": "剩饭"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/vision_training/annotations/trash_sorting_20261121/composite_20261128/images/composite_4.png",
+      "attribute": "waste_name",
+      "expected": "废弃眼镜",
+      "predicted": "废弃眼镜"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/vision_training/annotations/trash_sorting_20261121/composite_20261128/images/composite_4.png",
+      "attribute": "waste_name",
+      "expected": "剩饭",
+      "predicted": "剩饭"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/vision_training/annotations/trash_sorting_20261121/composite_20261128/images/composite_4.png",
+      "attribute": "waste_name",
+      "expected": "纸箱",
+      "predicted": "纸箱"
+    }
+  ]
+}
