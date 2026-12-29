@@ -1,0 +1,12 @@
+{
+  "candidate": "/home/mowen/newznzc_ws/people_training/models/people/20261117_105450_3_bifglc",
+  "images": 105,
+  "front_count_and_box_correct_images": 105,
+  "front_boxes": 292,
+  "all_class_count_correct_images": 86,
+  "saved_camera_regression_correct": 13,
+  "saved_camera_regression_images": 13,
+  "protected_existing_files": 522,
+  "changed_existing_files": [],
+  "independent_new_B2_accuracy_established": false
+}

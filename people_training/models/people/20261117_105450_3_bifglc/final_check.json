@@ -1,0 +1,12 @@
+{
+  "protected_files": 522,
+  "original_files_unchanged_excluding_authorized_model_index": 521,
+  "authorized_changed_files": [
+    "/home/mowen/newznzc_ws/people_training/latest_people.json"
+  ],
+  "new_default_model": "/home/mowen/newznzc_ws/people_training/models/people/20261117_105450_3_bifglc",
+  "front_training_replay_images": 105,
+  "saved_camera_regression_images": 13,
+  "source_code_modified": false,
+  "B2_live_test_pending": true
+}

@@ -1,0 +1,63 @@
+{
+  "model": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5",
+  "annotations": "/home/mowen/newznzc_ws/people_training/annotations/AB_parts_20261113_214814_wn6__bov/annotations.json",
+  "district": "A+B",
+  "districts": [
+    "A",
+    "B"
+  ],
+  "parts": {
+    "A": [
+      1,
+      2,
+      3
+    ],
+    "B": [
+      1
+    ]
+  },
+  "parts_by_district": {
+    "A": [
+      1,
+      2,
+      3
+    ],
+    "B": [
+      1
+    ]
+  },
+  "status": "export_verified_training_replay_only",
+  "verification": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/export_verification/results.json",
+  "saved_camera_regression": {
+    "scope": "replay_of_previously_reviewed_saved_camera_frames_same_layout_not_new_live_test",
+    "report": "/home/mowen/newznzc_ws/people_training/models/people/20261113_215554_t7s5hj_5/saved_camera_regression/results.json",
+    "passed_images": 7
+  },
+  "new_live_B_part1_test_pending": false,
+  "automatic_cross_view_deduplication_implemented": false,
+  "original_A_model_preserved": "/home/mowen/newznzc_ws/people_training/models/people/20261113_210416_sdoxs9f5",
+  "field_tests": {
+    "B_part_1": {
+      "status": "three_saved_frames_visual_check_passed",
+      "scope": "three_saved_camera_frames_same_layout_visual_check_not_independent_dataset",
+      "review": "/home/mowen/newznzc_ws/people_training/field_reviews/20261113_220658_4jfqvz6p_B_part1.json",
+      "frames": 3,
+      "front_counts_per_frame": {
+        "community": 2,
+        "non_community": 1
+      }
+    }
+  },
+  "manual_front_inventories": {
+    "B_part_1": {
+      "report": "/home/mowen/newznzc_ws/people_training/field_reviews/B_part1_front_inventory_20261113_220658_4jfqvz6p/inventory.json",
+      "contact_sheet": "/home/mowen/newznzc_ws/people_training/field_reviews/B_part1_front_inventory_20261113_220658_4jfqvz6p/contact_sheet.jpg",
+      "observed_counts": {
+        "community": 2,
+        "non_community": 1
+      },
+      "observed_total": 3,
+      "whole_B_front_coverage_confirmed": false
+    }
+  }
+}
