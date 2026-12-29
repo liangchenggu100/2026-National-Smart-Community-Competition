@@ -1,0 +1,46 @@
+模型目录：/home/mowen/newznzc_ws/vision_training/models/bike_presence/20261123_171104_hlkvvvua
+图片138张；标注{'non_motor_vehicle': 119}；训练原图回放不算独立准确率。
+缓存特征 5/138；9.3s
+缓存特征 10/138；20.4s
+缓存特征 15/138；37.4s
+缓存特征 20/138；46.7s
+缓存特征 25/138；55.2s
+缓存特征 30/138；63.1s
+缓存特征 35/138；68.7s
+缓存特征 40/138；74.1s
+缓存特征 45/138；79.5s
+缓存特征 50/138；86.2s
+缓存特征 55/138；92.6s
+缓存特征 60/138；98.8s
+缓存特征 65/138；105.2s
+缓存特征 70/138；110.6s
+缓存特征 75/138；115.9s
+缓存特征 80/138；121.3s
+缓存特征 85/138；126.5s
+缓存特征 90/138；131.7s
+缓存特征 95/138；137.0s
+缓存特征 100/138；142.1s
+缓存特征 105/138；147.5s
+缓存特征 110/138；154.3s
+缓存特征 115/138；163.3s
+缓存特征 120/138；172.3s
+缓存特征 125/138；179.2s
+缓存特征 130/138；185.7s
+缓存特征 135/138；194.0s
+epoch 1/100 | box 0.0393 obj 0.0095 cls 0.0000 | 206.2s
+epoch 10/100 | box 0.0344 obj 0.0051 cls 0.0000 | 255.4s
+epoch 20/100 | box 0.0332 obj 0.0049 cls 0.0000 | 299.1s
+epoch 30/100 | box 0.0283 obj 0.0050 cls 0.0000 | 341.6s
+epoch 40/100 | box 0.0278 obj 0.0049 cls 0.0000 | 384.2s
+epoch 50/100 | box 0.0241 obj 0.0049 cls 0.0000 | 426.6s
+epoch 60/100 | box 0.0216 obj 0.0049 cls 0.0000 | 468.8s
+epoch 70/100 | box 0.0196 obj 0.0049 cls 0.0000 | 511.5s
+epoch 80/100 | box 0.0182 obj 0.0050 cls 0.0000 | 553.9s
+epoch 90/100 | box 0.0165 obj 0.0049 cls 0.0000 | 596.3s
+epoch 100/100 | box 0.0160 obj 0.0050 cls 0.0000 | 639.0s
+/home/mowen/newznzc_ws/src/competition/scripts/people_yolov5_compat.py:152: TracerWarning: Converting a tensor to a Python boolean might cause the trace to be incorrect. We can't record the data flow of Python values, so this value will be treated as a constant in the future. This means that the trace might not generalize to other inputs!
+  if self.dynamic or self.grid[i].shape[2:4] != x[i].shape[2:4]:
+/home/mowen/newznzc_ws/src/competition/scripts/people_yolov5_compat.py:152: TracerWarning: Converting a tensor to a Python boolean might cause the trace to be incorrect. We can't record the data flow of Python values, so this value will be treated as a constant in the future. This means that the trace might not generalize to other inputs!
+  if self.dynamic or self.grid[i].shape[2:4] != x[i].shape[2:4]:
+训练完成：原图类别和框全吻合118/138；匹配框114/119（非独立测试）。
+已保存并重载核对TorchScript：/home/mowen/newznzc_ws/vision_training/models/bike_presence/20261123_171104_hlkvvvua

@@ -1,0 +1,19 @@
+test_bike_presence_only_reports_non_motor_vehicle_count (__main__.PreviewChecks) ... ok
+test_close_fallen_vehicles_not_merged_by_containment (__main__.PreviewChecks) ... ok
+test_counts_come_from_detections_even_if_positions_change (__main__.PreviewChecks) ... ok
+test_dropped_frame_cannot_save_previous_frame (__main__.PreviewChecks) ... 正常 0 辆；倒伏 0 辆；待确认 0 辆
+已保存新帧：0001_174235_825678
+已保存1组原图/框图/JSON：/tmp/tmplljqu4nt
+ok
+test_lid_states_and_stickers_follow_individual_detections (__main__.PreviewChecks) ... ok
+test_lids_never_fills_in_missing_bins_or_forces_all_open (__main__.PreviewChecks) ... ok
+test_saved_side_view_duplicate_cannot_count_two_states_for_one_vehicle (__main__.PreviewChecks) ... ok
+test_separate_normal_and_fallen_remain_separate (__main__.PreviewChecks) ... ok
+test_single_class_head_preserves_boxes_and_has_no_coco_class_gate (__main__.PreviewChecks) ... ok
+test_street_region_nms_drops_background_and_part_box_but_keeps_two_bikes (__main__.PreviewChecks) ... ok
+test_three_close_conflicting_candidates_cannot_chain_merge (__main__.PreviewChecks) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.191s
+
+OK

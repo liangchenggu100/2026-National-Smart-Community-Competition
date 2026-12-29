@@ -1,0 +1,2 @@
+{"job_id": "017_bike_area_1", "tag": "bike_area_1", "status": "ok", "elapsed_s": 3.602, "error": null, "event": "job_done", "timestamp": 1795632487.8183508}
+{"job_id": "018_bike_area_2", "tag": "bike_area_2", "status": "ok", "elapsed_s": 1.624, "error": null, "event": "job_done", "timestamp": 1795632489.4529972}

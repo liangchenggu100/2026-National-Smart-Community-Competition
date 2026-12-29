@@ -1,0 +1,88 @@
+[
+  {
+    "session": "20261123_202154_6znehwlk",
+    "scene": "新增车型_开发补采_无车背景",
+    "images": [
+      "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_202154_6znehwlk/images/00001_20261123_202748_363765.png"
+    ],
+    "count": 1
+  },
+  {
+    "session": "20261123_204823_r72tr83n",
+    "scene": "新增车型_开发补采_无车背景",
+    "images": [
+      "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_204823_r72tr83n/images/00001_20261123_204925_324281.png",
+      "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_204823_r72tr83n/images/00002_20261123_204928_245697.png",
+      "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_204823_r72tr83n/images/00003_20261123_204933_022295.png",
+      "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_204823_r72tr83n/images/00004_20261123_204935_381368.png",
+      "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_204823_r72tr83n/images/00005_20261123_204938_385197.png",
+      "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_204823_r72tr83n/images/00006_20261123_204940_160111.png"
+    ],
+    "count": 6
+  },
+  {
+    "session": "20261123_205026_q2l086kp",
+    "scene": "新增车型_开发补采_新车单独正常",
+    "images": [
+      "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_205026_q2l086kp/images/00001_20261123_205030_878984.png",
+      "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_205026_q2l086kp/images/00002_20261123_205036_648343.png",
+      "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_205026_q2l086kp/images/00003_20261123_205041_112165.png",
+      "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_205026_q2l086kp/images/00004_20261123_205045_588597.png",
+      "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_205026_q2l086kp/images/00005_20261123_205050_604699.png",
+      "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_205026_q2l086kp/images/00006_20261123_205055_484461.png"
+    ],
+    "count": 6
+  },
+  {
+    "session": "20261123_205111_84nchf48",
+    "scene": "新增车型_开发补采_新车单独左倒",
+    "images": [
+      "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_205111_84nchf48/images/00001_20261123_205118_946679.png",
+      "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_205111_84nchf48/images/00002_20261123_205122_146947.png",
+      "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_205111_84nchf48/images/00003_20261123_205125_548179.png",
+      "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_205111_84nchf48/images/00004_20261123_205134_331768.png",
+      "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_205111_84nchf48/images/00005_20261123_205138_672077.png",
+      "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_205111_84nchf48/images/00006_20261123_205140_729041.png"
+    ],
+    "count": 6
+  },
+  {
+    "session": "20261123_205157_zr32bztg",
+    "scene": "新增车型_开发补采_新车单独右倒",
+    "images": [
+      "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_205157_zr32bztg/images/00001_20261123_205204_745212.png",
+      "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_205157_zr32bztg/images/00002_20261123_205206_597537.png",
+      "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_205157_zr32bztg/images/00003_20261123_205207_741444.png",
+      "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_205157_zr32bztg/images/00004_20261123_205209_458249.png",
+      "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_205157_zr32bztg/images/00005_20261123_205210_267225.png",
+      "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_205157_zr32bztg/images/00006_20261123_205211_646960.png"
+    ],
+    "count": 6
+  },
+  {
+    "session": "20261123_205256_mp981jn9",
+    "scene": "新增车型_开发补采_新车正常与旧车混放",
+    "images": [
+      "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_205256_mp981jn9/images/00001_20261123_205300_075522.png",
+      "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_205256_mp981jn9/images/00002_20261123_205302_633426.png",
+      "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_205256_mp981jn9/images/00003_20261123_205310_170658.png",
+      "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_205256_mp981jn9/images/00004_20261123_205335_856017.png",
+      "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_205256_mp981jn9/images/00005_20261123_205409_044586.png",
+      "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_205256_mp981jn9/images/00006_20261123_205412_849574.png"
+    ],
+    "count": 6
+  },
+  {
+    "session": "20261123_205427_jas7qf16",
+    "scene": "新增车型_开发补采_新车倒伏与旧车混放",
+    "images": [
+      "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_205427_jas7qf16/images/00001_20261123_205428_538143.png",
+      "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_205427_jas7qf16/images/00002_20261123_205430_421588.png",
+      "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_205427_jas7qf16/images/00003_20261123_205439_509390.png",
+      "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_205427_jas7qf16/images/00004_20261123_205451_998351.png",
+      "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_205427_jas7qf16/images/00005_20261123_205516_752039.png",
+      "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_205427_jas7qf16/images/00006_20261123_205523_304221.png"
+    ],
+    "count": 6
+  }
+]

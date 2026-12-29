@@ -1,0 +1,61 @@
+{
+  "tests": [
+    {
+      "arguments": [
+        "bash",
+        "/home/mowen/newznzc_ws/vision_training/run.sh",
+        "bike_state",
+        "--model",
+        "/home/mowen/newznzc_ws/vision_training/models/bike_state/20261123_212314_sf1fhwjv",
+        "--image",
+        "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_204823_r72tr83n/images/00001_20261123_204925_324281.png"
+      ],
+      "exit_code": 0,
+      "expected": {},
+      "actual": {},
+      "passed": true,
+      "output": "模型：/home/mowen/newznzc_ws/vision_training/models/bike_state/20261123_212314_sf1fhwjv；训练原图回放通过不代表新场景准确率。\n00001_20261123_204925_324281.png：正常 0 辆；倒伏 0 辆；待确认 0 辆\n原图只读；结果：/home/mowen/newznzc_ws/vision_training/checks/bike_state/20261123_214025_h5r1e5gf\n"
+    },
+    {
+      "arguments": [
+        "bash",
+        "/home/mowen/newznzc_ws/vision_training/run.sh",
+        "bike_state",
+        "--model",
+        "/home/mowen/newznzc_ws/vision_training/models/bike_state/20261123_212314_sf1fhwjv",
+        "--image",
+        "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_205026_q2l086kp/images/00001_20261123_205030_878984.png"
+      ],
+      "exit_code": 0,
+      "expected": {
+        "normal": 1
+      },
+      "actual": {
+        "normal": 1
+      },
+      "passed": true,
+      "output": "模型：/home/mowen/newznzc_ws/vision_training/models/bike_state/20261123_212314_sf1fhwjv；训练原图回放通过不代表新场景准确率。\n00001_20261123_205030_878984.png：正常 1 辆；倒伏 0 辆；待确认 0 辆\n原图只读；结果：/home/mowen/newznzc_ws/vision_training/checks/bike_state/20261123_214027_smeqev75\n"
+    },
+    {
+      "arguments": [
+        "bash",
+        "/home/mowen/newznzc_ws/vision_training/run.sh",
+        "bike_state",
+        "--model",
+        "/home/mowen/newznzc_ws/vision_training/models/bike_state/20261123_212314_sf1fhwjv",
+        "--image",
+        "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_205111_84nchf48/images/00001_20261123_205118_946679.png"
+      ],
+      "exit_code": 0,
+      "expected": {
+        "fallen": 1
+      },
+      "actual": {
+        "fallen": 1
+      },
+      "passed": true,
+      "output": "模型：/home/mowen/newznzc_ws/vision_training/models/bike_state/20261123_212314_sf1fhwjv；训练原图回放通过不代表新场景准确率。\n00001_20261123_205118_946679.png：正常 0 辆；倒伏 1 辆；待确认 0 辆\n原图只读；结果：/home/mowen/newznzc_ws/vision_training/checks/bike_state/20261123_214029_colw0tr3\n"
+    }
+  ],
+  "all_passed": true
+}

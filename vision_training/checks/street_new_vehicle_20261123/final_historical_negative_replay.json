@@ -1,0 +1,67 @@
+{
+  "model": "/home/mowen/newznzc_ws/vision_training/models/bike_presence/20261123_172556_ovk19b_b",
+  "street_counting": {
+    "minimum_bottom_fraction": 0.75,
+    "nms_iou": 0.25,
+    "scope": "street counting region only; no width/aspect filter or count cap",
+    "selection_scope": "138 development/training images only; independent field acceptance pending"
+  },
+  "scope": "six visually reviewed historical hard negatives, not used for training or calibration; negative-only regression",
+  "correct": 5,
+  "count": 6,
+  "results": [
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/runs/20261123_131820/raw/003_street_A_2_0.jpg",
+      "sha256": "76220bfdc11711eaa45e6c44fbd5eee937684f06caf81e91b989c62317522017",
+      "expected_count": 0,
+      "predicted_count": 0,
+      "detections": []
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/runs/20261123_131820/raw/003_street_A_2_1.jpg",
+      "sha256": "4d7d233e37b87e6f0e10e34ead2f757243b6c569d813c4e494ec66a97b9f44a7",
+      "expected_count": 0,
+      "predicted_count": 0,
+      "detections": []
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/runs/20261123_131820/raw/003_street_A_2_2.jpg",
+      "sha256": "ef977e96cbc497691c9a3db2d8cc90d5bc4a6f6d82c18b4b990cdb4b40da2fe3",
+      "expected_count": 0,
+      "predicted_count": 0,
+      "detections": []
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/runs/20261123_131820/raw/004_street_A_3_0.jpg",
+      "sha256": "cd688a0690374d2c7e20e6f8f5a79144448a0fe21196fdebb464bd982d2a586a",
+      "expected_count": 0,
+      "predicted_count": 0,
+      "detections": []
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/runs/20261123_131820/raw/004_street_A_3_1.jpg",
+      "sha256": "0e0bc2717e3f01627acdb38da5919798948cde6679719bee7f98545fdf9207b2",
+      "expected_count": 0,
+      "predicted_count": 0,
+      "detections": []
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/runs/20261123_131820/raw/004_street_A_3_2.jpg",
+      "sha256": "dc2411dcac5b291694e746b346b47a02162f2f68e87fa8845edb908c6727b9cc",
+      "expected_count": 0,
+      "predicted_count": 1,
+      "detections": [
+        {
+          "label": "non_motor_vehicle",
+          "confidence": 0.49323055148124695,
+          "bbox": [
+            456.82,
+            279.17,
+            593.32,
+            411.13
+          ]
+        }
+      ]
+    }
+  ]
+}

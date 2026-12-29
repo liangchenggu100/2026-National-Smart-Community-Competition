@@ -1,0 +1,156 @@
+{
+  "scope": "six historical mission hard negatives visually reviewed as no target, not used for fitting; negative-only regression, not full task accuracy",
+  "results": [
+    {
+      "model": "previous_street",
+      "image": "/home/mowen/newznzc_ws/src/competition/runs/20261123_131820/raw/003_street_A_2_0.jpg",
+      "sha256": "76220bfdc11711eaa45e6c44fbd5eee937684f06caf81e91b989c62317522017",
+      "expected_count": 0,
+      "predicted_count": 0,
+      "detections": []
+    },
+    {
+      "model": "previous_street",
+      "image": "/home/mowen/newznzc_ws/src/competition/runs/20261123_131820/raw/003_street_A_2_1.jpg",
+      "sha256": "4d7d233e37b87e6f0e10e34ead2f757243b6c569d813c4e494ec66a97b9f44a7",
+      "expected_count": 0,
+      "predicted_count": 1,
+      "detections": [
+        {
+          "label": "non_motor_vehicle",
+          "confidence": 0.6281114816665649,
+          "bbox": [
+            96.94,
+            267.97,
+            245.41,
+            403.29
+          ]
+        }
+      ]
+    },
+    {
+      "model": "previous_street",
+      "image": "/home/mowen/newznzc_ws/src/competition/runs/20261123_131820/raw/003_street_A_2_2.jpg",
+      "sha256": "ef977e96cbc497691c9a3db2d8cc90d5bc4a6f6d82c18b4b990cdb4b40da2fe3",
+      "expected_count": 0,
+      "predicted_count": 1,
+      "detections": [
+        {
+          "label": "non_motor_vehicle",
+          "confidence": 0.5793525576591492,
+          "bbox": [
+            96.09,
+            263.24,
+            247.41,
+            406.36
+          ]
+        }
+      ]
+    },
+    {
+      "model": "previous_street",
+      "image": "/home/mowen/newznzc_ws/src/competition/runs/20261123_131820/raw/004_street_A_3_0.jpg",
+      "sha256": "cd688a0690374d2c7e20e6f8f5a79144448a0fe21196fdebb464bd982d2a586a",
+      "expected_count": 0,
+      "predicted_count": 0,
+      "detections": []
+    },
+    {
+      "model": "previous_street",
+      "image": "/home/mowen/newznzc_ws/src/competition/runs/20261123_131820/raw/004_street_A_3_1.jpg",
+      "sha256": "0e0bc2717e3f01627acdb38da5919798948cde6679719bee7f98545fdf9207b2",
+      "expected_count": 0,
+      "predicted_count": 1,
+      "detections": [
+        {
+          "label": "non_motor_vehicle",
+          "confidence": 0.7289661169052124,
+          "bbox": [
+            257.23,
+            147.58,
+            640,
+            347.78
+          ]
+        }
+      ]
+    },
+    {
+      "model": "previous_street",
+      "image": "/home/mowen/newznzc_ws/src/competition/runs/20261123_131820/raw/004_street_A_3_2.jpg",
+      "sha256": "dc2411dcac5b291694e746b346b47a02162f2f68e87fa8845edb908c6727b9cc",
+      "expected_count": 0,
+      "predicted_count": 1,
+      "detections": [
+        {
+          "label": "non_motor_vehicle",
+          "confidence": 0.4341580271720886,
+          "bbox": [
+            318.84,
+            124.87,
+            549.02,
+            341.95
+          ]
+        }
+      ]
+    },
+    {
+      "model": "first_candidate",
+      "image": "/home/mowen/newznzc_ws/src/competition/runs/20261123_131820/raw/003_street_A_2_0.jpg",
+      "sha256": "76220bfdc11711eaa45e6c44fbd5eee937684f06caf81e91b989c62317522017",
+      "expected_count": 0,
+      "predicted_count": 0,
+      "detections": []
+    },
+    {
+      "model": "first_candidate",
+      "image": "/home/mowen/newznzc_ws/src/competition/runs/20261123_131820/raw/003_street_A_2_1.jpg",
+      "sha256": "4d7d233e37b87e6f0e10e34ead2f757243b6c569d813c4e494ec66a97b9f44a7",
+      "expected_count": 0,
+      "predicted_count": 0,
+      "detections": []
+    },
+    {
+      "model": "first_candidate",
+      "image": "/home/mowen/newznzc_ws/src/competition/runs/20261123_131820/raw/003_street_A_2_2.jpg",
+      "sha256": "ef977e96cbc497691c9a3db2d8cc90d5bc4a6f6d82c18b4b990cdb4b40da2fe3",
+      "expected_count": 0,
+      "predicted_count": 0,
+      "detections": []
+    },
+    {
+      "model": "first_candidate",
+      "image": "/home/mowen/newznzc_ws/src/competition/runs/20261123_131820/raw/004_street_A_3_0.jpg",
+      "sha256": "cd688a0690374d2c7e20e6f8f5a79144448a0fe21196fdebb464bd982d2a586a",
+      "expected_count": 0,
+      "predicted_count": 0,
+      "detections": []
+    },
+    {
+      "model": "first_candidate",
+      "image": "/home/mowen/newznzc_ws/src/competition/runs/20261123_131820/raw/004_street_A_3_1.jpg",
+      "sha256": "0e0bc2717e3f01627acdb38da5919798948cde6679719bee7f98545fdf9207b2",
+      "expected_count": 0,
+      "predicted_count": 0,
+      "detections": []
+    },
+    {
+      "model": "first_candidate",
+      "image": "/home/mowen/newznzc_ws/src/competition/runs/20261123_131820/raw/004_street_A_3_2.jpg",
+      "sha256": "dc2411dcac5b291694e746b346b47a02162f2f68e87fa8845edb908c6727b9cc",
+      "expected_count": 0,
+      "predicted_count": 1,
+      "detections": [
+        {
+          "label": "non_motor_vehicle",
+          "confidence": 0.3226831555366516,
+          "bbox": [
+            448.63,
+            275.15,
+            599.18,
+            409.37
+          ]
+        }
+      ]
+    }
+  ]
+}

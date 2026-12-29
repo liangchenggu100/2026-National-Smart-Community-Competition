@@ -1,0 +1,26 @@
+{
+  "scope": "offline simulated frame timing; no real camera streaming",
+  "checks": {
+    "slow_camera_tests": 3,
+    "original_capture_tests": 13,
+    "shell_syntax_exit": 0,
+    "help_exit": 0,
+    "navigation_exit": 0
+  },
+  "hardware": {
+    "node": "/dev/video0",
+    "query_only": true,
+    "pixel_format": "MJPG",
+    "width": 640,
+    "height": 480,
+    "reported_fps": 25,
+    "auto_exposure_priority": 1
+  },
+  "capture_only_timeouts": {
+    "preview_minimum_s": 0.35,
+    "snapshot_minimum_s": 1.5
+  },
+  "shared_files_modified": false,
+  "models_modified": false,
+  "real_stream_verified": false
+}

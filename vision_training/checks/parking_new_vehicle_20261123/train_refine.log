@@ -1,0 +1,35 @@
+模型目录：/home/mowen/newznzc_ws/vision_training/models/bike_state/20261123_212314_sf1fhwjv
+图片83张；标注{'normal': 114, 'fallen': 94}；训练原图回放不算独立准确率。
+缓存特征 5/83；7.8s
+缓存特征 10/83；15.3s
+缓存特征 15/83；22.5s
+缓存特征 20/83；29.6s
+缓存特征 25/83；36.4s
+缓存特征 30/83；43.7s
+缓存特征 35/83；50.5s
+缓存特征 40/83；57.9s
+缓存特征 45/83；64.8s
+缓存特征 50/83；71.9s
+缓存特征 55/83；78.4s
+缓存特征 60/83；85.7s
+缓存特征 65/83；92.8s
+缓存特征 70/83；100.0s
+缓存特征 75/83；107.2s
+缓存特征 80/83；115.3s
+epoch 1/100 | box 0.0158 obj 0.0103 cls 0.0875 | 124.1s
+epoch 10/100 | box 0.0155 obj 0.0103 cls 0.0851 | 158.3s
+epoch 20/100 | box 0.0149 obj 0.0103 cls 0.0842 | 199.1s
+epoch 30/100 | box 0.0150 obj 0.0103 cls 0.0845 | 237.6s
+epoch 40/100 | box 0.0143 obj 0.0102 cls 0.0826 | 276.7s
+epoch 50/100 | box 0.0146 obj 0.0101 cls 0.0866 | 319.3s
+epoch 60/100 | box 0.0136 obj 0.0101 cls 0.0841 | 357.3s
+epoch 70/100 | box 0.0137 obj 0.0102 cls 0.0847 | 394.7s
+epoch 80/100 | box 0.0129 obj 0.0100 cls 0.0825 | 433.7s
+epoch 90/100 | box 0.0132 obj 0.0100 cls 0.0839 | 471.8s
+epoch 100/100 | box 0.0128 obj 0.0099 cls 0.0827 | 509.2s
+/home/mowen/newznzc_ws/src/competition/scripts/people_yolov5_compat.py:152: TracerWarning: Converting a tensor to a Python boolean might cause the trace to be incorrect. We can't record the data flow of Python values, so this value will be treated as a constant in the future. This means that the trace might not generalize to other inputs!
+  if self.dynamic or self.grid[i].shape[2:4] != x[i].shape[2:4]:
+/home/mowen/newznzc_ws/src/competition/scripts/people_yolov5_compat.py:152: TracerWarning: Converting a tensor to a Python boolean might cause the trace to be incorrect. We can't record the data flow of Python values, so this value will be treated as a constant in the future. This means that the trace might not generalize to other inputs!
+  if self.dynamic or self.grid[i].shape[2:4] != x[i].shape[2:4]:
+训练完成：原图类别和框全吻合78/83；匹配框204/208（非独立测试）。
+已保存并重载核对TorchScript：/home/mowen/newznzc_ws/vision_training/models/bike_state/20261123_212314_sf1fhwjv

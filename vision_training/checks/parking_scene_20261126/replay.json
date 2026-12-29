@@ -1,0 +1,436 @@
+{
+  "cases": [
+    {
+      "case": "saved_field_pair",
+      "scope": "saved_frames_or_geometric_simulation_not_new_independent_field_test",
+      "run_dir": "/home/mowen/newznzc_ws/vision_training/checks/parking_scene_20261126/saved_field_pair/20261126_024804",
+      "sentence": "停车区内非机动车正常1辆，倒伏0辆",
+      "scene": {
+        "status": "confirmed",
+        "normal": 1,
+        "fallen": 0,
+        "uncertain": 0,
+        "registration": {
+          "status": "unresolved",
+          "method": "reciprocal_sift_ransac",
+          "matches": 6,
+          "reason": "两视角共同特征不足，不能确认重叠关系"
+        },
+        "pairs": [],
+        "vehicles": [
+          {
+            "label": "normal",
+            "confidence": 0.95220547914505,
+            "observations": [
+              {
+                "view": 0,
+                "detection": 0,
+                "bbox": [
+                  286.77,
+                  256.77,
+                  351.02,
+                  395.26
+                ],
+                "label": "normal",
+                "confidence": 0.95220547914505
+              }
+            ],
+            "id": "V1"
+          }
+        ],
+        "input_counts": [
+          1,
+          0
+        ],
+        "method": "two_view_registration_and_one_to_one_vehicle_identity",
+        "duplicates_removed": 0,
+        "identity_basis": "one_empty_view",
+        "inputs": [
+          {
+            "image": "raw/017_bike_area_1_0.jpg",
+            "detections": [
+              {
+                "label": "normal",
+                "confidence": 0.95220547914505,
+                "bbox": [
+                  286.77,
+                  256.77,
+                  351.02,
+                  395.26
+                ]
+              }
+            ]
+          },
+          {
+            "image": "raw/018_bike_area_2_0.jpg",
+            "detections": []
+          }
+        ]
+      },
+      "elapsed_s": [
+        3.602,
+        1.624
+      ],
+      "image": "annotated/018_bike_area_2_result.jpg"
+    },
+    {
+      "case": "simulated_same_vehicle_in_both_views",
+      "scope": "saved_frames_or_geometric_simulation_not_new_independent_field_test",
+      "run_dir": "/home/mowen/newznzc_ws/vision_training/checks/parking_scene_20261126/simulated_same_vehicle_in_both_views/20261126_024809",
+      "sentence": "停车区内非机动车正常1辆，倒伏0辆",
+      "scene": {
+        "status": "confirmed",
+        "normal": 1,
+        "fallen": 0,
+        "uncertain": 0,
+        "registration": {
+          "status": "confirmed",
+          "method": "reciprocal_sift_ransac",
+          "matches": 134,
+          "inliers": 134,
+          "inlier_ratio": 1.0,
+          "matrix": [
+            [
+              0.9999468122919123,
+              -1.4587937137411025e-05,
+              60.01068101912311
+            ],
+            [
+              2.3727340867847903e-05,
+              0.9999393698408532,
+              8.009993523843091
+            ],
+            [
+              -1.986860000397028e-08,
+              -4.3516953278171576e-08,
+              0.9999999999999999
+            ]
+          ],
+          "median_error_px": 0.006
+        },
+        "pairs": [
+          {
+            "first": 0,
+            "second": 0,
+            "projected_iou": 0.876,
+            "shared_vehicle_features": 53
+          }
+        ],
+        "vehicles": [
+          {
+            "label": "normal",
+            "confidence": 0.9546570777893066,
+            "observations": [
+              {
+                "view": 0,
+                "detection": 0,
+                "bbox": [
+                  286.66,
+                  256.55,
+                  350.65,
+                  395.4
+                ],
+                "label": "normal",
+                "confidence": 0.9546570777893066
+              },
+              {
+                "view": 1,
+                "detection": 0,
+                "bbox": [
+                  229.17,
+                  244.83,
+                  291.99,
+                  381.06
+                ],
+                "label": "normal",
+                "confidence": 0.8960939645767212
+              }
+            ],
+            "id": "V1"
+          }
+        ],
+        "input_counts": [
+          1,
+          1
+        ],
+        "method": "two_view_registration_and_one_to_one_vehicle_identity",
+        "duplicates_removed": 1,
+        "identity_basis": "geometry_and_vehicle_features",
+        "inputs": [
+          {
+            "image": "raw/view_1_0.png",
+            "detections": [
+              {
+                "label": "normal",
+                "confidence": 0.9546570777893066,
+                "bbox": [
+                  286.66,
+                  256.55,
+                  350.65,
+                  395.4
+                ]
+              }
+            ]
+          },
+          {
+            "image": "raw/view_2_0.png",
+            "detections": [
+              {
+                "label": "normal",
+                "confidence": 0.8960939645767212,
+                "bbox": [
+                  229.17,
+                  244.83,
+                  291.99,
+                  381.06
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "elapsed_s": [
+        1.513,
+        2.019
+      ],
+      "image": "annotated/002_bike_area_2_result.jpg"
+    },
+    {
+      "case": "simulated_three_shared_vehicles",
+      "scope": "saved_frames_or_geometric_simulation_not_new_independent_field_test",
+      "run_dir": "/home/mowen/newznzc_ws/vision_training/checks/parking_scene_20261126/simulated_three_shared_vehicles/20261126_025034",
+      "sentence": "停车区内非机动车正常2辆，倒伏1辆",
+      "scene": {
+        "status": "confirmed",
+        "normal": 2,
+        "fallen": 1,
+        "uncertain": 0,
+        "registration": {
+          "status": "confirmed",
+          "method": "reciprocal_sift_ransac",
+          "matches": 247,
+          "inliers": 246,
+          "inlier_ratio": 0.996,
+          "matrix": [
+            [
+              0.9990586892762363,
+              -0.0006376241567884905,
+              40.21154802454927
+            ],
+            [
+              -0.00014255538386966096,
+              0.9981370735941362,
+              5.405959673016322
+            ],
+            [
+              -2.2293099904383093e-07,
+              -2.1820259548082214e-06,
+              1.0
+            ]
+          ],
+          "median_error_px": 0.017
+        },
+        "pairs": [
+          {
+            "first": 0,
+            "second": 2,
+            "projected_iou": 0.917,
+            "shared_vehicle_features": 81
+          },
+          {
+            "first": 1,
+            "second": 0,
+            "projected_iou": 0.925,
+            "shared_vehicle_features": 112
+          },
+          {
+            "first": 2,
+            "second": 1,
+            "projected_iou": 0.813,
+            "shared_vehicle_features": 41
+          }
+        ],
+        "vehicles": [
+          {
+            "label": "normal",
+            "confidence": 0.9702916741371155,
+            "observations": [
+              {
+                "view": 0,
+                "detection": 0,
+                "bbox": [
+                  341.71,
+                  281.66,
+                  428.7,
+                  470.86
+                ],
+                "label": "normal",
+                "confidence": 0.9702916741371155
+              },
+              {
+                "view": 1,
+                "detection": 2,
+                "bbox": [
+                  296.67,
+                  272.84,
+                  389.32,
+                  465.19
+                ],
+                "label": "normal",
+                "confidence": 0.8694695234298706
+              }
+            ],
+            "id": "V1"
+          },
+          {
+            "label": "normal",
+            "confidence": 0.9226487278938293,
+            "observations": [
+              {
+                "view": 0,
+                "detection": 1,
+                "bbox": [
+                  90.67,
+                  281.78,
+                  219.72,
+                  466.68
+                ],
+                "label": "normal",
+                "confidence": 0.9010972380638123
+              },
+              {
+                "view": 1,
+                "detection": 0,
+                "bbox": [
+                  44.38,
+                  277.93,
+                  181.15,
+                  459.1
+                ],
+                "label": "normal",
+                "confidence": 0.9226487278938293
+              }
+            ],
+            "id": "V2"
+          },
+          {
+            "label": "fallen",
+            "confidence": 0.9139381647109985,
+            "observations": [
+              {
+                "view": 0,
+                "detection": 2,
+                "bbox": [
+                  516.12,
+                  310.69,
+                  639.14,
+                  444.63
+                ],
+                "label": "fallen",
+                "confidence": 0.8979184031486511
+              },
+              {
+                "view": 1,
+                "detection": 1,
+                "bbox": [
+                  469.26,
+                  304.08,
+                  613.21,
+                  444.75
+                ],
+                "label": "fallen",
+                "confidence": 0.9139381647109985
+              }
+            ],
+            "id": "V3"
+          }
+        ],
+        "input_counts": [
+          3,
+          3
+        ],
+        "method": "two_view_registration_and_one_to_one_vehicle_identity",
+        "duplicates_removed": 3,
+        "identity_basis": "geometry_and_vehicle_features",
+        "inputs": [
+          {
+            "image": "raw/view_1_0.png",
+            "detections": [
+              {
+                "label": "normal",
+                "confidence": 0.9702916741371155,
+                "bbox": [
+                  341.71,
+                  281.66,
+                  428.7,
+                  470.86
+                ]
+              },
+              {
+                "label": "normal",
+                "confidence": 0.9010972380638123,
+                "bbox": [
+                  90.67,
+                  281.78,
+                  219.72,
+                  466.68
+                ]
+              },
+              {
+                "label": "fallen",
+                "confidence": 0.8979184031486511,
+                "bbox": [
+                  516.12,
+                  310.69,
+                  639.14,
+                  444.63
+                ]
+              }
+            ]
+          },
+          {
+            "image": "raw/view_2_0.png",
+            "detections": [
+              {
+                "label": "normal",
+                "confidence": 0.9226487278938293,
+                "bbox": [
+                  44.38,
+                  277.93,
+                  181.15,
+                  459.1
+                ]
+              },
+              {
+                "label": "fallen",
+                "confidence": 0.9139381647109985,
+                "bbox": [
+                  469.26,
+                  304.08,
+                  613.21,
+                  444.75
+                ]
+              },
+              {
+                "label": "normal",
+                "confidence": 0.8694695234298706,
+                "bbox": [
+                  296.67,
+                  272.84,
+                  389.32,
+                  465.19
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "elapsed_s": [
+        2.686,
+        1.322
+      ],
+      "image": "annotated/002_bike_area_2_result.jpg"
+    }
+  ],
+  "protected_files_unchanged": true
+}

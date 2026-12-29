@@ -1,0 +1,55 @@
+{
+  "scope": "offline_saved_field_pair_and_simulated_overlap_not_new_live_acceptance",
+  "cases": [
+    {
+      "case": "saved_field_pair",
+      "scope": "saved_frames_or_geometric_simulation_not_new_independent_field_test",
+      "counts": [
+        1,
+        0,
+        0
+      ],
+      "fusion_elapsed_s": 0.173,
+      "registration": "unresolved"
+    },
+    {
+      "case": "simulated_same_vehicle_in_both_views",
+      "scope": "saved_frames_or_geometric_simulation_not_new_independent_field_test",
+      "counts": [
+        1,
+        0,
+        1
+      ],
+      "fusion_elapsed_s": 0.161,
+      "registration": "confirmed"
+    },
+    {
+      "case": "simulated_three_shared_vehicles",
+      "scope": "saved_frames_or_geometric_simulation_not_new_independent_field_test",
+      "counts": [
+        2,
+        1,
+        3
+      ],
+      "fusion_elapsed_s": 0.19,
+      "registration": "confirmed"
+    }
+  ],
+  "unit_tests": {
+    "parking_scene": 11,
+    "worker": 19,
+    "passed": 30,
+    "exit_code": 0
+  },
+  "navigation_check": {
+    "command": "COMPETITION_LOG_DIR=/tmp/competition_parking_scene_final_20261126 bash src/competition/run.sh test",
+    "exit_code": 0
+  },
+  "protected_model_indexes_unchanged": true,
+  "code_sha256": {
+    "src/competition/scripts/task_worker.py": "7a6f6ae9ebc08f55b46a9cfc7abea9cd441fb422e5fe5a9e988535b90bebdf42",
+    "vision_training/parking_scene.py": "fe0ef260eaca1eae2f4e629b14141ff8e29a41a2f8ad9b42c3f2f333f66dabb1",
+    "src/competition/test/test_task_worker.py": "cd1dfe0618d537236e1a4336db45f3251bd48ff30399142a316ac27c0b71e857",
+    "src/competition/test/test_parking_scene.py": "c505b070ede5ce9235aa6c0a5196704902ae6e23258824fce5eade19ab8d46bd"
+  }
+}

@@ -1,0 +1,364 @@
+{
+  "sentence": "A街区有1辆非机动车违停，B街区有1辆非机动车违停，停车区内非机动车正常2辆，倒伏1辆",
+  "street_counts": {
+    "A1": 0,
+    "A2": 1,
+    "A3": 0,
+    "B1": 0,
+    "B2": 1,
+    "B3": 0
+  },
+  "points": [
+    {
+      "point": "A1",
+      "count": 0,
+      "frames": [
+        {
+          "frame": 0,
+          "count": 0,
+          "detections": [],
+          "ignored_background": 4
+        }
+      ],
+      "per_frame_counts": [
+        0
+      ]
+    },
+    {
+      "point": "A2",
+      "count": 1,
+      "frames": [
+        {
+          "frame": 0,
+          "count": 1,
+          "detections": [
+            {
+              "confidence": 0.614,
+              "bbox": [
+                139.0,
+                413.1,
+                264.6,
+                480
+              ]
+            }
+          ],
+          "ignored_background": 4
+        }
+      ],
+      "per_frame_counts": [
+        1
+      ]
+    },
+    {
+      "point": "A3",
+      "count": 0,
+      "frames": [
+        {
+          "frame": 0,
+          "count": 0,
+          "detections": [],
+          "ignored_background": 6
+        }
+      ],
+      "per_frame_counts": [
+        0
+      ]
+    },
+    {
+      "point": "B1",
+      "count": 0,
+      "frames": [
+        {
+          "frame": 0,
+          "count": 0,
+          "detections": [],
+          "ignored_background": 3
+        }
+      ],
+      "per_frame_counts": [
+        0
+      ]
+    },
+    {
+      "point": "B2",
+      "count": 1,
+      "frames": [
+        {
+          "frame": 0,
+          "count": 1,
+          "detections": [
+            {
+              "confidence": 0.886,
+              "bbox": [
+                372.1,
+                336.9,
+                584.2,
+                440.9
+              ]
+            }
+          ],
+          "ignored_background": 3
+        }
+      ],
+      "per_frame_counts": [
+        1
+      ]
+    },
+    {
+      "point": "B3",
+      "count": 0,
+      "frames": [
+        {
+          "frame": 0,
+          "count": 0,
+          "detections": [],
+          "ignored_background": 6
+        }
+      ],
+      "per_frame_counts": [
+        0
+      ]
+    }
+  ],
+  "parking": {
+    "normal": 2,
+    "fallen": 1,
+    "model": "/home/mowen/newznzc_ws/vision_training/models/bike_state/20261116_195945_creo7djb",
+    "frames": [
+      {
+        "frame": 0,
+        "status_counts": {
+          "normal": 2,
+          "fallen": 1,
+          "uncertain": 0
+        }
+      },
+      {
+        "frame": 1,
+        "status_counts": {
+          "normal": 2,
+          "fallen": 1,
+          "uncertain": 0
+        }
+      },
+      {
+        "frame": 2,
+        "status_counts": {
+          "normal": 2,
+          "fallen": 1,
+          "uncertain": 0
+        }
+      },
+      {
+        "frame": 3,
+        "status_counts": {
+          "normal": 2,
+          "fallen": 1,
+          "uncertain": 0
+        }
+      },
+      {
+        "frame": 4,
+        "status_counts": {
+          "normal": 2,
+          "fallen": 1,
+          "uncertain": 0
+        }
+      },
+      {
+        "frame": 5,
+        "status_counts": {
+          "normal": 2,
+          "fallen": 1,
+          "uncertain": 0
+        }
+      },
+      {
+        "frame": 6,
+        "status_counts": {
+          "normal": 2,
+          "fallen": 1,
+          "uncertain": 0
+        }
+      },
+      {
+        "frame": 7,
+        "status_counts": {
+          "normal": 2,
+          "fallen": 1,
+          "uncertain": 0
+        }
+      },
+      {
+        "frame": 8,
+        "status_counts": {
+          "normal": 2,
+          "fallen": 1,
+          "uncertain": 0
+        }
+      },
+      {
+        "frame": 9,
+        "status_counts": {
+          "normal": 2,
+          "fallen": 1,
+          "uncertain": 0
+        }
+      },
+      {
+        "frame": 10,
+        "status_counts": {
+          "normal": 2,
+          "fallen": 1,
+          "uncertain": 0
+        }
+      },
+      {
+        "frame": 11,
+        "status_counts": {
+          "normal": 2,
+          "fallen": 1,
+          "uncertain": 0
+        }
+      },
+      {
+        "frame": 12,
+        "status_counts": {
+          "normal": 2,
+          "fallen": 1,
+          "uncertain": 0
+        }
+      },
+      {
+        "frame": 13,
+        "status_counts": {
+          "normal": 2,
+          "fallen": 1,
+          "uncertain": 0
+        }
+      },
+      {
+        "frame": 14,
+        "status_counts": {
+          "normal": 2,
+          "fallen": 1,
+          "uncertain": 0
+        }
+      },
+      {
+        "frame": 15,
+        "status_counts": {
+          "normal": 2,
+          "fallen": 1,
+          "uncertain": 0
+        }
+      },
+      {
+        "frame": 16,
+        "status_counts": {
+          "normal": 2,
+          "fallen": 1,
+          "uncertain": 0
+        }
+      },
+      {
+        "frame": 17,
+        "status_counts": {
+          "normal": 2,
+          "fallen": 1,
+          "uncertain": 0
+        }
+      },
+      {
+        "frame": 18,
+        "status_counts": {
+          "normal": 2,
+          "fallen": 1,
+          "uncertain": 0
+        }
+      },
+      {
+        "frame": 19,
+        "status_counts": {
+          "normal": 2,
+          "fallen": 1,
+          "uncertain": 0
+        }
+      },
+      {
+        "frame": 20,
+        "status_counts": {
+          "normal": 2,
+          "fallen": 1,
+          "uncertain": 0
+        }
+      },
+      {
+        "frame": 21,
+        "status_counts": {
+          "normal": 2,
+          "fallen": 1,
+          "uncertain": 0
+        }
+      },
+      {
+        "frame": 22,
+        "status_counts": {
+          "normal": 2,
+          "fallen": 1,
+          "uncertain": 0
+        }
+      },
+      {
+        "frame": 23,
+        "status_counts": {
+          "normal": 2,
+          "fallen": 1,
+          "uncertain": 0
+        }
+      },
+      {
+        "frame": 24,
+        "status_counts": {
+          "normal": 2,
+          "fallen": 1,
+          "uncertain": 0
+        }
+      },
+      {
+        "frame": 25,
+        "status_counts": {
+          "normal": 2,
+          "fallen": 1,
+          "uncertain": 0
+        }
+      },
+      {
+        "frame": 26,
+        "status_counts": {
+          "normal": 2,
+          "fallen": 1,
+          "uncertain": 0
+        }
+      },
+      {
+        "frame": 27,
+        "status_counts": {
+          "normal": 2,
+          "fallen": 1,
+          "uncertain": 0
+        }
+      }
+    ]
+  },
+  "street_model": "/home/mowen/newznzc_ws/vision_training/models/bike_state/20261116_195945_creo7djb",
+  "foreground_rule": {
+    "confidence": 0.4,
+    "bottom": 0.7,
+    "min_width": 0.18,
+    "min_aspect": 1.0,
+    "max_per_point": 1
+  },
+  "missing_points": [],
+  "independent_accuracy_established": false
+}

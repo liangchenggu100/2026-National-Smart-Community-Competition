@@ -1,0 +1,118 @@
+{
+  "sentence": null,
+  "street_counts": {
+    "A2": 1
+  },
+  "points": [
+    {
+      "point": "A2",
+      "count": 1,
+      "frames": [
+        {
+          "frame": 0,
+          "count": 1,
+          "detections": [
+            {
+              "confidence": 0.952,
+              "bbox": [
+                190.1,
+                275.0,
+                336.0,
+                395.0
+              ]
+            }
+          ],
+          "ignored_background": 12
+        },
+        {
+          "frame": 1,
+          "count": 1,
+          "detections": [
+            {
+              "confidence": 0.924,
+              "bbox": [
+                191.9,
+                281.0,
+                332.4,
+                389.3
+              ]
+            }
+          ],
+          "ignored_background": 14
+        },
+        {
+          "frame": 2,
+          "count": 1,
+          "detections": [
+            {
+              "confidence": 0.878,
+              "bbox": [
+                186.8,
+                272.7,
+                335.9,
+                399.9
+              ]
+            }
+          ],
+          "ignored_background": 13
+        },
+        {
+          "frame": 3,
+          "count": 1,
+          "detections": [
+            {
+              "confidence": 0.931,
+              "bbox": [
+                186.0,
+                270.8,
+                336.1,
+                394.3
+              ]
+            }
+          ],
+          "ignored_background": 12
+        },
+        {
+          "frame": 4,
+          "count": 1,
+          "detections": [
+            {
+              "confidence": 0.865,
+              "bbox": [
+                191.4,
+                283.1,
+                330.9,
+                392.6
+              ]
+            }
+          ],
+          "ignored_background": 12
+        }
+      ],
+      "per_frame_counts": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "parking": null,
+  "street_model": "/home/mowen/newznzc_ws/vision_training/models/bike_state/20261116_195945_creo7djb",
+  "foreground_rule": {
+    "confidence": 0.4,
+    "bottom": 0.7,
+    "min_width": 0.18,
+    "min_aspect": 1.0,
+    "max_per_point": 1
+  },
+  "missing_points": [
+    "A1",
+    "A3",
+    "B1",
+    "B2",
+    "B3"
+  ],
+  "independent_accuracy_established": false
+}

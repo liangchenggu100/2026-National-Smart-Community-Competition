@@ -1,0 +1,31 @@
+{
+ "image": "/home/mowen/newznzc_ws/src/competition/runs/20261127_131331/raw/006_meter_3.jpg",
+ "temperature_needle": {
+  "hub": [
+   274.2,
+   139.2
+  ],
+  "tip": [
+   301.7,
+   128.3
+  ],
+  "status": "用户确认正确"
+ },
+ "humidity_needle": {
+  "hub": [
+   275.2,
+   155.0
+  ],
+  "tip": [
+   281.4,
+   165.4
+  ],
+  "status": "用户确认：针尖正确；针尾改到深色块中心白点"
+ },
+ "truth": {
+  "temperature_c": 31,
+  "humidity_rh": 30,
+  "source": "用户 2026-11-28"
+ },
+ "note": "原图坐标（640×480）。dial_crop 裁图配准本帧16内点但单应错误（人工轴心反投到参考(115,204)，模型轴心(240,171.5)），配准结果不可用。"
+}

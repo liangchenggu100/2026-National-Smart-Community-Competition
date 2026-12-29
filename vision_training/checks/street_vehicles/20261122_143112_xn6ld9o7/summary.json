@@ -1,0 +1,331 @@
+{
+  "sentence": "A街区无违停，B街区无违停",
+  "street_counts": {
+    "A1": 0,
+    "A2": 0,
+    "A3": 0,
+    "B1": 0,
+    "B2": 0,
+    "B3": 0
+  },
+  "points": [
+    {
+      "point": "A1",
+      "count": 0,
+      "frames": [
+        {
+          "frame": 0,
+          "count": 0,
+          "detections": [],
+          "ignored_background": 0
+        },
+        {
+          "frame": 1,
+          "count": 0,
+          "detections": [],
+          "ignored_background": 0
+        },
+        {
+          "frame": 2,
+          "count": 0,
+          "detections": [],
+          "ignored_background": 0
+        },
+        {
+          "frame": 3,
+          "count": 0,
+          "detections": [],
+          "ignored_background": 0
+        },
+        {
+          "frame": 4,
+          "count": 0,
+          "detections": [],
+          "ignored_background": 0
+        },
+        {
+          "frame": 5,
+          "count": 1,
+          "detections": [
+            {
+              "confidence": 0.369,
+              "bbox": [
+                177.0,
+                348.9,
+                453.1,
+                480
+              ]
+            }
+          ],
+          "ignored_background": 0
+        }
+      ],
+      "per_frame_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "point": "A2",
+      "count": 0,
+      "frames": [
+        {
+          "frame": 0,
+          "count": 0,
+          "detections": [],
+          "ignored_background": 0
+        },
+        {
+          "frame": 1,
+          "count": 0,
+          "detections": [],
+          "ignored_background": 0
+        },
+        {
+          "frame": 2,
+          "count": 0,
+          "detections": [],
+          "ignored_background": 0
+        },
+        {
+          "frame": 3,
+          "count": 0,
+          "detections": [],
+          "ignored_background": 0
+        },
+        {
+          "frame": 4,
+          "count": 0,
+          "detections": [],
+          "ignored_background": 0
+        },
+        {
+          "frame": 5,
+          "count": 0,
+          "detections": [],
+          "ignored_background": 0
+        }
+      ],
+      "per_frame_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "point": "A3",
+      "count": 0,
+      "frames": [
+        {
+          "frame": 0,
+          "count": 0,
+          "detections": [],
+          "ignored_background": 0
+        },
+        {
+          "frame": 1,
+          "count": 0,
+          "detections": [],
+          "ignored_background": 0
+        },
+        {
+          "frame": 2,
+          "count": 0,
+          "detections": [],
+          "ignored_background": 0
+        },
+        {
+          "frame": 3,
+          "count": 0,
+          "detections": [],
+          "ignored_background": 0
+        },
+        {
+          "frame": 4,
+          "count": 0,
+          "detections": [],
+          "ignored_background": 0
+        },
+        {
+          "frame": 5,
+          "count": 0,
+          "detections": [],
+          "ignored_background": 0
+        }
+      ],
+      "per_frame_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "point": "B1",
+      "count": 0,
+      "frames": [
+        {
+          "frame": 0,
+          "count": 0,
+          "detections": [],
+          "ignored_background": 0
+        },
+        {
+          "frame": 1,
+          "count": 0,
+          "detections": [],
+          "ignored_background": 0
+        },
+        {
+          "frame": 2,
+          "count": 0,
+          "detections": [],
+          "ignored_background": 0
+        },
+        {
+          "frame": 3,
+          "count": 0,
+          "detections": [],
+          "ignored_background": 0
+        },
+        {
+          "frame": 4,
+          "count": 0,
+          "detections": [],
+          "ignored_background": 0
+        },
+        {
+          "frame": 5,
+          "count": 0,
+          "detections": [],
+          "ignored_background": 0
+        }
+      ],
+      "per_frame_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "point": "B2",
+      "count": 0,
+      "frames": [
+        {
+          "frame": 0,
+          "count": 0,
+          "detections": [],
+          "ignored_background": 0
+        },
+        {
+          "frame": 1,
+          "count": 0,
+          "detections": [],
+          "ignored_background": 0
+        },
+        {
+          "frame": 2,
+          "count": 0,
+          "detections": [],
+          "ignored_background": 0
+        },
+        {
+          "frame": 3,
+          "count": 0,
+          "detections": [],
+          "ignored_background": 0
+        },
+        {
+          "frame": 4,
+          "count": 0,
+          "detections": [],
+          "ignored_background": 0
+        },
+        {
+          "frame": 5,
+          "count": 0,
+          "detections": [],
+          "ignored_background": 0
+        }
+      ],
+      "per_frame_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "point": "B3",
+      "count": 0,
+      "frames": [
+        {
+          "frame": 0,
+          "count": 0,
+          "detections": [],
+          "ignored_background": 0
+        },
+        {
+          "frame": 1,
+          "count": 0,
+          "detections": [],
+          "ignored_background": 0
+        },
+        {
+          "frame": 2,
+          "count": 0,
+          "detections": [],
+          "ignored_background": 0
+        },
+        {
+          "frame": 3,
+          "count": 0,
+          "detections": [],
+          "ignored_background": 0
+        },
+        {
+          "frame": 4,
+          "count": 0,
+          "detections": [],
+          "ignored_background": 0
+        },
+        {
+          "frame": 5,
+          "count": 0,
+          "detections": [],
+          "ignored_background": 0
+        }
+      ],
+      "per_frame_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "parking": null,
+  "street_model": "models/bike_presence/20261122_142253_n77ynm88",
+  "foreground_rule": {
+    "bottom": 0.62,
+    "min_width": 0.12
+  },
+  "missing_points": [],
+  "independent_accuracy_established": false
+}
