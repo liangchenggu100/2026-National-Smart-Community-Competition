@@ -1,0 +1,115 @@
+{
+  "source_session_tag": "trash",
+  "actual_task": "sign",
+  "label": "no_straight_sign_present",
+  "note": "20 sign-present images from one session. Prototype development checks include every image; none is an independent test. Same-pose route2 absence samples are still missing. Originals are unchanged.",
+  "reference_image": "src/competition/datasets/02_指示牌/20261112_141619_m5x6w92v/images/00001_20261112_141726_699495.png",
+  "reference_bbox_xyxy": [
+    293,
+    58,
+    487,
+    254
+  ],
+  "images": [
+    {
+      "path": "src/competition/datasets/02_指示牌/20261112_141619_m5x6w92v/images/00001_20261112_141726_699495.png",
+      "sha256": "7031853d63890248f82b39dfaea22cf5d59c9424b3e7c10096bd16be3caad0ba",
+      "split": "reference"
+    },
+    {
+      "path": "src/competition/datasets/02_指示牌/20261112_141619_m5x6w92v/images/00002_20261112_141747_151739.png",
+      "sha256": "55b7b015b5ebb3e7232fdade976650af496e15c27dfd85466e74ec9a706be6c1",
+      "split": "positive_development_check"
+    },
+    {
+      "path": "src/competition/datasets/02_指示牌/20261112_141619_m5x6w92v/images/00003_20261112_141759_076417.png",
+      "sha256": "cd8a44eaa41588e7ae6e7427ad1ee56b7454815a3597f057d2a839cf2043b68d",
+      "split": "positive_development_check"
+    },
+    {
+      "path": "src/competition/datasets/02_指示牌/20261112_141619_m5x6w92v/images/00004_20261112_141812_111133.png",
+      "sha256": "e895297f88896a6cc8a72dbec020c7e4428b350ad807049d2dad2519f567753b",
+      "split": "positive_development_check"
+    },
+    {
+      "path": "src/competition/datasets/02_指示牌/20261112_141619_m5x6w92v/images/00005_20261112_141814_399080.png",
+      "sha256": "8a000b41108c828264cb6893942b329d216599158df5faf5f4299b1099606155",
+      "split": "positive_development_check"
+    },
+    {
+      "path": "src/competition/datasets/02_指示牌/20261112_141619_m5x6w92v/images/00006_20261112_141816_771692.png",
+      "sha256": "79455977d3d8d50f62e641080f3d5ce988a92176708c390e92bafc49c1265eb9",
+      "split": "positive_development_check"
+    },
+    {
+      "path": "src/competition/datasets/02_指示牌/20261112_141619_m5x6w92v/images/00007_20261112_141820_226118.png",
+      "sha256": "0b58daf14381e9148dd11742b3edef1a1e474d69676976889d48674abe866369",
+      "split": "positive_development_check"
+    },
+    {
+      "path": "src/competition/datasets/02_指示牌/20261112_141619_m5x6w92v/images/00008_20261112_141825_358288.png",
+      "sha256": "f3be92d1fb13fb9fc0044a13d5d82b778a0f29dfb2461e413e2836dc334d40e2",
+      "split": "positive_development_check"
+    },
+    {
+      "path": "src/competition/datasets/02_指示牌/20261112_141619_m5x6w92v/images/00009_20261112_141828_769582.png",
+      "sha256": "e923ce562bb59e7010eee836e475b9b9d12e55463d45e5391ceaf0199586db82",
+      "split": "positive_development_check"
+    },
+    {
+      "path": "src/competition/datasets/02_指示牌/20261112_141619_m5x6w92v/images/00010_20261112_141834_281702.png",
+      "sha256": "1e9d6e47e198cd5c8f804a5ad10cc80b62b9f04fba42af66e3a52589c9ab458c",
+      "split": "positive_development_check"
+    },
+    {
+      "path": "src/competition/datasets/02_指示牌/20261112_141619_m5x6w92v/images/00011_20261112_141843_534781.png",
+      "sha256": "c6fb72661d9de50a002736da60b8bb1895c7cfa5a657b0819226c986cdd4d354",
+      "split": "positive_development_check"
+    },
+    {
+      "path": "src/competition/datasets/02_指示牌/20261112_141619_m5x6w92v/images/00012_20261112_141849_781539.png",
+      "sha256": "4b916064cf8172e9f12388d9b2a1a8148322531815faf747ddd037e9c6920839",
+      "split": "positive_development_check"
+    },
+    {
+      "path": "src/competition/datasets/02_指示牌/20261112_141619_m5x6w92v/images/00013_20261112_141856_041650.png",
+      "sha256": "1d44693f8e4beb5223c649ba6429ef7eb13c67f67a94c443c3bceb2da8ea0798",
+      "split": "positive_development_check"
+    },
+    {
+      "path": "src/competition/datasets/02_指示牌/20261112_141619_m5x6w92v/images/00014_20261112_141858_753592.png",
+      "sha256": "92e3624499669977359ae4c8edf93e2736740556d5b5e66485c0f026c3369b3a",
+      "split": "positive_development_check"
+    },
+    {
+      "path": "src/competition/datasets/02_指示牌/20261112_141619_m5x6w92v/images/00015_20261112_141905_530415.png",
+      "sha256": "c9cbf47c33d28bf9b40c8bd0261ecc0322e5ab2414471f1a4348ad670607cb49",
+      "split": "positive_development_check"
+    },
+    {
+      "path": "src/competition/datasets/02_指示牌/20261112_141619_m5x6w92v/images/00016_20261112_141920_946055.png",
+      "sha256": "2cfe418da6541368e9bd8e4ab709f2e7e5eb59cfb04d75de92126e748d5cbe74",
+      "split": "positive_development_check"
+    },
+    {
+      "path": "src/competition/datasets/02_指示牌/20261112_141619_m5x6w92v/images/00017_20261112_141924_915667.png",
+      "sha256": "bede48988a59081ed7c475b3124ad252fb16906f9cfe27acae72d11521a887b9",
+      "split": "positive_development_check"
+    },
+    {
+      "path": "src/competition/datasets/02_指示牌/20261112_141619_m5x6w92v/images/00018_20261112_141935_406762.png",
+      "sha256": "48666e85ebe7e03caf43c4f3110c9ede5c19e93a888c538a4a310de428d45f8e",
+      "split": "positive_development_check"
+    },
+    {
+      "path": "src/competition/datasets/02_指示牌/20261112_141619_m5x6w92v/images/00019_20261112_141951_847240.png",
+      "sha256": "67b1353935f853ed9024d5afe122fa41bf60660a4494b1fd840a0ee4d8ef5dbf",
+      "split": "positive_development_check"
+    },
+    {
+      "path": "src/competition/datasets/02_指示牌/20261112_141619_m5x6w92v/images/00020_20261112_141957_306397.png",
+      "sha256": "9c860a611e3ab7c62081743aeb64c6486ae5622c5b0aad30bc4b3af5820862a2",
+      "split": "positive_development_check"
+    }
+  ]
+}
