@@ -1,0 +1,47 @@
+test_building_keeps_third_frame_when_only_raw_candidates_agree (__main__.ResultPresentationTest) ... /usr/lib/python3.6/importlib/_bootstrap.py:219: RuntimeWarning: numpy.ufunc size changed, may indicate binary incompatibility. Expected 192 from C header, got 216 from PyObject
+  return f(*args, **kwds)
+ok
+test_long_chinese_conclusion_and_reason_are_not_clipped (__main__.ResultPresentationTest) ... ok
+test_street_result_uses_frame_with_both_people_and_vehicle (__main__.ResultPresentationTest) ... ok
+test_one_bucket_is_reported_when_two_frames_agree (__main__.SingleBucketConsensusTest) ... ok
+test_all_route_tags_produce_results_and_summary (__main__.TaskWorkerProtocolTest) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 28.018s
+
+OK
+SUMMARY.TXT BEGIN
+人偶：未识别
+A街区无违停，B街区无违停，停车区内非机动车正常0辆，倒伏1辆
+前方未发现禁止直行指示牌
+云鼎大厦发现火灾隐患2个
+D座大厦：未识别
+电表读数：未识别
+1号停车场车牌号：未识别
+2号停车场车牌号：未识别
+3号停车场车牌号：未识别
+有害垃圾桶状态为关闭，垃圾桶里的垃圾为未识别，投放未识别
+用时：识别 17 项，失败 11 项
+SUMMARY.TXT END
+ELAPSED_SECONDS
+001_traffic_light_1 0.460 failed
+002_street_A_1 1.273 ok
+003_sign 0.158 ok
+004_street_A_2 1.255 ok
+005_street_A_3 1.233 ok
+006_street_B_1 1.238 ok
+007_building_A 1.211 ok
+008_street_B_2 1.192 ok
+009_building_C 0.912 ok
+010_traffic_light_2 0.442 failed
+011_meter 0.178 ok
+012_building_D 0.518 failed
+013_street_B_3 1.255 ok
+014_plate_1 0.737 ok
+015_plate_2 0.468 ok
+016_trash 0.523 ok
+017_plate_3 0.472 ok
+018_building_B 0.922 ok
+019_bike_area 0.807 ok
+WORKER_TOTAL_SECONDS 26.415
+RUN_DIR /tmp/task_worker_test_dg9h36jl/20261123_154237

@@ -1,0 +1,261 @@
+{
+  "task": "trash_sorting",
+  "detections": [
+    {
+      "label": "other_bin",
+      "confidence": 0.9735313653945923,
+      "bbox": [
+        173.02,
+        266.33,
+        305.14,
+        438.22
+      ],
+      "lid_state": "closed"
+    },
+    {
+      "label": "recyclable_bin",
+      "confidence": 0.959178626537323,
+      "bbox": [
+        419.81,
+        259.86,
+        561.77,
+        438.64
+      ],
+      "lid_state": "closed"
+    },
+    {
+      "label": "kitchen_bin",
+      "confidence": 0.9327433109283447,
+      "bbox": [
+        55.58,
+        284.18,
+        186.25,
+        435.77
+      ],
+      "lid_state": "open"
+    },
+    {
+      "label": "hazardous_bin",
+      "confidence": 0.9313319325447083,
+      "bbox": [
+        299.84,
+        275.09,
+        429.37,
+        440.2
+      ],
+      "lid_state": "open"
+    },
+    {
+      "label": "waste_sticker",
+      "confidence": 0.8839304447174072,
+      "bbox": [
+        482.91,
+        395.13,
+        528.77,
+        441.54
+      ],
+      "waste_name": "玻璃瓶",
+      "waste_similarity": 0.8798
+    },
+    {
+      "label": "waste_sticker",
+      "confidence": 0.8729954361915588,
+      "bbox": [
+        344.53,
+        400.86,
+        387.68,
+        442.81
+      ],
+      "waste_name": "废胶卷",
+      "waste_similarity": 0.9569
+    },
+    {
+      "label": "waste_sticker",
+      "confidence": 0.834155797958374,
+      "bbox": [
+        209.89,
+        397.19,
+        247.66,
+        436.76
+      ],
+      "waste_name": "破陶瓷",
+      "waste_similarity": 0.9079
+    },
+    {
+      "label": "waste_sticker",
+      "confidence": 0.797758162021637,
+      "bbox": [
+        90.57,
+        395.23,
+        129.5,
+        434.42
+      ],
+      "waste_name": "菜叶",
+      "waste_similarity": 0.9253
+    }
+  ],
+  "counts": {
+    "other_bin": 1,
+    "recyclable_bin": 1,
+    "kitchen_bin": 1,
+    "hazardous_bin": 1,
+    "waste_sticker": 4
+  },
+  "elapsed_s": 1.048168669000006,
+  "independent_accuracy_established": false,
+  "bins": [
+    {
+      "label": "other_bin",
+      "confidence": 0.9735313653945923,
+      "bbox": [
+        173.02,
+        266.33,
+        305.14,
+        438.22
+      ],
+      "lid_state": "closed",
+      "bin_type": "other_bin",
+      "patterns": [
+        {
+          "label": "waste_sticker",
+          "confidence": 0.834155797958374,
+          "bbox": [
+            209.89,
+            397.19,
+            247.66,
+            436.76
+          ],
+          "waste_name": "破陶瓷",
+          "waste_similarity": 0.9079
+        }
+      ],
+      "waste_name": "破陶瓷",
+      "disposal_correctness": "correct",
+      "waste_category": "other_bin"
+    },
+    {
+      "label": "recyclable_bin",
+      "confidence": 0.959178626537323,
+      "bbox": [
+        419.81,
+        259.86,
+        561.77,
+        438.64
+      ],
+      "lid_state": "closed",
+      "bin_type": "recyclable_bin",
+      "patterns": [
+        {
+          "label": "waste_sticker",
+          "confidence": 0.8839304447174072,
+          "bbox": [
+            482.91,
+            395.13,
+            528.77,
+            441.54
+          ],
+          "waste_name": "玻璃瓶",
+          "waste_similarity": 0.8798
+        }
+      ],
+      "waste_name": "玻璃瓶",
+      "disposal_correctness": "correct",
+      "waste_category": "recyclable_bin"
+    },
+    {
+      "label": "kitchen_bin",
+      "confidence": 0.9327433109283447,
+      "bbox": [
+        55.58,
+        284.18,
+        186.25,
+        435.77
+      ],
+      "lid_state": "open",
+      "bin_type": "kitchen_bin",
+      "patterns": [
+        {
+          "label": "waste_sticker",
+          "confidence": 0.797758162021637,
+          "bbox": [
+            90.57,
+            395.23,
+            129.5,
+            434.42
+          ],
+          "waste_name": "菜叶",
+          "waste_similarity": 0.9253
+        }
+      ],
+      "waste_name": "菜叶",
+      "disposal_correctness": "correct",
+      "waste_category": "kitchen_bin"
+    },
+    {
+      "label": "hazardous_bin",
+      "confidence": 0.9313319325447083,
+      "bbox": [
+        299.84,
+        275.09,
+        429.37,
+        440.2
+      ],
+      "lid_state": "open",
+      "bin_type": "hazardous_bin",
+      "patterns": [
+        {
+          "label": "waste_sticker",
+          "confidence": 0.8729954361915588,
+          "bbox": [
+            344.53,
+            400.86,
+            387.68,
+            442.81
+          ],
+          "waste_name": "废胶卷",
+          "waste_similarity": 0.9569
+        }
+      ],
+      "waste_name": "废胶卷",
+      "disposal_correctness": "correct",
+      "waste_category": "hazardous_bin"
+    }
+  ],
+  "lid_state_counts": {
+    "open": 2,
+    "closed": 2
+  },
+  "waste_semantic_mapping": "competition_24_items",
+  "disposal_correctness": null,
+  "mixed_lid_combinations_independently_verified": false,
+  "model_directory": "/home/mowen/newznzc_ws/vision_training/models/trash_sorting/20261121_230149_451d0slt",
+  "test_scope": "training_replay",
+  "expected_bins": [
+    {
+      "bin_type": "kitchen_bin",
+      "lid_state": "open",
+      "waste_name": "菜叶",
+      "disposal_correctness": "correct"
+    },
+    {
+      "bin_type": "other_bin",
+      "lid_state": "closed",
+      "waste_name": "破陶瓷",
+      "disposal_correctness": "correct"
+    },
+    {
+      "bin_type": "hazardous_bin",
+      "lid_state": "open",
+      "waste_name": "废胶卷",
+      "disposal_correctness": "correct"
+    },
+    {
+      "bin_type": "recyclable_bin",
+      "lid_state": "closed",
+      "waste_name": "玻璃瓶",
+      "disposal_correctness": "correct"
+    }
+  ],
+  "source_image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_223135_1_for3x2/images/00005_20261121_223350_374311.png",
+  "source_sha256": "3cba35aba797028be82db46eefb9a23207dabaa4019acd0b3ee53edb2ad7c1cc"
+}

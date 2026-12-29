@@ -1,0 +1,261 @@
+{
+  "task": "trash_sorting",
+  "detections": [
+    {
+      "label": "hazardous_bin",
+      "confidence": 0.95555180311203,
+      "bbox": [
+        169.78,
+        281.92,
+        298.99,
+        446.23
+      ],
+      "lid_state": "closed"
+    },
+    {
+      "label": "other_bin",
+      "confidence": 0.9463453888893127,
+      "bbox": [
+        437.55,
+        280.86,
+        588.02,
+        452.56
+      ],
+      "lid_state": "open"
+    },
+    {
+      "label": "recyclable_bin",
+      "confidence": 0.9400889277458191,
+      "bbox": [
+        29.32,
+        292.68,
+        173.72,
+        452.37
+      ],
+      "lid_state": "open"
+    },
+    {
+      "label": "kitchen_bin",
+      "confidence": 0.9372398853302002,
+      "bbox": [
+        319.13,
+        280.14,
+        445.56,
+        450.21
+      ],
+      "lid_state": "closed"
+    },
+    {
+      "label": "waste_sticker",
+      "confidence": 0.9191838502883911,
+      "bbox": [
+        204.2,
+        402.58,
+        248.49,
+        444.66
+      ],
+      "waste_name": "油漆",
+      "waste_similarity": 0.9281
+    },
+    {
+      "label": "waste_sticker",
+      "confidence": 0.9062581658363342,
+      "bbox": [
+        363.59,
+        405.77,
+        410.85,
+        450.77
+      ],
+      "waste_name": "面包",
+      "waste_similarity": 0.909
+    },
+    {
+      "label": "waste_sticker",
+      "confidence": 0.8290418982505798,
+      "bbox": [
+        513.98,
+        407.76,
+        562.32,
+        447.68
+      ],
+      "waste_name": "贝壳",
+      "waste_similarity": 0.95
+    },
+    {
+      "label": "waste_sticker",
+      "confidence": 0.790338933467865,
+      "bbox": [
+        64.24,
+        407.89,
+        107.0,
+        453.53
+      ],
+      "waste_name": "易拉罐",
+      "waste_similarity": 0.9327
+    }
+  ],
+  "counts": {
+    "hazardous_bin": 1,
+    "other_bin": 1,
+    "recyclable_bin": 1,
+    "kitchen_bin": 1,
+    "waste_sticker": 4
+  },
+  "elapsed_s": 0.8514051710000103,
+  "independent_accuracy_established": false,
+  "bins": [
+    {
+      "label": "hazardous_bin",
+      "confidence": 0.95555180311203,
+      "bbox": [
+        169.78,
+        281.92,
+        298.99,
+        446.23
+      ],
+      "lid_state": "closed",
+      "bin_type": "hazardous_bin",
+      "patterns": [
+        {
+          "label": "waste_sticker",
+          "confidence": 0.9191838502883911,
+          "bbox": [
+            204.2,
+            402.58,
+            248.49,
+            444.66
+          ],
+          "waste_name": "油漆",
+          "waste_similarity": 0.9281
+        }
+      ],
+      "waste_name": "油漆",
+      "disposal_correctness": "correct",
+      "waste_category": "hazardous_bin"
+    },
+    {
+      "label": "other_bin",
+      "confidence": 0.9463453888893127,
+      "bbox": [
+        437.55,
+        280.86,
+        588.02,
+        452.56
+      ],
+      "lid_state": "open",
+      "bin_type": "other_bin",
+      "patterns": [
+        {
+          "label": "waste_sticker",
+          "confidence": 0.8290418982505798,
+          "bbox": [
+            513.98,
+            407.76,
+            562.32,
+            447.68
+          ],
+          "waste_name": "贝壳",
+          "waste_similarity": 0.95
+        }
+      ],
+      "waste_name": "贝壳",
+      "disposal_correctness": "correct",
+      "waste_category": "other_bin"
+    },
+    {
+      "label": "recyclable_bin",
+      "confidence": 0.9400889277458191,
+      "bbox": [
+        29.32,
+        292.68,
+        173.72,
+        452.37
+      ],
+      "lid_state": "open",
+      "bin_type": "recyclable_bin",
+      "patterns": [
+        {
+          "label": "waste_sticker",
+          "confidence": 0.790338933467865,
+          "bbox": [
+            64.24,
+            407.89,
+            107.0,
+            453.53
+          ],
+          "waste_name": "易拉罐",
+          "waste_similarity": 0.9327
+        }
+      ],
+      "waste_name": "易拉罐",
+      "disposal_correctness": "correct",
+      "waste_category": "recyclable_bin"
+    },
+    {
+      "label": "kitchen_bin",
+      "confidence": 0.9372398853302002,
+      "bbox": [
+        319.13,
+        280.14,
+        445.56,
+        450.21
+      ],
+      "lid_state": "closed",
+      "bin_type": "kitchen_bin",
+      "patterns": [
+        {
+          "label": "waste_sticker",
+          "confidence": 0.9062581658363342,
+          "bbox": [
+            363.59,
+            405.77,
+            410.85,
+            450.77
+          ],
+          "waste_name": "面包",
+          "waste_similarity": 0.909
+        }
+      ],
+      "waste_name": "面包",
+      "disposal_correctness": "correct",
+      "waste_category": "kitchen_bin"
+    }
+  ],
+  "lid_state_counts": {
+    "open": 2,
+    "closed": 2
+  },
+  "waste_semantic_mapping": "competition_24_items",
+  "disposal_correctness": null,
+  "mixed_lid_combinations_independently_verified": false,
+  "model_directory": "/home/mowen/newznzc_ws/vision_training/models/trash_sorting/20261121_230149_451d0slt",
+  "test_scope": "training_replay",
+  "expected_bins": [
+    {
+      "bin_type": "recyclable_bin",
+      "lid_state": "open",
+      "waste_name": "易拉罐",
+      "disposal_correctness": "correct"
+    },
+    {
+      "bin_type": "hazardous_bin",
+      "lid_state": "closed",
+      "waste_name": "油漆",
+      "disposal_correctness": "correct"
+    },
+    {
+      "bin_type": "kitchen_bin",
+      "lid_state": "closed",
+      "waste_name": "面包",
+      "disposal_correctness": "correct"
+    },
+    {
+      "bin_type": "other_bin",
+      "lid_state": "open",
+      "waste_name": "贝壳",
+      "disposal_correctness": "correct"
+    }
+  ],
+  "source_image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_223536_523_l1jf/images/00006_20261121_224002_801509.png",
+  "source_sha256": "7eb9ab1fe7e58b7849bc70bae68378403d976f7cf166b3ada325ba1cdb21aaa6"
+}

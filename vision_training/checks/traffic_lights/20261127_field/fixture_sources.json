@@ -1,0 +1,22 @@
+[
+  {
+    "original": "src/competition/runs/20261127_131331/annotated/traffic_light_1_01_red.jpg",
+    "fixture": "src/competition/test/fixtures/traffic_light_1_red_20261127_annotated.jpg",
+    "sha256": "c97a3414a374e67d6355eb00e0f6cdd8482a6464f7a913dfe189bfc4d2377faf"
+  },
+  {
+    "original": "src/competition/runs/20261127_131331/annotated/traffic_light_1_02_unknown.jpg",
+    "fixture": "src/competition/test/fixtures/traffic_light_1_green_20261127_annotated.jpg",
+    "sha256": "987e5046344001c01b44a3caaa52ca28d37b313d9eb006dc39946576ea072de0"
+  },
+  {
+    "original": "src/competition/runs/20261127_131331/raw/traffic_light_1_decision.jpg",
+    "fixture": "src/competition/test/fixtures/traffic_light_1_red_20261127_raw.jpg",
+    "sha256": "7e0f46cc0f753b937a118a9a66f74bc3646a28f2fce96dbb09b5cd4ef6359288"
+  },
+  {
+    "original": "src/competition/runs/20261127_131331/raw/traffic_light_2_decision.jpg",
+    "fixture": "src/competition/test/fixtures/traffic_light_2_green_20261127_raw.jpg",
+    "sha256": "26f4e18f387e44d480d979bd1222960041ef4b00fedf7e75cf5bd780dd9bb9fa"
+  }
+]

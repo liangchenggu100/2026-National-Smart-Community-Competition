@@ -1,0 +1,394 @@
+[
+ {
+  "index": 1,
+  "source": "/tmp/stickerzip_y5Dj/垃圾帖纸/1b382d47-2b00-41fa-871e-833f46e76ef6.png",
+  "bins": [
+   {
+    "bin_type": "other_bin",
+    "bin_box": [
+     280,
+     246,
+     380,
+     386
+    ],
+    "card": null
+   },
+   {
+    "bin_type": "kitchen_bin",
+    "bin_box": [
+     375,
+     255,
+     465,
+     380
+    ],
+    "card": [
+     405,
+     349,
+     441,
+     380
+    ]
+   },
+   {
+    "bin_type": "recyclable_bin",
+    "bin_box": [
+     456,
+     253,
+     547,
+     373
+    ],
+    "card": [
+     498,
+     348,
+     531,
+     373
+    ]
+   }
+  ]
+ },
+ {
+  "index": 2,
+  "source": "/tmp/stickerzip_y5Dj/垃圾帖纸/2a718a6f-a835-43e1-9ecd-7a5825eb3510.png",
+  "bins": [
+   {
+    "bin_type": "kitchen_bin",
+    "bin_box": [
+     246,
+     260,
+     337,
+     383
+    ],
+    "card": [
+     277,
+     348,
+     309,
+     379
+    ]
+   },
+   {
+    "bin_type": "hazardous_bin",
+    "bin_box": [
+     333,
+     251,
+     433,
+     379
+    ],
+    "card": [
+     371,
+     349,
+     403,
+     379
+    ]
+   },
+   {
+    "bin_type": "other_bin",
+    "bin_box": [
+     416,
+     254,
+     516,
+     378
+    ],
+    "card": [
+     467,
+     346,
+     498,
+     377
+    ]
+   },
+   {
+    "bin_type": "recyclable_bin",
+    "bin_box": [
+     501,
+     248,
+     611,
+     377
+    ],
+    "card": [
+     549,
+     345,
+     579,
+     375
+    ]
+   }
+  ]
+ },
+ {
+  "index": 3,
+  "source": "/tmp/stickerzip_y5Dj/垃圾帖纸/3451e3fa-1e87-479a-9418-a1d6753e7efd.png",
+  "bins": [
+   {
+    "bin_type": "other_bin",
+    "bin_box": [
+     275,
+     248,
+     380,
+     382
+    ],
+    "card": [
+     307,
+     349,
+     344,
+     382
+    ]
+   },
+   {
+    "bin_type": "kitchen_bin",
+    "bin_box": [
+     380,
+     257,
+     473,
+     382
+    ],
+    "card": [
+     403,
+     348,
+     439,
+     382
+    ]
+   },
+   {
+    "bin_type": "recyclable_bin",
+    "bin_box": [
+     454,
+     257,
+     548,
+     378
+    ],
+    "card": [
+     497,
+     348,
+     532,
+     378
+    ]
+   }
+  ]
+ },
+ {
+  "index": 4,
+  "source": "/tmp/stickerzip_y5Dj/垃圾帖纸/3869d994-06c1-4f46-83c6-f8481d52c36e.png",
+  "bins": [
+   {
+    "bin_type": "other_bin",
+    "bin_box": [
+     274,
+     246,
+     380,
+     382
+    ],
+    "card": [
+     309,
+     349,
+     345,
+     382
+    ]
+   },
+   {
+    "bin_type": "kitchen_bin",
+    "bin_box": [
+     378,
+     259,
+     472,
+     381
+    ],
+    "card": [
+     404,
+     348,
+     440,
+     381
+    ]
+   },
+   {
+    "bin_type": "recyclable_bin",
+    "bin_box": [
+     457,
+     256,
+     548,
+     376
+    ],
+    "card": [
+     498,
+     347,
+     533,
+     376
+    ]
+   }
+  ]
+ },
+ {
+  "index": 5,
+  "source": "/tmp/stickerzip_y5Dj/垃圾帖纸/5f85b023-aa8b-4485-bb9f-41d13ce73124.png",
+  "bins": [
+   {
+    "bin_type": "kitchen_bin",
+    "bin_box": [
+     241,
+     253,
+     339,
+     382
+    ],
+    "card": [
+     277,
+     348,
+     309,
+     379
+    ]
+   },
+   {
+    "bin_type": "hazardous_bin",
+    "bin_box": [
+     335,
+     253,
+     433,
+     381
+    ],
+    "card": [
+     372,
+     348,
+     404,
+     380
+    ]
+   },
+   {
+    "bin_type": "other_bin",
+    "bin_box": [
+     416,
+     255,
+     512,
+     377
+    ],
+    "card": [
+     465,
+     346,
+     498,
+     377
+    ]
+   },
+   {
+    "bin_type": "recyclable_bin",
+    "bin_box": [
+     504,
+     252,
+     605,
+     381
+    ],
+    "card": [
+     548,
+     344,
+     581,
+     376
+    ]
+   }
+  ]
+ },
+ {
+  "index": 6,
+  "source": "/tmp/stickerzip_y5Dj/垃圾帖纸/879a0218-ba7d-4f57-8c72-48bdc083b95b.png",
+  "bins": [
+   {
+    "bin_type": "other_bin",
+    "bin_box": [
+     281,
+     247,
+     379,
+     384
+    ],
+    "card": [
+     307,
+     349,
+     345,
+     384
+    ]
+   },
+   {
+    "bin_type": "kitchen_bin",
+    "bin_box": [
+     370,
+     257,
+     463,
+     381
+    ],
+    "card": [
+     403,
+     349,
+     440,
+     381
+    ]
+   },
+   {
+    "bin_type": "recyclable_bin",
+    "bin_box": [
+     454,
+     255,
+     549,
+     378
+    ],
+    "card": [
+     499,
+     348,
+     531,
+     378
+    ]
+   }
+  ]
+ },
+ {
+  "index": 7,
+  "source": "/tmp/stickerzip_y5Dj/垃圾帖纸/f04d8cc9-c7a5-4c90-a911-ec296c79f81b.png",
+  "bins": [
+   {
+    "bin_type": "kitchen_bin",
+    "bin_box": [
+     240,
+     254,
+     339,
+     383
+    ],
+    "card": [
+     278,
+     349,
+     309,
+     379
+    ]
+   },
+   {
+    "bin_type": "hazardous_bin",
+    "bin_box": [
+     334,
+     253,
+     433,
+     380
+    ],
+    "card": [
+     373,
+     349,
+     403,
+     379
+    ]
+   },
+   {
+    "bin_type": "other_bin",
+    "bin_box": [
+     419,
+     255,
+     515,
+     375
+    ],
+    "card": null
+   },
+   {
+    "bin_type": "recyclable_bin",
+    "bin_box": [
+     505,
+     253,
+     606,
+     380
+    ],
+    "card": [
+     549,
+     346,
+     580,
+     376
+    ]
+   }
+  ]
+ }
+]

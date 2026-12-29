@@ -1,0 +1,2 @@
+裁图验证 {"bin_type": {"correct": 48, "expected": 48, "rejected": 0}, "lid_state_observed": {"correct": 48, "expected": 48, "rejected": 0}, "waste_name": {"correct": 48, "expected": 51, "rejected": 3}}
+裁图模型 /home/mowen/newznzc_ws/vision_training/models/trash_sorting_reader/20261128_195627_h61h2ijg

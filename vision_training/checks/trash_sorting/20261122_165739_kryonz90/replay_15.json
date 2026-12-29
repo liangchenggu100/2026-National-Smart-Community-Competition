@@ -1,0 +1,261 @@
+{
+  "task": "trash_sorting",
+  "detections": [
+    {
+      "label": "kitchen_bin",
+      "confidence": 0.9734174609184265,
+      "bbox": [
+        273.86,
+        267.39,
+        391.68,
+        435.8
+      ],
+      "lid_state": "closed"
+    },
+    {
+      "label": "hazardous_bin",
+      "confidence": 0.9532725214958191,
+      "bbox": [
+        0,
+        289.22,
+        148.53,
+        451.88
+      ],
+      "lid_state": "open"
+    },
+    {
+      "label": "recyclable_bin",
+      "confidence": 0.9502719640731812,
+      "bbox": [
+        135.2,
+        281.79,
+        266.94,
+        438.0
+      ],
+      "lid_state": "closed"
+    },
+    {
+      "label": "other_bin",
+      "confidence": 0.9407418966293335,
+      "bbox": [
+        401.47,
+        270.63,
+        542.64,
+        446.69
+      ],
+      "lid_state": "open"
+    },
+    {
+      "label": "waste_sticker",
+      "confidence": 0.9139129519462585,
+      "bbox": [
+        317.92,
+        399.08,
+        360.22,
+        439.86
+      ],
+      "waste_name": "鱼骨",
+      "waste_similarity": 0.8746
+    },
+    {
+      "label": "waste_sticker",
+      "confidence": 0.8279768824577332,
+      "bbox": [
+        166.67,
+        395.63,
+        214.85,
+        440.66
+      ],
+      "waste_name": "报纸/纸张",
+      "waste_similarity": 0.9194
+    },
+    {
+      "label": "waste_sticker",
+      "confidence": 0.7038933634757996,
+      "bbox": [
+        21.86,
+        413.28,
+        64.28,
+        451.04
+      ],
+      "waste_name": "荧光灯",
+      "waste_similarity": 0.9362
+    },
+    {
+      "label": "waste_sticker",
+      "confidence": 0.5954883694648743,
+      "bbox": [
+        455.58,
+        401.03,
+        503.87,
+        443.03
+      ],
+      "waste_name": "用过纸巾",
+      "waste_similarity": 0.9041
+    }
+  ],
+  "counts": {
+    "kitchen_bin": 1,
+    "hazardous_bin": 1,
+    "recyclable_bin": 1,
+    "other_bin": 1,
+    "waste_sticker": 4
+  },
+  "elapsed_s": 0.6085853170000064,
+  "independent_accuracy_established": false,
+  "bins": [
+    {
+      "label": "kitchen_bin",
+      "confidence": 0.9734174609184265,
+      "bbox": [
+        273.86,
+        267.39,
+        391.68,
+        435.8
+      ],
+      "lid_state": "closed",
+      "bin_type": "kitchen_bin",
+      "patterns": [
+        {
+          "label": "waste_sticker",
+          "confidence": 0.9139129519462585,
+          "bbox": [
+            317.92,
+            399.08,
+            360.22,
+            439.86
+          ],
+          "waste_name": "鱼骨",
+          "waste_similarity": 0.8746
+        }
+      ],
+      "waste_name": "鱼骨",
+      "disposal_correctness": "correct",
+      "waste_category": "kitchen_bin"
+    },
+    {
+      "label": "hazardous_bin",
+      "confidence": 0.9532725214958191,
+      "bbox": [
+        0,
+        289.22,
+        148.53,
+        451.88
+      ],
+      "lid_state": "open",
+      "bin_type": "hazardous_bin",
+      "patterns": [
+        {
+          "label": "waste_sticker",
+          "confidence": 0.7038933634757996,
+          "bbox": [
+            21.86,
+            413.28,
+            64.28,
+            451.04
+          ],
+          "waste_name": "荧光灯",
+          "waste_similarity": 0.9362
+        }
+      ],
+      "waste_name": "荧光灯",
+      "disposal_correctness": "correct",
+      "waste_category": "hazardous_bin"
+    },
+    {
+      "label": "recyclable_bin",
+      "confidence": 0.9502719640731812,
+      "bbox": [
+        135.2,
+        281.79,
+        266.94,
+        438.0
+      ],
+      "lid_state": "closed",
+      "bin_type": "recyclable_bin",
+      "patterns": [
+        {
+          "label": "waste_sticker",
+          "confidence": 0.8279768824577332,
+          "bbox": [
+            166.67,
+            395.63,
+            214.85,
+            440.66
+          ],
+          "waste_name": "报纸/纸张",
+          "waste_similarity": 0.9194
+        }
+      ],
+      "waste_name": "报纸/纸张",
+      "disposal_correctness": "correct",
+      "waste_category": "recyclable_bin"
+    },
+    {
+      "label": "other_bin",
+      "confidence": 0.9407418966293335,
+      "bbox": [
+        401.47,
+        270.63,
+        542.64,
+        446.69
+      ],
+      "lid_state": "open",
+      "bin_type": "other_bin",
+      "patterns": [
+        {
+          "label": "waste_sticker",
+          "confidence": 0.5954883694648743,
+          "bbox": [
+            455.58,
+            401.03,
+            503.87,
+            443.03
+          ],
+          "waste_name": "用过纸巾",
+          "waste_similarity": 0.9041
+        }
+      ],
+      "waste_name": "用过纸巾",
+      "disposal_correctness": "correct",
+      "waste_category": "other_bin"
+    }
+  ],
+  "lid_state_counts": {
+    "open": 2,
+    "closed": 2
+  },
+  "waste_semantic_mapping": "competition_24_items",
+  "disposal_correctness": null,
+  "mixed_lid_combinations_independently_verified": false,
+  "model_directory": "/home/mowen/newznzc_ws/vision_training/models/trash_sorting/20261121_230149_451d0slt",
+  "test_scope": "training_replay",
+  "expected_bins": [
+    {
+      "bin_type": "hazardous_bin",
+      "lid_state": "open",
+      "waste_name": "荧光灯",
+      "disposal_correctness": "correct"
+    },
+    {
+      "bin_type": "recyclable_bin",
+      "lid_state": "closed",
+      "waste_name": "报纸/纸张",
+      "disposal_correctness": "correct"
+    },
+    {
+      "bin_type": "kitchen_bin",
+      "lid_state": "closed",
+      "waste_name": "鱼骨",
+      "disposal_correctness": "correct"
+    },
+    {
+      "bin_type": "other_bin",
+      "lid_state": "open",
+      "waste_name": "用过纸巾",
+      "disposal_correctness": "correct"
+    }
+  ],
+  "source_image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_222653__33orjxg/images/00007_20261121_222916_699294.png",
+  "source_sha256": "aa505dc4a45fe314f56652d5edc79f7e941a3c413637097688501674dd3e7ab1"
+}

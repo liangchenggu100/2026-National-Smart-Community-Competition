@@ -1,0 +1,498 @@
+YAML 保存/读取一致
+障碍扫掠检查通过（轮廓 (-0.13, 0.22, -0.16, 0.14)）
+转弯后起步、低速转向限幅和停车减速检查通过
+左右各6cm偏差恢复通过；无偏差时不发左右交替指令
+方形路线 v=0.25                  长度 5.70m  用时  39.0s  偏离线段 1.5cm  最大横移指令 0.000
+    停车点 1：位置误差 0.3cm，朝向误差 0.0°
+    停车点 2：位置误差 0.6cm，朝向误差 0.7°
+倒车入位 #1                      长度 2.80m  用时  17.5s  偏离线段 1.5cm  最大横移指令 0.000
+    停车点 1：位置误差 0.4cm，朝向误差 1.3°
+倒车入位 #2                      长度 2.80m  用时  18.0s  偏离线段 2.8cm  最大横移指令 0.000
+    停车点 1：位置误差 0.8cm，朝向误差 1.6°
+full_route.csv 实测拟合 #1       长度 6.10m  用时  38.6s  偏离线段 6.0cm  最大横移指令 0.000
+    停车点 1：位置误差 0.4cm，朝向误差 4.2°
+    停车点 2：位置误差 0.7cm，朝向误差 0.1°
+full_route.csv 实测拟合 #2       长度 6.10m  用时  37.9s  偏离线段 5.9cm  最大横移指令 0.000
+    停车点 1：位置误差 1.4cm，朝向误差 0.1°
+    停车点 2：位置误差 0.4cm，朝向误差 0.1°
+full_route.csv 实测拟合 #3       长度 6.10m  用时  41.0s  偏离线段 5.8cm  最大横移指令 0.000
+    停车点 1：位置误差 1.1cm，朝向误差 5.2°
+    停车点 2：位置误差 0.6cm，朝向误差 0.1°
+full_route.csv 实测拟合 #4       长度 6.10m  用时  36.7s  偏离线段 2.9cm  最大横移指令 0.000
+    停车点 1：位置误差 0.9cm，朝向误差 5.4°
+    停车点 2：位置误差 0.2cm，朝向误差 0.9°
+route_1 实测拟合 #1              长度 5.85m  用时  30.7s  偏离线段 2.9cm  最大横移指令 0.000
+    停车点 1：位置误差 0.6cm，朝向误差 0.0°
+route_1 实测拟合 #2              长度 5.85m  用时  29.8s  偏离线段 2.0cm  最大横移指令 0.000
+    停车点 1：位置误差 0.7cm，朝向误差 0.0°
+route_1 低速纠偏试跑 #1            长度 5.85m  用时  24.1s  偏离线段 3.5cm  最大横移指令 0.000
+    停车点 1：位置误差 0.9cm，朝向误差 0.0°
+route_1 低速纠偏试跑 #2            长度 5.85m  用时  24.8s  偏离线段 3.9cm  最大横移指令 0.000
+    停车点 1：位置误差 0.5cm，朝向误差 0.0°
+route_1 低速纠偏试跑 #3            长度 5.85m  用时  25.1s  偏离线段 4.1cm  最大横移指令 0.000
+    停车点 1：位置误差 0.7cm，朝向误差 0.0°
+route_1 低速纠偏试跑 #4            长度 5.85m  用时  24.4s  偏离线段 3.7cm  最大横移指令 0.000
+    停车点 1：位置误差 1.1cm，朝向误差 0.0°
+full_route.csv 滞后0.25 #1     长度 6.10m  用时  40.8s  偏离线段 4.7cm  最大横移指令 0.000
+    停车点 1：位置误差 4.0cm，朝向误差 5.5°
+    停车点 2：位置误差 2.8cm，朝向误差 0.9°
+full_route.csv 滞后0.25 #2     长度 6.10m  用时  41.6s  偏离线段 3.9cm  最大横移指令 0.000
+    停车点 1：位置误差 4.1cm，朝向误差 1.8°
+    停车点 2：位置误差 2.6cm，朝向误差 0.1°
+full_route.csv 滞后0.6 #1      长度 6.10m  用时  44.7s  偏离线段 4.8cm  最大横移指令 0.000
+    停车点 1：位置误差 5.0cm，朝向误差 1.1°
+    停车点 2：位置误差 2.9cm，朝向误差 7.9°
+full_route.csv 滞后0.6 #2      长度 6.10m  用时  54.5s  偏离线段 4.7cm  最大横移指令 0.000
+    停车点 1：位置误差 5.3cm，朝向误差 7.2°
+    停车点 2：位置误差 3.5cm，朝向误差 7.9°
+full_route.csv 起步更难/转向30%/滞后1.3 #1 长度 6.10m  用时  39.6s  偏离线段 3.9cm  最大横移指令 0.000
+    停车点 1：位置误差 1.7cm，朝向误差 3.2°
+    停车点 2：位置误差 0.1cm，朝向误差 1.4°
+full_route.csv 起步更难/转向30%/滞后1.3 #2 长度 6.10m  用时  57.0s  偏离线段 6.7cm  最大横移指令 0.000
+    停车点 1：位置误差 5.2cm，朝向误差 7.0°
+    停车点 2：位置误差 0.5cm，朝向误差 1.9°
+full_route.csv 更灵/转向80%/滞后0.7 #1 长度 6.10m  用时  36.1s  偏离线段 3.0cm  最大横移指令 0.000
+    停车点 1：位置误差 0.1cm，朝向误差 3.1°
+    停车点 2：位置误差 0.3cm，朝向误差 0.5°
+full_route.csv 更灵/转向80%/滞后0.7 #2 长度 6.10m  用时  35.0s  偏离线段 2.7cm  最大横移指令 0.000
+    停车点 1：位置误差 0.1cm，朝向误差 4.0°
+    停车点 2：位置误差 0.6cm，朝向误差 0.5°
+全部通过
+YAML 保存/读取一致
+障碍扫掠检查通过（轮廓 (-0.13, 0.22, -0.16, 0.14)）
+转弯后起步、低速转向限幅和停车减速检查通过
+左右各6cm偏差恢复通过；无偏差时不发左右交替指令
+方形路线 v=0.25          长度 5.70m  用时  39.0s  偏离线段 1.5cm  最大横移指令 0.000
+    停车点 1：位置误差 0.3cm，朝向误差 0.0°
+    停车点 2：位置误差 0.6cm，朝向误差 0.7°
+倒车入位 #1              长度 2.80m  用时  17.5s  偏离线段 1.5cm  最大横移指令 0.000
+    停车点 1：位置误差 0.4cm，朝向误差 1.3°
+倒车入位 #2              长度 2.80m  用时  18.0s  偏离线段 2.8cm  最大横移指令 0.000
+    停车点 1：位置误差 0.8cm，朝向误差 1.6°
+full_route.csv 实测拟合 #1 长度 6.10m  用时  38.6s  偏离线段 6.0cm  最大横移指令 0.000
+    停车点 1：位置误差 0.4cm，朝向误差 4.2°
+    停车点 2：位置误差 0.7cm，朝向误差 0.1°
+full_route.csv 实测拟合 #2 长度 6.10m  用时  37.9s  偏离线段 5.9cm  最大横移指令 0.000
+    停车点 1：位置误差 1.4cm，朝向误差 0.1°
+    停车点 2：位置误差 0.4cm，朝向误差 0.1°
+full_route.csv 实测拟合 #3 长度 6.10m  用时  41.0s  偏离线段 5.8cm  最大横移指令 0.000
+    停车点 1：位置误差 1.1cm，朝向误差 5.2°
+    停车点 2：位置误差 0.6cm，朝向误差 0.1°
+full_route.csv 实测拟合 #4 长度 6.10m  用时  36.7s  偏离线段 2.9cm  最大横移指令 0.000
+    停车点 1：位置误差 0.9cm，朝向误差 5.4°
+    停车点 2：位置误差 0.2cm，朝向误差 0.9°
+route_1 实测拟合 #1      长度 5.85m  用时  30.7s  偏离线段 2.9cm  最大横移指令 0.000
+    停车点 1：位置误差 0.6cm，朝向误差 0.0°
+route_1 实测拟合 #2      长度 5.85m  用时  29.8s  偏离线段 2.0cm  最大横移指令 0.000
+    停车点 1：位置误差 0.7cm，朝向误差 0.0°
+route_1 低速纠偏试跑 #1 长度 5.85m  用时  24.1s  偏离线段 3.5cm  最大横移指令 0.000
+    停车点 1：位置误差 0.9cm，朝向误差 0.0°
+route_1 低速纠偏试跑 #2 长度 5.85m  用时  24.8s  偏离线段 3.9cm  最大横移指令 0.000
+    停车点 1：位置误差 0.5cm，朝向误差 0.0°
+route_1 低速纠偏试跑 #3 长度 5.85m  用时  25.1s  偏离线段 4.1cm  最大横移指令 0.000
+    停车点 1：位置误差 0.7cm，朝向误差 0.0°
+route_1 低速纠偏试跑 #4 长度 5.85m  用时  24.4s  偏离线段 3.7cm  最大横移指令 0.000
+    停车点 1：位置误差 1.1cm，朝向误差 0.0°
+full_route.csv 滞后0.25 #1 长度 6.10m  用时  40.8s  偏离线段 4.7cm  最大横移指令 0.000
+    停车点 1：位置误差 4.0cm，朝向误差 5.5°
+    停车点 2：位置误差 2.8cm，朝向误差 0.9°
+full_route.csv 滞后0.25 #2 长度 6.10m  用时  41.6s  偏离线段 3.9cm  最大横移指令 0.000
+    停车点 1：位置误差 4.1cm，朝向误差 1.8°
+    停车点 2：位置误差 2.6cm，朝向误差 0.1°
+full_route.csv 滞后0.6 #1  长度 6.10m  用时  44.7s  偏离线段 4.8cm  最大横移指令 0.000
+    停车点 1：位置误差 5.0cm，朝向误差 1.1°
+    停车点 2：位置误差 2.9cm，朝向误差 7.9°
+full_route.csv 滞后0.6 #2  长度 6.10m  用时  54.5s  偏离线段 4.7cm  最大横移指令 0.000
+    停车点 1：位置误差 5.3cm，朝向误差 7.2°
+    停车点 2：位置误差 3.5cm，朝向误差 7.9°
+full_route.csv 起步更难/转向30%/滞后1.3 #1 长度 6.10m  用时  39.6s  偏离线段 3.9cm  最大横移指令 0.000
+    停车点 1：位置误差 1.7cm，朝向误差 3.2°
+    停车点 2：位置误差 0.1cm，朝向误差 1.4°
+full_route.csv 起步更难/转向30%/滞后1.3 #2 长度 6.10m  用时  57.0s  偏离线段 6.7cm  最大横移指令 0.000
+    停车点 1：位置误差 5.2cm，朝向误差 7.0°
+    停车点 2：位置误差 0.5cm，朝向误差 1.9°
+full_route.csv 更灵/转向80%/滞后0.7 #1 长度 6.10m  用时  36.1s  偏离线段 3.0cm  最大横移指令 0.000
+    停车点 1：位置误差 0.1cm，朝向误差 3.1°
+    停车点 2：位置误差 0.3cm，朝向误差 0.5°
+full_route.csv 更灵/转向80%/滞后0.7 #2 长度 6.10m  用时  35.0s  偏离线段 2.7cm  最大横移指令 0.000
+    停车点 1：位置误差 0.1cm，朝向误差 4.0°
+    停车点 2：位置误差 0.6cm，朝向误差 0.5°
+全部通过
+......
+----------------------------------------------------------------------
+Ran 6 tests in 0.097s
+
+OK
+旧路线已备份：/tmp/navigation_teach_test_JHHzP_/backup/route_1_before_teach_20261123_154557_li4M0b.yaml
+旧路线已备份：/tmp/navigation_teach_test_9ecbZ0/backup/route_1_before_teach_20261123_154557_02ehq_.yaml
+旧路线已备份：/tmp/navigation_teach_test_mGVRWJ/backup/route_1_before_teach_20261123_154557_aO_ZbN.yaml
+旧路线已备份：/tmp/navigation_teach_test_cYnfGK/backup/route_1_before_teach_20261123_154557_RGyXJa.yaml
+......
+----------------------------------------------------------------------
+Ran 6 tests in 0.046s
+
+OK
+旧路线已备份：/tmp/navigation_teach_test_pq5srv0d/backup/route_1_before_teach_20261123_154557_ixegwr81.yaml
+旧路线已备份：/tmp/navigation_teach_test_3j2yoge5/backup/route_1_before_teach_20261123_154557_r52wmkx4.yaml
+旧路线已备份：/tmp/navigation_teach_test_165p7edd/backup/route_1_before_teach_20261123_154557_hwb4_eo_.yaml
+旧路线已备份：/tmp/navigation_teach_test_ularz08v/backup/route_1_before_teach_20261123_154557_5v26ndqw.yaml
+......
+----------------------------------------------------------------------
+Ran 6 tests in 0.118s
+
+OK
+......
+----------------------------------------------------------------------
+Ran 6 tests in 0.116s
+
+OK
+.原始27个逻辑点，近邻任务共用后23个导航位置（原始坐标保留）
+路线共 23 个点，16 段（按停车点切分）：
+  第1段  1 个点  1.05m  终点 Waypoint(1.037, -0.094, yaw=keep, stop, traffic_light_1)
+  第2段  1 个点  1.46m  终点 Waypoint(2.497, -0.132, yaw=keep, stop, street_A_1)
+  第3段  2 个点  1.46m  终点 Waypoint(3.403, 0.427, yaw=keep, stop, sign)
+  第4段  2 个点  1.49m  终点 Waypoint(2.574, 1.108, yaw=keep, stop, street_A_3_B_1)
+  第5段  1 个点  0.78m  终点 Waypoint(1.798, 1.135, yaw=keep, stop, building_A)
+  第6段  1 个点  0.79m  终点 Waypoint(1.861, 1.918, yaw=keep, stop, street_B_2)
+  第7段  2 个点  1.99m  终点 Waypoint(2.541, 3.296, yaw=keep, stop, meter)
+  第8段  2 个点  1.73m  终点 Waypoint(3.535, 2.530, yaw=keep, stop, building_D)
+  第9段  1 个点  0.73m  终点 Waypoint(3.482, 1.799, yaw=keep, stop, street_B_3)
+  第10段  2 个点  4.30m  终点 Waypoint(0.760, 3.493, yaw=keep, stop)
+  第11段  1 个点  0.66m  终点 Waypoint(0.732, 2.835, yaw=keep, stop, plate_2)
+  第12段  1 个点  0.16m  终点 Waypoint(0.728, 2.671, yaw=keep, stop, trash)
+  第13段  1 个点  0.41m  终点 Waypoint(0.699, 2.260, yaw=keep, stop, plate_3)
+  第14段  1 个点  0.47m  终点 Waypoint(0.647, 1.795, yaw=keep, stop, building_B)
+  第15段  1 个点  0.66m  终点 Waypoint(0.611, 1.135, yaw=keep, stop, bike_area)
+  第16段  2 个点  1.58m  终点 Waypoint(-0.046, 0.120, yaw=-0.4, stop, park)
+本轮参数：最高线速度 0.35m/s，原地转速上限 1.25rad/s（71.6°/s）
+    加/减速度 0.30/0.40m/s²，接近停点 0.12m/s，直行纠偏上限 0.25rad/s；预测时长 0.40s
+    已启用转后停稳复核：方向误差≤3.0°后前进，最多补转2次，未通过则停车
+    已启用观察动作试跑：19次识别占位，每次停稳后零速等待1.0s；不打开相机
+    本轮固定线路，不按占位结果判灯或选路。
+    第1段终点：逻辑点1，traffic_light_1
+    第2段终点：逻辑点2，street_A_1
+    第3段终点：逻辑点4，sign, street_A_2
+    第4段终点：逻辑点6，street_A_3, street_B_1
+    第5段终点：逻辑点7，building_A
+    第6段终点：逻辑点8/9/10，street_B_2, building_C, traffic_light_2
+    第7段终点：逻辑点12，meter
+    第8段终点：逻辑点14，building_D
+    第9段终点：逻辑点15/16，street_B_3
+    第10段终点：逻辑点18/19，plate_1
+    第11段终点：逻辑点20，plate_2
+    第12段终点：逻辑点21，trash
+    第13段终点：逻辑点22，plate_3
+    第14段终点：逻辑点23，building_B
+    第15段终点：逻辑点24，bike_area
+    第16段终点：逻辑点26，最终停车
+本轮运行第1–2段。
+等待定位/雷达/里程计 ...
+当前位置 (-0.008, -0.071, 0.0°)，离本段起点 0.0cm，朝向差 1.3°
+第1段 → Waypoint(1.037, -0.094, yaw=keep, stop, traffic_light_1)
+    完成  用时 0.2s  到位误差 0.0cm / 0.0°  被挡 0.0s
+    滑行校准：直行 0.05s  转向 0.05s
+    点1：traffic_light_1，识别占位等待1秒
+第2段 → Waypoint(2.497, -0.132, yaw=keep, stop, street_A_1)
+    完成  用时 0.2s  到位误差 0.0cm / 0.0°  被挡 0.0s
+    滑行校准：直行 0.05s  转向 0.05s
+    点2：street_A_1，对准90.0°并停稳
+    点2：street_A_1，识别占位等待1秒
+    点2：复位到行驶方向，对准-0.3°并停稳
+所选路段完成，总用时 2.8s（完成识别占位 2 次×1秒）
+记录：/tmp/cruise_tasks_entry_13OlYK/20261123_154558_2e33GW_run.json
+原始27个逻辑点，近邻任务共用后23个导航位置（原始坐标保留）
+路线共 23 个点，16 段（按停车点切分）：
+  第1段  1 个点  1.05m  终点 Waypoint(1.037, -0.094, yaw=keep, stop, traffic_light_1)
+  第2段  1 个点  1.46m  终点 Waypoint(2.497, -0.132, yaw=keep, stop, street_A_1)
+  第3段  2 个点  1.46m  终点 Waypoint(3.403, 0.427, yaw=keep, stop, sign)
+  第4段  2 个点  1.49m  终点 Waypoint(2.574, 1.108, yaw=keep, stop, street_A_3_B_1)
+  第5段  1 个点  0.78m  终点 Waypo.........
+----------------------------------------------------------------------
+Ran 10 tests in 1.759s
+
+OK
+int(1.798, 1.135, yaw=keep, stop, building_A)
+  第6段  1 个点  0.79m  终点 Waypoint(1.861, 1.918, yaw=keep, stop, street_B_2)
+  第7段  2 个点  1.99m  终点 Waypoint(2.541, 3.296, yaw=keep, stop, meter)
+  第8段  2 个点  1.73m  终点 Waypoint(3.535, 2.530, yaw=keep, stop, building_D)
+  第9段  1 个点  0.73m  终点 Waypoint(3.482, 1.799, yaw=keep, stop, street_B_3)
+  第10段  2 个点  4.30m  终点 Waypoint(0.760, 3.493, yaw=keep, stop)
+  第11段  1 个点  0.66m  终点 Waypoint(0.732, 2.835, yaw=keep, stop, plate_2)
+  第12段  1 个点  0.16m  终点 Waypoint(0.728, 2.671, yaw=keep, stop, trash)
+  第13段  1 个点  0.41m  终点 Waypoint(0.699, 2.260, yaw=keep, stop, plate_3)
+  第14段  1 个点  0.47m  终点 Waypoint(0.647, 1.795, yaw=keep, stop, building_B)
+  第15段  1 个点  0.66m  终点 Waypoint(0.611, 1.135, yaw=keep, stop, bike_area)
+  第16段  2 个点  1.58m  终点 Waypoint(-0.046, 0.120, yaw=-0.4, stop, park)
+本轮参数：最高线速度 0.35m/s，原地转速上限 1.25rad/s（71.6°/s）
+    加/减速度 0.30/0.40m/s²，接近停点 0.12m/s，直行纠偏上限 0.25rad/s；预测时长 0.40s
+    已启用转后停稳复核：方向误差≤3.0°后前进，最多补转2次，未通过则停车
+    已启用观察动作试跑：19次识别占位，每次停稳后零速等待1.0s；不打开相机
+    本轮固定线路，不按占位结果判灯或选路。
+    第1段终点：逻辑点1，traffic_light_1
+    第2段终点：逻辑点2，street_A_1
+    第3段终点：逻辑点4，sign, street_A_2
+    第4段终点：逻辑点6，street_A_3, street_B_1
+    第5段终点：逻辑点7，building_A
+    第6段终点：逻辑点8/9/10，street_B_2, building_C, traffic_light_2
+    第7段终点：逻辑点12，meter
+    第8段终点：逻辑点14，building_D
+    第9段终点：逻辑点15/16，street_B_3
+    第10段终点：逻辑点18/19，plate_1
+    第11段终点：逻辑点20，plate_2
+    第12段终点：逻辑点21，trash
+    第13段终点：逻辑点22，plate_3
+    第14段终点：逻辑点23，building_B
+    第15段终点：逻辑点24，bike_area
+    第16段终点：逻辑点26，最终停车
+本轮运行第1–2段。
+等待定位/雷达/里程计 ...
+当前位置 (-0.008, -0.071, 0.0°)，离本段起点 0.0cm，朝向差 1.3°
+第1段 → Waypoint(1.037, -0.094, yaw=keep, stop, traffic_light_1)
+    完成  用时 0.2s  到位误差 0.0cm / 0.0°  被挡 0.0s
+    滑行校准：直行 0.05s  转向 0.05s
+    点1：traffic_light_1，识别占位等待1秒
+第2段 → Waypoint(2.497, -0.132, yaw=keep, stop, street_A_1)
+    完成  用时 0.2s  到位误差 0.0cm / 0.0°  被挡 0.0s
+    滑行校准：直行 0.05s  转向 0.05s
+    点2：street_A_1，对准90.0°并停稳
+    点2：street_A_1，识别占位等待1秒
+中途停止，总用时 1.6s（完成识别占位 1 次×1秒）
+记录：/tmp/cruise_tasks_entry_13OlYK/20261123_154558_ZLayZH_run.json
+    点6：street_A_3，对准90.0°并停稳
+    动作失败，停车：alignment failure
+task route simulation: [(257.45000000002426, 5.265892638404697, 0.36799453789322756), (255.3000000000238, 7.866014887724382, 5.008876836613053), (262.20000000002534, 5.539551540590794, 2.1615692720002078), (258.70000000002454, 4.207640886190267, 2.6686740648568925)]
+    点1：traffic_light_1，识别占位等待1秒
+..........
+----------------------------------------------------------------------
+Ran 10 tests in 1.671s
+
+OK
+原始27个逻辑点，近邻任务共用后23个导航位置（原始坐标保留）
+路线共 23 个点，16 段（按停车点切分）：
+  第1段  1 个点  1.05m  终点 Waypoint(1.037, -0.094, yaw=keep, stop, traffic_light_1)
+  第2段  1 个点  1.46m  终点 Waypoint(2.497, -0.132, yaw=keep, stop, street_A_1)
+  第3段  2 个点  1.46m  终点 Waypoint(3.403, 0.427, yaw=keep, stop, sign)
+  第4段  2 个点  1.49m  终点 Waypoint(2.574, 1.108, yaw=keep, stop, street_A_3_B_1)
+  第5段  1 个点  0.78m  终点 Waypoint(1.798, 1.135, yaw=keep, stop, building_A)
+  第6段  1 个点  0.79m  终点 Waypoint(1.861, 1.918, yaw=keep, stop, street_B_2)
+  第7段  2 个点  1.99m  终点 Waypoint(2.541, 3.296, yaw=keep, stop, meter)
+  第8段  2 个点  1.73m  终点 Waypoint(3.535, 2.530, yaw=keep, stop, building_D)
+  第9段  1 个点  0.73m  终点 Waypoint(3.482, 1.799, yaw=keep, stop, street_B_3)
+  第10段  2 个点  4.30m  终点 Waypoint(0.760, 3.493, yaw=keep, stop)
+  第11段  1 个点  0.66m  终点 Waypoint(0.732, 2.835, yaw=keep, stop, plate_2)
+  第12段  1 个点  0.16m  终点 Waypoint(0.728, 2.671, yaw=keep, stop, trash)
+  第13段  1 个点  0.41m  终点 Waypoint(0.699, 2.260, yaw=keep, stop, plate_3)
+  第14段  1 个点  0.47m  终点 Waypoint(0.647, 1.795, yaw=keep, stop, building_B)
+  第15段  1 个点  0.66m  终点 Waypoint(0.611, 1.135, yaw=keep, stop, bike_area)
+  第16段  2 个点  1.58m  终点 Waypoint(-0.046, 0.120, yaw=-0.4, stop, park)
+本轮参数：最高线速度 0.35m/s，原地转速上限 1.25rad/s（71.6°/s）
+    加/减速度 0.30/0.40m/s²，接近停点 0.12m/s，直行纠偏上限 0.25rad/s；预测时长 0.40s
+    已启用转后停稳复核：方向误差≤3.0°后前进，最多补转2次，未通过则停车
+    已启用观察动作试跑：19次识别占位，每次停稳后零速等待1.0s；不打开相机
+    本轮固定线路，不按占位结果判灯或选路。
+    第1段终点：逻辑点1，traffic_light_1
+    第2段终点：逻辑点2，street_A_1
+    第3段终点：逻辑点4，sign, street_A_2
+    第4段终点：逻辑点6，street_A_3, street_B_1
+    第5段终点：逻辑点7，building_A
+    第6段终点：逻辑点8/9/10，street_B_2, building_C, traffic_light_2
+    第7段终点：逻辑点12，meter
+    第8段终点：逻辑点14，building_D
+    第9段终点：逻辑点15/16，street_B_3
+    第10段终点：逻辑点18/19，plate_1
+    第11段终点：逻辑点20，plate_2
+    第12段终点：逻辑点21，trash
+    第13段终点：逻辑点22，plate_3
+    第14段终点：逻辑点23，building_B
+    第15段终点：逻辑点24，bike_area
+    第16段终点：逻辑点26，最终停车
+本轮运行第1–2段。
+等待定位/雷达/里程计 ...
+当前位置 (-0.008, -0.071, 0.0°)，离本段起点 0.0cm，朝向差 1.3°
+第1段 → Waypoint(1.037, -0.094, yaw=keep, stop, traffic_light_1)
+    完成  用时 0.2s  到位误差 0.0cm / 0.0°  被挡 0.0s
+    滑行校准：直行 0.05s  转向 0.05s
+    点1：traffic_light_1，识别占位等待1秒
+第2段 → Waypoint(2.497, -0.132, yaw=keep, stop, street_A_1)
+    完成  用时 0.2s  到位误差 0.0cm / 0.0°  被挡 0.0s
+    滑行校准：直行 0.05s  转向 0.05s
+    点2：street_A_1，对准90.0°并停稳
+    点2：street_A_1，识别占位等待1秒
+    点2：复位到行驶方向，对准-0.3°并停稳
+所选路段完成，总用时 2.8s（完成识别占位 2 次×1秒）
+记录：/tmp/cruise_tasks_entry_sw9_wemm/20261123_154559_w78ohgit_run.json
+原始27个逻辑点，近邻任务共用后23个导航位置（原始坐标保留）
+路线共 23 个点，16 段（按停车点切分）：
+  第1段  1 个点  1.05m  终点 Waypoint(1.037, -0.094, yaw=keep, stop, traffic_light_1)
+  第2段  1 个点  1.46m  终点 Waypoint(2.497, -0.132, yaw=keep, stop, street_A_1)
+  第3段  2 个点  1.46m  终点 Waypoint(3.403, 0.427, yaw=keep, stop, sign)
+  第4段  2 个点  1.49m  终点 Waypoint(2.574, 1.108, yaw=keep, stop, street_A_3_B_1)
+  第5段  1 个点  0.78m  终点 Waypoint(1.798, 1.135, yaw=keep, stop, building_A)
+  第6段  1 个点  0.79m  终点 Waypoint(1.861, 1.918, yaw=keep, stop, street_B_2)
+  第7段  2 个点  1.99m  终点 Waypoint(2.541, 3.296, yaw=keep, stop, meter)
+  第8段  2 个点  1.73m  终点 Waypoint(3.535, 2.530, yaw=keep, stop, building_D)
+  第9段  1 个点  0.73m  终点 Waypoint(3.482, 1.799, yaw=keep, stop, street_B_3)
+  第10段  2 个点  4.30m  终点 Waypoint(0.760, 3.493, yaw=keep, stop)
+  第11段  1 个点  0.66m  终点 Waypoint(0.732, 2.835, yaw=keep, stop, plate_2)
+  第12段  1 个点  0.16m  终点 Waypoint(0.728, 2.671, yaw=keep, stop, trash)
+  第13段  1 个点  0.41m  终点 Waypoint(0.699, 2.260, yaw=keep, stop, plate_3)
+  第14段  1 个点  0.47m  终点 Waypoint(0.647, 1.795, yaw=keep, stop, building_B)
+  第15段  1 个点  0.66m  终点 Waypoint(0.611, 1.135, yaw=keep, stop, bike_area)
+  第16段  2 个点  1.58m  终点 Waypoint(-0.046, 0.120, yaw=-0.4, stop, park)
+本轮参数：最高线速度 0.35m/s，原地转速上限 1.25rad/s（71.6°/s）
+    加/减速度 0.30/0.40m/s²，接近停点 0.12m/s，直行纠偏上限 0.25rad/s；预测时长 0.40s
+    已启用转后停稳复核：方向误差≤3.0°后前进，最多补转2次，未通过则停车
+    已启用观察动作试跑：19次识别占位，每次停稳后零速等待1.0s；不打开相机
+    本轮固定线路，不按占位结果判灯或选路。
+    第1段终点：逻辑点1，traffic_light_1
+    第2段终点：逻辑点2，street_A_1
+    第3段终点：逻辑点4，sign, street_A_2
+    第4段终点：逻辑点6，street_A_3, street_B_1
+    第5段终点：逻辑点7，building_A
+    第6段终点：逻辑点8/9/10，street_B_2, building_C, traffic_light_2
+    第7段终点：逻辑点12，meter
+    第8段终点：逻辑点14，building_D
+    第9段终点：逻辑点15/16，street_B_3
+    第10段终点：逻辑点18/19，plate_1
+    第11段终点：逻辑点20，plate_2
+    第12段终点：逻辑点21，trash
+    第13段终点：逻辑点22，plate_3
+    第14段终点：逻辑点23，building_B
+    第15段终点：逻辑点24，bike_area
+    第16段终点：逻辑点26，最终停车
+本轮运行第1–2段。
+等待定位/雷达/里程计 ...
+当前位置 (-0.008, -0.071, 0.0°)，离本段起点 0.0cm，朝向差 1.3°
+第1段 → Waypoint(1.037, -0.094, yaw=keep, stop, traffic_light_1)
+    完成  用时 0.2s  到位误差 0.0cm / 0.0°  被挡 0.0s
+    滑行校准：直行 0.05s  转向 0.05s
+    点1：traffic_light_1，识别占位等待1秒
+第2段 → Waypoint(2.497, -0.132, yaw=keep, stop, street_A_1)
+    完成  用时 0.2s  到位误差 0.0cm / 0.0°  被挡 0.0s
+    滑行校准：直行 0.05s  转向 0.05s
+    点2：street_A_1，对准90.0°并停稳
+    点2：street_A_1，识别占位等待1秒
+中途停止，总用时 1.6s（完成识别占位 1 次×1秒）
+记录：/tmp/cruise_tasks_entry_sw9_wemm/20261123_154559_v9nk5bsy_run.json
+    点6：street_A_3，对准90.0°并停稳
+    动作失败，停车：alignment failure
+task route simulation: [(257.45000000002426, 5.265892638404697, 0.36799453789322756), (255.3000000000238, 7.866014887724382, 5.008876836613053), (262.20000000002534, 5.539551540590794, 2.1615692720002078), (258.70000000002454, 4.207640886190267, 2.6686740648568925)]
+    点1：traffic_light_1，识别占位等待1秒
+旧地图/路线备份：/tmp/cruise_map_test_6YxDxk/backups/before_map_switch_pAgwL4.tar.gz
+新地图目录：/tmp/cruise_map_test_6YxDxk/other/maps/community_20261123_154601_ch3x5n
+旧地图/路线备份：/tmp/cruise_map_test_6YxDxk/backups/before_map_switch_RuT8zz.tar.gz
+新地图目录：/tmp/cruise_map_test_6YxDxk/other/maps/community_20261123_154601_dpQwmr
+旧地图/路线备份：/tmp/cruise_map_test_6YxDxk/backups/before_map_switch_6z3p07.tar.gz
+新地图目录：/tmp/cruise_map_test_6YxDxk/other/maps/community_20261123_154601_qpA3TE
+..旧地图/路线备份：/tmp/cruise_map_test_2JeOLK/backups/before_map_switch_L0h5UQ.tar.gz
+新地图目录：/tmp/cruise_map_test_2JeOLK/other/maps/community_20261123_154601_BkbMkA
+.旧地图/路线备份：/tmp/cruise_map_test_Fuv__5/backups/before_map_switch_ghcCrl.tar.gz
+新地图目录：/tmp/cruise_map_test_Fuv__5/other/maps/community_20261123_154601_fqquO4
+.旧地图/路线备份：/tmp/cruise_map_test_SQqlUv/backups/before_map_switch_rs53Y_.tar.gz
+新地图目录：/tmp/cruise_map_test_SQqlUv/other/maps/community_20261123_154601_P5Tmvv
+.
+----------------------------------------------------------------------
+Ran 5 tests in 0.020s
+
+OK
+地图保存完成，latest.json已切换；旧图和原路线仍保留。
+下一步：退出键盘和mapping，再运行base init_start:=false，在RViz重新定位。
+新旧地图坐标可能不同：先核对/重教路线，不要直接沿用旧坐标巡航。
+旧地图/路线备份：/tmp/cruise_map_test_v0a68jt_/backups/before_map_switch_7lgzkpg6.tar.gz
+新地图目录：/tmp/cruise_map_test_v0a68jt_/other/maps/community_20261123_154601_ig4azwdi
+旧地图/路线备份：/tmp/cruise_map_test_v0a68jt_/backups/before_map_switch_kpff8l1t.tar.gz
+新地图目录：/tmp/cruise_map_test_v0a68jt_/other/maps/community_20261123_154601_dg7zftmb
+旧地图/路线备份：/tmp/cruise_map_test_v0a68jt_/backups/before_map_switch_e4ldbqqs.tar.gz
+新地图目录：/tmp/cruise_map_test_v0a68jt_/other/maps/community_20261123_154601_0q776dw7
+..旧地图/路线备份：/tmp/cruise_map_test_q5bzmji1/backups/before_map_switch_bqu60gyn.tar.gz
+新地图目录：/tmp/cruise_map_test_q5bzmji1/other/maps/community_20261123_154601_6rhhh_ub
+.旧地图/路线备份：/tmp/cruise_map_test_wsq9c4pj/backups/before_map_switch_ddc792co.tar.gz
+新地图目录：/tmp/cruise_map_test_wsq9c4pj/other/maps/community_20261123_154601_wsh6hwfw
+.旧地图/路线备份：/tmp/cruise_map_test_4lotdljr/backups/before_map_switch_sj9phjom.tar.gz
+新地图目录：/tmp/cruise_map_test_4lotdljr/other/maps/community_20261123_154601_x2imj6ui
+.
+----------------------------------------------------------------------
+Ran 5 tests in 0.018s
+
+OK
+地图保存完成，latest.json已切换；旧图和原路线仍保留。
+下一步：退出键盘和mapping，再运行base init_start:=false，在RViz重新定位。
+新旧地图坐标可能不同：先核对/重教路线，不要直接沿用旧坐标巡航。
+.......
+----------------------------------------------------------------------
+Ran 7 tests in 0.005s
+
+OK
+.......
+----------------------------------------------------------------------
+Ran 7 tests in 0.007s
+
+OK
+..
+----------------------------------------------------------------------
+Ran 2 tests in 1.210s
+
+OK
+......
+----------------------------------------------------------------------
+Ran 6 tests in 3.354s
+
+OK
+...
+----------------------------------------------------------------------
+Ran 3 tests in 0.141s
+
+OK
+    注意：红绿灯未标定（缺少灯光标定 /tmp/recog_test_5UW7Gn/no_lights.yaml；先运行 run.sh light-calib <灯名>），灯前只停 1 秒不判灯
+    注意：没有 None，本轮只拍照存任务、不识别（结果目录 /tmp/recog_test_5UW7Gn/20261123_154607）
+超过 280s 跳过的拍照点：trash
+本轮识别结果目录：/tmp/recog_test_5UW7Gn/20261123_154607
+.    注意：红绿灯未标定（缺少灯光标定 /tmp/recog_test_5UW7Gn/no_lights.yaml；先运行 run.sh light-calib <灯名>），灯前只停 1 秒不判灯
+    注意：没有 None，本轮只拍照存任务、不识别（结果目录 /tmp/recog_test_5UW7Gn/20261123_154607_01）
+本轮识别结果目录：/tmp/recog_test_5UW7Gn/20261123_154607_01
+.    注意：红绿灯未标定（缺少灯光标定 /tmp/recog_test_5UW7Gn/no_lights.yaml；先运行 run.sh light-calib <灯名>），灯前只停 1 秒不判灯
+    等待识别进程加载模型（最多 10s）...
+    识别进程已就绪
+    >>> 识别结果 [plate_1] plate_1 已识别
+    building_D：building_D 已识别
+等待识别结果汇总（最多 296s，本轮已用 0.8s）...
+    >>> 识别结果 [building_D] building_D 已识别
+================== 国赛结果输出 ==================
+汇总：2 项
+==================================================
+本轮识别结果目录：/tmp/recog_test_5UW7Gn/20261123_154607_02
+.
+----------------------------------------------------------------------
+Ran 3 tests in 1.613s
+
+OK
+....
+----------------------------------------------------------------------
+Ran 4 tests in 0.073s
+
+OK
+..
+----------------------------------------------------------------------
+Ran 2 tests in 0.104s
+
+OK
+...
+----------------------------------------------------------------------
+Ran 3 tests in 0.525s
+
+OK
+....
+----------------------------------------------------------------------
+Ran 4 tests in 0.164s
+
+OK
+..
+----------------------------------------------------------------------
+Ran 2 tests in 1.588s
+
+OK
+....
+----------------------------------------------------------------------
+Ran 4 tests in 0.000s
+
+OK

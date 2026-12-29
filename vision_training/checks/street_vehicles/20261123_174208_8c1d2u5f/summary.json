@@ -1,0 +1,109 @@
+{
+  "sentence": "A街区无违停，B街区无违停",
+  "street_counts": {
+    "A1": 0,
+    "A2": 0,
+    "A3": 0,
+    "B1": 0,
+    "B2": 0,
+    "B3": 0
+  },
+  "points": [
+    {
+      "point": "A1",
+      "count": 0,
+      "frames": [
+        {
+          "frame": 0,
+          "count": 0,
+          "detections": [],
+          "ignored_background": 0
+        }
+      ],
+      "per_frame_counts": [
+        0
+      ]
+    },
+    {
+      "point": "A2",
+      "count": 0,
+      "frames": [
+        {
+          "frame": 0,
+          "count": 0,
+          "detections": [],
+          "ignored_background": 0
+        }
+      ],
+      "per_frame_counts": [
+        0
+      ]
+    },
+    {
+      "point": "A3",
+      "count": 0,
+      "frames": [
+        {
+          "frame": 0,
+          "count": 0,
+          "detections": [],
+          "ignored_background": 0
+        }
+      ],
+      "per_frame_counts": [
+        0
+      ]
+    },
+    {
+      "point": "B1",
+      "count": 0,
+      "frames": [
+        {
+          "frame": 0,
+          "count": 0,
+          "detections": [],
+          "ignored_background": 0
+        }
+      ],
+      "per_frame_counts": [
+        0
+      ]
+    },
+    {
+      "point": "B2",
+      "count": 0,
+      "frames": [
+        {
+          "frame": 0,
+          "count": 0,
+          "detections": [],
+          "ignored_background": 0
+        }
+      ],
+      "per_frame_counts": [
+        0
+      ]
+    },
+    {
+      "point": "B3",
+      "count": 0,
+      "frames": [
+        {
+          "frame": 0,
+          "count": 0,
+          "detections": [],
+          "ignored_background": 0
+        }
+      ],
+      "per_frame_counts": [
+        0
+      ]
+    }
+  ],
+  "parking": null,
+  "street_model": "/home/mowen/newznzc_ws/vision_training/models/bike_presence/20261123_172556_ovk19b_b",
+  "street_task": "bike_presence",
+  "foreground_rule": null,
+  "missing_points": [],
+  "independent_accuracy_established": false
+}

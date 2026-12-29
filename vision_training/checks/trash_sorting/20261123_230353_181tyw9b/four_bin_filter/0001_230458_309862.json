@@ -1,0 +1,209 @@
+{
+  "source": "0001_230458_309862_raw.png",
+  "previous_bin_boxes": 5,
+  "filtered_bin_boxes": 4,
+  "filtered_bin_types": [
+    "recyclable_bin",
+    "kitchen_bin",
+    "hazardous_bin",
+    "other_bin"
+  ],
+  "filtered_detections": [
+    {
+      "label": "other_bin",
+      "bbox": [
+        435.11,
+        259.1,
+        583.18,
+        438.87
+      ]
+    },
+    {
+      "label": "waste_sticker",
+      "bbox": [
+        505.15,
+        396.25,
+        551.55,
+        441.76
+      ]
+    },
+    {
+      "label": "kitchen_bin",
+      "bbox": [
+        132.96,
+        269.48,
+        270.45,
+        456.47
+      ]
+    },
+    {
+      "label": "recyclable_bin",
+      "bbox": [
+        0.5,
+        295.71,
+        141.23,
+        466.8
+      ]
+    },
+    {
+      "label": "hazardous_bin",
+      "bbox": [
+        291.96,
+        275.22,
+        427.96,
+        451.92
+      ]
+    },
+    {
+      "label": "waste_sticker",
+      "bbox": [
+        342.1,
+        406.08,
+        387.16,
+        446.62
+      ]
+    },
+    {
+      "label": "waste_sticker",
+      "bbox": [
+        181.83,
+        410.89,
+        225.82,
+        452.01
+      ]
+    },
+    {
+      "label": "waste_sticker",
+      "bbox": [
+        8.59,
+        422.42,
+        58.24,
+        469.19
+      ]
+    }
+  ],
+  "lid_state_counts": {
+    "open": 2,
+    "closed": 2
+  },
+  "bins": [
+    {
+      "label": "recyclable_bin",
+      "confidence": 0.9222066402435303,
+      "bbox": [
+        0.5,
+        295.71,
+        141.23,
+        466.8
+      ],
+      "lid_state": "open",
+      "bin_type": "recyclable_bin",
+      "patterns": [
+        {
+          "label": "waste_sticker",
+          "confidence": 0.6326872706413269,
+          "bbox": [
+            8.59,
+            422.42,
+            58.24,
+            469.19
+          ],
+          "waste_name": "纸箱",
+          "waste_similarity": 0.9207
+        }
+      ],
+      "waste_name": "纸箱",
+      "disposal_correctness": "correct",
+      "waste_category": "recyclable_bin"
+    },
+    {
+      "label": "kitchen_bin",
+      "confidence": 0.9292852878570557,
+      "bbox": [
+        132.96,
+        269.48,
+        270.45,
+        456.47
+      ],
+      "lid_state": "closed",
+      "bin_type": "kitchen_bin",
+      "patterns": [
+        {
+          "label": "waste_sticker",
+          "confidence": 0.6621005535125732,
+          "bbox": [
+            181.83,
+            410.89,
+            225.82,
+            452.01
+          ],
+          "waste_name": "剩饭",
+          "waste_similarity": 0.8861
+        }
+      ],
+      "waste_name": "剩饭",
+      "disposal_correctness": "correct",
+      "waste_category": "kitchen_bin"
+    },
+    {
+      "label": "hazardous_bin",
+      "confidence": 0.9168033599853516,
+      "bbox": [
+        291.96,
+        275.22,
+        427.96,
+        451.92
+      ],
+      "lid_state": "open",
+      "bin_type": "hazardous_bin",
+      "patterns": [
+        {
+          "label": "waste_sticker",
+          "confidence": 0.9078112244606018,
+          "bbox": [
+            342.1,
+            406.08,
+            387.16,
+            446.62
+          ],
+          "waste_name": "废弃眼镜",
+          "waste_similarity": 0.7659
+        }
+      ],
+      "waste_name": "废弃眼镜",
+      "disposal_correctness": "incorrect",
+      "waste_category": "other_bin"
+    },
+    {
+      "label": "other_bin",
+      "confidence": 0.9507896304130554,
+      "bbox": [
+        435.11,
+        259.1,
+        583.18,
+        438.87
+      ],
+      "lid_state": "closed",
+      "bin_type": "other_bin",
+      "patterns": [
+        {
+          "label": "waste_sticker",
+          "confidence": 0.937913179397583,
+          "bbox": [
+            505.15,
+            396.25,
+            551.55,
+            441.76
+          ],
+          "waste_name": "水银温度计",
+          "waste_similarity": 0.8567
+        }
+      ],
+      "waste_name": "水银温度计",
+      "disposal_correctness": "incorrect",
+      "waste_category": "hazardous_bin"
+    }
+  ],
+  "elapsed_s": 0.38796305199866765,
+  "annotated": "0001_230458_309862_filtered.png"
+}

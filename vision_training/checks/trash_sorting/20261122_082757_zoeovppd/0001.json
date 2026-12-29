@@ -1,0 +1,208 @@
+{
+  "task": "trash_sorting",
+  "detections": [
+    {
+      "label": "kitchen_bin",
+      "confidence": 0.9718888998031616,
+      "bbox": [
+        321.69,
+        268.22,
+        444.33,
+        437.21
+      ],
+      "lid_state": "closed"
+    },
+    {
+      "label": "hazardous_bin",
+      "confidence": 0.9678528308868408,
+      "bbox": [
+        438.83,
+        265.61,
+        577.73,
+        434.37
+      ],
+      "lid_state": "open"
+    },
+    {
+      "label": "other_bin",
+      "confidence": 0.9599924683570862,
+      "bbox": [
+        75.13,
+        284.16,
+        212.46,
+        442.27
+      ],
+      "lid_state": "closed"
+    },
+    {
+      "label": "recyclable_bin",
+      "confidence": 0.945147693157196,
+      "bbox": [
+        192.54,
+        277.51,
+        329.42,
+        442.13
+      ],
+      "lid_state": "open"
+    },
+    {
+      "label": "waste_sticker",
+      "confidence": 0.8613028526306152,
+      "bbox": [
+        501.76,
+        389.56,
+        544.57,
+        436.04
+      ],
+      "waste_name": "纽扣电池",
+      "waste_similarity": 0.9306
+    },
+    {
+      "label": "waste_sticker",
+      "confidence": 0.8353095054626465,
+      "bbox": [
+        235.88,
+        402.12,
+        276.71,
+        445.87
+      ],
+      "waste_name": "塑料瓶",
+      "waste_similarity": 0.8533
+    },
+    {
+      "label": "waste_sticker",
+      "confidence": 0.8183438777923584,
+      "bbox": [
+        366.92,
+        398.18,
+        408.14,
+        436.94
+      ],
+      "waste_name": "果核",
+      "waste_similarity": 0.8786
+    }
+  ],
+  "counts": {
+    "kitchen_bin": 1,
+    "hazardous_bin": 1,
+    "other_bin": 1,
+    "recyclable_bin": 1,
+    "waste_sticker": 3
+  },
+  "elapsed_s": 0.40196408499991776,
+  "independent_accuracy_established": false,
+  "bins": [
+    {
+      "label": "kitchen_bin",
+      "confidence": 0.9718888998031616,
+      "bbox": [
+        321.69,
+        268.22,
+        444.33,
+        437.21
+      ],
+      "lid_state": "closed",
+      "bin_type": "kitchen_bin",
+      "patterns": [
+        {
+          "label": "waste_sticker",
+          "confidence": 0.8183438777923584,
+          "bbox": [
+            366.92,
+            398.18,
+            408.14,
+            436.94
+          ],
+          "waste_name": "果核",
+          "waste_similarity": 0.8786
+        }
+      ],
+      "waste_name": "果核",
+      "disposal_correctness": "correct",
+      "waste_category": "kitchen_bin"
+    },
+    {
+      "label": "hazardous_bin",
+      "confidence": 0.9678528308868408,
+      "bbox": [
+        438.83,
+        265.61,
+        577.73,
+        434.37
+      ],
+      "lid_state": "open",
+      "bin_type": "hazardous_bin",
+      "patterns": [
+        {
+          "label": "waste_sticker",
+          "confidence": 0.8613028526306152,
+          "bbox": [
+            501.76,
+            389.56,
+            544.57,
+            436.04
+          ],
+          "waste_name": "纽扣电池",
+          "waste_similarity": 0.9306
+        }
+      ],
+      "waste_name": "纽扣电池",
+      "disposal_correctness": "correct",
+      "waste_category": "hazardous_bin"
+    },
+    {
+      "label": "other_bin",
+      "confidence": 0.9599924683570862,
+      "bbox": [
+        75.13,
+        284.16,
+        212.46,
+        442.27
+      ],
+      "lid_state": "closed",
+      "bin_type": "other_bin",
+      "patterns": [],
+      "waste_name": null,
+      "disposal_correctness": null
+    },
+    {
+      "label": "recyclable_bin",
+      "confidence": 0.945147693157196,
+      "bbox": [
+        192.54,
+        277.51,
+        329.42,
+        442.13
+      ],
+      "lid_state": "open",
+      "bin_type": "recyclable_bin",
+      "patterns": [
+        {
+          "label": "waste_sticker",
+          "confidence": 0.8353095054626465,
+          "bbox": [
+            235.88,
+            402.12,
+            276.71,
+            445.87
+          ],
+          "waste_name": "塑料瓶",
+          "waste_similarity": 0.8533
+        }
+      ],
+      "waste_name": "塑料瓶",
+      "disposal_correctness": "correct",
+      "waste_category": "recyclable_bin"
+    }
+  ],
+  "lid_state_counts": {
+    "open": 2,
+    "closed": 2
+  },
+  "waste_semantic_mapping": "competition_24_items",
+  "disposal_correctness": null,
+  "mixed_lid_combinations_independently_verified": false,
+  "model_directory": "/home/mowen/newznzc_ws/vision_training/models/trash_sorting/20261121_230149_451d0slt",
+  "source_image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261121_205135_hanct053/images/00001_20261121_210057_507955.png",
+  "source_sha256": "c313351f20aa4d88155b45936e4cdef9302d8f193fb7dbd451150f7f3240da9a"
+}

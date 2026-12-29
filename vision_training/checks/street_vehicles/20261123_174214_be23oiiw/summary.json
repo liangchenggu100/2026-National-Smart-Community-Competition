@@ -1,0 +1,169 @@
+{
+  "sentence": "A街区有3辆非机动车违停，B街区有3辆非机动车违停",
+  "street_counts": {
+    "A1": 1,
+    "A2": 1,
+    "A3": 1,
+    "B1": 1,
+    "B2": 1,
+    "B3": 1
+  },
+  "points": [
+    {
+      "point": "A1",
+      "count": 1,
+      "frames": [
+        {
+          "frame": 0,
+          "count": 1,
+          "detections": [
+            {
+              "confidence": 0.361,
+              "bbox": [
+                3.8,
+                314.1,
+                355.0,
+                477.5
+              ]
+            }
+          ],
+          "ignored_background": 0
+        }
+      ],
+      "per_frame_counts": [
+        1
+      ]
+    },
+    {
+      "point": "A2",
+      "count": 1,
+      "frames": [
+        {
+          "frame": 0,
+          "count": 1,
+          "detections": [
+            {
+              "confidence": 0.66,
+              "bbox": [
+                363.9,
+                321.3,
+                630.0,
+                480
+              ]
+            }
+          ],
+          "ignored_background": 0
+        }
+      ],
+      "per_frame_counts": [
+        1
+      ]
+    },
+    {
+      "point": "A3",
+      "count": 1,
+      "frames": [
+        {
+          "frame": 0,
+          "count": 1,
+          "detections": [
+            {
+              "confidence": 0.817,
+              "bbox": [
+                219.0,
+                359.0,
+                520.3,
+                479.2
+              ]
+            }
+          ],
+          "ignored_background": 0
+        }
+      ],
+      "per_frame_counts": [
+        1
+      ]
+    },
+    {
+      "point": "B1",
+      "count": 1,
+      "frames": [
+        {
+          "frame": 0,
+          "count": 1,
+          "detections": [
+            {
+              "confidence": 0.594,
+              "bbox": [
+                103.2,
+                310.6,
+                356.5,
+                475.4
+              ]
+            }
+          ],
+          "ignored_background": 0
+        }
+      ],
+      "per_frame_counts": [
+        1
+      ]
+    },
+    {
+      "point": "B2",
+      "count": 1,
+      "frames": [
+        {
+          "frame": 0,
+          "count": 1,
+          "detections": [
+            {
+              "confidence": 0.348,
+              "bbox": [
+                293.3,
+                381.9,
+                522.5,
+                478.9
+              ]
+            }
+          ],
+          "ignored_background": 0
+        }
+      ],
+      "per_frame_counts": [
+        1
+      ]
+    },
+    {
+      "point": "B3",
+      "count": 1,
+      "frames": [
+        {
+          "frame": 0,
+          "count": 1,
+          "detections": [
+            {
+              "confidence": 0.974,
+              "bbox": [
+                160.8,
+                296.8,
+                434.6,
+                480
+              ]
+            }
+          ],
+          "ignored_background": 0
+        }
+      ],
+      "per_frame_counts": [
+        1
+      ]
+    }
+  ],
+  "parking": null,
+  "street_model": "/home/mowen/newznzc_ws/vision_training/models/bike_presence/20261123_172556_ovk19b_b",
+  "street_task": "bike_presence",
+  "foreground_rule": null,
+  "missing_points": [],
+  "independent_accuracy_established": false
+}

@@ -1,0 +1,244 @@
+{
+  "task": "trash_sorting",
+  "detections": [
+    {
+      "label": "waste_sticker",
+      "confidence": 0.9490873217582703,
+      "bbox": [
+        401.73,
+        344.49,
+        437.75,
+        385.36
+      ],
+      "waste_name": "面包",
+      "waste_similarity": 0.9042
+    },
+    {
+      "label": "waste_sticker",
+      "confidence": 0.9250519275665283,
+      "bbox": [
+        496.23,
+        346.09,
+        529.11,
+        383.05
+      ],
+      "waste_name": null,
+      "waste_similarity": 0.7933
+    },
+    {
+      "label": "other_bin",
+      "confidence": 0.8566252589225769,
+      "bbox": [
+        283.65,
+        242.31,
+        383.21,
+        387.81
+      ],
+      "lid_state": "closed"
+    },
+    {
+      "label": "recyclable_bin",
+      "confidence": 0.8300649523735046,
+      "bbox": [
+        456.75,
+        255.45,
+        549.67,
+        377.5
+      ],
+      "lid_state": "open"
+    },
+    {
+      "label": "waste_sticker",
+      "confidence": 0.8121458292007446,
+      "bbox": [
+        304.73,
+        346.7,
+        341.26,
+        385.68
+      ],
+      "waste_name": "用过的一次性筷子",
+      "waste_similarity": 0.8645
+    },
+    {
+      "label": "waste_sticker",
+      "confidence": 0.741507887840271,
+      "bbox": [
+        300.78,
+        329.5,
+        353.51,
+        390.53
+      ],
+      "waste_name": "用过的一次性筷子",
+      "waste_similarity": 0.8388
+    },
+    {
+      "label": "waste_sticker",
+      "confidence": 0.7036893367767334,
+      "bbox": [
+        580.92,
+        340.74,
+        621.11,
+        379.75
+      ],
+      "waste_name": null,
+      "waste_similarity": 0.642
+    },
+    {
+      "label": "kitchen_bin",
+      "confidence": 0.6997133493423462,
+      "bbox": [
+        373.4,
+        268.66,
+        463.52,
+        379.31
+      ],
+      "lid_state": "open"
+    },
+    {
+      "label": "hazardous_bin",
+      "confidence": 0.39233461022377014,
+      "bbox": [
+        563.8,
+        282.03,
+        640,
+        378.34
+      ],
+      "lid_state": "open"
+    }
+  ],
+  "counts": {
+    "waste_sticker": 5,
+    "other_bin": 1,
+    "recyclable_bin": 1,
+    "kitchen_bin": 1,
+    "hazardous_bin": 1
+  },
+  "elapsed_s": 0.5006459770011134,
+  "independent_accuracy_established": false,
+  "bins": [
+    {
+      "label": "other_bin",
+      "confidence": 0.8566252589225769,
+      "bbox": [
+        283.65,
+        242.31,
+        383.21,
+        387.81
+      ],
+      "lid_state": "closed",
+      "bin_type": "other_bin",
+      "patterns": [
+        {
+          "label": "waste_sticker",
+          "confidence": 0.8121458292007446,
+          "bbox": [
+            304.73,
+            346.7,
+            341.26,
+            385.68
+          ],
+          "waste_name": "用过的一次性筷子",
+          "waste_similarity": 0.8645
+        }
+      ],
+      "waste_name": "用过的一次性筷子",
+      "disposal_correctness": "correct",
+      "waste_category": "other_bin"
+    },
+    {
+      "label": "kitchen_bin",
+      "confidence": 0.6997133493423462,
+      "bbox": [
+        373.4,
+        268.66,
+        463.52,
+        379.31
+      ],
+      "lid_state": "open",
+      "bin_type": "kitchen_bin",
+      "patterns": [
+        {
+          "label": "waste_sticker",
+          "confidence": 0.9490873217582703,
+          "bbox": [
+            401.73,
+            344.49,
+            437.75,
+            385.36
+          ],
+          "waste_name": "面包",
+          "waste_similarity": 0.9042
+        }
+      ],
+      "waste_name": "面包",
+      "disposal_correctness": "correct",
+      "waste_category": "kitchen_bin"
+    },
+    {
+      "label": "recyclable_bin",
+      "confidence": 0.8300649523735046,
+      "bbox": [
+        456.75,
+        255.45,
+        549.67,
+        377.5
+      ],
+      "lid_state": "open",
+      "bin_type": "recyclable_bin",
+      "patterns": [
+        {
+          "label": "waste_sticker",
+          "confidence": 0.9250519275665283,
+          "bbox": [
+            496.23,
+            346.09,
+            529.11,
+            383.05
+          ],
+          "waste_name": null,
+          "waste_similarity": 0.7933
+        }
+      ],
+      "waste_name": null,
+      "disposal_correctness": null
+    },
+    {
+      "label": "hazardous_bin",
+      "confidence": 0.39233461022377014,
+      "bbox": [
+        563.8,
+        282.03,
+        640,
+        378.34
+      ],
+      "lid_state": "open",
+      "bin_type": "hazardous_bin",
+      "patterns": [
+        {
+          "label": "waste_sticker",
+          "confidence": 0.7036893367767334,
+          "bbox": [
+            580.92,
+            340.74,
+            621.11,
+            379.75
+          ],
+          "waste_name": null,
+          "waste_similarity": 0.642
+        }
+      ],
+      "waste_name": null,
+      "disposal_correctness": null
+    }
+  ],
+  "lid_state_counts": {
+    "open": 3,
+    "closed": 1
+  },
+  "waste_semantic_mapping": "competition_24_items",
+  "disposal_correctness": null,
+  "mixed_lid_combinations_independently_verified": false,
+  "model_directory": "/home/mowen/newznzc_ws/vision_training/models/trash_sorting/20261121_230149_451d0slt",
+  "source_image": "/home/mowen/newznzc_ws/src/competition/runs/20261127_131331/raw/014_trash_0.jpg",
+  "source_sha256": "726def9568ad58e7c0423a759fdcc4a6707a51ec4af2fdde47672571d304f29f"
+}

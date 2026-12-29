@@ -1,0 +1,961 @@
+{
+  "model": "/home/mowen/newznzc_ws/vision_training/models/trash_sorting/20261121_230149_451d0slt",
+  "confidence_normal": 0.45,
+  "confidence_edge_recovery_min": 0.3,
+  "edge_rule": "left/right boundary within 4px; lower area y2>=65% frame; >=2 high-confidence row bins; bottom within max(24px,5%H); height ratio 0.50-1.50",
+  "edge_target_frames": 5,
+  "edge_target_frames_before_3_after_4": 5,
+  "full_bin_holdout_frames": 5,
+  "full_bin_holdout_before_four_after_four": 5,
+  "nontrash_background_frames": 141,
+  "background_frames_with_added_bin": 0,
+  "background_frames_with_low_score_edge_bin": 0,
+  "background_examples": [],
+  "frames": [
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/runs/20261127_131331/raw/014_trash_0.jpg",
+      "group": "edge_target",
+      "before_bins": [
+        {
+          "type": "other_bin",
+          "state": "closed",
+          "score": 0.8566,
+          "bbox": [
+            283.65,
+            242.31,
+            383.21,
+            387.81
+          ]
+        },
+        {
+          "type": "kitchen_bin",
+          "state": "open",
+          "score": 0.6997,
+          "bbox": [
+            373.4,
+            268.66,
+            463.52,
+            379.31
+          ]
+        },
+        {
+          "type": "recyclable_bin",
+          "state": "open",
+          "score": 0.8301,
+          "bbox": [
+            456.75,
+            255.45,
+            549.67,
+            377.5
+          ]
+        }
+      ],
+      "after_bins": [
+        {
+          "type": "other_bin",
+          "state": "closed",
+          "score": 0.8566,
+          "bbox": [
+            283.65,
+            242.31,
+            383.21,
+            387.81
+          ]
+        },
+        {
+          "type": "kitchen_bin",
+          "state": "open",
+          "score": 0.6997,
+          "bbox": [
+            373.4,
+            268.66,
+            463.52,
+            379.31
+          ]
+        },
+        {
+          "type": "recyclable_bin",
+          "state": "open",
+          "score": 0.8301,
+          "bbox": [
+            456.75,
+            255.45,
+            549.67,
+            377.5
+          ]
+        },
+        {
+          "type": "hazardous_bin",
+          "state": "open",
+          "score": 0.3923,
+          "bbox": [
+            563.8,
+            282.03,
+            640.0,
+            378.34
+          ]
+        }
+      ],
+      "before_count": 3,
+      "after_count": 4
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/runs/20261127_131331/raw/014_trash_1.jpg",
+      "group": "edge_target",
+      "before_bins": [
+        {
+          "type": "other_bin",
+          "state": "closed",
+          "score": 0.8149,
+          "bbox": [
+            283.51,
+            245.48,
+            382.78,
+            387.57
+          ]
+        },
+        {
+          "type": "kitchen_bin",
+          "state": "open",
+          "score": 0.7061,
+          "bbox": [
+            372.15,
+            256.73,
+            463.65,
+            381.12
+          ]
+        },
+        {
+          "type": "recyclable_bin",
+          "state": "open",
+          "score": 0.803,
+          "bbox": [
+            456.99,
+            254.31,
+            548.95,
+            376.57
+          ]
+        }
+      ],
+      "after_bins": [
+        {
+          "type": "other_bin",
+          "state": "closed",
+          "score": 0.8149,
+          "bbox": [
+            283.51,
+            245.48,
+            382.78,
+            387.57
+          ]
+        },
+        {
+          "type": "kitchen_bin",
+          "state": "open",
+          "score": 0.7061,
+          "bbox": [
+            372.15,
+            256.73,
+            463.65,
+            381.12
+          ]
+        },
+        {
+          "type": "recyclable_bin",
+          "state": "open",
+          "score": 0.803,
+          "bbox": [
+            456.99,
+            254.31,
+            548.95,
+            376.57
+          ]
+        },
+        {
+          "type": "hazardous_bin",
+          "state": "open",
+          "score": 0.3939,
+          "bbox": [
+            542.62,
+            255.82,
+            640.0,
+            383.35
+          ]
+        }
+      ],
+      "before_count": 3,
+      "after_count": 4
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/runs/20261127_131331/raw/014_trash_2.jpg",
+      "group": "edge_target",
+      "before_bins": [
+        {
+          "type": "other_bin",
+          "state": "closed",
+          "score": 0.7837,
+          "bbox": [
+            284.34,
+            244.38,
+            382.66,
+            388.39
+          ]
+        },
+        {
+          "type": "kitchen_bin",
+          "state": "open",
+          "score": 0.6866,
+          "bbox": [
+            370.22,
+            255.73,
+            462.82,
+            380.7
+          ]
+        },
+        {
+          "type": "recyclable_bin",
+          "state": "open",
+          "score": 0.7888,
+          "bbox": [
+            456.96,
+            254.66,
+            549.81,
+            376.61
+          ]
+        }
+      ],
+      "after_bins": [
+        {
+          "type": "other_bin",
+          "state": "closed",
+          "score": 0.7837,
+          "bbox": [
+            284.34,
+            244.38,
+            382.66,
+            388.39
+          ]
+        },
+        {
+          "type": "kitchen_bin",
+          "state": "open",
+          "score": 0.6866,
+          "bbox": [
+            370.22,
+            255.73,
+            462.82,
+            380.7
+          ]
+        },
+        {
+          "type": "recyclable_bin",
+          "state": "open",
+          "score": 0.7888,
+          "bbox": [
+            456.96,
+            254.66,
+            549.81,
+            376.61
+          ]
+        },
+        {
+          "type": "hazardous_bin",
+          "state": "open",
+          "score": 0.365,
+          "bbox": [
+            562.65,
+            281.18,
+            640.0,
+            377.79
+          ]
+        }
+      ],
+      "before_count": 3,
+      "after_count": 4
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/runs/20261127_131331/raw/014_trash_3.jpg",
+      "group": "edge_target",
+      "before_bins": [
+        {
+          "type": "other_bin",
+          "state": "closed",
+          "score": 0.7997,
+          "bbox": [
+            283.27,
+            244.88,
+            382.64,
+            389.16
+          ]
+        },
+        {
+          "type": "kitchen_bin",
+          "state": "open",
+          "score": 0.739,
+          "bbox": [
+            372.43,
+            255.97,
+            464.54,
+            381.29
+          ]
+        },
+        {
+          "type": "recyclable_bin",
+          "state": "open",
+          "score": 0.825,
+          "bbox": [
+            456.24,
+            254.66,
+            549.08,
+            377.33
+          ]
+        }
+      ],
+      "after_bins": [
+        {
+          "type": "other_bin",
+          "state": "closed",
+          "score": 0.7997,
+          "bbox": [
+            283.27,
+            244.88,
+            382.64,
+            389.16
+          ]
+        },
+        {
+          "type": "kitchen_bin",
+          "state": "open",
+          "score": 0.739,
+          "bbox": [
+            372.43,
+            255.97,
+            464.54,
+            381.29
+          ]
+        },
+        {
+          "type": "recyclable_bin",
+          "state": "open",
+          "score": 0.825,
+          "bbox": [
+            456.24,
+            254.66,
+            549.08,
+            377.33
+          ]
+        },
+        {
+          "type": "hazardous_bin",
+          "state": "open",
+          "score": 0.3915,
+          "bbox": [
+            563.54,
+            282.23,
+            640.0,
+            377.28
+          ]
+        }
+      ],
+      "before_count": 3,
+      "after_count": 4
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/runs/20261127_131331/raw/014_trash_4.jpg",
+      "group": "edge_target",
+      "before_bins": [
+        {
+          "type": "other_bin",
+          "state": "closed",
+          "score": 0.7997,
+          "bbox": [
+            284.27,
+            245.57,
+            382.93,
+            388.71
+          ]
+        },
+        {
+          "type": "kitchen_bin",
+          "state": "open",
+          "score": 0.7201,
+          "bbox": [
+            377.65,
+            261.01,
+            468.4,
+            381.1
+          ]
+        },
+        {
+          "type": "recyclable_bin",
+          "state": "open",
+          "score": 0.8496,
+          "bbox": [
+            456.84,
+            256.05,
+            548.99,
+            377.65
+          ]
+        }
+      ],
+      "after_bins": [
+        {
+          "type": "other_bin",
+          "state": "closed",
+          "score": 0.7997,
+          "bbox": [
+            284.27,
+            245.57,
+            382.93,
+            388.71
+          ]
+        },
+        {
+          "type": "kitchen_bin",
+          "state": "open",
+          "score": 0.7201,
+          "bbox": [
+            377.65,
+            261.01,
+            468.4,
+            381.1
+          ]
+        },
+        {
+          "type": "recyclable_bin",
+          "state": "open",
+          "score": 0.8496,
+          "bbox": [
+            456.84,
+            256.05,
+            548.99,
+            377.65
+          ]
+        },
+        {
+          "type": "hazardous_bin",
+          "state": "open",
+          "score": 0.4123,
+          "bbox": [
+            560.15,
+            279.95,
+            640.0,
+            377.83
+          ]
+        }
+      ],
+      "before_count": 3,
+      "after_count": 4
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/runs/20261127_182500/raw/014_trash_0.jpg",
+      "group": "full_bin_holdout",
+      "before_bins": [
+        {
+          "type": "kitchen_bin",
+          "state": "open",
+          "score": 0.7652,
+          "bbox": [
+            240.67,
+            249.5,
+            340.77,
+            381.83
+          ]
+        },
+        {
+          "type": "hazardous_bin",
+          "state": "open",
+          "score": 0.8511,
+          "bbox": [
+            333.66,
+            253.27,
+            432.8,
+            381.16
+          ]
+        },
+        {
+          "type": "other_bin",
+          "state": "closed",
+          "score": 0.9093,
+          "bbox": [
+            416.38,
+            252.48,
+            516.71,
+            377.21
+          ]
+        },
+        {
+          "type": "recyclable_bin",
+          "state": "open",
+          "score": 0.8623,
+          "bbox": [
+            504.33,
+            254.34,
+            607.38,
+            383.92
+          ]
+        }
+      ],
+      "after_bins": [
+        {
+          "type": "kitchen_bin",
+          "state": "open",
+          "score": 0.7652,
+          "bbox": [
+            240.67,
+            249.5,
+            340.77,
+            381.83
+          ]
+        },
+        {
+          "type": "hazardous_bin",
+          "state": "open",
+          "score": 0.8511,
+          "bbox": [
+            333.66,
+            253.27,
+            432.8,
+            381.16
+          ]
+        },
+        {
+          "type": "other_bin",
+          "state": "closed",
+          "score": 0.9093,
+          "bbox": [
+            416.38,
+            252.48,
+            516.71,
+            377.21
+          ]
+        },
+        {
+          "type": "recyclable_bin",
+          "state": "open",
+          "score": 0.8623,
+          "bbox": [
+            504.33,
+            254.34,
+            607.38,
+            383.92
+          ]
+        }
+      ],
+      "before_count": 4,
+      "after_count": 4
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/runs/20261127_182500/raw/014_trash_1.jpg",
+      "group": "full_bin_holdout",
+      "before_bins": [
+        {
+          "type": "kitchen_bin",
+          "state": "open",
+          "score": 0.8323,
+          "bbox": [
+            246.5,
+            249.86,
+            338.61,
+            372.0
+          ]
+        },
+        {
+          "type": "hazardous_bin",
+          "state": "open",
+          "score": 0.8426,
+          "bbox": [
+            333.91,
+            252.46,
+            433.49,
+            380.66
+          ]
+        },
+        {
+          "type": "other_bin",
+          "state": "closed",
+          "score": 0.9026,
+          "bbox": [
+            415.91,
+            249.33,
+            517.5,
+            378.13
+          ]
+        },
+        {
+          "type": "recyclable_bin",
+          "state": "open",
+          "score": 0.8576,
+          "bbox": [
+            504.98,
+            252.75,
+            606.97,
+            382.83
+          ]
+        }
+      ],
+      "after_bins": [
+        {
+          "type": "kitchen_bin",
+          "state": "open",
+          "score": 0.8323,
+          "bbox": [
+            246.5,
+            249.86,
+            338.61,
+            372.0
+          ]
+        },
+        {
+          "type": "hazardous_bin",
+          "state": "open",
+          "score": 0.8426,
+          "bbox": [
+            333.91,
+            252.46,
+            433.49,
+            380.66
+          ]
+        },
+        {
+          "type": "other_bin",
+          "state": "closed",
+          "score": 0.9026,
+          "bbox": [
+            415.91,
+            249.33,
+            517.5,
+            378.13
+          ]
+        },
+        {
+          "type": "recyclable_bin",
+          "state": "open",
+          "score": 0.8576,
+          "bbox": [
+            504.98,
+            252.75,
+            606.97,
+            382.83
+          ]
+        }
+      ],
+      "before_count": 4,
+      "after_count": 4
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/runs/20261127_182500/raw/014_trash_2.jpg",
+      "group": "full_bin_holdout",
+      "before_bins": [
+        {
+          "type": "kitchen_bin",
+          "state": "open",
+          "score": 0.8454,
+          "bbox": [
+            246.53,
+            251.65,
+            337.2,
+            372.37
+          ]
+        },
+        {
+          "type": "hazardous_bin",
+          "state": "open",
+          "score": 0.8398,
+          "bbox": [
+            335.67,
+            253.33,
+            432.86,
+            380.85
+          ]
+        },
+        {
+          "type": "other_bin",
+          "state": "closed",
+          "score": 0.9108,
+          "bbox": [
+            415.64,
+            252.42,
+            516.91,
+            377.34
+          ]
+        },
+        {
+          "type": "recyclable_bin",
+          "state": "open",
+          "score": 0.8874,
+          "bbox": [
+            503.51,
+            252.71,
+            607.43,
+            384.15
+          ]
+        }
+      ],
+      "after_bins": [
+        {
+          "type": "kitchen_bin",
+          "state": "open",
+          "score": 0.8454,
+          "bbox": [
+            246.53,
+            251.65,
+            337.2,
+            372.37
+          ]
+        },
+        {
+          "type": "hazardous_bin",
+          "state": "open",
+          "score": 0.8398,
+          "bbox": [
+            335.67,
+            253.33,
+            432.86,
+            380.85
+          ]
+        },
+        {
+          "type": "other_bin",
+          "state": "closed",
+          "score": 0.9108,
+          "bbox": [
+            415.64,
+            252.42,
+            516.91,
+            377.34
+          ]
+        },
+        {
+          "type": "recyclable_bin",
+          "state": "open",
+          "score": 0.8874,
+          "bbox": [
+            503.51,
+            252.71,
+            607.43,
+            384.15
+          ]
+        }
+      ],
+      "before_count": 4,
+      "after_count": 4
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/runs/20261127_182500/raw/014_trash_3.jpg",
+      "group": "full_bin_holdout",
+      "before_bins": [
+        {
+          "type": "kitchen_bin",
+          "state": "open",
+          "score": 0.8527,
+          "bbox": [
+            245.84,
+            252.21,
+            337.29,
+            374.48
+          ]
+        },
+        {
+          "type": "hazardous_bin",
+          "state": "open",
+          "score": 0.8499,
+          "bbox": [
+            329.71,
+            255.45,
+            427.38,
+            380.73
+          ]
+        },
+        {
+          "type": "other_bin",
+          "state": "closed",
+          "score": 0.9001,
+          "bbox": [
+            415.87,
+            253.6,
+            515.59,
+            377.03
+          ]
+        },
+        {
+          "type": "recyclable_bin",
+          "state": "open",
+          "score": 0.8777,
+          "bbox": [
+            504.72,
+            253.48,
+            606.61,
+            382.25
+          ]
+        }
+      ],
+      "after_bins": [
+        {
+          "type": "kitchen_bin",
+          "state": "open",
+          "score": 0.8527,
+          "bbox": [
+            245.84,
+            252.21,
+            337.29,
+            374.48
+          ]
+        },
+        {
+          "type": "hazardous_bin",
+          "state": "open",
+          "score": 0.8499,
+          "bbox": [
+            329.71,
+            255.45,
+            427.38,
+            380.73
+          ]
+        },
+        {
+          "type": "other_bin",
+          "state": "closed",
+          "score": 0.9001,
+          "bbox": [
+            415.87,
+            253.6,
+            515.59,
+            377.03
+          ]
+        },
+        {
+          "type": "recyclable_bin",
+          "state": "open",
+          "score": 0.8777,
+          "bbox": [
+            504.72,
+            253.48,
+            606.61,
+            382.25
+          ]
+        }
+      ],
+      "before_count": 4,
+      "after_count": 4
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/runs/20261127_182500/raw/014_trash_4.jpg",
+      "group": "full_bin_holdout",
+      "before_bins": [
+        {
+          "type": "kitchen_bin",
+          "state": "open",
+          "score": 0.8237,
+          "bbox": [
+            245.13,
+            251.15,
+            338.62,
+            374.26
+          ]
+        },
+        {
+          "type": "hazardous_bin",
+          "state": "open",
+          "score": 0.8492,
+          "bbox": [
+            335.71,
+            254.29,
+            432.55,
+            381.53
+          ]
+        },
+        {
+          "type": "other_bin",
+          "state": "closed",
+          "score": 0.8922,
+          "bbox": [
+            415.95,
+            251.73,
+            516.74,
+            377.63
+          ]
+        },
+        {
+          "type": "recyclable_bin",
+          "state": "open",
+          "score": 0.8848,
+          "bbox": [
+            504.35,
+            252.61,
+            606.9,
+            382.46
+          ]
+        }
+      ],
+      "after_bins": [
+        {
+          "type": "kitchen_bin",
+          "state": "open",
+          "score": 0.8237,
+          "bbox": [
+            245.13,
+            251.15,
+            338.62,
+            374.26
+          ]
+        },
+        {
+          "type": "hazardous_bin",
+          "state": "open",
+          "score": 0.8492,
+          "bbox": [
+            335.71,
+            254.29,
+            432.55,
+            381.53
+          ]
+        },
+        {
+          "type": "other_bin",
+          "state": "closed",
+          "score": 0.8922,
+          "bbox": [
+            415.95,
+            251.73,
+            516.74,
+            377.63
+          ]
+        },
+        {
+          "type": "recyclable_bin",
+          "state": "open",
+          "score": 0.8848,
+          "bbox": [
+            504.35,
+            252.61,
+            606.9,
+            382.46
+          ]
+        }
+      ],
+      "before_count": 4,
+      "after_count": 4
+    }
+  ],
+  "single_image_cli_replay": {
+    "image": "/home/mowen/newznzc_ws/src/competition/runs/20261127_131331/raw/014_trash_0.jpg",
+    "result_directory": "/home/mowen/newznzc_ws/vision_training/checks/trash_sorting/20261129_023801_besuzprc",
+    "bins": 4,
+    "edge_candidate": {
+      "type": "hazardous_bin",
+      "confidence": 0.3923,
+      "bbox": [
+        563.8,
+        282.03,
+        640.0,
+        378.34
+      ]
+    }
+  },
+  "legacy_trash_lids_preview": {
+    "edge_recovery_adopted": false,
+    "reason": "Applying the lower edge threshold to the legacy trash_lids model produced five bin boxes on 3 of 5 target frames; keep that path unchanged and test the competition trash_sorting pipeline.",
+    "diagnostic_report": "vision_training/checks/trash_edge_recovery_20261129/trash_lids_verification.json"
+  }
+}

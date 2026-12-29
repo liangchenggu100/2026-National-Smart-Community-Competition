@@ -1,0 +1,258 @@
+{
+  "task": "trash_sorting",
+  "detections": [
+    {
+      "label": "other_bin",
+      "confidence": 0.9648988842964172,
+      "bbox": [
+        175.17,
+        279.68,
+        308.51,
+        446.02
+      ],
+      "lid_state": "open"
+    },
+    {
+      "label": "recyclable_bin",
+      "confidence": 0.9563055038452148,
+      "bbox": [
+        52.58,
+        288.68,
+        193.89,
+        448.99
+      ],
+      "lid_state": "closed"
+    },
+    {
+      "label": "kitchen_bin",
+      "confidence": 0.9454687833786011,
+      "bbox": [
+        426.69,
+        274.25,
+        554.16,
+        438.6
+      ],
+      "lid_state": "closed"
+    },
+    {
+      "label": "hazardous_bin",
+      "confidence": 0.9421361088752747,
+      "bbox": [
+        309.35,
+        291.24,
+        427.26,
+        446.49
+      ],
+      "lid_state": "open"
+    },
+    {
+      "label": "waste_sticker",
+      "confidence": 0.8664661049842834,
+      "bbox": [
+        347.16,
+        405.27,
+        388.18,
+        441.9
+      ],
+      "waste_name": "药片",
+      "waste_similarity": 0.7707
+    },
+    {
+      "label": "waste_sticker",
+      "confidence": 0.8648926019668579,
+      "bbox": [
+        484.23,
+        396.56,
+        530.23,
+        441.63
+      ],
+      "waste_name": "茶渣",
+      "waste_similarity": 0.9497
+    },
+    {
+      "label": "waste_sticker",
+      "confidence": 0.7346193790435791,
+      "bbox": [
+        209.61,
+        400.64,
+        255.35,
+        444.82
+      ],
+      "waste_name": null,
+      "waste_similarity": 0.7061
+    },
+    {
+      "label": "waste_sticker",
+      "confidence": 0.7003688812255859,
+      "bbox": [
+        93.1,
+        407.44,
+        137.4,
+        446.06
+      ],
+      "waste_name": "用过的一次性筷子",
+      "waste_similarity": 0.7445
+    }
+  ],
+  "counts": {
+    "other_bin": 1,
+    "recyclable_bin": 1,
+    "kitchen_bin": 1,
+    "hazardous_bin": 1,
+    "waste_sticker": 4
+  },
+  "elapsed_s": 0.906506477999983,
+  "independent_accuracy_established": false,
+  "bins": [
+    {
+      "label": "other_bin",
+      "confidence": 0.9648988842964172,
+      "bbox": [
+        175.17,
+        279.68,
+        308.51,
+        446.02
+      ],
+      "lid_state": "open",
+      "bin_type": "other_bin",
+      "patterns": [
+        {
+          "label": "waste_sticker",
+          "confidence": 0.7346193790435791,
+          "bbox": [
+            209.61,
+            400.64,
+            255.35,
+            444.82
+          ],
+          "waste_name": null,
+          "waste_similarity": 0.7061
+        }
+      ],
+      "waste_name": null,
+      "disposal_correctness": null
+    },
+    {
+      "label": "recyclable_bin",
+      "confidence": 0.9563055038452148,
+      "bbox": [
+        52.58,
+        288.68,
+        193.89,
+        448.99
+      ],
+      "lid_state": "closed",
+      "bin_type": "recyclable_bin",
+      "patterns": [
+        {
+          "label": "waste_sticker",
+          "confidence": 0.7003688812255859,
+          "bbox": [
+            93.1,
+            407.44,
+            137.4,
+            446.06
+          ],
+          "waste_name": "用过的一次性筷子",
+          "waste_similarity": 0.7445
+        }
+      ],
+      "waste_name": "用过的一次性筷子",
+      "disposal_correctness": "incorrect",
+      "waste_category": "other_bin"
+    },
+    {
+      "label": "kitchen_bin",
+      "confidence": 0.9454687833786011,
+      "bbox": [
+        426.69,
+        274.25,
+        554.16,
+        438.6
+      ],
+      "lid_state": "closed",
+      "bin_type": "kitchen_bin",
+      "patterns": [
+        {
+          "label": "waste_sticker",
+          "confidence": 0.8648926019668579,
+          "bbox": [
+            484.23,
+            396.56,
+            530.23,
+            441.63
+          ],
+          "waste_name": "茶渣",
+          "waste_similarity": 0.9497
+        }
+      ],
+      "waste_name": "茶渣",
+      "disposal_correctness": "correct",
+      "waste_category": "kitchen_bin"
+    },
+    {
+      "label": "hazardous_bin",
+      "confidence": 0.9421361088752747,
+      "bbox": [
+        309.35,
+        291.24,
+        427.26,
+        446.49
+      ],
+      "lid_state": "open",
+      "bin_type": "hazardous_bin",
+      "patterns": [
+        {
+          "label": "waste_sticker",
+          "confidence": 0.8664661049842834,
+          "bbox": [
+            347.16,
+            405.27,
+            388.18,
+            441.9
+          ],
+          "waste_name": "药片",
+          "waste_similarity": 0.7707
+        }
+      ],
+      "waste_name": "药片",
+      "disposal_correctness": "correct",
+      "waste_category": "hazardous_bin"
+    }
+  ],
+  "lid_state_counts": {
+    "open": 2,
+    "closed": 2
+  },
+  "waste_semantic_mapping": "competition_24_items",
+  "disposal_correctness": null,
+  "mixed_lid_combinations_independently_verified": false,
+  "model_directory": "/home/mowen/newznzc_ws/vision_training/models/trash_sorting/20261121_230149_451d0slt",
+  "test_scope": "digital_sticker_swap",
+  "expected_bins": [
+    {
+      "bin_type": "recyclable_bin",
+      "lid_state": "closed",
+      "waste_name": "用过的一次性筷子",
+      "disposal_correctness": "incorrect"
+    },
+    {
+      "bin_type": "other_bin",
+      "lid_state": "open",
+      "waste_name": "旧衣物",
+      "disposal_correctness": "incorrect"
+    },
+    {
+      "bin_type": "hazardous_bin",
+      "lid_state": "open",
+      "waste_name": "药片",
+      "disposal_correctness": "correct"
+    },
+    {
+      "bin_type": "kitchen_bin",
+      "lid_state": "closed",
+      "waste_name": "茶渣",
+      "disposal_correctness": "correct"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "config": "/home/mowen/newznzc_ws/tiny1c_thermal/config/building_d.yaml",
+  "counts_per_kelvin": 64,
+  "format": "split",
+  "maximum": 240.04,
+  "median": 240.04,
+  "minimum": 240.04,
+  "output": "/home/mowen/newznzc_ws/tiny1c_thermal/../vision_training/checks/tiny1c-live.u1I4SG/frame_20261122_204223_418756",
+  "rotation": 0,
+  "shape": [
+    192,
+    256
+  ],
+  "status": "not_calibrated",
+  "unit": "C"
+}

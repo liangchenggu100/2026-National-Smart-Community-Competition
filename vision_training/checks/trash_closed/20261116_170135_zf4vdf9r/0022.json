@@ -1,0 +1,103 @@
+{
+  "task": "trash_closed",
+  "detections": [
+    {
+      "label": "pattern_02",
+      "confidence": 0.9543341398239136,
+      "bbox": [
+        391.31,
+        383.56,
+        442.21,
+        434.0
+      ]
+    },
+    {
+      "label": "pattern_01",
+      "confidence": 0.9459270238876343,
+      "bbox": [
+        524.41,
+        379.75,
+        574.26,
+        430.45
+      ]
+    },
+    {
+      "label": "other_bin",
+      "confidence": 0.9382206201553345,
+      "bbox": [
+        83.34,
+        273.96,
+        217.73,
+        454.37
+      ]
+    },
+    {
+      "label": "pattern_03",
+      "confidence": 0.9271610975265503,
+      "bbox": [
+        258.87,
+        392.52,
+        315.5,
+        451.95
+      ]
+    },
+    {
+      "label": "kitchen_bin",
+      "confidence": 0.9092622995376587,
+      "bbox": [
+        226.92,
+        266.94,
+        349.85,
+        453.94
+      ]
+    },
+    {
+      "label": "pattern_04",
+      "confidence": 0.850519597530365,
+      "bbox": [
+        125.49,
+        401.39,
+        175.0,
+        457.12
+      ]
+    },
+    {
+      "label": "hazardous_bin",
+      "confidence": 0.820377767086029,
+      "bbox": [
+        348.75,
+        260.55,
+        470.97,
+        435.25
+      ]
+    },
+    {
+      "label": "recyclable_bin",
+      "confidence": 0.7014513611793518,
+      "bbox": [
+        469.25,
+        257.38,
+        599.71,
+        434.44
+      ]
+    }
+  ],
+  "counts": {
+    "pattern_02": 1,
+    "pattern_01": 1,
+    "other_bin": 1,
+    "pattern_03": 1,
+    "kitchen_bin": 1,
+    "pattern_04": 1,
+    "hazardous_bin": 1,
+    "recyclable_bin": 1
+  },
+  "elapsed_s": 0.27924646099927486,
+  "independent_accuracy_established": false,
+  "lid_state": "not_evaluated_closed_only_training",
+  "waste_semantic_mapping": "unconfirmed",
+  "disposal_correctness": null,
+  "model_directory": "/home/mowen/newznzc_ws/vision_training/models/trash_closed/20261116_165506_wyo7ryzg",
+  "source_image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_153713_4p6vye4c/images/00022_20261116_154608_171975.png",
+  "source_sha256": "755fa534a0c5cbaafe2b750d6035bf6adcb971b8e4565db4fab6335a87aea3f5"
+}

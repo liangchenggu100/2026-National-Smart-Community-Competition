@@ -1,0 +1,167 @@
+{
+  "source_run": "20261127_131331",
+  "cases": [
+    {
+      "fixture": "traffic_light_1_red_20261127_annotated.jpg",
+      "tag": "traffic_light_1",
+      "truth": "red",
+      "baseline_before_inner_crop": "unknown",
+      "prediction": "red",
+      "display_prediction": "red",
+      "slots_prediction": "red",
+      "details": [
+        222,
+        92,
+        298,
+        78,
+        "horizontal",
+        [
+          255.0,
+          106.0,
+          140.10000000000036
+        ]
+      ],
+      "annotated_source": true,
+      "output": "vision_training/checks/traffic_lights/20261127_field/traffic_light_1_red_20261127_annotated_repaired.jpg"
+    },
+    {
+      "fixture": "traffic_light_1_green_20261127_annotated.jpg",
+      "tag": "traffic_light_1",
+      "truth": "green",
+      "baseline_before_inner_crop": "yellow",
+      "prediction": "green",
+      "display_prediction": "green",
+      "slots_prediction": "green",
+      "details": [
+        222,
+        92,
+        298,
+        78,
+        "horizontal",
+        [
+          63.0,
+          104.0,
+          255.0
+        ]
+      ],
+      "annotated_source": true,
+      "output": "vision_training/checks/traffic_lights/20261127_field/traffic_light_1_green_20261127_annotated_repaired.jpg"
+    },
+    {
+      "fixture": "traffic_light_1_red_20261127_raw.jpg",
+      "tag": "traffic_light_1",
+      "truth": "red",
+      "baseline_before_inner_crop": "red",
+      "prediction": "red",
+      "display_prediction": "red",
+      "slots_prediction": "red",
+      "details": [
+        222,
+        92,
+        298,
+        78,
+        "horizontal",
+        [
+          255.0,
+          98.0,
+          52.0
+        ]
+      ],
+      "annotated_source": false,
+      "output": "vision_training/checks/traffic_lights/20261127_field/traffic_light_1_red_20261127_raw_repaired.jpg"
+    },
+    {
+      "fixture": "traffic_light_2_green_20261127_raw.jpg",
+      "tag": "traffic_light_2",
+      "truth": "green",
+      "baseline_before_inner_crop": "green",
+      "prediction": "green",
+      "display_prediction": "green",
+      "slots_prediction": "green",
+      "details": [
+        138,
+        2,
+        438,
+        114,
+        "horizontal",
+        [
+          111.0,
+          163.0,
+          255.0
+        ]
+      ],
+      "annotated_source": false,
+      "output": "vision_training/checks/traffic_lights/20261127_field/traffic_light_2_green_20261127_raw_repaired.jpg"
+    }
+  ],
+  "correct": 4,
+  "total": 4,
+  "configuration": {
+    "traffic_light_1": {
+      "roi": [
+        222,
+        92,
+        298,
+        78
+      ],
+      "frame_size": [
+        640,
+        480
+      ],
+      "axis": "horizontal",
+      "order": [
+        "red",
+        "yellow",
+        "green"
+      ]
+    },
+    "traffic_light_2": {
+      "roi": [
+        138,
+        2,
+        438,
+        114
+      ],
+      "frame_size": [
+        640,
+        480
+      ],
+      "axis": "horizontal",
+      "order": [
+        "red",
+        "yellow",
+        "green"
+      ]
+    }
+  },
+  "config_sha256": "336b398c45c496a577d78ea42b0e8523f3234ba33c38016e389acda1cfb7b4e1",
+  "code_sha256": "42c3c131caf3de1af52ff073eeaba495a9c207459ba3d5380e6ad485e9ba6286",
+  "source_notes": "First two truths supplied by user; other two clean raw decision frames visually checked red and green. Annotated sources only have their 58px title removed; original rectangle/text preserved, no inpainting. No new live capture or independent trial.",
+  "navigation_full_test": "Stopped at referee HTTPServer loopback socket creation: PermissionError EPERM. Relevant Python2/3 light and overlay suites pass; remaining permitted checks recorded separately.",
+  "test_results": {
+    "lights_python2": {
+      "passed": 10,
+      "total": 10
+    },
+    "lights_python3": {
+      "passed": 10,
+      "total": 10
+    },
+    "overlay_python2": {
+      "passed": 3,
+      "total": 3
+    },
+    "overlay_python3": {
+      "passed": 3,
+      "total": 3
+    },
+    "remaining_navigation_commands": {
+      "passed": 22,
+      "total": 22
+    },
+    "full_run_sh_test_exit": 1,
+    "full_run_sh_test_blocker": "test_referee.py: PermissionError EPERM creating loopback HTTPServer socket"
+  },
+  "code_sha256_at_initial_replay": "a09d80978e40b12afc4ba2f9377eeb7bedeaf3c93ba96f906aae1d98dafc0eea",
+  "final_light_checks": "Python2/3 each 10/10; 4/4 replay correct. Other concurrently added calibration image support preserved."
+}

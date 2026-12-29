@@ -1,0 +1,112 @@
+[
+  {
+    "interpreter": "python3",
+    "test": "test_omni_core.py",
+    "exit_code": 0
+  },
+  {
+    "interpreter": "python2",
+    "test": "test_omni_core.py",
+    "exit_code": 0
+  },
+  {
+    "interpreter": "python2",
+    "test": "test_teach_route.py",
+    "exit_code": 0
+  },
+  {
+    "interpreter": "python3",
+    "test": "test_teach_route.py",
+    "exit_code": 0
+  },
+  {
+    "interpreter": "python2",
+    "test": "test_turn_verify.py",
+    "exit_code": 0
+  },
+  {
+    "interpreter": "python3",
+    "test": "test_turn_verify.py",
+    "exit_code": 0
+  },
+  {
+    "interpreter": "python2",
+    "test": "test_cruise_tasks.py",
+    "exit_code": 0
+  },
+  {
+    "interpreter": "python3",
+    "test": "test_cruise_tasks.py",
+    "exit_code": 0
+  },
+  {
+    "interpreter": "python2",
+    "test": "test_save_cruise_map.py",
+    "exit_code": 0
+  },
+  {
+    "interpreter": "python3",
+    "test": "test_save_cruise_map.py",
+    "exit_code": 0
+  },
+  {
+    "interpreter": "python2",
+    "test": "test_gyro_calib.py",
+    "exit_code": 0
+  },
+  {
+    "interpreter": "python3",
+    "test": "test_gyro_calib.py",
+    "exit_code": 0
+  },
+  {
+    "interpreter": "python2",
+    "test": "test_rot_check.py",
+    "exit_code": 0
+  },
+  {
+    "interpreter": "python2",
+    "test": "test_relocalize.py",
+    "exit_code": 0
+  },
+  {
+    "interpreter": "python3",
+    "test": "test_rebuild_tasks.py",
+    "exit_code": 0
+  },
+  {
+    "interpreter": "python2",
+    "test": "test_task_recognition.py",
+    "exit_code": 0
+  },
+  {
+    "interpreter": "python2",
+    "test": "test_view_teach.py",
+    "exit_code": 0
+  },
+  {
+    "interpreter": "python2",
+    "test": "test_route_branch.py",
+    "exit_code": 0
+  },
+  {
+    "interpreter": "python2",
+    "test": "test_fix_point.py",
+    "exit_code": 0
+  },
+  {
+    "interpreter": "python2",
+    "test": "test_side_recover.py",
+    "exit_code": 0
+  },
+  {
+    "interpreter": "python3",
+    "test": "test_rot_check.py",
+    "exit_code": 0
+  },
+  {
+    "interpreter": "python3",
+    "test": "test_speed_stats.py",
+    "exit_code": 0
+  }
+]

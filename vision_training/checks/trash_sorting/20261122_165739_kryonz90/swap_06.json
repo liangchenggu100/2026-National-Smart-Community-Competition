@@ -1,0 +1,258 @@
+{
+  "task": "trash_sorting",
+  "detections": [
+    {
+      "label": "other_bin",
+      "confidence": 0.9587024450302124,
+      "bbox": [
+        299.19,
+        291.28,
+        427.23,
+        465.4
+      ],
+      "lid_state": "open"
+    },
+    {
+      "label": "kitchen_bin",
+      "confidence": 0.9350149035453796,
+      "bbox": [
+        161.96,
+        295.02,
+        302.26,
+        470.34
+      ],
+      "lid_state": "open"
+    },
+    {
+      "label": "waste_sticker",
+      "confidence": 0.9058704376220703,
+      "bbox": [
+        61.62,
+        431.72,
+        102.66,
+        471.94
+      ],
+      "waste_name": null,
+      "waste_similarity": 0.6934
+    },
+    {
+      "label": "recyclable_bin",
+      "confidence": 0.9028218984603882,
+      "bbox": [
+        28.45,
+        297.37,
+        176.22,
+        474.8
+      ],
+      "lid_state": "closed"
+    },
+    {
+      "label": "waste_sticker",
+      "confidence": 0.8987932801246643,
+      "bbox": [
+        209.06,
+        430.35,
+        250.11,
+        469.46
+      ],
+      "waste_name": "纸箱",
+      "waste_similarity": 0.821
+    },
+    {
+      "label": "hazardous_bin",
+      "confidence": 0.8699110150337219,
+      "bbox": [
+        420.29,
+        279.51,
+        567.56,
+        468.81
+      ],
+      "lid_state": "closed"
+    },
+    {
+      "label": "waste_sticker",
+      "confidence": 0.8658158779144287,
+      "bbox": [
+        488.93,
+        416.71,
+        539.03,
+        465.04
+      ],
+      "waste_name": "水银温度计",
+      "waste_similarity": 0.9634
+    },
+    {
+      "label": "waste_sticker",
+      "confidence": 0.7386596202850342,
+      "bbox": [
+        349.91,
+        416.01,
+        390.34,
+        457.17
+      ],
+      "waste_name": "废弃眼镜",
+      "waste_similarity": 0.808
+    }
+  ],
+  "counts": {
+    "other_bin": 1,
+    "kitchen_bin": 1,
+    "waste_sticker": 4,
+    "recyclable_bin": 1,
+    "hazardous_bin": 1
+  },
+  "elapsed_s": 0.659935025999971,
+  "independent_accuracy_established": false,
+  "bins": [
+    {
+      "label": "other_bin",
+      "confidence": 0.9587024450302124,
+      "bbox": [
+        299.19,
+        291.28,
+        427.23,
+        465.4
+      ],
+      "lid_state": "open",
+      "bin_type": "other_bin",
+      "patterns": [
+        {
+          "label": "waste_sticker",
+          "confidence": 0.7386596202850342,
+          "bbox": [
+            349.91,
+            416.01,
+            390.34,
+            457.17
+          ],
+          "waste_name": "废弃眼镜",
+          "waste_similarity": 0.808
+        }
+      ],
+      "waste_name": "废弃眼镜",
+      "disposal_correctness": "correct",
+      "waste_category": "other_bin"
+    },
+    {
+      "label": "kitchen_bin",
+      "confidence": 0.9350149035453796,
+      "bbox": [
+        161.96,
+        295.02,
+        302.26,
+        470.34
+      ],
+      "lid_state": "open",
+      "bin_type": "kitchen_bin",
+      "patterns": [
+        {
+          "label": "waste_sticker",
+          "confidence": 0.8987932801246643,
+          "bbox": [
+            209.06,
+            430.35,
+            250.11,
+            469.46
+          ],
+          "waste_name": "纸箱",
+          "waste_similarity": 0.821
+        }
+      ],
+      "waste_name": "纸箱",
+      "disposal_correctness": "incorrect",
+      "waste_category": "recyclable_bin"
+    },
+    {
+      "label": "recyclable_bin",
+      "confidence": 0.9028218984603882,
+      "bbox": [
+        28.45,
+        297.37,
+        176.22,
+        474.8
+      ],
+      "lid_state": "closed",
+      "bin_type": "recyclable_bin",
+      "patterns": [
+        {
+          "label": "waste_sticker",
+          "confidence": 0.9058704376220703,
+          "bbox": [
+            61.62,
+            431.72,
+            102.66,
+            471.94
+          ],
+          "waste_name": null,
+          "waste_similarity": 0.6934
+        }
+      ],
+      "waste_name": null,
+      "disposal_correctness": null
+    },
+    {
+      "label": "hazardous_bin",
+      "confidence": 0.8699110150337219,
+      "bbox": [
+        420.29,
+        279.51,
+        567.56,
+        468.81
+      ],
+      "lid_state": "closed",
+      "bin_type": "hazardous_bin",
+      "patterns": [
+        {
+          "label": "waste_sticker",
+          "confidence": 0.8658158779144287,
+          "bbox": [
+            488.93,
+            416.71,
+            539.03,
+            465.04
+          ],
+          "waste_name": "水银温度计",
+          "waste_similarity": 0.9634
+        }
+      ],
+      "waste_name": "水银温度计",
+      "disposal_correctness": "correct",
+      "waste_category": "hazardous_bin"
+    }
+  ],
+  "lid_state_counts": {
+    "open": 2,
+    "closed": 2
+  },
+  "waste_semantic_mapping": "competition_24_items",
+  "disposal_correctness": null,
+  "mixed_lid_combinations_independently_verified": false,
+  "model_directory": "/home/mowen/newznzc_ws/vision_training/models/trash_sorting/20261121_230149_451d0slt",
+  "test_scope": "digital_sticker_swap",
+  "expected_bins": [
+    {
+      "bin_type": "recyclable_bin",
+      "lid_state": "closed",
+      "waste_name": "剩饭",
+      "disposal_correctness": "incorrect"
+    },
+    {
+      "bin_type": "kitchen_bin",
+      "lid_state": "open",
+      "waste_name": "纸箱",
+      "disposal_correctness": "incorrect"
+    },
+    {
+      "bin_type": "other_bin",
+      "lid_state": "open",
+      "waste_name": "废弃眼镜",
+      "disposal_correctness": "correct"
+    },
+    {
+      "bin_type": "hazardous_bin",
+      "lid_state": "closed",
+      "waste_name": "水银温度计",
+      "disposal_correctness": "correct"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "backend": "v4l2",
+  "config": "/home/mowen/newznzc_ws/tiny1c_thermal/config/building_d.yaml",
+  "counts_per_kelvin": 64,
+  "format": "luma",
+  "luma_range": [
+    112,
+    112
+  ],
+  "output": "/home/mowen/newznzc_ws/tiny1c_thermal/../vision_training/checks/tiny1c-live.kTtb7r/frame_20261122_210146_814076",
+  "rotation": 0,
+  "shape": [
+    192,
+    256
+  ],
+  "status": "temperature_unavailable",
+  "unit": "relative"
+}

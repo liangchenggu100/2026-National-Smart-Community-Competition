@@ -1,0 +1,17 @@
+{"job_id": "001_street_A_1", "tag": "street_A_1", "status": "ok", "elapsed_s": 1.417, "error": null, "event": "job_done", "timestamp": 1795419897.2634475}
+{"job_id": "002_sign", "tag": "sign", "status": "ok", "elapsed_s": 0.066, "error": null, "event": "job_done", "timestamp": 1795419897.33134}
+{"job_id": "003_street_A_2", "tag": "street_A_2", "status": "ok", "elapsed_s": 1.925, "error": null, "event": "job_done", "timestamp": 1795419899.258159}
+{"job_id": "004_street_A_3", "tag": "street_A_3", "status": "ok", "elapsed_s": 1.941, "error": null, "event": "job_done", "timestamp": 1795419901.2009885}
+{"job_id": "005_street_B_1", "tag": "street_B_1", "status": "ok", "elapsed_s": 1.432, "error": null, "event": "job_done", "timestamp": 1795419902.634556}
+{"job_id": "006_building_A", "tag": "building_A", "status": "ok", "elapsed_s": 1.418, "error": null, "event": "job_done", "timestamp": 1795419904.0546699}
+{"job_id": "007_street_B_2", "tag": "street_B_2", "status": "ok", "elapsed_s": 1.518, "error": null, "event": "job_done", "timestamp": 1795419905.574875}
+{"job_id": "008_building_C", "tag": "building_C", "status": "ok", "elapsed_s": 1.55, "error": null, "event": "job_done", "timestamp": 1795419907.1265612}
+{"job_id": "009_meter", "tag": "meter", "status": "ok", "elapsed_s": 0.213, "error": null, "event": "job_done", "timestamp": 1795419907.3429708}
+{"job_id": "010_building_D", "tag": "building_D", "status": "failed", "elapsed_s": 0.63, "error": "RuntimeError: D楼热像楼层未标定；立即失败，不等待热像采集", "event": "job_done", "timestamp": 1795419907.9751654}
+{"job_id": "011_street_B_3", "tag": "street_B_3", "status": "ok", "elapsed_s": 1.561, "error": null, "event": "job_done", "timestamp": 1795419909.5381365}
+{"job_id": "012_plate_1", "tag": "plate_1", "status": "ok", "elapsed_s": 0.857, "error": null, "event": "job_done", "timestamp": 1795419910.3977058}
+{"job_id": "013_plate_2", "tag": "plate_2", "status": "ok", "elapsed_s": 0.575, "error": null, "event": "job_done", "timestamp": 1795419910.9753041}
+{"job_id": "014_trash", "tag": "trash", "status": "ok", "elapsed_s": 0.483, "error": null, "event": "job_done", "timestamp": 1795419911.4610028}
+{"job_id": "015_plate_3", "tag": "plate_3", "status": "ok", "elapsed_s": 0.561, "error": null, "event": "job_done", "timestamp": 1795419912.0254574}
+{"job_id": "016_building_B", "tag": "building_B", "status": "ok", "elapsed_s": 1.446, "error": null, "event": "job_done", "timestamp": 1795419913.4740324}
+{"job_id": "017_bike_area", "tag": "bike_area", "status": "ok", "elapsed_s": 1.515, "error": null, "event": "job_done", "timestamp": 1795419914.9916632}

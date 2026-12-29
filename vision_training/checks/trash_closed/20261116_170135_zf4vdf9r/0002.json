@@ -1,0 +1,59 @@
+{
+  "task": "trash_closed",
+  "detections": [
+    {
+      "label": "hazardous_bin",
+      "confidence": 0.9429352879524231,
+      "bbox": [
+        287.58,
+        264.83,
+        397.61,
+        441.13
+      ]
+    },
+    {
+      "label": "other_bin",
+      "confidence": 0.9347416758537292,
+      "bbox": [
+        518.98,
+        259.46,
+        638.25,
+        430.25
+      ]
+    },
+    {
+      "label": "kitchen_bin",
+      "confidence": 0.9319521188735962,
+      "bbox": [
+        401.58,
+        261.06,
+        519.15,
+        439.95
+      ]
+    },
+    {
+      "label": "recyclable_bin",
+      "confidence": 0.8930250406265259,
+      "bbox": [
+        180.84,
+        276.55,
+        289.68,
+        438.71
+      ]
+    }
+  ],
+  "counts": {
+    "hazardous_bin": 1,
+    "other_bin": 1,
+    "kitchen_bin": 1,
+    "recyclable_bin": 1
+  },
+  "elapsed_s": 1.8202547510009026,
+  "independent_accuracy_established": false,
+  "lid_state": "not_evaluated_closed_only_training",
+  "waste_semantic_mapping": "unconfirmed",
+  "disposal_correctness": null,
+  "model_directory": "/home/mowen/newznzc_ws/vision_training/models/trash_closed/20261116_165506_wyo7ryzg",
+  "source_image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_153713_4p6vye4c/images/00002_20261116_154112_839674.png",
+  "source_sha256": "cd5ac5304467fb550d3db343bb1940da43700ee8ed588b6bdf67f5a8d376159e"
+}
