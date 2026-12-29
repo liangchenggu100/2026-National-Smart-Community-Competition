@@ -1,0 +1,448 @@
+{
+  "scope": "development_replay_existing_15_manual_images_not_independent_test",
+  "total": 15,
+  "both_accepted": 12,
+  "results": [
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/湿度表/20261116_131312_nr1r23xe/images/00001_20261116_131450_227807.png",
+      "registration_inliers": 7,
+      "accepted": false,
+      "gauges": {},
+      "reason": "insufficient registration"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/湿度表/20261116_131312_nr1r23xe/images/00002_20261116_131543_432457.png",
+      "registration_inliers": 0,
+      "accepted": false,
+      "gauges": {},
+      "reason": "insufficient registration"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/湿度表/20261116_131312_nr1r23xe/images/00003_20261116_131805_643090.png",
+      "registration_inliers": 31,
+      "accepted": true,
+      "gauges": {
+        "temperature": {
+          "angle_deg": 293.71587441510314,
+          "score": 44.59444444444444,
+          "support": 0.8111111111111111,
+          "separated_peak_ratio": 14.575807043286868,
+          "value": 21.694834012875877,
+          "tip_px": [
+            387.62645411207,
+            146.48013259106216
+          ],
+          "accepted": true,
+          "human_value": 21.0,
+          "numeric_error": 0.6948340128758765
+        },
+        "humidity": {
+          "angle_deg": 122.57745539942437,
+          "score": 15.55,
+          "support": 0.5888888888888889,
+          "separated_peak_ratio": 5.380601941747573,
+          "value": 57.65640546230225,
+          "tip_px": [
+            313.33811597313024,
+            403.9862407675827
+          ],
+          "accepted": true,
+          "human_value": 56.0,
+          "numeric_error": 1.6564054623022528
+        }
+      }
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/湿度表/20261116_131312_nr1r23xe/images/00004_20261116_131807_295348.png",
+      "registration_inliers": 37,
+      "accepted": true,
+      "gauges": {
+        "temperature": {
+          "angle_deg": 294.21587441510314,
+          "score": 50.68333333333333,
+          "support": 0.8888888888888888,
+          "separated_peak_ratio": 10.958226158699345,
+          "value": 21.867783096076963,
+          "tip_px": [
+            388.65002962959795,
+            146.93512747197622
+          ],
+          "accepted": true,
+          "human_value": 21.0,
+          "numeric_error": 0.8677830960769626
+        },
+        "humidity": {
+          "angle_deg": 123.07745539942437,
+          "score": 17.483333333333334,
+          "support": 0.6333333333333333,
+          "separated_peak_ratio": 5.047681539807525,
+          "value": 57.821261602586574,
+          "tip_px": [
+            312.9205298502289,
+            403.7168415791648
+          ],
+          "accepted": true,
+          "human_value": 56.0,
+          "numeric_error": 1.8212616025865742
+        }
+      }
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/湿度表/20261116_131312_nr1r23xe/images/00005_20261116_131842_504324.png",
+      "registration_inliers": 33,
+      "accepted": true,
+      "gauges": {
+        "temperature": {
+          "angle_deg": 295.21587441510314,
+          "score": 54.68333333333333,
+          "support": 0.9666666666666667,
+          "separated_peak_ratio": 10.642824377457403,
+          "value": 22.21368126247915,
+          "tip_px": [
+            390.6850745099571,
+            147.87182673510944
+          ],
+          "accepted": true,
+          "human_value": 21.0,
+          "numeric_error": 1.2136812624791489
+        },
+        "humidity": {
+          "angle_deg": 122.07745539942437,
+          "score": 18.333333333333332,
+          "support": 0.6888888888888889,
+          "separated_peak_ratio": 8.691141260973662,
+          "value": 57.49154932201794,
+          "tip_px": [
+            313.75803711721255,
+            404.2519856179798
+          ],
+          "accepted": true,
+          "human_value": 57.0,
+          "numeric_error": 0.49154932201793855
+        }
+      }
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/湿度表/20261116_131312_nr1r23xe/images/00006_20261116_131919_026826.png",
+      "registration_inliers": 56,
+      "accepted": true,
+      "gauges": {
+        "temperature": {
+          "angle_deg": 295.21587441510314,
+          "score": 61.62222222222222,
+          "support": 0.9777777777777777,
+          "separated_peak_ratio": 6.596828066802835,
+          "value": 22.21368126247915,
+          "tip_px": [
+            390.6850745099571,
+            147.87182673510944
+          ],
+          "accepted": true,
+          "human_value": 22.0,
+          "numeric_error": 0.21368126247914887
+        },
+        "humidity": {
+          "angle_deg": 126.07745539942437,
+          "score": 22.372222222222224,
+          "support": 0.7555555555555555,
+          "separated_peak_ratio": 5.455295566502464,
+          "value": 58.81039844429249,
+          "tip_px": [
+            310.46581665097676,
+            402.0248735163467
+          ],
+          "accepted": true,
+          "human_value": 58.0,
+          "numeric_error": 0.8103984442924883
+        }
+      }
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/湿度表/20261116_131312_nr1r23xe/images/00007_20261116_131934_743831.png",
+      "registration_inliers": 72,
+      "accepted": true,
+      "gauges": {
+        "temperature": {
+          "angle_deg": 295.71587441510314,
+          "score": 53.31111111111111,
+          "support": 1.0,
+          "separated_peak_ratio": 3.14654213036566,
+          "value": 22.386630345680253,
+          "tip_px": [
+            391.6963888962416,
+            148.35345978405314
+          ],
+          "accepted": true,
+          "human_value": 22.0,
+          "numeric_error": 0.3866303456802527
+        },
+        "humidity": {
+          "angle_deg": 128.07745539942437,
+          "score": 21.805555555555557,
+          "support": 0.7888888888888889,
+          "separated_peak_ratio": 6.986245954692557,
+          "value": 59.46982300542976,
+          "tip_px": [
+            308.8799998478929,
+            400.8265102857407
+          ],
+          "accepted": true,
+          "human_value": 59.0,
+          "numeric_error": 0.46982300542975963
+        }
+      }
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/湿度表/20261116_131312_nr1r23xe/images/00008_20261116_131945_057710.png",
+      "registration_inliers": 621,
+      "accepted": true,
+      "gauges": {
+        "temperature": {
+          "angle_deg": 295.71587441510314,
+          "score": 49.55555555555556,
+          "support": 1.0,
+          "separated_peak_ratio": 8.808426596445033,
+          "value": 22.386630345680253,
+          "tip_px": [
+            391.6963888962416,
+            148.35345978405314
+          ],
+          "accepted": true,
+          "human_value": 22.0,
+          "numeric_error": 0.3866303456802527
+        },
+        "humidity": {
+          "angle_deg": 130.57745539942437,
+          "score": 26.455555555555556,
+          "support": 0.8,
+          "separated_peak_ratio": 8.070357436318817,
+          "value": 60.32523732779239,
+          "tip_px": [
+            306.9581213896929,
+            399.25193248978474
+          ],
+          "accepted": true,
+          "human_value": 60.0,
+          "numeric_error": 0.32523732779238657
+        }
+      }
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/湿度表/20261116_131312_nr1r23xe/images/00009_20261116_131951_073095.png",
+      "registration_inliers": 56,
+      "accepted": true,
+      "gauges": {
+        "temperature": {
+          "angle_deg": 296.21587441510314,
+          "score": 52.53333333333333,
+          "support": 1.0,
+          "separated_peak_ratio": 6.0840720617672295,
+          "value": 22.559579428881356,
+          "tip_px": [
+            392.7034617868743,
+            148.84389976477806
+          ],
+          "accepted": true,
+          "human_value": 22.0,
+          "numeric_error": 0.5595794288813565
+        },
+        "humidity": {
+          "angle_deg": 128.57745539942437,
+          "score": 25.127777777777776,
+          "support": 0.7777777777777778,
+          "separated_peak_ratio": 5.876492821333894,
+          "value": 59.63467914571408,
+          "tip_px": [
+            308.49015697660826,
+            400.5183275015549
+          ],
+          "accepted": true,
+          "human_value": 59.0,
+          "numeric_error": 0.634679145714081
+        }
+      }
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/湿度表/20261116_131312_nr1r23xe/images/00010_20261116_131955_313855.png",
+      "registration_inliers": 72,
+      "accepted": true,
+      "gauges": {
+        "temperature": {
+          "angle_deg": 295.71587441510314,
+          "score": 50.12222222222222,
+          "support": 0.9666666666666667,
+          "separated_peak_ratio": 4.253228571428572,
+          "value": 22.386630345680253,
+          "tip_px": [
+            391.6963888962416,
+            148.35345978405314
+          ],
+          "accepted": true,
+          "human_value": 22.0,
+          "numeric_error": 0.3866303456802527
+        },
+        "humidity": {
+          "angle_deg": 130.57745539942437,
+          "score": 21.81111111111111,
+          "support": 0.7333333333333333,
+          "separated_peak_ratio": 8.195378062666048,
+          "value": 60.32523732779239,
+          "tip_px": [
+            306.9581213896929,
+            399.25193248978474
+          ],
+          "accepted": true,
+          "human_value": 59.0,
+          "numeric_error": 1.3252373277923866
+        }
+      }
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/湿度表/20261116_131312_nr1r23xe/images/00011_20261116_132014_770378.png",
+      "registration_inliers": 7,
+      "accepted": false,
+      "gauges": {},
+      "reason": "insufficient registration"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/湿度表/20261116_131312_nr1r23xe/images/00012_20261116_132029_311944.png",
+      "registration_inliers": 29,
+      "accepted": true,
+      "gauges": {
+        "temperature": {
+          "angle_deg": 296.71587441510314,
+          "score": 56.75,
+          "support": 1.0,
+          "separated_peak_ratio": 21.358557911633014,
+          "value": 22.732528512082443,
+          "tip_px": [
+            393.70621648935554,
+            149.34310932838082
+          ],
+          "accepted": true,
+          "human_value": 22.0,
+          "numeric_error": 0.7325285120824425
+        },
+        "humidity": {
+          "angle_deg": 131.07745539942437,
+          "score": 25.133333333333333,
+          "support": 0.8333333333333334,
+          "separated_peak_ratio": 9.299364644325404,
+          "value": 60.507545028399974,
+          "tip_px": [
+            306.58209230668234,
+            398.92703832010756
+          ],
+          "accepted": true,
+          "human_value": 60.0,
+          "numeric_error": 0.5075450283999743
+        }
+      }
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/湿度表/20261116_131312_nr1r23xe/images/00013_20261116_132037_556430.png",
+      "registration_inliers": 21,
+      "accepted": true,
+      "gauges": {
+        "temperature": {
+          "angle_deg": 296.21587441510314,
+          "score": 48.40555555555556,
+          "support": 1.0,
+          "separated_peak_ratio": 14.32012417823229,
+          "value": 22.559579428881356,
+          "tip_px": [
+            392.7034617868743,
+            148.84389976477806
+          ],
+          "accepted": true,
+          "human_value": 22.0,
+          "numeric_error": 0.5595794288813565
+        },
+        "humidity": {
+          "angle_deg": 132.07745539942437,
+          "score": 20.961111111111112,
+          "support": 0.7666666666666667,
+          "separated_peak_ratio": 9.89265850945495,
+          "value": 60.872160429615164,
+          "tip_px": [
+            305.8386111153504,
+            398.2674677911531
+          ],
+          "accepted": true,
+          "human_value": 60.0,
+          "numeric_error": 0.8721604296151639
+        }
+      }
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/湿度表/20261116_131312_nr1r23xe/images/00014_20261116_132040_553696.png",
+      "registration_inliers": 31,
+      "accepted": true,
+      "gauges": {
+        "temperature": {
+          "angle_deg": 296.71587441510314,
+          "score": 47.544444444444444,
+          "support": 1.0,
+          "separated_peak_ratio": 17.76337638376384,
+          "value": 22.732528512082443,
+          "tip_px": [
+            393.70621648935554,
+            149.34310932838082
+          ],
+          "accepted": true,
+          "human_value": 22.0,
+          "numeric_error": 0.7325285120824425
+        },
+        "humidity": {
+          "angle_deg": 130.57745539942437,
+          "score": 20.494444444444444,
+          "support": 0.8222222222222222,
+          "separated_peak_ratio": 12.879496402877697,
+          "value": 60.32523732779239,
+          "tip_px": [
+            306.9581213896929,
+            399.25193248978474
+          ],
+          "accepted": true,
+          "human_value": 59.0,
+          "numeric_error": 1.3252373277923866
+        }
+      }
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/湿度表/20261116_131312_nr1r23xe/images/00015_20261116_132042_676106.png",
+      "registration_inliers": 34,
+      "accepted": true,
+      "gauges": {
+        "temperature": {
+          "angle_deg": 296.21587441510314,
+          "score": 48.983333333333334,
+          "support": 0.9888888888888889,
+          "separated_peak_ratio": 16.186081441922564,
+          "value": 22.559579428881356,
+          "tip_px": [
+            392.7034617868743,
+            148.84389976477806
+          ],
+          "accepted": true,
+          "human_value": 22.0,
+          "numeric_error": 0.5595794288813565
+        },
+        "humidity": {
+          "angle_deg": 131.07745539942437,
+          "score": 23.822222222222223,
+          "support": 0.7777777777777778,
+          "separated_peak_ratio": 8.273152478952293,
+          "value": 60.507545028399974,
+          "tip_px": [
+            306.58209230668234,
+            398.92703832010756
+          ],
+          "accepted": true,
+          "human_value": 60.0,
+          "numeric_error": 0.5075450283999743
+        }
+      }
+    }
+  ]
+}

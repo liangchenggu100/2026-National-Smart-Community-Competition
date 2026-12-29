@@ -1,0 +1,235 @@
+{
+  "scope": "digital_meter_character_ocr_development_only",
+  "candidate_status": "development_candidate",
+  "promotion_eligible": false,
+  "annotation_path": "/home/mowen/newznzc_ws/meter_labeling/electric_labels/20261119_162714_r3hjjt13_c57fead4d3/annotations.json",
+  "annotation_sha256": "25681f910314b7a3b81ace9c619edb0a6691ac7d1bd7c7bd823545dd3e84d7ff",
+  "source": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/电表/20261119_162714_r3hjjt13/images",
+  "source_images": 20,
+  "unique_readings": 6,
+  "readings": [
+    "096.3",
+    "347.1",
+    "357.1",
+    "513.6",
+    "553.4",
+    "963.4"
+  ],
+  "character_classes": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9"
+  ],
+  "reading_format": "ddd.d",
+  "training": {
+    "synthetic_per_digit": 180,
+    "augmented_real_per_character": 8,
+    "total_character_samples": 1080,
+    "hog_window": [
+      32,
+      40
+    ],
+    "svm_kernel": "RBF",
+    "random_seed": 20261121
+  },
+  "grouped_validation": {
+    "method": "leave_one_reading_value_out",
+    "groups": [
+      {
+        "held_out_value": "096.3",
+        "total": 4,
+        "exact": 0,
+        "digit_correct": 6,
+        "digit_total": 16,
+        "predictions": [
+          {
+            "file": "00010_20261119_163503_902935.png",
+            "truth": "096.3",
+            "prediction": "035.3",
+            "exact": false
+          },
+          {
+            "file": "00011_20261119_163605_212028.png",
+            "truth": "096.3",
+            "prediction": "338.3",
+            "exact": false
+          },
+          {
+            "file": "00012_20261119_163610_173408.png",
+            "truth": "096.3",
+            "prediction": "083.3",
+            "exact": false
+          },
+          {
+            "file": "00013_20261119_163705_070874.png",
+            "truth": "096.3",
+            "prediction": "735.3",
+            "exact": false
+          }
+        ]
+      },
+      {
+        "held_out_value": "347.1",
+        "total": 1,
+        "exact": 0,
+        "digit_correct": 2,
+        "digit_total": 4,
+        "predictions": [
+          {
+            "file": "00014_20261119_163746_032458.png",
+            "truth": "347.1",
+            "prediction": "353.1",
+            "exact": false
+          }
+        ]
+      },
+      {
+        "held_out_value": "357.1",
+        "total": 3,
+        "exact": 0,
+        "digit_correct": 9,
+        "digit_total": 12,
+        "predictions": [
+          {
+            "file": "00015_20261119_163753_403863.png",
+            "truth": "357.1",
+            "prediction": "353.1",
+            "exact": false
+          },
+          {
+            "file": "00016_20261119_163757_676191.png",
+            "truth": "357.1",
+            "prediction": "353.1",
+            "exact": false
+          },
+          {
+            "file": "00017_20261119_163807_569334.png",
+            "truth": "357.1",
+            "prediction": "353.1",
+            "exact": false
+          }
+        ]
+      },
+      {
+        "held_out_value": "513.6",
+        "total": 5,
+        "exact": 0,
+        "digit_correct": 14,
+        "digit_total": 20,
+        "predictions": [
+          {
+            "file": "00001_20261119_162826_476945.png",
+            "truth": "513.6",
+            "prediction": "513.1",
+            "exact": false
+          },
+          {
+            "file": "00002_20261119_162845_189519.png",
+            "truth": "513.6",
+            "prediction": "513.3",
+            "exact": false
+          },
+          {
+            "file": "00003_20261119_162932_922174.png",
+            "truth": "513.6",
+            "prediction": "513.8",
+            "exact": false
+          },
+          {
+            "file": "00004_20261119_163006_223606.png",
+            "truth": "513.6",
+            "prediction": "533.3",
+            "exact": false
+          },
+          {
+            "file": "00005_20261119_163014_321374.png",
+            "truth": "513.6",
+            "prediction": "513.8",
+            "exact": false
+          }
+        ]
+      },
+      {
+        "held_out_value": "553.4",
+        "total": 4,
+        "exact": 0,
+        "digit_correct": 5,
+        "digit_total": 16,
+        "predictions": [
+          {
+            "file": "00006_20261119_163140_337971.png",
+            "truth": "553.4",
+            "prediction": "663.3",
+            "exact": false
+          },
+          {
+            "file": "00007_20261119_163146_381888.png",
+            "truth": "553.4",
+            "prediction": "663.8",
+            "exact": false
+          },
+          {
+            "file": "00008_20261119_163152_073634.png",
+            "truth": "553.4",
+            "prediction": "653.3",
+            "exact": false
+          },
+          {
+            "file": "00009_20261119_163200_061354.png",
+            "truth": "553.4",
+            "prediction": "663.3",
+            "exact": false
+          }
+        ]
+      },
+      {
+        "held_out_value": "963.4",
+        "total": 3,
+        "exact": 0,
+        "digit_correct": 4,
+        "digit_total": 12,
+        "predictions": [
+          {
+            "file": "00018_20261119_163824_940255.png",
+            "truth": "963.4",
+            "prediction": "353.4",
+            "exact": false
+          },
+          {
+            "file": "00019_20261119_163848_065316.png",
+            "truth": "963.4",
+            "prediction": "353.1",
+            "exact": false
+          },
+          {
+            "file": "00020_20261119_163854_966860.png",
+            "truth": "963.4",
+            "prediction": "353.3",
+            "exact": false
+          }
+        ]
+      }
+    ],
+    "exact": 0,
+    "total": 20,
+    "exact_accuracy": 0.0,
+    "digit_correct": 40,
+    "digit_total": 80,
+    "digit_accuracy": 0.5
+  },
+  "reload_matches": 20,
+  "reload_total": 20,
+  "notes": [
+    "This 20-image source session is development data, not an independent field test.",
+    "Validation holds out each complete annotated reading value to reduce answer memorization.",
+    "The model reads four digit cells and inserts the meter decimal point at the known position.",
+    "Only the current ddd.d display format is supported; no live screen detector is included."
+  ]
+}

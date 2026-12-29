@@ -1,0 +1,11 @@
+{
+  "model": "/home/mowen/newznzc_ws/meter_labeling/models/20261116_164044__c02oe8x",
+  "numeric_scale_reviewed": false,
+  "registration_inliers": 7,
+  "both_needles_detected": false,
+  "gauges": {},
+  "status": "unrecognized",
+  "reason": "insufficient_or_invalid_registration",
+  "image": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/湿度表/20261116_131312_nr1r23xe/images/00011_20261116_132014_770378.png",
+  "sha256": "ba9f30815c42d5ceb38852490456abc8aee60c6e12091a553d246176768dd974"
+}

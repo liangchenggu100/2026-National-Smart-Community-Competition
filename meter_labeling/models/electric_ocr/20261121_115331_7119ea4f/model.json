@@ -1,0 +1,23 @@
+{
+  "model": "/home/mowen/newznzc_ws/meter_labeling/models/electric_ocr/20261121_115331_7119ea4f/digits_svm.xml",
+  "metrics": "/home/mowen/newznzc_ws/meter_labeling/models/electric_ocr/20261121_115331_7119ea4f/metrics.json",
+  "input": "manual_or_external_screen_bbox",
+  "input_size": [
+    32,
+    40
+  ],
+  "digit_classes": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9"
+  ],
+  "reading_format": "ddd.d",
+  "preprocessing": "split screen bbox into four equal digit cells; crop y=8%-80%; grayscale percentile normalization; HOG"
+}

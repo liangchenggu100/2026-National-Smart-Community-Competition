@@ -1,0 +1,34 @@
+{
+  "format": "sift_radial_pointer_reader_v1",
+  "status": "draft_numeric_scale_review_pending",
+  "numeric_scale_reviewed": false,
+  "independent_evaluation": false,
+  "source_image": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/湿度表/20261116_131312_nr1r23xe/images/00008_20261116_131945_057710.png",
+  "source_sha256": "cb666a3d891d2ee5d24b669db2f995a3b24652e4eb3d9666071587717ef519e5",
+  "synthetic_batch": "/home/mowen/newznzc_ws/meter_labeling/synthetic/20261116_162014_6heexmme",
+  "fitted_target": "pointer_geometry_only",
+  "settings": {
+    "temperature": {
+      "side_degrees": 4,
+      "min_score": 7.0,
+      "min_support": 0.35,
+      "min_peak_ratio": 1.1,
+      "synthetic_angle_replay_within_3deg": 54,
+      "total": 54
+    },
+    "humidity": {
+      "side_degrees": 4,
+      "min_score": 7.0,
+      "min_support": 0.35,
+      "min_peak_ratio": 1.1,
+      "synthetic_angle_replay_within_3deg": 54,
+      "total": 54
+    }
+  },
+  "numeric_mapping": "per-reference manually located tick angles; approximate until reviewed",
+  "limitations": [
+    "same source group; no independent real test",
+    "current real labels cover a narrow range",
+    "low-confidence registration or needle detection returns unknown"
+  ]
+}

@@ -1,0 +1,625 @@
+{
+  "schema_version": 1,
+  "source": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/湿度表/20261116_131312_nr1r23xe/images",
+  "manifest": [
+    {
+      "file": "00001_20261116_131450_227807.png",
+      "sha256": "640a4801ce7078cd54cfcf320c1f0473832386fa354a67067d60581df7b9b2c5",
+      "width": 640,
+      "height": 480
+    },
+    {
+      "file": "00002_20261116_131543_432457.png",
+      "sha256": "c5bd53d458d09d63ea537a10c5756b37a2de66e42d069a459d67647741087b58",
+      "width": 640,
+      "height": 480
+    },
+    {
+      "file": "00003_20261116_131805_643090.png",
+      "sha256": "320f23542b06efe5732199eb6f34a3754189582fb933cd10c297a3ff861f068d",
+      "width": 640,
+      "height": 480
+    },
+    {
+      "file": "00004_20261116_131807_295348.png",
+      "sha256": "c1b29d8071c96686950a5dfb0b398e22f09fe72b8ea6f646f32adccb8b5e6fd4",
+      "width": 640,
+      "height": 480
+    },
+    {
+      "file": "00005_20261116_131842_504324.png",
+      "sha256": "b14e79b677451c5f84ea36c1f1e3383ba337aed2136bd1f64c434f0fceb2c695",
+      "width": 640,
+      "height": 480
+    },
+    {
+      "file": "00006_20261116_131919_026826.png",
+      "sha256": "e6458ca26a7ade8a8405b3fdefcb87055b3c740bb9d861123d8b1a614dfb135e",
+      "width": 640,
+      "height": 480
+    },
+    {
+      "file": "00007_20261116_131934_743831.png",
+      "sha256": "93b67b73d801281732d0fa8ee2abeb718f399e441e6d2614b4e02d4149a4007b",
+      "width": 640,
+      "height": 480
+    },
+    {
+      "file": "00008_20261116_131945_057710.png",
+      "sha256": "cb666a3d891d2ee5d24b669db2f995a3b24652e4eb3d9666071587717ef519e5",
+      "width": 640,
+      "height": 480
+    },
+    {
+      "file": "00009_20261116_131951_073095.png",
+      "sha256": "693820d1ca978d5acf7fbfd3ab95b9a83f2b5f800786ca04d28b039bb6511276",
+      "width": 640,
+      "height": 480
+    },
+    {
+      "file": "00010_20261116_131955_313855.png",
+      "sha256": "1e45174983b3a6e1c318d6ca1bbf17678c3eba1ecd8d5547c85cd1cac6ee1107",
+      "width": 640,
+      "height": 480
+    },
+    {
+      "file": "00011_20261116_132014_770378.png",
+      "sha256": "ba9f30815c42d5ceb38852490456abc8aee60c6e12091a553d246176768dd974",
+      "width": 640,
+      "height": 480
+    },
+    {
+      "file": "00012_20261116_132029_311944.png",
+      "sha256": "12056e293e82bff89fbc40cce98714a01c088f906adf21ac9d33c1f38116cf83",
+      "width": 640,
+      "height": 480
+    },
+    {
+      "file": "00013_20261116_132037_556430.png",
+      "sha256": "d90dcb1e27d802c89c847f94f3331f3168bb6a36b77e1e635b696a40d90fe6f8",
+      "width": 640,
+      "height": 480
+    },
+    {
+      "file": "00014_20261116_132040_553696.png",
+      "sha256": "8f461842a088b2e8259086e64ff7859fd6164ad2c9a9b6d9cc5b2fab9afc9a4c",
+      "width": 640,
+      "height": 480
+    },
+    {
+      "file": "00015_20261116_132042_676106.png",
+      "sha256": "92e527acccae827e1e1c3a62c440339f81b56cd16be9fe51427c8433840bc4b1",
+      "width": 640,
+      "height": 480
+    }
+  ],
+  "value_source": "human_per_image",
+  "images": {
+    "00001_20261116_131450_227807.png": {
+      "reviewed": true,
+      "gauges": {
+        "temperature": {
+          "status": "labeled",
+          "center_px": [
+            295.599128540305,
+            389.30232558139534
+          ],
+          "tip_px": [
+            317.90849673202615,
+            337.6744186046512
+          ],
+          "angle_deg_image_clockwise": 293.3700607950129,
+          "value": 19.0,
+          "pending_input": "",
+          "unit": "℃"
+        },
+        "humidity": {
+          "status": "labeled",
+          "center_px": [
+            295.599128540305,
+            421.3953488372093
+          ],
+          "tip_px": [
+            280.26143790849676,
+            432.5581395348837
+          ],
+          "angle_deg_image_clockwise": 143.952824756484,
+          "value": 60.0,
+          "pending_input": "",
+          "unit": "%RH"
+        }
+      }
+    },
+    "00002_20261116_131543_432457.png": {
+      "reviewed": true,
+      "gauges": {
+        "temperature": {
+          "status": "labeled",
+          "center_px": [
+            393.202614379085,
+            389.30232558139534
+          ],
+          "tip_px": [
+            416.9063180827887,
+            339.06976744186045
+          ],
+          "angle_deg_image_clockwise": 295.2616539941813,
+          "value": 19.0,
+          "pending_input": "",
+          "unit": "℃"
+        },
+        "humidity": {
+          "status": "labeled",
+          "center_px": [
+            395.9912854030501,
+            420.0
+          ],
+          "tip_px": [
+            380.65359477124184,
+            433.95348837209303
+          ],
+          "angle_deg_image_clockwise": 137.70559232741573,
+          "value": 60.0,
+          "pending_input": "",
+          "unit": "%RH"
+        }
+      }
+    },
+    "00003_20261116_131805_643090.png": {
+      "reviewed": true,
+      "gauges": {
+        "temperature": {
+          "status": "labeled",
+          "center_px": [
+            382.0479302832244,
+            273.48837209302326
+          ],
+          "tip_px": [
+            465.7080610021786,
+            103.25581395348837
+          ],
+          "angle_deg_image_clockwise": 296.17163039295536,
+          "value": 21.0,
+          "pending_input": "",
+          "unit": "℃"
+        },
+        "humidity": {
+          "status": "labeled",
+          "center_px": [
+            387.6252723311547,
+            385.1162790697674
+          ],
+          "tip_px": [
+            341.61220043572985,
+            438.13953488372096
+          ],
+          "angle_deg_image_clockwise": 130.95113066845883,
+          "value": 56.0,
+          "pending_input": "",
+          "unit": "%RH"
+        }
+      }
+    },
+    "00004_20261116_131807_295348.png": {
+      "reviewed": true,
+      "gauges": {
+        "temperature": {
+          "status": "labeled",
+          "center_px": [
+            380.65359477124184,
+            277.6744186046512
+          ],
+          "tip_px": [
+            446.1873638344227,
+            128.37209302325581
+          ],
+          "angle_deg_image_clockwise": 293.6982722243126,
+          "value": 21.0,
+          "pending_input": "",
+          "unit": "℃"
+        },
+        "humidity": {
+          "status": "labeled",
+          "center_px": [
+            384.83660130718954,
+            373.95348837209303
+          ],
+          "tip_px": [
+            344.400871459695,
+            421.3953488372093
+          ],
+          "angle_deg_image_clockwise": 130.4416770880315,
+          "value": 56.0,
+          "pending_input": "",
+          "unit": "%RH"
+        }
+      }
+    },
+    "00005_20261116_131842_504324.png": {
+      "reviewed": true,
+      "gauges": {
+        "temperature": {
+          "status": "labeled",
+          "center_px": [
+            324.880174291939,
+            253.95348837209303
+          ],
+          "tip_px": [
+            435.0326797385621,
+            82.32558139534883
+          ],
+          "angle_deg_image_clockwise": 302.69275303124346,
+          "value": 21.0,
+          "pending_input": "",
+          "unit": "℃"
+        },
+        "humidity": {
+          "status": "labeled",
+          "center_px": [
+            322.09150326797385,
+            372.5581395348837
+          ],
+          "tip_px": [
+            271.8954248366013,
+            421.3953488372093
+          ],
+          "angle_deg_image_clockwise": 135.78612537391504,
+          "value": 57.0,
+          "pending_input": "",
+          "unit": "%RH"
+        }
+      }
+    },
+    "00006_20261116_131919_026826.png": {
+      "reviewed": true,
+      "gauges": {
+        "temperature": {
+          "status": "labeled",
+          "center_px": [
+            380.65359477124184,
+            260.93023255813955
+          ],
+          "tip_px": [
+            454.5533769063181,
+            125.5813953488372
+          ],
+          "angle_deg_image_clockwise": 298.6343175441598,
+          "value": 22.0,
+          "pending_input": "",
+          "unit": "℃"
+        },
+        "humidity": {
+          "status": "labeled",
+          "center_px": [
+            389.01960784313724,
+            348.83720930232556
+          ],
+          "tip_px": [
+            355.55555555555554,
+            390.69767441860466
+          ],
+          "angle_deg_image_clockwise": 128.6395053618256,
+          "value": 58.0,
+          "pending_input": "",
+          "unit": "%RH"
+        }
+      }
+    },
+    "00007_20261116_131934_743831.png": {
+      "reviewed": true,
+      "gauges": {
+        "temperature": {
+          "status": "labeled",
+          "center_px": [
+            344.400871459695,
+            291.6279069767442
+          ],
+          "tip_px": [
+            404.35729847494554,
+            177.2093023255814
+          ],
+          "angle_deg_image_clockwise": 297.65496206851196,
+          "value": 22.0,
+          "pending_input": "",
+          "unit": "℃"
+        },
+        "humidity": {
+          "status": "labeled",
+          "center_px": [
+            352.7668845315904,
+            368.3720930232558
+          ],
+          "tip_px": [
+            317.90849673202615,
+            410.2325581395349
+          ],
+          "angle_deg_image_clockwise": 129.78510149153797,
+          "value": 59.0,
+          "pending_input": "",
+          "unit": "%RH"
+        }
+      }
+    },
+    "00008_20261116_131945_057710.png": {
+      "reviewed": true,
+      "gauges": {
+        "temperature": {
+          "status": "labeled",
+          "center_px": [
+            333.2461873638344,
+            265.1162790697674
+          ],
+          "tip_px": [
+            405.7516339869281,
+            121.3953488372093
+          ],
+          "angle_deg_image_clockwise": 296.77038434263363,
+          "value": 22.0,
+          "pending_input": "",
+          "unit": "℃"
+        },
+        "humidity": {
+          "status": "labeled",
+          "center_px": [
+            343.0065359477124,
+            355.8139534883721
+          ],
+          "tip_px": [
+            303.96514161220045,
+            401.86046511627904
+          ],
+          "angle_deg_image_clockwise": 130.2935670424434,
+          "value": 60.0,
+          "pending_input": "",
+          "unit": "%RH"
+        }
+      }
+    },
+    "00009_20261116_131951_073095.png": {
+      "reviewed": true,
+      "gauges": {
+        "temperature": {
+          "status": "labeled",
+          "center_px": [
+            433.63834422657953,
+            262.3255813953488
+          ],
+          "tip_px": [
+            511.72113289760347,
+            139.53488372093022
+          ],
+          "angle_deg_image_clockwise": 302.4523418549705,
+          "value": 22.0,
+          "pending_input": "",
+          "unit": "℃"
+        },
+        "humidity": {
+          "status": "labeled",
+          "center_px": [
+            435.0326797385621,
+            351.6279069767442
+          ],
+          "tip_px": [
+            389.01960784313724,
+            394.8837209302326
+          ],
+          "angle_deg_image_clockwise": 136.76913862228628,
+          "value": 59.0,
+          "pending_input": "",
+          "unit": "%RH"
+        }
+      }
+    },
+    "00010_20261116_131955_313855.png": {
+      "reviewed": true,
+      "gauges": {
+        "temperature": {
+          "status": "labeled",
+          "center_px": [
+            221.69934640522877,
+            251.1627906976744
+          ],
+          "tip_px": [
+            312.33115468409585,
+            113.02325581395348
+          ],
+          "angle_deg_image_clockwise": 303.2684336234382,
+          "value": 22.0,
+          "pending_input": "",
+          "unit": "℃"
+        },
+        "humidity": {
+          "status": "labeled",
+          "center_px": [
+            221.69934640522877,
+            348.83720930232556
+          ],
+          "tip_px": [
+            172.89760348583877,
+            397.6744186046512
+          ],
+          "angle_deg_image_clockwise": 134.9791878761376,
+          "value": 59.0,
+          "pending_input": "",
+          "unit": "%RH"
+        }
+      }
+    },
+    "00011_20261116_132014_770378.png": {
+      "reviewed": true,
+      "gauges": {
+        "temperature": {
+          "status": "labeled",
+          "center_px": [
+            323.48583877995645,
+            157.67441860465115
+          ],
+          "tip_px": [
+            366.71023965141615,
+            83.72093023255815
+          ],
+          "angle_deg_image_clockwise": 300.3054698691926,
+          "value": 22.0,
+          "pending_input": "",
+          "unit": "℃"
+        },
+        "humidity": {
+          "status": "labeled",
+          "center_px": [
+            326.27450980392155,
+            205.11627906976744
+          ],
+          "tip_px": [
+            298.38779956427015,
+            233.02325581395348
+          ],
+          "angle_deg_image_clockwise": 134.9791878761376,
+          "value": 60.0,
+          "pending_input": "",
+          "unit": "%RH"
+        }
+      }
+    },
+    "00012_20261116_132029_311944.png": {
+      "reviewed": true,
+      "gauges": {
+        "temperature": {
+          "status": "labeled",
+          "center_px": [
+            355.55555555555554,
+            244.1860465116279
+          ],
+          "tip_px": [
+            435.0326797385621,
+            113.02325581395348
+          ],
+          "angle_deg_image_clockwise": 301.2134581396874,
+          "value": 22.0,
+          "pending_input": "",
+          "unit": "℃"
+        },
+        "humidity": {
+          "status": "labeled",
+          "center_px": [
+            358.3442265795207,
+            343.25581395348837
+          ],
+          "tip_px": [
+            305.359477124183,
+            397.6744186046512
+          ],
+          "angle_deg_image_clockwise": 134.23513588877154,
+          "value": 60.0,
+          "pending_input": "",
+          "unit": "%RH"
+        }
+      }
+    },
+    "00013_20261116_132037_556430.png": {
+      "reviewed": true,
+      "gauges": {
+        "temperature": {
+          "status": "labeled",
+          "center_px": [
+            333.2461873638344,
+            212.09302325581396
+          ],
+          "tip_px": [
+            423.87799564270153,
+            58.604651162790695
+          ],
+          "angle_deg_image_clockwise": 300.56099953805085,
+          "value": 22.0,
+          "pending_input": "",
+          "unit": "℃"
+        },
+        "humidity": {
+          "status": "labeled",
+          "center_px": [
+            334.640522875817,
+            308.3720930232558
+          ],
+          "tip_px": [
+            276.078431372549,
+            366.9767441860465
+          ],
+          "angle_deg_image_clockwise": 134.97918787613762,
+          "value": 60.0,
+          "pending_input": "",
+          "unit": "%RH"
+        }
+      }
+    },
+    "00014_20261116_132040_553696.png": {
+      "reviewed": true,
+      "gauges": {
+        "temperature": {
+          "status": "labeled",
+          "center_px": [
+            319.3028322440087,
+            233.02325581395348
+          ],
+          "tip_px": [
+            426.6666666666667,
+            73.95348837209302
+          ],
+          "angle_deg_image_clockwise": 304.0173063592146,
+          "value": 22.0,
+          "pending_input": "",
+          "unit": "℃"
+        },
+        "humidity": {
+          "status": "labeled",
+          "center_px": [
+            315.119825708061,
+            343.25581395348837
+          ],
+          "tip_px": [
+            259.34640522875816,
+            400.4651162790698
+          ],
+          "angle_deg_image_clockwise": 134.27187503739327,
+          "value": 59.0,
+          "pending_input": "",
+          "unit": "%RH"
+        }
+      }
+    },
+    "00015_20261116_132042_676106.png": {
+      "reviewed": true,
+      "gauges": {
+        "temperature": {
+          "status": "labeled",
+          "center_px": [
+            380.65359477124184,
+            255.34883720930233
+          ],
+          "tip_px": [
+            468.4967320261438,
+            110.23255813953489
+          ],
+          "angle_deg_image_clockwise": 301.1877486279595,
+          "value": 22.0,
+          "pending_input": "",
+          "unit": "℃"
+        },
+        "humidity": {
+          "status": "labeled",
+          "center_px": [
+            387.6252723311547,
+            353.0232558139535
+          ],
+          "tip_px": [
+            338.8235294117647,
+            400.4651162790698
+          ],
+          "angle_deg_image_clockwise": 135.80951188432323,
+          "value": 60.0,
+          "pending_input": "",
+          "unit": "%RH"
+        }
+      }
+    }
+  },
+  "updated_at": "2026-11-16T14:36:48.902122"
+}

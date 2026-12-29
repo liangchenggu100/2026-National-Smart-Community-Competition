@@ -1,0 +1,68 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""按亮度找数显电表屏幕：白色背光面板 + 下方黑色表座，返回数字行框（面板上 74%）。
+
+11-22 新采30张中旧屏幕检测器13张找不到屏幕；该面板在画面里是最亮的近矩形块，下方是黑色表座，
+按这两点找比检测器稳定。返回框与人工标注一致：只含数字行，不含下面的 kWh。
+"""
+import cv2
+import numpy as np
+
+DIGIT_ROW_FRACTION = 0.74
+MIN_PANEL_WIDTH = 65
+MIN_DIGIT_CELL_CONTRAST = 30.0
+MIN_VALID_DIGIT_CELLS = 3
+
+
+def find_panel(frame):
+    """返回 (面板框 [x1,y1,x2,y2], 下方平均灰度)；找不到返回 None。"""
+    gray = cv2.cvtColor(frame, cv2.COLOR_BGR2GRAY)
+    height, width = gray.shape
+    scale = (height * width) / float(640 * 480)
+    kernel = np.ones((5, 5), np.uint8)
+    for threshold in (200, 180, 160, 220):
+        mask = cv2.morphologyEx((gray > threshold).astype(np.uint8) * 255, cv2.MORPH_CLOSE, kernel)
+        count, _, stats, _ = cv2.connectedComponentsWithStats(mask)
+        best = None
+        for index in range(1, count):
+            x, y, w, h, area = [int(v) for v in stats[index]]
+            if not (800 * scale < area < 30000 * scale
+                    and w >= MIN_PANEL_WIDTH * np.sqrt(scale)
+                    and 1.0 < w / float(h) < 1.8
+                    and area > 0.7 * w * h and y > height * 0.15):
+                continue
+            below = gray[min(height - 1, y + h + 2):min(height, y + 2 * h + 2), x:x + w]
+            darkness = float(below.mean()) if below.size else 255.0
+            if darkness < 90 and (best is None or darkness < best[1]):
+                best = ([x, y, x + w, y + h], darkness)
+        if best:
+            return best
+    return None
+
+
+def find_digit_row(frame):
+    found = find_panel(frame)
+    if found is None:
+        return None
+    x1, y1, x2, y2 = found[0]
+    return [x1, y1, x2, y1 + int(round(DIGIT_ROW_FRACTION * (y2 - y1)))]
+
+
+def digit_row_evidence(frame, bbox):
+    """Reject bright rectangles without four visible, high-contrast digit cells."""
+    x1, y1, x2, y2 = [int(value) for value in bbox]
+    roi = frame[y1:y2, x1:x2]
+    if roi.size == 0 or roi.shape[1] < 4 or roi.shape[0] < 8:
+        return {'valid': False, 'cell_contrast': [], 'valid_cells': 0}
+    gray = cv2.cvtColor(roi, cv2.COLOR_BGR2GRAY) if roi.ndim == 3 else roi
+    contrast = []
+    for index in range(4):
+        left = int(round(index * gray.shape[1] / 4.0))
+        right = int(round((index + 1) * gray.shape[1] / 4.0))
+        cell = gray[:, left:right]
+        contrast.append(round(float(cell.std()), 2))
+    valid_cells = sum(value >= MIN_DIGIT_CELL_CONTRAST for value in contrast)
+    return {'valid': valid_cells >= MIN_VALID_DIGIT_CELLS,
+            'cell_contrast': contrast, 'valid_cells': valid_cells,
+            'minimum_cell_contrast': MIN_DIGIT_CELL_CONTRAST,
+            'minimum_valid_cells': MIN_VALID_DIGIT_CELLS}

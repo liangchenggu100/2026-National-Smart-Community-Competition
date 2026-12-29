@@ -1,0 +1,334 @@
+{
+  "schema_version": 1,
+  "source": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/电表/20261121_132553_fe066eyr/images",
+  "manifest": [
+    {
+      "file": "00001_20261121_132617_812434.png",
+      "sha256": "9d050a9bb0af75ac6371763393635f7db995101e0f13215baaf5651c3aca41c8",
+      "width": 640,
+      "height": 480
+    },
+    {
+      "file": "00002_20261121_132620_889640.png",
+      "sha256": "13c11ae30b80281266f3fd0a5ffa6d01f8685e2f412cb7861cfaee4fa76a71ca",
+      "width": 640,
+      "height": 480
+    },
+    {
+      "file": "00003_20261121_132709_666844.png",
+      "sha256": "7cb871e074df8127f017db3147318bf5fb126799d282971d4ba51a23eadaa4e4",
+      "width": 640,
+      "height": 480
+    },
+    {
+      "file": "00004_20261121_132713_627140.png",
+      "sha256": "0980f7efe4d26104346a4a7aed27fa26b8c0f2b6f7806c2d23082fb4a202315f",
+      "width": 640,
+      "height": 480
+    },
+    {
+      "file": "00005_20261121_132718_451315.png",
+      "sha256": "0fd697920db9ffc7950514410ca804eff9ec50ef762fae5c705587cadafaff25",
+      "width": 640,
+      "height": 480
+    },
+    {
+      "file": "00006_20261121_132815_697522.png",
+      "sha256": "3fac380ad761661c8901fdc98c02520b40f7d5a5dd8c3b19a82c563ab77462a4",
+      "width": 640,
+      "height": 480
+    },
+    {
+      "file": "00007_20261121_132902_403191.png",
+      "sha256": "16866b94a839ff4eeafc6c15f28392ccf1cb9035b1002503438dded3fe2bec38",
+      "width": 640,
+      "height": 480
+    },
+    {
+      "file": "00008_20261121_132913_849517.png",
+      "sha256": "a72e955c05c650368694c3dbc7c68c6983db953683fe51ac621174caf995fad7",
+      "width": 640,
+      "height": 480
+    },
+    {
+      "file": "00009_20261121_132926_326901.png",
+      "sha256": "15b7fcd15ccaf18902b4f2730ee62f2af45dc1cfce0683cc8694babdb910a090",
+      "width": 640,
+      "height": 480
+    },
+    {
+      "file": "00010_20261121_132950_002460.png",
+      "sha256": "dfd100f0a06af0ae028c22f05b7cc1b83c2154129caea1fa3d428bd2a9c200e3",
+      "width": 640,
+      "height": 480
+    },
+    {
+      "file": "00011_20261121_132953_998647.png",
+      "sha256": "49482e1e19cce524a29ce9a0cd251c5e5f9b9a7be602acb6b524611d55c8052c",
+      "width": 640,
+      "height": 480
+    },
+    {
+      "file": "00012_20261121_132958_858373.png",
+      "sha256": "ff5256d275ccdbb3e34cc1bef46d49ac533c2a3fb5d10bcaa6f7ae3e02548dd9",
+      "width": 640,
+      "height": 480
+    },
+    {
+      "file": "00013_20261121_133023_753778.png",
+      "sha256": "094fa086268d2affecfda70304a8db8c7d315732fd4aac0b73a50f4df083b689",
+      "width": 640,
+      "height": 480
+    },
+    {
+      "file": "00014_20261121_133031_697822.png",
+      "sha256": "60ff8f05787f1176d8c8059acf3d7daf2c59c44f2e494134702df48c4b3129e9",
+      "width": 640,
+      "height": 480
+    },
+    {
+      "file": "00015_20261121_133038_131230.png",
+      "sha256": "056bbaba1b3b78708aeceb07a86e41e032ec44bd2cb0b782b6ee84656f6af348",
+      "width": 640,
+      "height": 480
+    },
+    {
+      "file": "00016_20261121_133055_432573.png",
+      "sha256": "a4718ff791c7ef7e354a18cc9e86e015b6041e529a47f236331a27c732ab78c6",
+      "width": 640,
+      "height": 480
+    },
+    {
+      "file": "00017_20261121_133112_193547.png",
+      "sha256": "bc5f7f12506fb8dc51730dcb0d16abe7bb581e487a790af4eea1c2fae83007a7",
+      "width": 640,
+      "height": 480
+    },
+    {
+      "file": "00018_20261121_133120_578980.png",
+      "sha256": "6774ec8136f9d376812b083943148270d50aa70456b45fc2611cd7fcb439f039",
+      "width": 640,
+      "height": 480
+    }
+  ],
+  "value_source": "human_per_image",
+  "images": {
+    "00001_20261121_132617_812434.png": {
+      "reviewed": true,
+      "status": "labeled",
+      "bbox_px": [
+        335,
+        169,
+        471,
+        231
+      ],
+      "value": "208.1",
+      "pending_input": ""
+    },
+    "00002_20261121_132620_889640.png": {
+      "reviewed": true,
+      "status": "labeled",
+      "bbox_px": [
+        102,
+        166,
+        235,
+        249
+      ],
+      "value": "208.1",
+      "pending_input": ""
+    },
+    "00003_20261121_132709_666844.png": {
+      "reviewed": true,
+      "status": "labeled",
+      "bbox_px": [
+        342,
+        161,
+        479,
+        225
+      ],
+      "value": "821.3",
+      "pending_input": ""
+    },
+    "00004_20261121_132713_627140.png": {
+      "reviewed": true,
+      "status": "labeled",
+      "bbox_px": [
+        341,
+        160,
+        479,
+        228
+      ],
+      "value": "821.3",
+      "pending_input": ""
+    },
+    "00005_20261121_132718_451315.png": {
+      "reviewed": true,
+      "status": "labeled",
+      "bbox_px": [
+        453,
+        150,
+        618,
+        222
+      ],
+      "value": "821.3",
+      "pending_input": ""
+    },
+    "00006_20261121_132815_697522.png": {
+      "reviewed": true,
+      "status": "labeled",
+      "bbox_px": [
+        188,
+        160,
+        302,
+        250
+      ],
+      "value": "821.3",
+      "pending_input": ""
+    },
+    "00007_20261121_132902_403191.png": {
+      "reviewed": true,
+      "status": "labeled",
+      "bbox_px": [
+        302,
+        166,
+        445,
+        231
+      ],
+      "value": "382.4",
+      "pending_input": ""
+    },
+    "00008_20261121_132913_849517.png": {
+      "reviewed": true,
+      "status": "labeled",
+      "bbox_px": [
+        426,
+        188,
+        543,
+        244
+      ],
+      "value": "382.4",
+      "pending_input": ""
+    },
+    "00009_20261121_132926_326901.png": {
+      "reviewed": true,
+      "status": "labeled",
+      "bbox_px": [
+        225,
+        146,
+        370,
+        243
+      ],
+      "value": "382.4",
+      "pending_input": ""
+    },
+    "00010_20261121_132950_002460.png": {
+      "reviewed": true,
+      "status": "labeled",
+      "bbox_px": [
+        130,
+        160,
+        274,
+        236
+      ],
+      "value": "146.2",
+      "pending_input": ""
+    },
+    "00011_20261121_132953_998647.png": {
+      "reviewed": true,
+      "status": "labeled",
+      "bbox_px": [
+        295,
+        142,
+        455,
+        221
+      ],
+      "value": "146.2",
+      "pending_input": ""
+    },
+    "00012_20261121_132958_858373.png": {
+      "reviewed": true,
+      "status": "labeled",
+      "bbox_px": [
+        401,
+        115,
+        556,
+        205
+      ],
+      "value": "146.2",
+      "pending_input": ""
+    },
+    "00013_20261121_133023_753778.png": {
+      "reviewed": true,
+      "status": "labeled",
+      "bbox_px": [
+        266,
+        108,
+        436,
+        199
+      ],
+      "value": "178.8",
+      "pending_input": ""
+    },
+    "00014_20261121_133031_697822.png": {
+      "reviewed": true,
+      "status": "labeled",
+      "bbox_px": [
+        306,
+        150,
+        430,
+        222
+      ],
+      "value": "178.8",
+      "pending_input": ""
+    },
+    "00015_20261121_133038_131230.png": {
+      "reviewed": true,
+      "status": "labeled",
+      "bbox_px": [
+        259,
+        112,
+        403,
+        214
+      ],
+      "value": "178.8",
+      "pending_input": ""
+    },
+    "00016_20261121_133055_432573.png": {
+      "reviewed": true,
+      "status": "labeled",
+      "bbox_px": [
+        333,
+        101,
+        530,
+        204
+      ],
+      "value": "608.8",
+      "pending_input": ""
+    },
+    "00017_20261121_133112_193547.png": {
+      "reviewed": true,
+      "status": "labeled",
+      "bbox_px": [
+        314,
+        150,
+        465,
+        213
+      ],
+      "value": "608.8",
+      "pending_input": ""
+    },
+    "00018_20261121_133120_578980.png": {
+      "reviewed": true,
+      "status": "labeled",
+      "bbox_px": [
+        399,
+        145,
+        545,
+        222
+      ],
+      "value": "608.8",
+      "pending_input": ""
+    }
+  },
+  "updated_at": "2026-11-21T13:42:51.407508"
+}

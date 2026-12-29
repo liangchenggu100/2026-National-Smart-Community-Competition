@@ -1,0 +1,47 @@
+{
+  "model": "/home/mowen/newznzc_ws/meter_labeling/models/20261116_164044__c02oe8x",
+  "numeric_scale_reviewed": false,
+  "registration_inliers": 29,
+  "both_needles_detected": true,
+  "gauges": {
+    "temperature": {
+      "angle_deg": 296.71587441510314,
+      "score": 56.75,
+      "support": 1.0,
+      "separated_peak_ratio": 21.358557911633014,
+      "tip_px": [
+        417.9405212402344,
+        139.92364501953125
+      ],
+      "needle_detected": true,
+      "unit": "℃",
+      "approximate_value": 22.732528512082443,
+      "center_px": [
+        352.9675598144531,
+        248.05299377441406
+      ],
+      "value": null
+    },
+    "humidity": {
+      "angle_deg": 131.07745539942437,
+      "score": 25.133333333333333,
+      "support": 0.8333333333333334,
+      "separated_peak_ratio": 9.299364644325404,
+      "tip_px": [
+        311.5369873046875,
+        392.5712585449219
+      ],
+      "needle_detected": true,
+      "unit": "%RH",
+      "approximate_value": 60.507545028399974,
+      "center_px": [
+        357.24554443359375,
+        344.7821960449219
+      ],
+      "value": null
+    }
+  },
+  "status": "numeric_scale_review_pending",
+  "image": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/湿度表/20261116_131312_nr1r23xe/images/00012_20261116_132029_311944.png",
+  "sha256": "12056e293e82bff89fbc40cce98714a01c088f906adf21ac9d33c1f38116cf83"
+}

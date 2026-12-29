@@ -1,0 +1,758 @@
+{
+  "scope": "digital_meter_character_ocr_development_only",
+  "candidate_status": "development_candidate",
+  "promotion_eligible": false,
+  "annotation_sets": [
+    {
+      "path": "/home/mowen/newznzc_ws/meter_labeling/electric_labels/20261119_162714_r3hjjt13_c57fead4d3/annotations.json",
+      "sha256": "25681f910314b7a3b81ace9c619edb0a6691ac7d1bd7c7bd823545dd3e84d7ff",
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/电表/20261119_162714_r3hjjt13/images"
+    },
+    {
+      "path": "/home/mowen/newznzc_ws/meter_labeling/electric_labels/20261121_132553_fe066eyr_ed2f735dd3/annotations.json",
+      "sha256": "80a48983e11b8d1ddac9a70792ddb917bf6b16fc4a337268f6249ce17dafa81c",
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/电表/20261121_132553_fe066eyr/images"
+    },
+    {
+      "path": "/home/mowen/newznzc_ws/meter_labeling/electric_labels/20261122_101534_fio55yj4_2193b43faa/annotations.json",
+      "sha256": "b86c2eb95d50b940d7bca925cef02467c5012a8f63ef08aa1f05c8453f721de2",
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/电表/20261122_101534_fio55yj4/images"
+    },
+    {
+      "path": "/home/mowen/newznzc_ws/meter_labeling/electric_labels/20261122_101951_a98l5og6_58545d25b2/annotations.json",
+      "sha256": "0fb6292d5345dea6ee8980a43cb4a6eae62e8a9ae93292a77e46e8ef3e1f8470",
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/电表/20261122_101951_a98l5og6/images"
+    },
+    {
+      "path": "/home/mowen/newznzc_ws/meter_labeling/electric_labels/20261122_102311_25u5e_af_1dd69618ae/annotations.json",
+      "sha256": "f080510c7a9be0244ee7562003b447654c8839f1384adbf3fb911060334ed782",
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/电表/20261122_102311_25u5e_af/images"
+    },
+    {
+      "path": "/home/mowen/newznzc_ws/meter_labeling/electric_labels/20261122_102352_qtx8swue_ee442d0c9b/annotations.json",
+      "sha256": "c74e8a6bc76e224007e98333556a3619cc66456555c13ffe207e7309d0e4db12",
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/电表/20261122_102352_qtx8swue/images"
+    },
+    {
+      "path": "/home/mowen/newznzc_ws/meter_labeling/electric_labels/20261122_102416_jbql8gu0_877951d090/annotations.json",
+      "sha256": "e1fa07724370e35d7491225c327379b8575dfe2c24304f852e9d8875fea746b3",
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/电表/20261122_102416_jbql8gu0/images"
+    },
+    {
+      "path": "/home/mowen/newznzc_ws/meter_labeling/electric_labels/20261122_102451_0s455efh_6ebd153832/annotations.json",
+      "sha256": "0979a6a5a72193eb4001eacdefaec9532cbd04bc513f4f7d7bfc97babaf42f99",
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/电表/20261122_102451_0s455efh/images"
+    },
+    {
+      "path": "/home/mowen/newznzc_ws/meter_labeling/electric_labels/20261122_102518_nfs9nbi8_49898d0914/annotations.json",
+      "sha256": "3f0135cb79123c6c550d1bb15557dcafa1fe1f84e597d9ae204669a37b77dc9e",
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/电表/20261122_102518_nfs9nbi8/images"
+    },
+    {
+      "path": "/home/mowen/newznzc_ws/meter_labeling/electric_labels/20261122_102536_2isv_du6_3cef6c9b10/annotations.json",
+      "sha256": "db6b5b2c75fc013c9985533665c61cbe9cc7df07aac90d5619b76288f6e98458",
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/电表/20261122_102536_2isv_du6/images"
+    },
+    {
+      "path": "/home/mowen/newznzc_ws/meter_labeling/electric_labels/20261122_102554_q1a4hh4b_c8f751027f/annotations.json",
+      "sha256": "080087c382b7e4ae9080c732d8039f4157ca01bfd3df7f8eb7cf5dab43313a9d",
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/电表/20261122_102554_q1a4hh4b/images"
+    },
+    {
+      "path": "/home/mowen/newznzc_ws/meter_labeling/electric_labels/20261122_102611_qcxew9_e_b801374d77/annotations.json",
+      "sha256": "af9de431c51bab4d6c5fb382b921a83620ad2c72c1ac362a653a58724888d6a5",
+      "source": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/电表/20261122_102611_qcxew9_e/images"
+    }
+  ],
+  "sources": [
+    "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/电表/20261119_162714_r3hjjt13/images",
+    "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/电表/20261121_132553_fe066eyr/images",
+    "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/电表/20261122_101534_fio55yj4/images",
+    "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/电表/20261122_101951_a98l5og6/images",
+    "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/电表/20261122_102311_25u5e_af/images",
+    "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/电表/20261122_102352_qtx8swue/images",
+    "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/电表/20261122_102416_jbql8gu0/images",
+    "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/电表/20261122_102451_0s455efh/images",
+    "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/电表/20261122_102518_nfs9nbi8/images",
+    "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/电表/20261122_102536_2isv_du6/images",
+    "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/电表/20261122_102554_q1a4hh4b/images",
+    "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/电表/20261122_102611_qcxew9_e/images"
+  ],
+  "source_images": 68,
+  "unique_readings": 22,
+  "readings": [
+    "000.0",
+    "096.3",
+    "111.1",
+    "146.2",
+    "178.8",
+    "208.1",
+    "222.2",
+    "333.3",
+    "347.1",
+    "357.1",
+    "382.4",
+    "444.4",
+    "513.6",
+    "553.4",
+    "555.5",
+    "608.8",
+    "666.6",
+    "777.7",
+    "821.3",
+    "888.8",
+    "963.4",
+    "999.9"
+  ],
+  "character_classes": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9"
+  ],
+  "reading_format": "ddd.d",
+  "training": {
+    "synthetic_per_digit": 60,
+    "augmented_real_per_character": 4,
+    "total_character_samples": 1960,
+    "hog_window": [
+      32,
+      40
+    ],
+    "svm_kernel": "RBF",
+    "svm_c": 3.0,
+    "svm_gamma_multiplier_over_feature_count": 20.0,
+    "random_seed": 20261121
+  },
+  "grouped_validation": {
+    "method": "leave_one_reading_value_out",
+    "groups": [
+      {
+        "held_out_value": "000.0",
+        "total": 3,
+        "exact": 3,
+        "digit_correct": 12,
+        "digit_total": 12,
+        "predictions": [
+          {
+            "file": "00001_20261122_101840_664960.png",
+            "truth": "000.0",
+            "prediction": "000.0",
+            "exact": true
+          },
+          {
+            "file": "00002_20261122_101901_363529.png",
+            "truth": "000.0",
+            "prediction": "000.0",
+            "exact": true
+          },
+          {
+            "file": "00003_20261122_101912_986844.png",
+            "truth": "000.0",
+            "prediction": "000.0",
+            "exact": true
+          }
+        ]
+      },
+      {
+        "held_out_value": "096.3",
+        "total": 4,
+        "exact": 3,
+        "digit_correct": 15,
+        "digit_total": 16,
+        "predictions": [
+          {
+            "file": "00010_20261119_163503_902935.png",
+            "truth": "096.3",
+            "prediction": "096.3",
+            "exact": true
+          },
+          {
+            "file": "00011_20261119_163605_212028.png",
+            "truth": "096.3",
+            "prediction": "096.3",
+            "exact": true
+          },
+          {
+            "file": "00012_20261119_163610_173408.png",
+            "truth": "096.3",
+            "prediction": "098.3",
+            "exact": false
+          },
+          {
+            "file": "00013_20261119_163705_070874.png",
+            "truth": "096.3",
+            "prediction": "096.3",
+            "exact": true
+          }
+        ]
+      },
+      {
+        "held_out_value": "111.1",
+        "total": 3,
+        "exact": 3,
+        "digit_correct": 12,
+        "digit_total": 12,
+        "predictions": [
+          {
+            "file": "00001_20261122_102022_652903.png",
+            "truth": "111.1",
+            "prediction": "111.1",
+            "exact": true
+          },
+          {
+            "file": "00002_20261122_102249_734928.png",
+            "truth": "111.1",
+            "prediction": "111.1",
+            "exact": true
+          },
+          {
+            "file": "00003_20261122_102305_028752.png",
+            "truth": "111.1",
+            "prediction": "111.1",
+            "exact": true
+          }
+        ]
+      },
+      {
+        "held_out_value": "146.2",
+        "total": 3,
+        "exact": 2,
+        "digit_correct": 9,
+        "digit_total": 12,
+        "predictions": [
+          {
+            "file": "00010_20261121_132950_002460.png",
+            "truth": "146.2",
+            "prediction": "146.2",
+            "exact": true
+          },
+          {
+            "file": "00011_20261121_132953_998647.png",
+            "truth": "146.2",
+            "prediction": "146.2",
+            "exact": true
+          },
+          {
+            "file": "00012_20261121_132958_858373.png",
+            "truth": "146.2",
+            "prediction": "715.2",
+            "exact": false
+          }
+        ]
+      },
+      {
+        "held_out_value": "178.8",
+        "total": 3,
+        "exact": 1,
+        "digit_correct": 7,
+        "digit_total": 12,
+        "predictions": [
+          {
+            "file": "00013_20261121_133023_753778.png",
+            "truth": "178.8",
+            "prediction": "178.8",
+            "exact": true
+          },
+          {
+            "file": "00014_20261121_133031_697822.png",
+            "truth": "178.8",
+            "prediction": "113.3",
+            "exact": false
+          },
+          {
+            "file": "00015_20261121_133038_131230.png",
+            "truth": "178.8",
+            "prediction": "176.3",
+            "exact": false
+          }
+        ]
+      },
+      {
+        "held_out_value": "208.1",
+        "total": 2,
+        "exact": 2,
+        "digit_correct": 8,
+        "digit_total": 8,
+        "predictions": [
+          {
+            "file": "00001_20261121_132617_812434.png",
+            "truth": "208.1",
+            "prediction": "208.1",
+            "exact": true
+          },
+          {
+            "file": "00002_20261121_132620_889640.png",
+            "truth": "208.1",
+            "prediction": "208.1",
+            "exact": true
+          }
+        ]
+      },
+      {
+        "held_out_value": "222.2",
+        "total": 3,
+        "exact": 3,
+        "digit_correct": 12,
+        "digit_total": 12,
+        "predictions": [
+          {
+            "file": "00001_20261122_102321_134693.png",
+            "truth": "222.2",
+            "prediction": "222.2",
+            "exact": true
+          },
+          {
+            "file": "00002_20261122_102340_907164.png",
+            "truth": "222.2",
+            "prediction": "222.2",
+            "exact": true
+          },
+          {
+            "file": "00003_20261122_102349_777755.png",
+            "truth": "222.2",
+            "prediction": "222.2",
+            "exact": true
+          }
+        ]
+      },
+      {
+        "held_out_value": "333.3",
+        "total": 3,
+        "exact": 3,
+        "digit_correct": 12,
+        "digit_total": 12,
+        "predictions": [
+          {
+            "file": "00001_20261122_102403_155802.png",
+            "truth": "333.3",
+            "prediction": "333.3",
+            "exact": true
+          },
+          {
+            "file": "00002_20261122_102407_182111.png",
+            "truth": "333.3",
+            "prediction": "333.3",
+            "exact": true
+          },
+          {
+            "file": "00003_20261122_102412_597873.png",
+            "truth": "333.3",
+            "prediction": "333.3",
+            "exact": true
+          }
+        ]
+      },
+      {
+        "held_out_value": "347.1",
+        "total": 1,
+        "exact": 0,
+        "digit_correct": 3,
+        "digit_total": 4,
+        "predictions": [
+          {
+            "file": "00014_20261119_163746_032458.png",
+            "truth": "347.1",
+            "prediction": "357.1",
+            "exact": false
+          }
+        ]
+      },
+      {
+        "held_out_value": "357.1",
+        "total": 3,
+        "exact": 2,
+        "digit_correct": 11,
+        "digit_total": 12,
+        "predictions": [
+          {
+            "file": "00015_20261119_163753_403863.png",
+            "truth": "357.1",
+            "prediction": "351.1",
+            "exact": false
+          },
+          {
+            "file": "00016_20261119_163757_676191.png",
+            "truth": "357.1",
+            "prediction": "357.1",
+            "exact": true
+          },
+          {
+            "file": "00017_20261119_163807_569334.png",
+            "truth": "357.1",
+            "prediction": "357.1",
+            "exact": true
+          }
+        ]
+      },
+      {
+        "held_out_value": "382.4",
+        "total": 3,
+        "exact": 2,
+        "digit_correct": 11,
+        "digit_total": 12,
+        "predictions": [
+          {
+            "file": "00007_20261121_132902_403191.png",
+            "truth": "382.4",
+            "prediction": "382.4",
+            "exact": true
+          },
+          {
+            "file": "00008_20261121_132913_849517.png",
+            "truth": "382.4",
+            "prediction": "382.4",
+            "exact": true
+          },
+          {
+            "file": "00009_20261121_132926_326901.png",
+            "truth": "382.4",
+            "prediction": "382.7",
+            "exact": false
+          }
+        ]
+      },
+      {
+        "held_out_value": "444.4",
+        "total": 3,
+        "exact": 2,
+        "digit_correct": 11,
+        "digit_total": 12,
+        "predictions": [
+          {
+            "file": "00001_20261122_102424_194019.png",
+            "truth": "444.4",
+            "prediction": "444.4",
+            "exact": true
+          },
+          {
+            "file": "00002_20261122_102428_957709.png",
+            "truth": "444.4",
+            "prediction": "444.4",
+            "exact": true
+          },
+          {
+            "file": "00003_20261122_102449_473467.png",
+            "truth": "444.4",
+            "prediction": "844.4",
+            "exact": false
+          }
+        ]
+      },
+      {
+        "held_out_value": "513.6",
+        "total": 5,
+        "exact": 0,
+        "digit_correct": 14,
+        "digit_total": 20,
+        "predictions": [
+          {
+            "file": "00001_20261119_162826_476945.png",
+            "truth": "513.6",
+            "prediction": "513.8",
+            "exact": false
+          },
+          {
+            "file": "00002_20261119_162845_189519.png",
+            "truth": "513.6",
+            "prediction": "513.8",
+            "exact": false
+          },
+          {
+            "file": "00003_20261119_162932_922174.png",
+            "truth": "513.6",
+            "prediction": "513.8",
+            "exact": false
+          },
+          {
+            "file": "00004_20261119_163006_223606.png",
+            "truth": "513.6",
+            "prediction": "513.8",
+            "exact": false
+          },
+          {
+            "file": "00005_20261119_163014_321374.png",
+            "truth": "513.6",
+            "prediction": "613.8",
+            "exact": false
+          }
+        ]
+      },
+      {
+        "held_out_value": "553.4",
+        "total": 4,
+        "exact": 3,
+        "digit_correct": 15,
+        "digit_total": 16,
+        "predictions": [
+          {
+            "file": "00006_20261119_163140_337971.png",
+            "truth": "553.4",
+            "prediction": "553.4",
+            "exact": true
+          },
+          {
+            "file": "00007_20261119_163146_381888.png",
+            "truth": "553.4",
+            "prediction": "553.4",
+            "exact": true
+          },
+          {
+            "file": "00008_20261119_163152_073634.png",
+            "truth": "553.4",
+            "prediction": "553.1",
+            "exact": false
+          },
+          {
+            "file": "00009_20261119_163200_061354.png",
+            "truth": "553.4",
+            "prediction": "553.4",
+            "exact": true
+          }
+        ]
+      },
+      {
+        "held_out_value": "555.5",
+        "total": 3,
+        "exact": 0,
+        "digit_correct": 8,
+        "digit_total": 12,
+        "predictions": [
+          {
+            "file": "00001_20261122_102502_618500.png",
+            "truth": "555.5",
+            "prediction": "559.5",
+            "exact": false
+          },
+          {
+            "file": "00002_20261122_102508_854050.png",
+            "truth": "555.5",
+            "prediction": "559.9",
+            "exact": false
+          },
+          {
+            "file": "00003_20261122_102516_430293.png",
+            "truth": "555.5",
+            "prediction": "555.9",
+            "exact": false
+          }
+        ]
+      },
+      {
+        "held_out_value": "608.8",
+        "total": 3,
+        "exact": 3,
+        "digit_correct": 12,
+        "digit_total": 12,
+        "predictions": [
+          {
+            "file": "00016_20261121_133055_432573.png",
+            "truth": "608.8",
+            "prediction": "608.8",
+            "exact": true
+          },
+          {
+            "file": "00017_20261121_133112_193547.png",
+            "truth": "608.8",
+            "prediction": "608.8",
+            "exact": true
+          },
+          {
+            "file": "00018_20261121_133120_578980.png",
+            "truth": "608.8",
+            "prediction": "608.8",
+            "exact": true
+          }
+        ]
+      },
+      {
+        "held_out_value": "666.6",
+        "total": 3,
+        "exact": 0,
+        "digit_correct": 9,
+        "digit_total": 12,
+        "predictions": [
+          {
+            "file": "00001_20261122_102526_727742.png",
+            "truth": "666.6",
+            "prediction": "668.6",
+            "exact": false
+          },
+          {
+            "file": "00002_20261122_102530_532290.png",
+            "truth": "666.6",
+            "prediction": "668.6",
+            "exact": false
+          },
+          {
+            "file": "00003_20261122_102533_918602.png",
+            "truth": "666.6",
+            "prediction": "666.8",
+            "exact": false
+          }
+        ]
+      },
+      {
+        "held_out_value": "777.7",
+        "total": 3,
+        "exact": 1,
+        "digit_correct": 8,
+        "digit_total": 12,
+        "predictions": [
+          {
+            "file": "00001_20261122_102543_047967.png",
+            "truth": "777.7",
+            "prediction": "771.0",
+            "exact": false
+          },
+          {
+            "file": "00002_20261122_102543_203093.png",
+            "truth": "777.7",
+            "prediction": "771.0",
+            "exact": false
+          },
+          {
+            "file": "00003_20261122_102546_952491.png",
+            "truth": "777.7",
+            "prediction": "777.7",
+            "exact": true
+          }
+        ]
+      },
+      {
+        "held_out_value": "821.3",
+        "total": 4,
+        "exact": 3,
+        "digit_correct": 14,
+        "digit_total": 16,
+        "predictions": [
+          {
+            "file": "00003_20261121_132709_666844.png",
+            "truth": "821.3",
+            "prediction": "821.3",
+            "exact": true
+          },
+          {
+            "file": "00004_20261121_132713_627140.png",
+            "truth": "821.3",
+            "prediction": "821.3",
+            "exact": true
+          },
+          {
+            "file": "00005_20261121_132718_451315.png",
+            "truth": "821.3",
+            "prediction": "821.3",
+            "exact": true
+          },
+          {
+            "file": "00006_20261121_132815_697522.png",
+            "truth": "821.3",
+            "prediction": "581.3",
+            "exact": false
+          }
+        ]
+      },
+      {
+        "held_out_value": "888.8",
+        "total": 3,
+        "exact": 2,
+        "digit_correct": 11,
+        "digit_total": 12,
+        "predictions": [
+          {
+            "file": "00001_20261122_102602_261650.png",
+            "truth": "888.8",
+            "prediction": "886.8",
+            "exact": false
+          },
+          {
+            "file": "00002_20261122_102605_593541.png",
+            "truth": "888.8",
+            "prediction": "888.8",
+            "exact": true
+          },
+          {
+            "file": "00003_20261122_102608_486351.png",
+            "truth": "888.8",
+            "prediction": "888.8",
+            "exact": true
+          }
+        ]
+      },
+      {
+        "held_out_value": "963.4",
+        "total": 3,
+        "exact": 2,
+        "digit_correct": 11,
+        "digit_total": 12,
+        "predictions": [
+          {
+            "file": "00018_20261119_163824_940255.png",
+            "truth": "963.4",
+            "prediction": "963.4",
+            "exact": true
+          },
+          {
+            "file": "00019_20261119_163848_065316.png",
+            "truth": "963.4",
+            "prediction": "963.4",
+            "exact": true
+          },
+          {
+            "file": "00020_20261119_163854_966860.png",
+            "truth": "963.4",
+            "prediction": "863.4",
+            "exact": false
+          }
+        ]
+      },
+      {
+        "held_out_value": "999.9",
+        "total": 3,
+        "exact": 0,
+        "digit_correct": 8,
+        "digit_total": 12,
+        "predictions": [
+          {
+            "file": "00001_20261122_102616_725542.png",
+            "truth": "999.9",
+            "prediction": "995.9",
+            "exact": false
+          },
+          {
+            "file": "00002_20261122_102619_653256.png",
+            "truth": "999.9",
+            "prediction": "995.9",
+            "exact": false
+          },
+          {
+            "file": "00003_20261122_102627_205621.png",
+            "truth": "999.9",
+            "prediction": "339.9",
+            "exact": false
+          }
+        ]
+      }
+    ],
+    "exact": 40,
+    "total": 68,
+    "exact_accuracy": 0.5882352941176471,
+    "digit_correct": 233,
+    "digit_total": 272,
+    "digit_accuracy": 0.8566176470588235
+  },
+  "reload_matches": 68,
+  "reload_total": 68,
+  "notes": [
+    "This 20-image source session is development data, not an independent field test.",
+    "Validation holds out each complete annotated reading value to reduce answer memorization.",
+    "The model reads four digit cells and inserts the meter decimal point at the known position.",
+    "Only the current ddd.d display format is supported; no live screen detector is included."
+  ]
+}

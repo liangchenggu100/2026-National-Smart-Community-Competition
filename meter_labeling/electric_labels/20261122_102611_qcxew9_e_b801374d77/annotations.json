@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "source": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/电表/20261122_102611_qcxew9_e/images",
+  "manifest": [
+    {
+      "file": "00001_20261122_102616_725542.png",
+      "sha256": "8cb10f327271174349105b5468d97daf8f076d67f792cc45ae446f30ab8ecdb4",
+      "width": 640,
+      "height": 480
+    },
+    {
+      "file": "00002_20261122_102619_653256.png",
+      "sha256": "978d766be78b00e7a6c36e7e5c0cc044075fa758f34c2fad4c887b9c5e04f711",
+      "width": 640,
+      "height": 480
+    },
+    {
+      "file": "00003_20261122_102627_205621.png",
+      "sha256": "fc733369a20c6b1e37aff8e2fe3affeac4b42cd94151b5f197275b62622889a0",
+      "width": 640,
+      "height": 480
+    }
+  ],
+  "value_source": "session_planned_reading_with_per_image_visual_check",
+  "images": {
+    "00001_20261122_102616_725542.png": {
+      "reviewed": true,
+      "status": "labeled",
+      "bbox_px": [
+        138,
+        223,
+        212,
+        264
+      ],
+      "value": "999.9",
+      "pending_input": ""
+    },
+    "00002_20261122_102619_653256.png": {
+      "reviewed": true,
+      "status": "labeled",
+      "bbox_px": [
+        302,
+        211,
+        384,
+        257
+      ],
+      "value": "999.9",
+      "pending_input": ""
+    },
+    "00003_20261122_102627_205621.png": {
+      "reviewed": true,
+      "status": "labeled",
+      "bbox_px": [
+        472,
+        207,
+        558,
+        253
+      ],
+      "value": "999.9",
+      "pending_input": ""
+    }
+  },
+  "label_note": "11-22 Claude: 屏幕框按白色面板亮度自动定位后截到数字行（面板高74%，与旧38张\"数字行\"框法一致），读数取采集场次计划值；30张裁图逐张目视核对数字与场次一致。首版含kWh行的框训练候选20261122_114250_5e87b382因框法不一致作废",
+  "updated_at": "2026-11-22T11:44:00.125676"
+}

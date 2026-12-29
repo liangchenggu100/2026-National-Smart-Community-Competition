@@ -1,0 +1,23 @@
+{
+  "scope": "live_electric_meter_reading_development_test",
+  "raw_image": "/home/mowen/newznzc_ws/meter_labeling/checks/electric_ocr/live/20261121_150424_f0138302/frame.png",
+  "annotated_image": "/home/mowen/newznzc_ws/meter_labeling/checks/electric_ocr/live/20261121_150424_f0138302/annotated.png",
+  "candidate": "668.4",
+  "stable_reading": null,
+  "detections": [
+    {
+      "value": "668.4",
+      "confidence": 0.06917746365070343,
+      "bbox": [
+        233,
+        160,
+        364,
+        238
+      ]
+    }
+  ],
+  "screen_confidence_threshold": 0.05,
+  "screen_model": "/home/mowen/newznzc_ws/vision_training/models/electric_screen/20261121_144947_wb0p8std",
+  "ocr_model": "/home/mowen/newznzc_ws/meter_labeling/models/electric_ocr/20261121_140357_b871d51f",
+  "independent_accuracy_established": false
+}
