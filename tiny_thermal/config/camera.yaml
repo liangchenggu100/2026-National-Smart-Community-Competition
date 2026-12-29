@@ -1,0 +1,7 @@
+# 11-25 21:42 probe.sh 只读探测（/dev/video2，YUYV 256x384 上半画面/下半温度）：
+# 计数/16 得背景约13℃、热点约57℃；/64 得 -200℃（不对）。开流后约3秒为同值启动帧，已在 camera.py 跳过
+probed: true
+format: split
+width: 256
+height: 192
+counts_per_kelvin: 16

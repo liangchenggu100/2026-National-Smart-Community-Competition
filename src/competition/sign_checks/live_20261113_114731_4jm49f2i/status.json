@@ -1,0 +1,1 @@
+{"status": "running", "text": "路线1", "updated_at": 1794541710.3330457, "fresh": true, "reason": "禁止直行牌模板与几何匹配通过", "consecutive_present": 574, "detector_state": "present", "sequence": 998, "matches": 46, "inliers": 37, "bbox": [232, 19, 455, 257], "camera_frame": {"sequence": 998, "read_started": 1794541710.1944118, "received_at": 1794541710.2622468}}

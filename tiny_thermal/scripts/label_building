@@ -1,0 +1,105 @@
+#!/usr/bin/env python3
+"""手动框选热像里的大厦轮廓（只读本机已保存的 .npy，不碰相机）。
+
+    python3 -B ~/newznzc_ws/tiny_thermal/scripts/label_building            默认最新一个场次
+    python3 -B ~/newznzc_ws/tiny_thermal/scripts/label_building 场次目录
+
+每张图：鼠标点大厦左上角、再点右下角（大厦底边看不到就点在画面最下沿），
+Enter 保存并下一张；R 重点；N 跳过；C 复制上一张的框；Q 保存退出。
+结果写到 <场次>/outline.json，fit_floors 会用它学每层在大厦里的位置。
+画面已把发热点压暗、拉高楼体和背景的对比，方便看清大厦边缘。
+"""
+import glob
+import json
+import os
+import sys
+
+import cv2
+import numpy as np
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.normpath(os.path.join(HERE, '..'))
+SCALE = 3
+
+
+def contrast_view(values):
+    """发热点以外的温度拉满色阶：楼体比背景只暖1～2℃也能看清。"""
+    low, high = np.percentile(values, (2, 97))
+    image = np.clip((values - low) / max(high - low, 0.1), 0, 1)
+    gray = cv2.resize(np.uint8(image * 255), None, fx=SCALE, fy=SCALE, interpolation=cv2.INTER_CUBIC)
+    return cv2.applyColorMap(gray, cv2.COLORMAP_JET)
+
+
+def main():
+    if len(sys.argv) > 1:
+        session = os.path.abspath(sys.argv[1])
+    else:
+        sessions = sorted(d for d in glob.glob(os.path.join(ROOT, 'checks', '*')) if os.path.isdir(d))
+        if not sessions:
+            sys.exit('checks 下没有场次')
+        session = sessions[-1]
+    files = sorted(glob.glob(os.path.join(session, '*.npy')))
+    if not files:
+        sys.exit('%s 里没有 .npy' % session)
+    out_path = os.path.join(session, 'outline.json')
+    boxes = json.load(open(out_path)) if os.path.exists(out_path) else {}
+    print('场次 %s，%d 张；已框 %d 张。点左上角→右下角，Enter 保存下一张，R 重点，C 复制上一张，N 跳过，Q 退出'
+          % (session, len(files), len(boxes)), flush=True)
+    window = 'Building outline: click top-left, bottom-right | Enter save  R redo  C copy prev  N skip  Q quit'
+    cv2.namedWindow(window, cv2.WINDOW_AUTOSIZE)
+    points = []
+    cv2.setMouseCallback(window, lambda e, x, y, f, p: points.append((x / float(SCALE), y / float(SCALE)))
+                         if e == cv2.EVENT_LBUTTONDOWN and len(points) < 2 else None)
+    previous = None
+    index = 0
+    try:
+        while index < len(files):
+            name = os.path.basename(files[index])
+            base = contrast_view(np.load(files[index]))
+            if name in boxes and not points:
+                left, top, right, bottom = boxes[name]
+                points[:] = [(left, top), (right, bottom)]
+            while True:
+                view = base.copy()
+                for x, y in points:
+                    cv2.circle(view, (int(x * SCALE), int(y * SCALE)), 4, (255, 255, 255), -1)
+                if len(points) == 2:
+                    (x0, y0), (x1, y1) = points
+                    cv2.rectangle(view, (int(x0 * SCALE), int(y0 * SCALE)), (int(x1 * SCALE), int(y1 * SCALE)),
+                                  (255, 255, 255), 2)
+                cv2.putText(view, '%d/%d %s' % (index + 1, len(files), name), (6, 18),
+                            cv2.FONT_HERSHEY_SIMPLEX, 0.5, (255, 255, 255), 1)
+                cv2.imshow(window, view)
+                key = cv2.waitKey(30) & 0xff
+                if key in (ord('q'), ord('Q'), 27):
+                    raise KeyboardInterrupt
+                if key in (ord('r'), ord('R')):
+                    points[:] = []
+                if key in (ord('c'), ord('C')) and previous:
+                    points[:] = [(previous[0], previous[1]), (previous[2], previous[3])]
+                if key in (ord('n'), ord('N')):
+                    points[:] = []
+                    index += 1
+                    break
+                if key in (13, 10) and len(points) == 2:
+                    (x0, y0), (x1, y1) = points
+                    box = [round(min(x0, x1), 1), round(min(y0, y1), 1), round(max(x0, x1), 1), round(max(y0, y1), 1)]
+                    boxes[name] = box
+                    previous = box
+                    with open(out_path, 'w') as stream:
+                        json.dump(boxes, stream, indent=1)
+                    print('  %s → %s' % (name, box), flush=True)
+                    points[:] = []
+                    index += 1
+                    break
+    except KeyboardInterrupt:
+        pass
+    finally:
+        cv2.destroyAllWindows()
+    with open(out_path, 'w') as stream:
+        json.dump(boxes, stream, indent=1)
+    print('已保存 %d 个框到 %s' % (len(boxes), out_path))
+
+
+if __name__ == '__main__':
+    main()

@@ -1,0 +1,16 @@
+{
+  "horizon": 87.35218262001075,
+  "k": 0.6071815318331019,
+  "c": 0.6501809304225961,
+  "floors": 4,
+  "tolerance": 0.35,
+  "fit_rms_floor": 0.0493,
+  "fit_max_floor": 0.1928,
+  "images": 12,
+  "sessions": [
+    "20261125_221209"
+  ],
+  "leave_out_correct": "48/48",
+  "leave_out_max_floor_error": 0.211,
+  "fitted_at": "2026-11-25 22:18"
+}

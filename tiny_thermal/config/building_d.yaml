@@ -1,0 +1,11 @@
+# Set calibrated to true after measuring the floor centers from the actual parking pose.
+calibrated: false
+rotation: 0
+# Fractions of the rotated image height, from the bottom floor to the top floor.
+floor_rows: [0.875, 0.625, 0.375, 0.125]
+# Fractions of the rotated image, in left, top, right, bottom order.
+roi: [0.05, 0.0, 0.95, 1.0]
+rise_c: 4.0
+rise_relative: 40.0
+min_pixels: 3
+peak_share: 0.5

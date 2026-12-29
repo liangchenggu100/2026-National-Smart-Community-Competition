@@ -1,0 +1,77 @@
+#!/usr/bin/env python
+"""Inspect synthetic data, replay a saved matrix, or probe a Tiny1-C without ROS."""
+
+from __future__ import print_function
+
+import argparse
+import json
+
+import cv2
+import numpy as np
+from yaml import YAMLError
+
+from tiny1c_thermal.camera import CameraError, FORMATS, V4L2Camera
+from tiny1c_thermal.detector import inspect, preview, read_config, rotate
+
+
+def demo_frame(case, config):
+    height, width = 192, 256
+    y, x = np.mgrid[:height, :width]
+    frames = {"clear": [], "single": [(2, 30)], "multi": [(1, 27), (3, 35)]}
+    values = np.full((height, width), 24.0, dtype=np.float32)
+    for floor, rise in frames[case]:
+        row = config["floor_rows"][floor - 1] * height
+        left, _, right, _ = config["roi"]
+        column = (left + right) * width / 2
+        values += rise * np.exp(-((y - row) ** 2 + (x - column) ** 2) / 50.0)
+    return values
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    source = parser.add_mutually_exclusive_group(required=True)
+    source.add_argument("--demo", choices=("clear", "single", "multi"))
+    source.add_argument("--matrix", help="Saved, already oriented .npy matrix")
+    source.add_argument("--device", help="Linux V4L2 path of the thermal device")
+    parser.add_argument("--config", required=True)
+    parser.add_argument("--format", choices=sorted(FORMATS), default="split")
+    parser.add_argument("--width", type=int, default=256)
+    parser.add_argument("--height", type=int, default=192)
+    parser.add_argument("--counts-per-kelvin", choices=(16, 64), type=int, default=64)
+    parser.add_argument("--unit", choices=("C", "relative"), default="C", help="Unit of --matrix")
+    parser.add_argument("--output", help="Save an oriented .npy matrix and .png image with this path prefix")
+    opts = parser.parse_args()
+
+    try:
+        config = read_config(opts.config)
+        if opts.demo:
+            needed = {"clear": 1, "single": 2, "multi": 3}[opts.demo]
+            if len(config["floor_rows"]) < needed:
+                raise ValueError("The selected demo needs at least %d floors" % needed)
+            values, unit = demo_frame(opts.demo, config), "C"
+        elif opts.matrix:
+            values, unit = np.load(opts.matrix, allow_pickle=False), opts.unit
+        else:
+            camera = V4L2Camera(opts.device, opts.format, opts.width, opts.height, opts.counts_per_kelvin)
+            values, unit = camera.capture_median()
+            values = rotate(values, config["rotation"])
+
+        if opts.device and not config["calibrated"]:
+            result = {"status": "not_calibrated", "unit": unit}
+        else:
+            result = inspect(values, unit, config)
+        result.update(calibrated=config["calibrated"], shape=list(values.shape),
+                      minimum=round(float(values.min()), 2), maximum=round(float(values.max()), 2),
+                      median=round(float(np.median(values)), 2))
+        if opts.output:
+            if not cv2.imwrite(opts.output + ".png", preview(values, result.get("hotspots", []))):
+                raise IOError("Cannot write %s.png" % opts.output)
+            np.save(opts.output + ".npy", values)
+        print(json.dumps(result, sort_keys=True))
+    except (CameraError, IOError, ValueError, YAMLError, cv2.error) as error:
+        parser.exit(1, "%s\n" % error)
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

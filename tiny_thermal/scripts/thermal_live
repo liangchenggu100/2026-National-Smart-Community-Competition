@@ -1,0 +1,179 @@
+#!/usr/bin/env python3
+"""Tiny-1B 实时热像预览 + D楼楼层标定（只按普通摄像头读画面，不发厂商命令、不写相机）。
+
+    python3 thermal_live            看画面、对准D楼；有 config/floor_model.json 时按"发热点相对大厦顶边"判楼层
+    python3 thermal_live --truth 2  采样：S 保存时同时记下真实发热楼层（多层用逗号，如 1,3），供 fit_floors 拟合/检验
+    python3 thermal_live --calibrate 标定：先在画面上点 ROI 左上角、右下角，再从一楼到顶楼依次点每层中心，
+                                     按 Enter 保存到 config/building_d.yaml（自动备份旧文件）
+按 S 保存当前温度矩阵和图片，R 重新点，Q 退出（退出后再拔线）。
+"""
+import argparse
+import os
+import shutil
+import sys
+import time
+
+import cv2
+import numpy as np
+import yaml
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(HERE, '..', 'src'))
+from tiny1c_thermal.camera import FORMATS, StartupFrame, decode_frame  # noqa: E402
+from tiny1c_thermal.detector import inspect, preview, read_config, rotate  # noqa: E402
+from tiny1c_thermal import device as dev  # noqa: E402
+from tiny1c_thermal import building_floors as bf  # noqa: E402
+import json  # noqa: E402
+
+MODEL = os.path.join(dev.CONFIG_DIR, 'floor_model.json')
+ROWS = os.path.join(dev.CONFIG_DIR, 'floor_rows.json')
+
+SCALE = 3
+
+
+def open_camera(path, settings):
+    fourcc, multiplier = FORMATS[settings['format']]
+    index = int(os.path.realpath(path)[len('/dev/video'):])
+    capture = cv2.VideoCapture()
+    if not capture.open(cv2.CAP_V4L2 + index):
+        raise RuntimeError('打不开 %s（被其他程序占用？）' % path)
+    capture.set(cv2.CAP_PROP_FOURCC, cv2.VideoWriter_fourcc(*fourcc))
+    capture.set(cv2.CAP_PROP_FRAME_WIDTH, settings['width'])
+    capture.set(cv2.CAP_PROP_FRAME_HEIGHT, settings['height'] * multiplier)
+    capture.set(cv2.CAP_PROP_CONVERT_RGB, 0)
+    return capture
+
+
+def save_calibration(config, roi, floors, height, width):
+    config = dict(config)
+    config['roi'] = [round(roi[0] / width, 4), round(roi[1] / height, 4),
+                     round(roi[2] / width, 4), round(roi[3] / height, 4)]
+    config['floor_rows'] = [round(y / float(height), 4) for y in floors]
+    config['calibrated'] = True
+    from tiny1c_thermal.detector import validate_config
+    validate_config(config)
+    backup = dev.FLOORS_YAML[:-5] + '_before_%s.yaml' % time.strftime('%Y%m%d_%H%M%S')
+    shutil.copy2(dev.FLOORS_YAML, backup)
+    with open(dev.FLOORS_YAML, 'w') as stream:
+        stream.write('# thermal_live --calibrate %s 标定（旧文件备份 %s）\n' % (
+            time.strftime('%Y-%m-%d %H:%M'), os.path.basename(backup)))
+        yaml.safe_dump(config, stream, allow_unicode=True, default_flow_style=None, sort_keys=False)
+    return backup
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser.add_argument('--calibrate', action='store_true')
+    parser.add_argument('--device', help='默认按 USB ID 0bda:3901 自动查找')
+    parser.add_argument('--truth', help='本场次实际发热的楼层，如 2 或 1,3；保存到 truth.json')
+    args = parser.parse_args()
+    settings = dev.camera_settings()
+    if settings is None:
+        sys.exit('还没有 config/camera.yaml：先运行 bash ~/newznzc_ws/tiny_thermal/probe.sh')
+    path = args.device or dev.find_device()
+    if not path:
+        sys.exit('没找到 Tiny-1B（USB 0bda:3901）。换本体 USB 口重新插好，等 10 秒再试')
+    config = read_config(dev.FLOORS_YAML)
+    model = json.load(open(MODEL)) if os.path.isfile(MODEL) and not args.calibrate else None
+    rows_model = json.load(open(ROWS)) if os.path.isfile(ROWS) and not args.calibrate else None
+    truth = [int(x) for x in args.truth.split(',')] if args.truth else None
+    capture = open_camera(path, settings)
+    points = []
+    window = 'Tiny-1B  S save  R reset  Q quit' + ('  (calibrate: ROI 2 clicks, floors bottom->top, Enter)'
+                                                   if args.calibrate else '')
+    cv2.namedWindow(window, cv2.WINDOW_AUTOSIZE)
+    cv2.setMouseCallback(window, lambda e, x, y, f, p: points.append((x // SCALE, y // SCALE))
+                         if e == cv2.EVENT_LBUTTONDOWN and args.calibrate else None)
+    out_dir = None
+    print('相机 %s（%s，counts_per_kelvin=%d）。%s' % (path, settings['format'], settings['counts_per_kelvin'],
+          '标定：先点ROI左上、右下，再从一楼到顶楼点每层中心，Enter 保存' if args.calibrate else 'S 保存，Q 退出'))
+    last_floor = None
+    try:
+        while True:
+            ok, raw = capture.read()
+            if not ok or raw is None:
+                time.sleep(0.03)
+                key = cv2.waitKey(1) & 0xff
+                if key in (ord('q'), ord('Q'), 27):
+                    break
+                continue
+            try:
+                values, unit = decode_frame(raw, settings['format'], settings['width'], settings['height'],
+                                            settings['counts_per_kelvin'])
+            except StartupFrame:
+                continue
+            values = rotate(values, config['rotation'])
+            h, w = values.shape
+            if rows_model:
+                result = bf.classify_rows(values, rows_model, unit)
+                view = cv2.resize(bf.preview_rows(values, result), None, fx=SCALE, fy=SCALE, interpolation=cv2.INTER_NEAREST)
+            elif model:
+                result = bf.classify(values, model, unit)
+                view = cv2.resize(bf.preview(values, result), None, fx=SCALE, fy=SCALE, interpolation=cv2.INTER_NEAREST)
+            else:
+                result = inspect(values, unit, config) if config['calibrated'] and not args.calibrate else None
+                view = cv2.resize(preview(values, (result or {}).get('hotspots', [])), None, fx=SCALE, fy=SCALE,
+                                  interpolation=cv2.INTER_NEAREST)
+            if not model and not rows_model and not args.calibrate and config['calibrated']:
+                l, t, r, b = config['roi']
+                cv2.rectangle(view, (int(l * w * SCALE), int(t * h * SCALE)), (int(r * w * SCALE), int(b * h * SCALE)),
+                              (0, 255, 0), 1)
+                for n, row in enumerate(config['floor_rows'], 1):
+                    y = int(row * h * SCALE)
+                    cv2.line(view, (0, y), (w * SCALE, y), (255, 255, 255), 1)
+                    cv2.putText(view, '%dF' % n, (4, y - 3), cv2.FONT_HERSHEY_SIMPLEX, 0.5, (255, 255, 255), 1)
+            for n, (x, y) in enumerate(points):
+                cv2.circle(view, (x * SCALE, y * SCALE), 4, (0, 255, 0) if n < 2 else (255, 255, 255), -1)
+                if n >= 2:
+                    cv2.putText(view, '%dF' % (n - 1), (x * SCALE + 6, y * SCALE), cv2.FONT_HERSHEY_SIMPLEX,
+                                0.5, (255, 255, 255), 1)
+            if len(points) >= 2:
+                (x0, y0), (x1, y1) = points[:2]
+                cv2.rectangle(view, (x0 * SCALE, y0 * SCALE), (x1 * SCALE, y1 * SCALE), (0, 255, 0), 1)
+            text = '%s  max %.1f  median %.1f' % (unit, float(values.max()), float(np.median(values)))
+            if result:
+                text += '  floor %s %s' % (result['floor'], result['floors'])
+                if result['floor'] != last_floor:
+                    print('[%s] 热源楼层：%s（全部 %s），最高 %s' % (time.strftime('%H:%M:%S'), result['floor'],
+                                                         result['floors'], result['peak']), flush=True)
+                    last_floor = result['floor']
+            cv2.putText(view, text, (6, h * SCALE - 8), cv2.FONT_HERSHEY_SIMPLEX, 0.5, (255, 255, 255), 1)
+            cv2.imshow(window, view)
+            key = cv2.waitKey(1) & 0xff
+            if key in (ord('q'), ord('Q'), 27):
+                break
+            if key in (ord('r'), ord('R')):
+                points[:] = []
+            if key in (ord('s'), ord('S')):
+                if out_dir is None:
+                    out_dir = os.path.join(HERE, '..', 'checks', time.strftime('%Y%m%d_%H%M%S'))
+                    os.makedirs(out_dir)
+                    if truth:
+                        with open(os.path.join(out_dir, 'truth.json'), 'w') as stream:
+                            json.dump({'floors': truth}, stream)
+                name = time.strftime('%H%M%S')
+                np.save(os.path.join(out_dir, name + '.npy'), values)
+                cv2.imwrite(os.path.join(out_dir, name + '.png'), view)
+                print('已保存 %s/%s.*%s' % (os.path.abspath(out_dir), name,
+                      '（真值 %s 楼，识别 %s）' % (truth, (result or {}).get('floors')) if truth else ''), flush=True)
+            if key in (13, 10) and args.calibrate:
+                if len(points) < 3:
+                    print('至少点 ROI 两个角 + 一层楼中心', flush=True)
+                    continue
+                (x0, y0), (x1, y1) = points[:2]
+                roi = (min(x0, x1), min(y0, y1), max(x0, x1), max(y0, y1))
+                floors = [y for _, y in points[2:]]
+                try:
+                    backup = save_calibration(config, roi, floors, h, w)
+                except ValueError as error:
+                    print('标定不合格（楼层要从下往上点、都在ROI内）：%s，按 R 重点' % error, flush=True)
+                    continue
+                print('已保存标定 %s（%d层；旧文件备份 %s）' % (dev.FLOORS_YAML, len(floors), backup), flush=True)
+                break
+    finally:
+        capture.release()
+        cv2.destroyAllWindows()
+
+
+if __name__ == '__main__':
+    main()

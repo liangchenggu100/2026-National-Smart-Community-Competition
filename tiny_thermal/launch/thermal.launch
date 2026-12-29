@@ -1,0 +1,17 @@
+<launch>
+  <arg name="device" />
+  <arg name="format" default="split" />
+  <arg name="width" default="256" />
+  <arg name="height" default="192" />
+  <arg name="counts_per_kelvin" default="64" />
+  <arg name="config" default="$(find tiny1c_thermal)/config/building_d.yaml" />
+
+  <node pkg="tiny1c_thermal" type="thermal_node" name="thermal_inspection" output="screen">
+    <param name="device" value="$(arg device)" />
+    <param name="format" value="$(arg format)" />
+    <param name="width" value="$(arg width)" type="int" />
+    <param name="height" value="$(arg height)" type="int" />
+    <param name="counts_per_kelvin" value="$(arg counts_per_kelvin)" type="int" />
+    <param name="config" value="$(arg config)" />
+  </node>
+</launch>

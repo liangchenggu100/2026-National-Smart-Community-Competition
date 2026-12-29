@@ -1,0 +1,96 @@
+#!/usr/bin/env python3
+"""用保存的热像（checks/<场次>/*.npy + truth.json 的发热楼层）拟合楼层几何，写 config/floor_model.json。
+
+    python3 -B ~/newznzc_ws/tiny_thermal/scripts/fit_floors
+
+每个场次的 truth.json：{"floors": [实际发热的楼层]}。按场次留一检验：用其余场次拟合，
+把这个场次的每个发热点单独判楼层（模拟比赛只有一层发热）。全部判对才写模型（旧模型自动备份）。
+"""
+import glob
+import json
+import os
+import shutil
+import sys
+import time
+
+import numpy as np
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(HERE, '..', 'src'))
+from tiny1c_thermal import building_floors as bf  # noqa: E402
+
+ROOT = os.path.normpath(os.path.join(HERE, '..'))
+OUT = os.path.join(ROOT, 'config', 'floor_model.json')
+FLOORS = 4
+
+
+def main():
+    images = []
+    for truth_path in sorted(glob.glob(os.path.join(ROOT, 'checks', '*', 'truth.json'))):
+        truth = sorted(json.load(open(truth_path))['floors'], reverse=True)      # 从顶层往下
+        session = os.path.basename(os.path.dirname(truth_path))
+        for path in sorted(glob.glob(os.path.join(os.path.dirname(truth_path), '*.npy'))):
+            values = np.load(path)
+            spots, top, _, _ = bf.measure(values)
+            if spots:
+                top, _ = bf.resolve_top(top, bf.building_outline(values, spots), spots)
+            ys = sorted(spot['y'] for spot in spots)
+            if top is None or len(ys) != len(truth):
+                print('跳过 %s/%s：发热点%d个、真值%d层%s' % (session, os.path.basename(path), len(ys), len(truth),
+                                                       '、没找到楼顶' if top is None else ''))
+                continue
+            images.append((session, path, top, list(zip(ys, truth))))
+    if len(images) < 3:
+        sys.exit('有效图片不足 3 张')
+    sessions = sorted({item[0] for item in images})
+    ok = total = 0
+    worst = 0.0
+    for index, item in enumerate(images):
+        # 同一场次连续保存的图很像；只有一个场次时按单张留一，多场次时按场次留一
+        others = [x for x in images if (x[0] != item[0] if len(sessions) > 1 else x is not item)]
+        model = bf.fit([(x[2], x[3]) for x in others], FLOORS)
+        for y, floor in item[3]:
+            position, _ = bf.floor_of(y, item[2], model)
+            got = FLOORS - int(round(position))
+            total += 1
+            ok += got == floor and abs(position - round(position)) <= model['tolerance']
+            worst = max(worst, abs(position - (FLOORS - floor)))
+    model = bf.fit([(x[2], x[3]) for x in images], FLOORS)
+    # 11-26 整栋大厦都在画面里的样本：学各层中心在轮廓里的相对高度（顶层→一楼）
+    fractions = {floor: [] for floor in range(1, FLOORS + 1)}
+    outline_images = 0
+    for session, path, top, pairs in images:
+        values = np.load(path)
+        manual = os.path.join(os.path.dirname(path), 'outline.json')
+        box = json.load(open(manual)).get(os.path.basename(path)) if os.path.exists(manual) else None
+        if box:                                  # 11-26 手动框选的大厦轮廓（label_building）优先
+            outline = {'left': box[0], 'top': box[1], 'right': box[2], 'bottom': box[3],
+                       'bottom_visible': box[3] < values.shape[0] - 3}
+        else:
+            spots, _, _, _ = bf.measure(values)
+            outline = bf.building_outline(values, spots)
+        if not outline or not outline['bottom_visible'] or outline['bottom'] - outline['top'] < bf.OUTLINE_MIN_HEIGHT:
+            continue
+        outline_images += 1
+        for y, floor in pairs:
+            fractions[floor].append(bf.outline_fraction(y, outline))
+    if all(len(fractions[f]) >= 2 for f in fractions):
+        model['outline_centers'] = [round(float(np.median(fractions[f])), 4) for f in range(FLOORS, 0, -1)]
+        print('整栋入画样本 %d 张；各层中心相对高度（顶→底）%s' % (outline_images, model['outline_centers']))
+    else:
+        print('整栋入画样本 %d 张，不够每层2个，轮廓法暂按楼高均分' % outline_images)
+    model.update(images=len(images), sessions=sessions, leave_out_correct='%d/%d' % (ok, total),
+                 leave_out_max_floor_error=round(worst, 3), fitted_at=time.strftime('%Y-%m-%d %H:%M'))
+    print('图片 %d 张（%d 个场次）；留一检验 %d/%d，最大偏差 %.2f 层；拟合 horizon=%.1f k=%.3f c=%.3f' % (
+        len(images), len(sessions), ok, total, worst, model['horizon'], model['k'], model['c']))
+    if ok != total:
+        sys.exit('留一检验没有全对，不写模型')
+    if os.path.exists(OUT):
+        shutil.copy2(OUT, OUT[:-5] + '_before_%s.json' % time.strftime('%Y%m%d_%H%M%S'))
+    with open(OUT, 'w') as stream:
+        json.dump(model, stream, ensure_ascii=False, indent=2)
+    print('已写入 %s' % OUT)
+
+
+if __name__ == '__main__':
+    main()

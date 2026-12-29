@@ -1,0 +1,69 @@
+#!/usr/bin/env python
+"""Expose a single on-demand thermal inspection service in ROS 1."""
+
+import json
+from threading import Lock
+
+import cv2
+import rospy
+from sensor_msgs.msg import Image
+from std_srvs.srv import Trigger, TriggerResponse
+from yaml import YAMLError
+
+from tiny1c_thermal.camera import CameraError, V4L2Camera
+from tiny1c_thermal.detector import inspect, preview, read_config, rotate
+
+
+def main():
+    rospy.init_node("thermal_inspection")
+    try:
+        config = read_config(rospy.get_param("~config"))
+        camera = V4L2Camera(rospy.get_param("~device"), rospy.get_param("~format", "split"),
+                            rospy.get_param("~width", 256), rospy.get_param("~height", 192),
+                            rospy.get_param("~counts_per_kelvin", 64))
+    except (KeyError, ValueError, IOError, YAMLError) as error:
+        rospy.logfatal("Thermal startup failed: %s", error)
+        return 1
+
+    publisher = rospy.Publisher("/thermal/view", Image, queue_size=1, latch=True)
+    camera_lock = Lock()
+
+    def on_scan(_request):
+        if not camera_lock.acquire(False):
+            return TriggerResponse(False, json.dumps({"status": "busy"}))
+        try:
+            values, unit = camera.capture_median()
+            values = rotate(values, config["rotation"])
+            if config["calibrated"]:
+                result = inspect(values, unit, config)
+            else:
+                result = {"status": "not_calibrated", "unit": unit}
+
+            image = preview(values, result.get("hotspots", []))
+            message = Image()
+            message.header.stamp = rospy.Time.now()
+            message.header.frame_id = "tiny1c_optical_frame"
+            message.height, message.width = image.shape[:2]
+            message.encoding = "bgr8"
+            message.step = message.width * 3
+            message.data = image.tobytes()
+            publisher.publish(message)
+            result["calibrated"] = config["calibrated"]
+            return TriggerResponse(result["status"] == "ok", json.dumps(result))
+        except (CameraError, ValueError, cv2.error) as error:
+            status = "camera_error" if isinstance(error, CameraError) else "invalid_frame"
+            rospy.logwarn("Thermal scan failed: %s", error)
+            return TriggerResponse(False, json.dumps({"status": status, "detail": str(error)}))
+        finally:
+            camera_lock.release()
+
+    service = rospy.Service("/recognize_temperature", Trigger, on_scan)
+    rospy.loginfo("Thermal service ready: %s (%s, %s)", service.resolved_name, camera.device, camera.mode)
+    if not config["calibrated"]:
+        rospy.logwarn("Thermal floor calibration is pending. Calls will publish a preview only.")
+    rospy.spin()
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

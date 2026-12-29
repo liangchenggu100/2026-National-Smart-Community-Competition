@@ -1,0 +1,73 @@
+#!/usr/bin/env python3
+"""固定楼层行号法标定：用 checks/<场次>/truth.json 标好的热像，取各层发热点行号中位数，写 config/floor_rows.json。
+按场次留一检验（用其他场次的行号判这一场次），结果打印出来；有错也写，但会提示。
+
+    python3 -B ~/newznzc_ws/tiny_thermal/scripts/fit_rows
+"""
+import glob
+import json
+import os
+import shutil
+import sys
+import time
+
+import numpy as np
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(HERE, '..', 'src'))
+from tiny1c_thermal import building_floors as bf  # noqa: E402
+
+ROOT = os.path.normpath(os.path.join(HERE, '..'))
+OUT = os.path.join(ROOT, 'config', 'floor_rows.json')
+FLOORS = 4
+
+
+def main():
+    items = []
+    for truth_path in sorted(glob.glob(os.path.join(ROOT, 'checks', '*', 'truth.json'))):
+        truth = sorted(json.load(open(truth_path))['floors'])
+        session = os.path.basename(os.path.dirname(truth_path))
+        for path in sorted(glob.glob(os.path.join(os.path.dirname(truth_path), '*.npy'))):
+            values = np.load(path)
+            spots, _, _, _ = bf.measure(values)
+            ys = sorted(spot['y'] for spot in spots)
+            rows = dict(zip(sorted(truth, reverse=True), ys)) if len(ys) == len(truth) else {}
+            items.append((session, path, truth, rows, values))
+
+    def rows_of(subset):
+        rows = []
+        for floor in range(1, FLOORS + 1):
+            values = [item[3][floor] for item in subset if floor in item[3]]
+            if not values:
+                return None
+            rows.append(round(float(np.median(values)), 1))
+        return rows
+
+    rows = rows_of(items)
+    if rows is None:
+        sys.exit('有楼层没有任何样本，先补采')
+    sessions = sorted({item[0] for item in items})
+    ok = 0
+    wrong = []
+    for item in items:
+        others = rows_of([x for x in items if x[0] != item[0]]) or rows
+        got = bf.classify_rows(item[4], {'rows': others})['floors']
+        ok += got == item[2]
+        if got != item[2]:
+            wrong.append('%s/%s 真值%s 识别%s' % (item[0], os.path.basename(item[1]), item[2], got))
+    print('各层行号（1楼→%d楼）：%s' % (FLOORS, rows))
+    print('按场次留一检验 %d/%d（%d 个场次）' % (ok, len(items), len(sessions)))
+    for line in wrong:
+        print('  错：' + line)
+    model = {'rows': rows, 'peak_share': 0.65, 'rise_c': 4.0, 'min_pixels': 3, 'images': len(items),
+             'sessions': sessions, 'leave_out_correct': '%d/%d' % (ok, len(items)),
+             'fitted_at': time.strftime('%Y-%m-%d %H:%M')}
+    if os.path.exists(OUT):
+        shutil.copy2(OUT, OUT[:-5] + '_before_%s.json' % time.strftime('%Y%m%d_%H%M%S'))
+    with open(OUT, 'w') as stream:
+        json.dump(model, stream, ensure_ascii=False, indent=2)
+    print('已写入 %s' % OUT)
+
+
+if __name__ == '__main__':
+    main()
