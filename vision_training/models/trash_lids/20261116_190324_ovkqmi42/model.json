@@ -1,0 +1,60 @@
+{
+  "format": "independent_yolov5s_frozen_head_v1",
+  "task": "trash_lids",
+  "labels": [
+    "recyclable_bin_closed",
+    "recyclable_bin_open",
+    "hazardous_bin_closed",
+    "hazardous_bin_open",
+    "kitchen_bin_closed",
+    "kitchen_bin_open",
+    "other_bin_closed",
+    "other_bin_open",
+    "pattern_01",
+    "pattern_02",
+    "pattern_03",
+    "pattern_04"
+  ],
+  "source_weights": "/home/mowen/newznzc_ws/src/competition/models/base/yolov5s.pt",
+  "source_weights_sha256": "8b3b748c1e592ddd8868022e8732fde20025197328490623cc16c6f24d0782ee",
+  "image_size": 640,
+  "epochs": 200,
+  "status": "complete",
+  "independent_test": false,
+  "images": 41,
+  "boxes": {
+    "recyclable_bin_closed": 23,
+    "hazardous_bin_closed": 23,
+    "kitchen_bin_closed": 23,
+    "other_bin_closed": 23,
+    "pattern_01": 36,
+    "pattern_02": 36,
+    "pattern_03": 36,
+    "pattern_04": 36,
+    "kitchen_bin_open": 18,
+    "other_bin_open": 18,
+    "hazardous_bin_open": 18,
+    "recyclable_bin_open": 18
+  },
+  "variants": [
+    "original",
+    "horizontal_flip",
+    "small_scale_translation_brightness"
+  ],
+  "method": "frozen COCO YOLOv5s features; new task-specific detection head",
+  "limitations": [
+    "All 41 images used for development training; no independent test.",
+    "23 all-closed and 18 all-open images only; mixed lid combinations not yet verified.",
+    "Four fixed sticker patterns only; waste names and disposal correctness unconfirmed.",
+    "Lid state predicted for each detected bin, never derived from path or expected total count."
+  ],
+  "torch_version": "1.10.1+cu102",
+  "confidence": 0.5,
+  "nms_iou": 0.45,
+  "nms_method": "class_agnostic",
+  "preprocessing": "square letterbox 114; uint8 BGR to RGB float32 CHW/255",
+  "confidence_selection_scope": "development_training_replay_only",
+  "elapsed_s": 470.2330352780009,
+  "replay_images_all_match": 39,
+  "replay_matched_boxes": 306
+}

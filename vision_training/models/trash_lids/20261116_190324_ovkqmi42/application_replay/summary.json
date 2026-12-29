@@ -1,0 +1,627 @@
+{
+  "scope": "training_development_replay_not_independent_accuracy",
+  "model": "/home/mowen/newznzc_ws/vision_training/models/trash_lids/20261116_190324_ovkqmi42",
+  "images": 41,
+  "matched_bins": 163,
+  "all_bin_types_states_boxes_match": 40,
+  "closed23_all_match": 23,
+  "open18_all_match": 17,
+  "mean_inference_s": 0.34366817163444047,
+  "results": [
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_153713_4p6vye4c/images/00001_20261116_154106_111851.png",
+      "group": "20261116_153713_4p6vye4c_all_closed",
+      "expected_bins": 4,
+      "matched_bins": 4,
+      "predicted_bins": 4,
+      "all_bin_types_states_boxes_match": true,
+      "lid_state_counts": {
+        "open": 0,
+        "closed": 4
+      },
+      "expected_patterns": 0,
+      "assigned_patterns": 0,
+      "elapsed_s": 0.4910967409996374
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_153713_4p6vye4c/images/00002_20261116_154112_839674.png",
+      "group": "20261116_153713_4p6vye4c_all_closed",
+      "expected_bins": 4,
+      "matched_bins": 4,
+      "predicted_bins": 4,
+      "all_bin_types_states_boxes_match": true,
+      "lid_state_counts": {
+        "open": 0,
+        "closed": 4
+      },
+      "expected_patterns": 0,
+      "assigned_patterns": 0,
+      "elapsed_s": 1.7102833680000913
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_153713_4p6vye4c/images/00003_20261116_154117_436496.png",
+      "group": "20261116_153713_4p6vye4c_all_closed",
+      "expected_bins": 4,
+      "matched_bins": 4,
+      "predicted_bins": 4,
+      "all_bin_types_states_boxes_match": true,
+      "lid_state_counts": {
+        "open": 0,
+        "closed": 4
+      },
+      "expected_patterns": 0,
+      "assigned_patterns": 0,
+      "elapsed_s": 0.30565606000163825
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_153713_4p6vye4c/images/00004_20261116_154159_487314.png",
+      "group": "20261116_153713_4p6vye4c_all_closed",
+      "expected_bins": 4,
+      "matched_bins": 4,
+      "predicted_bins": 4,
+      "all_bin_types_states_boxes_match": true,
+      "lid_state_counts": {
+        "open": 0,
+        "closed": 4
+      },
+      "expected_patterns": 0,
+      "assigned_patterns": 0,
+      "elapsed_s": 0.3014692450014991
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_153713_4p6vye4c/images/00005_20261116_154207_054702.png",
+      "group": "20261116_153713_4p6vye4c_all_closed",
+      "expected_bins": 4,
+      "matched_bins": 4,
+      "predicted_bins": 4,
+      "all_bin_types_states_boxes_match": true,
+      "lid_state_counts": {
+        "open": 0,
+        "closed": 4
+      },
+      "expected_patterns": 0,
+      "assigned_patterns": 0,
+      "elapsed_s": 0.30259442900205613
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_153713_4p6vye4c/images/00006_20261116_154305_942773.png",
+      "group": "20261116_153713_4p6vye4c_all_closed",
+      "expected_bins": 4,
+      "matched_bins": 4,
+      "predicted_bins": 4,
+      "all_bin_types_states_boxes_match": true,
+      "lid_state_counts": {
+        "open": 0,
+        "closed": 4
+      },
+      "expected_patterns": 4,
+      "assigned_patterns": 4,
+      "elapsed_s": 0.3046335370017914
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_153713_4p6vye4c/images/00007_20261116_154311_281585.png",
+      "group": "20261116_153713_4p6vye4c_all_closed",
+      "expected_bins": 4,
+      "matched_bins": 4,
+      "predicted_bins": 4,
+      "all_bin_types_states_boxes_match": true,
+      "lid_state_counts": {
+        "open": 0,
+        "closed": 4
+      },
+      "expected_patterns": 4,
+      "assigned_patterns": 4,
+      "elapsed_s": 0.3101639900014561
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_153713_4p6vye4c/images/00008_20261116_154317_119086.png",
+      "group": "20261116_153713_4p6vye4c_all_closed",
+      "expected_bins": 4,
+      "matched_bins": 4,
+      "predicted_bins": 4,
+      "all_bin_types_states_boxes_match": true,
+      "lid_state_counts": {
+        "open": 0,
+        "closed": 4
+      },
+      "expected_patterns": 4,
+      "assigned_patterns": 4,
+      "elapsed_s": 0.30338345800191746
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_153713_4p6vye4c/images/00009_20261116_154331_355537.png",
+      "group": "20261116_153713_4p6vye4c_all_closed",
+      "expected_bins": 4,
+      "matched_bins": 4,
+      "predicted_bins": 4,
+      "all_bin_types_states_boxes_match": true,
+      "lid_state_counts": {
+        "open": 0,
+        "closed": 4
+      },
+      "expected_patterns": 4,
+      "assigned_patterns": 4,
+      "elapsed_s": 0.3044766209968657
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_153713_4p6vye4c/images/00010_20261116_154336_354933.png",
+      "group": "20261116_153713_4p6vye4c_all_closed",
+      "expected_bins": 4,
+      "matched_bins": 4,
+      "predicted_bins": 4,
+      "all_bin_types_states_boxes_match": true,
+      "lid_state_counts": {
+        "open": 0,
+        "closed": 4
+      },
+      "expected_patterns": 4,
+      "assigned_patterns": 4,
+      "elapsed_s": 0.3007341459997406
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_153713_4p6vye4c/images/00011_20261116_154415_970728.png",
+      "group": "20261116_153713_4p6vye4c_all_closed",
+      "expected_bins": 4,
+      "matched_bins": 4,
+      "predicted_bins": 4,
+      "all_bin_types_states_boxes_match": true,
+      "lid_state_counts": {
+        "open": 0,
+        "closed": 4
+      },
+      "expected_patterns": 4,
+      "assigned_patterns": 4,
+      "elapsed_s": 0.3055447639999329
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_153713_4p6vye4c/images/00012_20261116_154438_364353.png",
+      "group": "20261116_153713_4p6vye4c_all_closed",
+      "expected_bins": 4,
+      "matched_bins": 4,
+      "predicted_bins": 4,
+      "all_bin_types_states_boxes_match": true,
+      "lid_state_counts": {
+        "open": 0,
+        "closed": 4
+      },
+      "expected_patterns": 4,
+      "assigned_patterns": 4,
+      "elapsed_s": 0.30027114499898744
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_153713_4p6vye4c/images/00013_20261116_154456_875660.png",
+      "group": "20261116_153713_4p6vye4c_all_closed",
+      "expected_bins": 4,
+      "matched_bins": 4,
+      "predicted_bins": 4,
+      "all_bin_types_states_boxes_match": true,
+      "lid_state_counts": {
+        "open": 0,
+        "closed": 4
+      },
+      "expected_patterns": 4,
+      "assigned_patterns": 4,
+      "elapsed_s": 0.29932456700043986
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_153713_4p6vye4c/images/00014_20261116_154503_063350.png",
+      "group": "20261116_153713_4p6vye4c_all_closed",
+      "expected_bins": 4,
+      "matched_bins": 4,
+      "predicted_bins": 4,
+      "all_bin_types_states_boxes_match": true,
+      "lid_state_counts": {
+        "open": 0,
+        "closed": 4
+      },
+      "expected_patterns": 4,
+      "assigned_patterns": 4,
+      "elapsed_s": 0.29367394899963983
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_153713_4p6vye4c/images/00015_20261116_154524_357924.png",
+      "group": "20261116_153713_4p6vye4c_all_closed",
+      "expected_bins": 4,
+      "matched_bins": 4,
+      "predicted_bins": 4,
+      "all_bin_types_states_boxes_match": true,
+      "lid_state_counts": {
+        "open": 0,
+        "closed": 4
+      },
+      "expected_patterns": 4,
+      "assigned_patterns": 4,
+      "elapsed_s": 0.3017849509997177
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_153713_4p6vye4c/images/00016_20261116_154529_485199.png",
+      "group": "20261116_153713_4p6vye4c_all_closed",
+      "expected_bins": 4,
+      "matched_bins": 4,
+      "predicted_bins": 4,
+      "all_bin_types_states_boxes_match": true,
+      "lid_state_counts": {
+        "open": 0,
+        "closed": 4
+      },
+      "expected_patterns": 4,
+      "assigned_patterns": 4,
+      "elapsed_s": 0.29452137900079833
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_153713_4p6vye4c/images/00017_20261116_154533_360201.png",
+      "group": "20261116_153713_4p6vye4c_all_closed",
+      "expected_bins": 4,
+      "matched_bins": 4,
+      "predicted_bins": 4,
+      "all_bin_types_states_boxes_match": true,
+      "lid_state_counts": {
+        "open": 0,
+        "closed": 4
+      },
+      "expected_patterns": 4,
+      "assigned_patterns": 4,
+      "elapsed_s": 0.3059371800009103
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_153713_4p6vye4c/images/00018_20261116_154557_964110.png",
+      "group": "20261116_153713_4p6vye4c_all_closed",
+      "expected_bins": 4,
+      "matched_bins": 4,
+      "predicted_bins": 4,
+      "all_bin_types_states_boxes_match": true,
+      "lid_state_counts": {
+        "open": 0,
+        "closed": 4
+      },
+      "expected_patterns": 4,
+      "assigned_patterns": 4,
+      "elapsed_s": 0.31138116900183377
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_153713_4p6vye4c/images/00019_20261116_154602_746511.png",
+      "group": "20261116_153713_4p6vye4c_all_closed",
+      "expected_bins": 4,
+      "matched_bins": 4,
+      "predicted_bins": 4,
+      "all_bin_types_states_boxes_match": true,
+      "lid_state_counts": {
+        "open": 0,
+        "closed": 4
+      },
+      "expected_patterns": 4,
+      "assigned_patterns": 3,
+      "elapsed_s": 0.31124392799756606
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_153713_4p6vye4c/images/00020_20261116_154603_292783.png",
+      "group": "20261116_153713_4p6vye4c_all_closed",
+      "expected_bins": 4,
+      "matched_bins": 4,
+      "predicted_bins": 4,
+      "all_bin_types_states_boxes_match": true,
+      "lid_state_counts": {
+        "open": 0,
+        "closed": 4
+      },
+      "expected_patterns": 4,
+      "assigned_patterns": 4,
+      "elapsed_s": 0.30971762699846295
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_153713_4p6vye4c/images/00021_20261116_154603_453051.png",
+      "group": "20261116_153713_4p6vye4c_all_closed",
+      "expected_bins": 4,
+      "matched_bins": 4,
+      "predicted_bins": 4,
+      "all_bin_types_states_boxes_match": true,
+      "lid_state_counts": {
+        "open": 0,
+        "closed": 4
+      },
+      "expected_patterns": 4,
+      "assigned_patterns": 4,
+      "elapsed_s": 0.31091338099940913
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_153713_4p6vye4c/images/00022_20261116_154608_171975.png",
+      "group": "20261116_153713_4p6vye4c_all_closed",
+      "expected_bins": 4,
+      "matched_bins": 4,
+      "predicted_bins": 4,
+      "all_bin_types_states_boxes_match": true,
+      "lid_state_counts": {
+        "open": 0,
+        "closed": 4
+      },
+      "expected_patterns": 4,
+      "assigned_patterns": 4,
+      "elapsed_s": 0.30727792799734743
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_153713_4p6vye4c/images/00023_20261116_154622_471921.png",
+      "group": "20261116_153713_4p6vye4c_all_closed",
+      "expected_bins": 4,
+      "matched_bins": 4,
+      "predicted_bins": 4,
+      "all_bin_types_states_boxes_match": true,
+      "lid_state_counts": {
+        "open": 0,
+        "closed": 4
+      },
+      "expected_patterns": 4,
+      "assigned_patterns": 4,
+      "elapsed_s": 0.30209288699916215
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_182747_p_dfptow/images/00001_20261116_182817_746001.png",
+      "group": "20261116_182747_p_dfptow_all_open",
+      "expected_bins": 4,
+      "matched_bins": 4,
+      "predicted_bins": 4,
+      "all_bin_types_states_boxes_match": true,
+      "lid_state_counts": {
+        "open": 4,
+        "closed": 0
+      },
+      "expected_patterns": 4,
+      "assigned_patterns": 4,
+      "elapsed_s": 0.312181026001781
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_182747_p_dfptow/images/00002_20261116_182853_233558.png",
+      "group": "20261116_182747_p_dfptow_all_open",
+      "expected_bins": 4,
+      "matched_bins": 4,
+      "predicted_bins": 4,
+      "all_bin_types_states_boxes_match": true,
+      "lid_state_counts": {
+        "open": 4,
+        "closed": 0
+      },
+      "expected_patterns": 4,
+      "assigned_patterns": 4,
+      "elapsed_s": 0.3012520789998234
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_182747_p_dfptow/images/00003_20261116_182903_270466.png",
+      "group": "20261116_182747_p_dfptow_all_open",
+      "expected_bins": 4,
+      "matched_bins": 4,
+      "predicted_bins": 4,
+      "all_bin_types_states_boxes_match": true,
+      "lid_state_counts": {
+        "open": 4,
+        "closed": 0
+      },
+      "expected_patterns": 4,
+      "assigned_patterns": 4,
+      "elapsed_s": 0.2977579020007397
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_182747_p_dfptow/images/00004_20261116_182912_444362.png",
+      "group": "20261116_182747_p_dfptow_all_open",
+      "expected_bins": 4,
+      "matched_bins": 4,
+      "predicted_bins": 4,
+      "all_bin_types_states_boxes_match": true,
+      "lid_state_counts": {
+        "open": 4,
+        "closed": 0
+      },
+      "expected_patterns": 4,
+      "assigned_patterns": 4,
+      "elapsed_s": 0.3016987090013572
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_182747_p_dfptow/images/00005_20261116_182917_067786.png",
+      "group": "20261116_182747_p_dfptow_all_open",
+      "expected_bins": 4,
+      "matched_bins": 4,
+      "predicted_bins": 4,
+      "all_bin_types_states_boxes_match": true,
+      "lid_state_counts": {
+        "open": 4,
+        "closed": 0
+      },
+      "expected_patterns": 4,
+      "assigned_patterns": 4,
+      "elapsed_s": 0.3114553920022445
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_182747_p_dfptow/images/00006_20261116_183002_642106.png",
+      "group": "20261116_182747_p_dfptow_all_open",
+      "expected_bins": 4,
+      "matched_bins": 4,
+      "predicted_bins": 4,
+      "all_bin_types_states_boxes_match": true,
+      "lid_state_counts": {
+        "open": 4,
+        "closed": 0
+      },
+      "expected_patterns": 4,
+      "assigned_patterns": 4,
+      "elapsed_s": 0.3006189990010171
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_182747_p_dfptow/images/00007_20261116_183020_315695.png",
+      "group": "20261116_182747_p_dfptow_all_open",
+      "expected_bins": 4,
+      "matched_bins": 4,
+      "predicted_bins": 4,
+      "all_bin_types_states_boxes_match": true,
+      "lid_state_counts": {
+        "open": 4,
+        "closed": 0
+      },
+      "expected_patterns": 4,
+      "assigned_patterns": 4,
+      "elapsed_s": 0.30489695799769834
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_182747_p_dfptow/images/00008_20261116_183044_717148.png",
+      "group": "20261116_182747_p_dfptow_all_open",
+      "expected_bins": 4,
+      "matched_bins": 4,
+      "predicted_bins": 4,
+      "all_bin_types_states_boxes_match": true,
+      "lid_state_counts": {
+        "open": 4,
+        "closed": 0
+      },
+      "expected_patterns": 4,
+      "assigned_patterns": 4,
+      "elapsed_s": 0.3022387740020349
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_182747_p_dfptow/images/00009_20261116_183056_501327.png",
+      "group": "20261116_182747_p_dfptow_all_open",
+      "expected_bins": 4,
+      "matched_bins": 4,
+      "predicted_bins": 4,
+      "all_bin_types_states_boxes_match": true,
+      "lid_state_counts": {
+        "open": 4,
+        "closed": 0
+      },
+      "expected_patterns": 4,
+      "assigned_patterns": 4,
+      "elapsed_s": 0.3036776830012968
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_182747_p_dfptow/images/00010_20261116_183112_490277.png",
+      "group": "20261116_182747_p_dfptow_all_open",
+      "expected_bins": 4,
+      "matched_bins": 3,
+      "predicted_bins": 3,
+      "all_bin_types_states_boxes_match": false,
+      "lid_state_counts": {
+        "open": 3,
+        "closed": 0
+      },
+      "expected_patterns": 4,
+      "assigned_patterns": 2,
+      "elapsed_s": 0.29890979600168066
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_182747_p_dfptow/images/00011_20261116_183141_445140.png",
+      "group": "20261116_182747_p_dfptow_all_open",
+      "expected_bins": 4,
+      "matched_bins": 4,
+      "predicted_bins": 4,
+      "all_bin_types_states_boxes_match": true,
+      "lid_state_counts": {
+        "open": 4,
+        "closed": 0
+      },
+      "expected_patterns": 4,
+      "assigned_patterns": 4,
+      "elapsed_s": 0.31345486999998684
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_182747_p_dfptow/images/00012_20261116_183149_476935.png",
+      "group": "20261116_182747_p_dfptow_all_open",
+      "expected_bins": 4,
+      "matched_bins": 4,
+      "predicted_bins": 4,
+      "all_bin_types_states_boxes_match": true,
+      "lid_state_counts": {
+        "open": 4,
+        "closed": 0
+      },
+      "expected_patterns": 4,
+      "assigned_patterns": 4,
+      "elapsed_s": 0.29469655999855604
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_182747_p_dfptow/images/00014_20261116_183212_029982.png",
+      "group": "20261116_182747_p_dfptow_all_open",
+      "expected_bins": 4,
+      "matched_bins": 4,
+      "predicted_bins": 4,
+      "all_bin_types_states_boxes_match": true,
+      "lid_state_counts": {
+        "open": 4,
+        "closed": 0
+      },
+      "expected_patterns": 4,
+      "assigned_patterns": 4,
+      "elapsed_s": 0.3103491110014147
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_182747_p_dfptow/images/00015_20261116_183227_378422.png",
+      "group": "20261116_182747_p_dfptow_all_open",
+      "expected_bins": 4,
+      "matched_bins": 4,
+      "predicted_bins": 4,
+      "all_bin_types_states_boxes_match": true,
+      "lid_state_counts": {
+        "open": 4,
+        "closed": 0
+      },
+      "expected_patterns": 4,
+      "assigned_patterns": 4,
+      "elapsed_s": 0.311952908999956
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_182747_p_dfptow/images/00046_20261116_183421_114676.png",
+      "group": "20261116_182747_p_dfptow_all_open",
+      "expected_bins": 4,
+      "matched_bins": 4,
+      "predicted_bins": 4,
+      "all_bin_types_states_boxes_match": true,
+      "lid_state_counts": {
+        "open": 4,
+        "closed": 0
+      },
+      "expected_patterns": 4,
+      "assigned_patterns": 4,
+      "elapsed_s": 0.3131080439998186
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_182747_p_dfptow/images/00061_20261116_183423_693705.png",
+      "group": "20261116_182747_p_dfptow_all_open",
+      "expected_bins": 4,
+      "matched_bins": 4,
+      "predicted_bins": 4,
+      "all_bin_types_states_boxes_match": true,
+      "lid_state_counts": {
+        "open": 4,
+        "closed": 0
+      },
+      "expected_patterns": 4,
+      "assigned_patterns": 4,
+      "elapsed_s": 0.30728942600035225
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_182747_p_dfptow/images/00098_20261116_183509_695305.png",
+      "group": "20261116_182747_p_dfptow_all_open",
+      "expected_bins": 4,
+      "matched_bins": 4,
+      "predicted_bins": 4,
+      "all_bin_types_states_boxes_match": true,
+      "lid_state_counts": {
+        "open": 4,
+        "closed": 0
+      },
+      "expected_patterns": 4,
+      "assigned_patterns": 4,
+      "elapsed_s": 0.30875161600124557
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_182747_p_dfptow/images/00099_20261116_183536_688691.png",
+      "group": "20261116_182747_p_dfptow_all_open",
+      "expected_bins": 4,
+      "matched_bins": 4,
+      "predicted_bins": 4,
+      "all_bin_types_states_boxes_match": true,
+      "lid_state_counts": {
+        "open": 4,
+        "closed": 0
+      },
+      "expected_patterns": 4,
+      "assigned_patterns": 4,
+      "elapsed_s": 0.30792873300015344
+    }
+  ]
+}
