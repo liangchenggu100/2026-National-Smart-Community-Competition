@@ -1,0 +1,68 @@
+{
+  "format": "independent_yolov5s_frozen_head_v1",
+  "task": "trash_lids",
+  "labels": [
+    "recyclable_bin_closed",
+    "recyclable_bin_open",
+    "hazardous_bin_closed",
+    "hazardous_bin_open",
+    "kitchen_bin_closed",
+    "kitchen_bin_open",
+    "other_bin_closed",
+    "other_bin_open",
+    "pattern_01",
+    "pattern_02",
+    "pattern_03",
+    "pattern_04"
+  ],
+  "source_weights": "/home/mowen/newznzc_ws/src/competition/models/base/yolov5s.pt",
+  "source_weights_sha256": "8b3b748c1e592ddd8868022e8732fde20025197328490623cc16c6f24d0782ee",
+  "image_size": 640,
+  "epochs": 100,
+  "status": "complete",
+  "independent_test": false,
+  "images": 139,
+  "boxes": {
+    "recyclable_bin_closed": 77,
+    "hazardous_bin_closed": 71,
+    "kitchen_bin_closed": 75,
+    "other_bin_closed": 71,
+    "pattern_01": 134,
+    "pattern_02": 133,
+    "pattern_03": 133,
+    "pattern_04": 133,
+    "kitchen_bin_open": 64,
+    "other_bin_open": 68,
+    "hazardous_bin_open": 68,
+    "recyclable_bin_open": 62
+  },
+  "variants": [
+    "original",
+    "horizontal_flip",
+    "small_scale_translation_brightness"
+  ],
+  "method": "frozen COCO YOLOv5s features; new task-specific detection head",
+  "limitations": [
+    "All 139 images are development training material; no independent mixed-state test remains.",
+    "Ten of sixteen lid-state combinations are present: all closed, all open, four one-open, and four one-closed; six two-open/two-closed combinations are missing.",
+    "Only four fixed sticker patterns are present; waste names, 24-item recognition and disposal correctness are unconfirmed.",
+    "Some bins or stickers touch the image edge and only visible regions were boxed; out-of-view stickers were omitted.",
+    "Lid state is a per-bin detection target, not derived at inference time from scene names, bin order or expected counts."
+  ],
+  "torch_version": "1.10.1+cu102",
+  "learning_rate": 0.001,
+  "resumed_from": {
+    "model": "/home/mowen/newznzc_ws/vision_training/models/trash_lids/20261118_115812_o4t07ezf",
+    "weights_sha256": "1642fde21b81c9a9925e6b82a422105e420217e2fa28fc865fb9a5dc62448c5e",
+    "previous_epochs": 300
+  },
+  "cumulative_epochs": 400,
+  "confidence": 0.5,
+  "nms_iou": 0.45,
+  "nms_method": "class_agnostic",
+  "preprocessing": "square letterbox 114; uint8 BGR to RGB float32 CHW/255",
+  "confidence_selection_scope": "development_training_replay_only",
+  "elapsed_s": 812.8173267009997,
+  "replay_images_all_match": 62,
+  "replay_matched_boxes": 977
+}

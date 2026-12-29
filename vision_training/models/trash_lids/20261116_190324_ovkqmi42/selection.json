@@ -1,0 +1,9 @@
+{
+  "scope": "development_only_not_independent_test",
+  "selected_model": "/home/mowen/newznzc_ws/vision_training/models/trash_lids/20261116_190324_ovkqmi42",
+  "continued_candidate": "/home/mowen/newznzc_ws/vision_training/models/trash_lids/20261116_191256_4b92u7kt",
+  "selected_full_image_matches": 39,
+  "continued_full_image_matches": 38,
+  "images": 41,
+  "known_issue": "All-open image 10 close-up still misses one other-bin at confidence 0.50; partially truncated sticker weak. Lowering threshold to .40 also introduces a false bin in closed image 2. Need additional mixed-state and new-viewpoint samples."
+}

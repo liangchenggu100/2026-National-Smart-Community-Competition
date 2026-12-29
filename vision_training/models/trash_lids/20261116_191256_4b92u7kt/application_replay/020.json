@@ -1,0 +1,225 @@
+{
+  "task": "trash_lids",
+  "detections": [
+    {
+      "label": "pattern_04",
+      "confidence": 0.9644104838371277,
+      "bbox": [
+        224.61,
+        364.3,
+        261.99,
+        401.43
+      ]
+    },
+    {
+      "label": "kitchen_bin",
+      "confidence": 0.952499270439148,
+      "bbox": [
+        296.18,
+        272.5,
+        380.33,
+        395.11
+      ],
+      "detector_label": "kitchen_bin_closed",
+      "lid_state": "closed"
+    },
+    {
+      "label": "other_bin",
+      "confidence": 0.9356505274772644,
+      "bbox": [
+        203.98,
+        275.84,
+        289.18,
+        395.69
+      ],
+      "detector_label": "other_bin_closed",
+      "lid_state": "closed"
+    },
+    {
+      "label": "recyclable_bin",
+      "confidence": 0.9211164116859436,
+      "bbox": [
+        473.49,
+        265.25,
+        568.03,
+        387.35
+      ],
+      "detector_label": "recyclable_bin_closed",
+      "lid_state": "closed"
+    },
+    {
+      "label": "pattern_02",
+      "confidence": 0.9074651002883911,
+      "bbox": [
+        410.62,
+        357.98,
+        450.51,
+        391.61
+      ]
+    },
+    {
+      "label": "pattern_03",
+      "confidence": 0.9057320952415466,
+      "bbox": [
+        319.72,
+        359.46,
+        355.86,
+        399.9
+      ]
+    },
+    {
+      "label": "hazardous_bin",
+      "confidence": 0.9052497744560242,
+      "bbox": [
+        372.76,
+        270.05,
+        465.3,
+        387.12
+      ],
+      "detector_label": "hazardous_bin_closed",
+      "lid_state": "closed"
+    },
+    {
+      "label": "pattern_01",
+      "confidence": 0.8234469294548035,
+      "bbox": [
+        509.71,
+        356.96,
+        543.88,
+        387.65
+      ]
+    }
+  ],
+  "counts": {
+    "pattern_04": 1,
+    "kitchen_bin": 1,
+    "other_bin": 1,
+    "recyclable_bin": 1,
+    "pattern_02": 1,
+    "pattern_03": 1,
+    "hazardous_bin": 1,
+    "pattern_01": 1
+  },
+  "elapsed_s": 0.3030882940001902,
+  "independent_accuracy_established": false,
+  "bins": [
+    {
+      "label": "kitchen_bin",
+      "confidence": 0.952499270439148,
+      "bbox": [
+        296.18,
+        272.5,
+        380.33,
+        395.11
+      ],
+      "detector_label": "kitchen_bin_closed",
+      "lid_state": "closed",
+      "bin_type": "kitchen_bin",
+      "patterns": [
+        {
+          "label": "pattern_03",
+          "confidence": 0.9057320952415466,
+          "bbox": [
+            319.72,
+            359.46,
+            355.86,
+            399.9
+          ]
+        }
+      ],
+      "waste_name": null,
+      "disposal_correctness": null
+    },
+    {
+      "label": "other_bin",
+      "confidence": 0.9356505274772644,
+      "bbox": [
+        203.98,
+        275.84,
+        289.18,
+        395.69
+      ],
+      "detector_label": "other_bin_closed",
+      "lid_state": "closed",
+      "bin_type": "other_bin",
+      "patterns": [
+        {
+          "label": "pattern_04",
+          "confidence": 0.9644104838371277,
+          "bbox": [
+            224.61,
+            364.3,
+            261.99,
+            401.43
+          ]
+        }
+      ],
+      "waste_name": null,
+      "disposal_correctness": null
+    },
+    {
+      "label": "recyclable_bin",
+      "confidence": 0.9211164116859436,
+      "bbox": [
+        473.49,
+        265.25,
+        568.03,
+        387.35
+      ],
+      "detector_label": "recyclable_bin_closed",
+      "lid_state": "closed",
+      "bin_type": "recyclable_bin",
+      "patterns": [
+        {
+          "label": "pattern_01",
+          "confidence": 0.8234469294548035,
+          "bbox": [
+            509.71,
+            356.96,
+            543.88,
+            387.65
+          ]
+        }
+      ],
+      "waste_name": null,
+      "disposal_correctness": null
+    },
+    {
+      "label": "hazardous_bin",
+      "confidence": 0.9052497744560242,
+      "bbox": [
+        372.76,
+        270.05,
+        465.3,
+        387.12
+      ],
+      "detector_label": "hazardous_bin_closed",
+      "lid_state": "closed",
+      "bin_type": "hazardous_bin",
+      "patterns": [
+        {
+          "label": "pattern_02",
+          "confidence": 0.9074651002883911,
+          "bbox": [
+            410.62,
+            357.98,
+            450.51,
+            391.61
+          ]
+        }
+      ],
+      "waste_name": null,
+      "disposal_correctness": null
+    }
+  ],
+  "lid_state_counts": {
+    "open": 0,
+    "closed": 4
+  },
+  "waste_semantic_mapping": "unconfirmed",
+  "disposal_correctness": null,
+  "mixed_lid_combinations_independently_verified": false,
+  "model_directory": "/home/mowen/newznzc_ws/vision_training/models/trash_lids/20261116_191256_4b92u7kt",
+  "source_image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_153713_4p6vye4c/images/00020_20261116_154603_292783.png",
+  "source_sha256": "c26268832c1ce62f549bf700a13ae17d079a5c8bb600e49ec3fcc5b236e13ddd"
+}
