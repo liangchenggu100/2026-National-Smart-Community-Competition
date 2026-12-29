@@ -1,0 +1,11 @@
+{
+  "reader": "/home/mowen/newznzc_ws/vision_training/models/trash_sorting_reader/20261128_110819_cr1lrdch",
+  "thresholds": {
+    "bin": 0.45,
+    "waste_sticker": 0.45
+  },
+  "previous_reader": "/home/mowen/newznzc_ws/vision_training/models/trash_sorting_reader/20261127_000810_10n4y1tg",
+  "selection_report": "/home/mowen/newznzc_ws/vision_training/models/trash_sorting/20261121_230149_451d0slt/reader_comparison_20261122.json",
+  "selection_20261127": "Claude：加入7轮巡航现场贴纸（用户给真值：其他桶易拉罐/可回收塑料瓶/厨余菜叶/有害茶渣），留出11-25 17:45、11-26 02:09两轮。巡航回放按桶合并：旧读图器 对25/错0/未读14；本读图器 对37/错0/未读2，留出两轮8/8。全部7轮训练的版本有1个错名（11-24 20:20其他桶读成塑料瓶），未采用。旧设置备份 sorting_reader_before_20261127.json",
+  "selection_20261128": "Claude：11-27两轮（13:13/18:25）按用户真值加入开关盖训练（只加桶框/开盖，不加贴纸：两轮互测时加贴纸会把筷子/鱼骨互认错）。两轮互测开盖 7/7（原5/7），贴纸 对2/错0/未读5 不变；19轮回放仅2处变化：11-25 23:57 其他桶原整桶丢失→打开/易拉罐（与用户真值一致）、11-25 17:45 可回收仍判关。同时 predict.associate_trash 去掉嵌套重复贴纸框（11-27两轮其他桶因此未读）。旧设置 sorting_reader_before_20261128.json"
+}

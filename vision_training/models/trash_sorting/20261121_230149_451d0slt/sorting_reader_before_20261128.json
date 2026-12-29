@@ -1,0 +1,10 @@
+{
+  "reader": "/home/mowen/newznzc_ws/vision_training/models/trash_sorting_reader/20261127_000810_10n4y1tg",
+  "thresholds": {
+    "bin": 0.45,
+    "waste_sticker": 0.45
+  },
+  "previous_reader": "/home/mowen/newznzc_ws/vision_training/models/trash_sorting_reader/20261122_082249_1bss8ai2",
+  "selection_report": "/home/mowen/newznzc_ws/vision_training/models/trash_sorting/20261121_230149_451d0slt/reader_comparison_20261122.json",
+  "selection_20261127": "Claude：加入7轮巡航现场贴纸（用户给真值：其他桶易拉罐/可回收塑料瓶/厨余菜叶/有害茶渣），留出11-25 17:45、11-26 02:09两轮。巡航回放按桶合并：旧读图器 对25/错0/未读14；本读图器 对37/错0/未读2，留出两轮8/8。全部7轮训练的版本有1个错名（11-24 20:20其他桶读成塑料瓶），未采用。旧设置备份 sorting_reader_before_20261127.json"
+}

@@ -1,0 +1,41 @@
+{
+  "format": "independent_yolov5s_frozen_head_v1",
+  "task": "trash_sorting",
+  "labels": [
+    "bin",
+    "waste_sticker"
+  ],
+  "source_weights": "/home/mowen/newznzc_ws/src/competition/models/base/yolov5s.pt",
+  "source_weights_sha256": "8b3b748c1e592ddd8868022e8732fde20025197328490623cc16c6f24d0782ee",
+  "image_size": 416,
+  "epochs": 55,
+  "status": "complete",
+  "independent_test": false,
+  "images": 187,
+  "boxes": {
+    "bin": 748,
+    "waste_sticker": 725
+  },
+  "variants": [
+    "original",
+    "horizontal_flip",
+    "small_scale_translation_brightness"
+  ],
+  "method": "frozen COCO YOLOv5s features; new task-specific detection head",
+  "limitations": [
+    "24 item names from the six correct-placement capture groups only",
+    "no independent field validation"
+  ],
+  "torch_version": "1.10.1+cu102",
+  "learning_rate": 0.002,
+  "resumed_from": null,
+  "cumulative_epochs": 55,
+  "confidence": 0.25,
+  "nms_iou": 0.45,
+  "nms_method": "class_agnostic",
+  "preprocessing": "square letterbox 114; uint8 BGR to RGB float32 CHW/255",
+  "confidence_selection_scope": "development_training_replay_only",
+  "elapsed_s": 533.2641057290002,
+  "replay_images_all_match": 48,
+  "replay_matched_boxes": 1452
+}

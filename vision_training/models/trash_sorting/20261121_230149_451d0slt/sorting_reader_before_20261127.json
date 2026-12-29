@@ -1,0 +1,9 @@
+{
+  "reader": "/home/mowen/newznzc_ws/vision_training/models/trash_sorting_reader/20261122_082249_1bss8ai2",
+  "thresholds": {
+    "bin": 0.45,
+    "waste_sticker": 0.45
+  },
+  "previous_reader": "/home/mowen/newznzc_ws/vision_training/models/trash_sorting_reader/20261121_231002_839kaz8_",
+  "selection_report": "/home/mowen/newznzc_ws/vision_training/models/trash_sorting/20261121_230149_451d0slt/reader_comparison_20261122.json"
+}
