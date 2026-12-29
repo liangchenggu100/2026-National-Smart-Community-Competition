@@ -1,0 +1,48 @@
+识别耗时 [street_A_1] 2.298 秒
+001_street_A_1：A街区第1点社区3人，非社区0人；A街区无违停
+识别耗时 [sign] 0.153 秒
+识别耗时 [street_A_2] 2.421 秒
+003_street_A_2：A街区第2点社区2人，非社区0人；A街区有1辆非机动车违停
+识别耗时 [street_B_1] 2.349 秒
+004_street_B_1：B街区第1点社区3人，非社区1人；B街区无违停
+任务失败 005_building_D：RuntimeError: D楼热像楼层未标定；立即失败，不等待热像采集
+[ WARN:0@84.530] global loadsave.cpp:241 findDecoder imread_('/home/mowen/newznzc_ws/src/competition/runs/20261123_223329/annotated/005_building_D_thermal.png'): can't open/read file: check file path/integrity
+[ WARN:0@84.530] global loadsave.cpp:241 findDecoder imread_('/home/mowen/newznzc_ws/src/competition/runs/20261123_223329/annotated/005_building_D_thermal.jpg'): can't open/read file: check file path/integrity
+识别耗时 [building_D] 0.398 秒
+识别耗时 [meter] 0.122 秒
+006_meter：电表读数为013.3
+识别耗时 [building_C] 4.161 秒
+007_building_C：未识别
+识别耗时 [street_B_2] 2.899 秒
+008_street_B_2：B街区第2点社区2人，非社区0人；B街区无违停
+识别耗时 [building_A] 2.695 秒
+009_building_A：未识别
+识别耗时 [street_A_3] 2.587 秒
+010_street_A_3：A街区第3点社区1人，非社区0人；A街区无违停
+识别耗时 [street_B_3] 2.909 秒
+011_street_B_3：B街区第3点社区1人，非社区0人；B街区无违停
+识别耗时 [plate_1] 0.805 秒
+012_plate_1：未识别
+识别耗时 [plate_2] 0.528 秒
+013_plate_2：未识别
+识别耗时 [trash] 0.470 秒
+014_trash：未识别
+识别耗时 [plate_3] 0.602 秒
+015_plate_3：未识别
+识别耗时 [building_B] 2.367 秒
+016_building_B：金茂大厦发现火灾隐患0个
+识别耗时 [bike_area] 0.981 秒
+017_bike_area：停车区内非机动车正常0辆，倒伏2辆
+社区内共有12人，其中A街人数6人，B街人数6人，发现1名非社区人员在B街
+A街区有1辆非机动车违停，B街区无违停，停车区内非机动车正常0辆，倒伏2辆
+前方未发现禁止直行指示牌
+楼宇火灾A楼：未识别
+金茂大厦发现火灾隐患0个
+楼宇火灾C楼：未识别
+D座大厦：未识别
+电表读数为013.3
+1号停车场车牌号：未识别
+2号停车场车牌号：未识别
+3号停车场车牌号：未识别
+垃圾桶：未识别
+用时：识别 17 项，失败 7 项

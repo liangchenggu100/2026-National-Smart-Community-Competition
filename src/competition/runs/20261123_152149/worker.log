@@ -1,0 +1,18 @@
+识别耗时 [street_A_1] 1.334 秒
+001_street_A_1：A街区无违停
+识别耗时 [sign] 0.169 秒
+002_sign：前方是禁止直行指示牌
+识别耗时 [street_A_2] 4.846 秒
+003_street_A_2：A街区无违停
+识别耗时 [street_A_3] 3.723 秒
+004_street_A_3：A街区无违停
+识别耗时 [street_B_1] 3.524 秒
+005_street_B_1：B街区有1辆非机动车违停
+识别耗时 [building_A] 1.772 秒
+006_building_A：嘉和大厦发现火灾隐患2个
+识别耗时 [street_B_2] 1.730 秒
+007_street_B_2：B街区无违停
+识别耗时 [building_C] 0.938 秒
+008_building_C：未识别
+识别耗时 [meter] 0.061 秒
+009_meter：未识别

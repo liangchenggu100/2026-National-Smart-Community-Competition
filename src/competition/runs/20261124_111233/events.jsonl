@@ -1,0 +1,13 @@
+{"lights": ["traffic_light_1"], "worker": true, "event": "recognizer_started", "timestamp": 1795489953.741113}
+{"tag": "plate_1", "job_id": "001_plate_1", "images": ["raw/001_plate_1_0.jpg", "raw/001_plate_1_1.jpg", "raw/001_plate_1_2.jpg"], "timestamp": 1795489999.968737, "blocking": false, "event": "job_queued"}
+{"job_id": "001_plate_1", "tag": "plate_1", "status": "ok", "elapsed_s": 0.888, "error": null, "event": "job_done", "timestamp": 1795490000.9448972}
+{"tag": "plate_2", "job_id": "002_plate_2", "images": ["raw/002_plate_2_0.jpg", "raw/002_plate_2_1.jpg", "raw/002_plate_2_2.jpg"], "timestamp": 1795490010.605242, "blocking": false, "event": "job_queued"}
+{"job_id": "002_plate_2", "tag": "plate_2", "status": "ok", "elapsed_s": 0.513, "error": null, "event": "job_done", "timestamp": 1795490011.1915455}
+{"tag": "trash", "job_id": "003_trash", "images": ["raw/003_trash_0.jpg", "raw/003_trash_1.jpg", "raw/003_trash_2.jpg"], "timestamp": 1795490022.918426, "blocking": false, "event": "job_queued"}
+{"job_id": "003_trash", "tag": "trash", "status": "ok", "elapsed_s": 1.129, "error": null, "event": "job_done", "timestamp": 1795490024.065822}
+{"tag": "plate_3", "job_id": "004_plate_3", "images": ["raw/004_plate_3_0.jpg", "raw/004_plate_3_1.jpg", "raw/004_plate_3_2.jpg"], "timestamp": 1795490033.257099, "blocking": false, "event": "job_queued"}
+{"job_id": "004_plate_3", "tag": "plate_3", "status": "ok", "elapsed_s": 0.465, "error": null, "event": "job_done", "timestamp": 1795490033.766029}
+{"tag": "building_B", "job_id": "005_building_B", "images": ["raw/005_building_B_0.jpg", "raw/005_building_B_1.jpg", "raw/005_building_B_2.jpg"], "timestamp": 1795490046.485387, "blocking": false, "event": "job_queued"}
+{"job_id": "005_building_B", "tag": "building_B", "status": "ok", "elapsed_s": 4.12, "error": null, "event": "job_done", "timestamp": 1795490050.6341932}
+{"tag": "bike_area", "job_id": "006_bike_area", "images": ["raw/006_bike_area_0.jpg", "raw/006_bike_area_1.jpg", "raw/006_bike_area_2.jpg"], "timestamp": 1795490057.196059, "blocking": false, "event": "job_queued"}
+{"job_id": "006_bike_area", "tag": "bike_area", "status": "ok", "elapsed_s": 1.594, "error": null, "event": "job_done", "timestamp": 1795490058.853957}

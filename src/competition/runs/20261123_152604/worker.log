@@ -1,0 +1,38 @@
+识别耗时 [street_A_1] 3.085 秒
+001_street_A_1：A街区有1辆非机动车违停
+识别耗时 [sign] 0.214 秒
+识别耗时 [street_A_2] 3.312 秒
+003_street_A_2：A街区无违停
+识别耗时 [street_B_1] 1.391 秒
+004_street_B_1：B街区有1辆非机动车违停
+任务失败 005_building_D：RuntimeError: D楼热像楼层未标定；立即失败，不等待热像采集
+[ WARN:0@101.674] global loadsave.cpp:241 findDecoder imread_('/home/mowen/newznzc_ws/src/competition/runs/20261123_152604/annotated/005_building_D_thermal.png'): can't open/read file: check file path/integrity
+[ WARN:0@101.674] global loadsave.cpp:241 findDecoder imread_('/home/mowen/newznzc_ws/src/competition/runs/20261123_152604/annotated/005_building_D_thermal.jpg'): can't open/read file: check file path/integrity
+识别耗时 [building_D] 0.073 秒
+识别耗时 [meter] 0.068 秒
+006_meter：电表读数为123.4
+识别耗时 [building_C] 1.420 秒
+007_building_C：未识别
+识别耗时 [street_B_2] 1.290 秒
+008_street_B_2：B街区无违停
+识别耗时 [building_A] 1.259 秒
+009_building_A：云鼎大厦发现火灾隐患2个
+识别耗时 [street_A_3] 1.253 秒
+010_street_A_3：未识别；A街区无违停
+识别耗时 [street_B_3] 1.395 秒
+011_street_B_3：未识别；B街区无违停
+识别耗时 [plate_1] 0.932 秒
+012_plate_1：未识别
+社区内共有9人，其中A街人数4人，B街人数5人，发现1名非社区人员在A街（未识别A街区3点位、B街区3点位，人数为已识别点位小计）
+A街区有1辆非机动车违停，B街区有1辆非机动车违停，停车区内非机动车：未识别
+前方未发现禁止直行指示牌
+云鼎大厦发现火灾隐患2个
+楼宇火灾B楼：未识别
+楼宇火灾C楼：未识别
+D座大厦：未识别
+电表读数为123.4
+1号停车场车牌号：未识别
+2号停车场车牌号：未识别
+3号停车场车牌号：未识别
+垃圾桶：未识别
+用时：识别 17 项，失败 10 项

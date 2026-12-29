@@ -1,0 +1,13 @@
+人偶：未识别
+A街区无违停，B街区有1辆非机动车违停
+sign：未识别
+building_D：识别失败（RuntimeError: D楼热像楼层未标定；立即失败，不等待热像采集）
+meter：未识别
+building_C：未识别
+building_A：未识别
+plate_1：未识别
+plate_2：未识别
+trash：可回收物垃圾桶状态为打开，垃圾桶里的垃圾为未识别，投放未识别
+plate_3：未识别
+building_B：未识别
+bike_area：停车区内非机动车正常0辆，倒伏2辆

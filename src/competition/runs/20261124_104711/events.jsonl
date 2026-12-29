@@ -1,0 +1,30 @@
+{"lights": ["traffic_light_1"], "worker": true, "event": "recognizer_started", "timestamp": 1795488431.538783}
+{"tag": "traffic_light_1", "sequence": 552, "color": "red", "timestamp": 1795488464.187215, "image": "annotated/traffic_light_1_01_red.jpg", "event": "light_state"}
+{"tag": "traffic_light_1", "sequence": 554, "color": "unknown", "timestamp": 1795488464.250958, "image": "annotated/traffic_light_1_02_unknown.jpg", "event": "light_state"}
+{"tag": "traffic_light_1", "sequence": 563, "color": "red", "timestamp": 1795488464.750645, "image": "annotated/traffic_light_1_03_red.jpg", "event": "light_state"}
+{"tag": "traffic_light_1", "sequence": 1085, "color": "green", "timestamp": 1795488494.776987, "image": "annotated/traffic_light_1_04_green.jpg", "event": "light_state"}
+{"event": "light_released", "tag": "traffic_light_1", "color": "green", "timestamp": 1795488494.89234, "image": "raw/traffic_light_1_decision.jpg", "consecutive_green": 3, "frame": {"received_at": 1795488494.843177, "read_started": 1795488494.77547, "sequence": 1087}, "elapsed_s": 30.928}
+{"tag": "street_A_1", "job_id": "001_street_A_1", "images": ["raw/001_street_A_1_0.jpg", "raw/001_street_A_1_1.jpg", "raw/001_street_A_1_2.jpg", "raw/001_street_A_1_3.jpg", "raw/001_street_A_1_4.jpg"], "timestamp": 1795488516.996466, "blocking": false, "event": "job_queued"}
+{"job_id": "001_street_A_1", "tag": "street_A_1", "status": "ok", "elapsed_s": 2.356, "error": null, "event": "job_done", "timestamp": 1795488519.4204173}
+{"votes": "5/5帧", "timestamp": 1795488530.363431, "frames": [{"state": "present", "bbox": [152, 115, 312, 296], "method": "orb"}, {"state": "present", "bbox": [157, 112, 314, 295], "method": "orb"}, {"state": "present", "bbox": [140, 114, 308, 295], "method": "orb"}, {"state": "present", "bbox": [150, 115, 308, 296], "method": "orb"}, {"state": "present", "bbox": [162, 113, 320, 295], "method": "orb"}], "found": true, "image": "annotated/002_sign_result.jpg", "event": "sign_local"}
+{"tag": "sign", "job_id": "002_sign", "images": ["raw/002_sign_0.jpg", "raw/002_sign_1.jpg", "raw/002_sign_2.jpg", "raw/002_sign_3.jpg", "raw/002_sign_4.jpg"], "timestamp": 1795488530.36951, "blocking": false, "event": "job_queued"}
+{"job_id": "002_sign", "tag": "sign", "status": "ok", "elapsed_s": 0.019, "error": null, "event": "job_done", "timestamp": 1795488530.4830296}
+{"sign_found": true, "timestamp": 1795488531.323429, "route": 1, "event": "route_choice"}
+{"tag": "street_A_2", "job_id": "003_street_A_2", "images": ["raw/003_street_A_2_0.jpg", "raw/003_street_A_2_1.jpg", "raw/003_street_A_2_2.jpg", "raw/003_street_A_2_3.jpg", "raw/003_street_A_2_4.jpg"], "timestamp": 1795488534.763743, "blocking": false, "event": "job_queued"}
+{"job_id": "003_street_A_2", "tag": "street_A_2", "status": "ok", "elapsed_s": 2.432, "error": null, "event": "job_done", "timestamp": 1795488537.2308986}
+{"tag": "street_A_3", "job_id": "004_street_A_3", "images": ["raw/004_street_A_3_0.jpg", "raw/004_street_A_3_1.jpg", "raw/004_street_A_3_2.jpg", "raw/004_street_A_3_3.jpg", "raw/004_street_A_3_4.jpg"], "timestamp": 1795488551.022749, "blocking": false, "event": "job_queued"}
+{"job_id": "004_street_A_3", "tag": "street_A_3", "status": "ok", "elapsed_s": 2.279, "error": null, "event": "job_done", "timestamp": 1795488553.3612976}
+{"tag": "street_B_1", "job_id": "005_street_B_1", "images": ["raw/005_street_B_1_0.jpg", "raw/005_street_B_1_1.jpg", "raw/005_street_B_1_2.jpg", "raw/005_street_B_1_3.jpg", "raw/005_street_B_1_4.jpg"], "timestamp": 1795488558.73652, "blocking": false, "event": "job_queued"}
+{"job_id": "005_street_B_1", "tag": "street_B_1", "status": "ok", "elapsed_s": 2.21, "error": null, "event": "job_done", "timestamp": 1795488560.9931903}
+{"tag": "building_A", "job_id": "006_building_A", "images": ["raw/006_building_A_0.jpg", "raw/006_building_A_1.jpg", "raw/006_building_A_2.jpg"], "timestamp": 1795488566.888576, "blocking": false, "event": "job_queued"}
+{"job_id": "006_building_A", "tag": "building_A", "status": "ok", "elapsed_s": 3.298, "error": null, "event": "job_done", "timestamp": 1795488570.218744}
+{"tag": "street_B_2", "job_id": "007_street_B_2", "images": ["raw/007_street_B_2_0.jpg", "raw/007_street_B_2_1.jpg", "raw/007_street_B_2_2.jpg", "raw/007_street_B_2_3.jpg", "raw/007_street_B_2_4.jpg"], "timestamp": 1795488577.738247, "blocking": false, "event": "job_queued"}
+{"job_id": "007_street_B_2", "tag": "street_B_2", "status": "ok", "elapsed_s": 2.312, "error": null, "event": "job_done", "timestamp": 1795488580.0621743}
+{"tag": "building_C", "job_id": "008_building_C", "images": ["raw/008_building_C_0.jpg", "raw/008_building_C_1.jpg", "raw/008_building_C_2.jpg"], "timestamp": 1795488588.884584, "blocking": false, "event": "job_queued"}
+{"job_id": "008_building_C", "tag": "building_C", "status": "ok", "elapsed_s": 2.233, "error": null, "event": "job_done", "timestamp": 1795488591.1317046}
+{"tag": "meter", "job_id": "009_meter", "images": ["raw/009_meter_0.jpg", "raw/009_meter_1.jpg", "raw/009_meter_2.jpg"], "timestamp": 1795488612.116258, "blocking": false, "event": "job_queued"}
+{"job_id": "009_meter", "tag": "meter", "status": "ok", "elapsed_s": 3.095, "error": null, "event": "job_done", "timestamp": 1795488615.3030117}
+{"tag": "building_D", "job_id": "010_building_D", "images": ["raw/010_building_D_0.jpg", "raw/010_building_D_1.jpg", "raw/010_building_D_2.jpg"], "timestamp": 1795488628.832693, "blocking": true, "event": "job_queued"}
+{"job_id": "010_building_D", "tag": "building_D", "status": "failed", "elapsed_s": 0.4, "error": "RuntimeError: D楼热像楼层未标定；立即失败，不等待热像采集", "event": "job_done", "timestamp": 1795488629.2606971}
+{"tag": "street_B_3", "job_id": "011_street_B_3", "images": ["raw/011_street_B_3_0.jpg", "raw/011_street_B_3_1.jpg", "raw/011_street_B_3_2.jpg", "raw/011_street_B_3_3.jpg", "raw/011_street_B_3_4.jpg"], "timestamp": 1795488639.599939, "blocking": false, "event": "job_queued"}
+{"job_id": "011_street_B_3", "tag": "street_B_3", "status": "ok", "elapsed_s": 2.319, "error": null, "event": "job_done", "timestamp": 1795488642.0190253}

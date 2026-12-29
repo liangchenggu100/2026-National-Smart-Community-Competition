@@ -1,0 +1,176 @@
+[
+  {
+    "job": "001_street_A_1",
+    "tag": "street_A_1",
+    "standalone_per_frame": [
+      "社区3 非社区0 违停0",
+      "社区3 非社区0 违停0",
+      "社区3 非社区0 违停0",
+      "社区3 非社区0 违停0",
+      "社区3 非社区0 违停0"
+    ],
+    "worker": "A街区第1点社区3人，非社区0人；A街区无违停"
+  },
+  {
+    "job": "002_sign",
+    "tag": "sign",
+    "standalone_per_frame": [
+      "无牌",
+      "无牌",
+      "无牌",
+      "无牌",
+      "无牌"
+    ],
+    "worker": "ok"
+  },
+  {
+    "job": "003_street_A_2",
+    "tag": "street_A_2",
+    "standalone_per_frame": [
+      "社区2 非社区0 违停1",
+      "社区2 非社区0 违停1",
+      "社区1 非社区0 违停1",
+      "社区2 非社区0 违停1",
+      "社区2 非社区0 违停1"
+    ],
+    "worker": "A街区第2点社区2人，非社区0人；A街区有1辆非机动车违停"
+  },
+  {
+    "job": "004_street_B_1",
+    "tag": "street_B_1",
+    "standalone_per_frame": [
+      "社区3 非社区1 违停0",
+      "社区3 非社区1 违停0",
+      "社区3 非社区1 违停0",
+      "社区2 非社区1 违停0",
+      "社区2 非社区1 违停0"
+    ],
+    "worker": "B街区第1点社区3人，非社区1人；B街区无违停"
+  },
+  {
+    "job": "006_meter",
+    "tag": "meter",
+    "standalone_per_frame": [
+      "读数013.3",
+      "读数013.3",
+      "读数012.3"
+    ],
+    "worker": "电表读数为013.3"
+  },
+  {
+    "job": "007_building_C",
+    "tag": "building_C",
+    "standalone_per_frame": [
+      "拒识(无名牌) 火苗0",
+      "拒识(无名牌) 火苗0",
+      "拒识(金辉大厦) 火苗0"
+    ],
+    "worker": "未识别"
+  },
+  {
+    "job": "008_street_B_2",
+    "tag": "street_B_2",
+    "standalone_per_frame": [
+      "社区2 非社区0 违停0",
+      "社区2 非社区0 违停0",
+      "社区2 非社区0 违停0",
+      "社区2 非社区0 违停0",
+      "社区2 非社区0 违停0"
+    ],
+    "worker": "B街区第2点社区2人，非社区0人；B街区无违停"
+  },
+  {
+    "job": "009_building_A",
+    "tag": "building_A",
+    "standalone_per_frame": [
+      "锦华大厦 火苗1",
+      "拒识(无名牌) 火苗1",
+      "拒识(无名牌) 火苗1"
+    ],
+    "worker": "未识别"
+  },
+  {
+    "job": "010_street_A_3",
+    "tag": "street_A_3",
+    "standalone_per_frame": [
+      "社区1 非社区0 违停0",
+      "社区1 非社区0 违停0",
+      "社区1 非社区0 违停0",
+      "社区1 非社区0 违停0",
+      "社区1 非社区0 违停0"
+    ],
+    "worker": "A街区第3点社区1人，非社区0人；A街区无违停"
+  },
+  {
+    "job": "011_street_B_3",
+    "tag": "street_B_3",
+    "standalone_per_frame": [
+      "社区1 非社区0 违停0",
+      "社区1 非社区0 违停0",
+      "社区1 非社区0 违停0",
+      "社区1 非社区0 违停0",
+      "社区1 非社区0 违停0"
+    ],
+    "worker": "B街区第3点社区1人，非社区0人；B街区无违停"
+  },
+  {
+    "job": "012_plate_1",
+    "tag": "plate_1",
+    "standalone_per_frame": [
+      "车牌拒识",
+      "车牌拒识",
+      "未找到车牌"
+    ],
+    "worker": "未识别"
+  },
+  {
+    "job": "013_plate_2",
+    "tag": "plate_2",
+    "standalone_per_frame": [
+      "车牌拒识",
+      "车牌拒识",
+      "车牌拒识"
+    ],
+    "worker": "未识别"
+  },
+  {
+    "job": "014_trash",
+    "tag": "trash",
+    "standalone_per_frame": [
+      "未识别到垃圾桶",
+      "未识别到垃圾桶",
+      "未识别到垃圾桶"
+    ],
+    "worker": "未识别"
+  },
+  {
+    "job": "015_plate_3",
+    "tag": "plate_3",
+    "standalone_per_frame": [
+      "车牌拒识",
+      "车牌鲁F02865",
+      "车牌拒识"
+    ],
+    "worker": "未识别"
+  },
+  {
+    "job": "016_building_B",
+    "tag": "building_B",
+    "standalone_per_frame": [
+      "拒识(金辉大厦) 火苗0",
+      "拒识(金茂大厦) 火苗0",
+      "拒识(金茂大厦) 火苗0"
+    ],
+    "worker": "金茂大厦发现火灾隐患0个"
+  },
+  {
+    "job": "017_bike_area",
+    "tag": "bike_area",
+    "standalone_per_frame": [
+      "正常0 倒伏2",
+      "正常0 倒伏2",
+      "正常0 倒伏2"
+    ],
+    "worker": "停车区内非机动车正常0辆，倒伏2辆"
+  }
+]

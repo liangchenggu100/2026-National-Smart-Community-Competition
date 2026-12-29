@@ -1,0 +1,2 @@
+{"lights": ["traffic_light_1"], "worker": true, "event": "recognizer_started", "timestamp": 1795504553.509802}
+{"tag": "traffic_light_1", "sequence": 854, "color": "red", "timestamp": 1795504603.640664, "image": "annotated/traffic_light_1_01_red.jpg", "event": "light_state"}
