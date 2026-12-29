@@ -1,0 +1,3 @@
+{"image": "images/00001_20261122_102403_155802.png", "tag": "meter_electric", "scene": "电表补采_333.3", "saved_at": 1795314243.1562653, "width": 640, "height": 480, "frame": {"sequence": 182, "read_started": 1795314243.090373, "received_at": 1795314243.1262689}}
+{"image": "images/00002_20261122_102407_182111.png", "tag": "meter_electric", "scene": "电表补采_333.3", "saved_at": 1795314247.1825728, "width": 640, "height": 480, "frame": {"sequence": 252, "read_started": 1795314247.0982928, "received_at": 1795314247.1661694}}
+{"image": "images/00003_20261122_102412_597873.png", "tag": "meter_electric", "scene": "电表补采_333.3", "saved_at": 1795314252.598384, "width": 640, "height": 480, "frame": {"sequence": 346, "read_started": 1795314252.5181541, "received_at": 1795314252.5820343}}

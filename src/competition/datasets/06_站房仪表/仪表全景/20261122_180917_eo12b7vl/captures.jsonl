@@ -1,0 +1,2 @@
+{"image": "images/00001_20261122_181235_225241.png", "tag": "meter", "scene": "温湿度_标定_-30C_60RH", "saved_at": 1795342355.2268257, "width": 640, "height": 480, "frame": {"sequence": 3438, "read_started": 1795342355.1418338, "received_at": 1795342355.2058501}}
+{"image": "images/00002_20261122_181239_804014.png", "tag": "meter", "scene": "温湿度_标定_-30C_60RH", "saved_at": 1795342359.805717, "width": 640, "height": 480, "frame": {"sequence": 3518, "read_started": 1795342359.750629, "received_at": 1795342359.7863953}}
