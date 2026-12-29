@@ -1,0 +1,12 @@
+{
+  "enabled": false,
+  "method": "orb_reference",
+  "frame_size": [
+    640,
+    480
+  ],
+  "template": "reference.png",
+  "template_sha256": "94d89b57441153807128fb8684c666842d8f6ee76c3e687733771066b6e82060",
+  "present_frames": 3,
+  "absent_frames": 5
+}

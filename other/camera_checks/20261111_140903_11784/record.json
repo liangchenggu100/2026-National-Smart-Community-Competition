@@ -1,0 +1,17 @@
+{
+  "device": "/dev/video0",
+  "directory": "/home/mowen/newznzc_ws/other/camera_checks/20261111_140903_11784",
+  "frames": [
+    {
+      "elapsed_s": 0.603,
+      "height": 480,
+      "path": "/home/mowen/newznzc_ws/other/camera_checks/20261111_140903_11784/frame_000.jpg",
+      "width": 640
+    }
+  ],
+  "mode": "continuous_preview",
+  "motion_sent": false,
+  "result": "interrupted",
+  "started_at": "2026-11-11T14:09:03.640231",
+  "uploads": false
+}

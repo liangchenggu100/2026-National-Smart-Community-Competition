@@ -1,0 +1,7 @@
+{
+  "status": "invalid_synthetic_test",
+  "reason": "DroidSansFallbackFull.ttf lacks Latin glyphs and rendered distinct letters/digits as identical empty-glyph boxes. The old 20/680 result is not a valid OCR generalization metric.",
+  "model_enabled": false,
+  "replacement": "plate_training/models/alnum_synth/20261118_corrected",
+  "verified_guard": "validate_fonts rejects duplicate glyph masks before future training"
+}

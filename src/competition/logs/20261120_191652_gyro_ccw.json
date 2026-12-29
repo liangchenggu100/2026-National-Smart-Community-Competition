@@ -1,0 +1,9 @@
+{
+ "yaw_realigned": 0.0859327924897166, 
+ "imu_rotation": 31.366754133943022, 
+ "direction": "ccw", 
+ "true_rotation": 31.49016712322414, 
+ "yaw_start": 0.011692205163507472, 
+ "yaw_after_turn": 0.15727502320653905, 
+ "factor": 1.0039345157855388
+}

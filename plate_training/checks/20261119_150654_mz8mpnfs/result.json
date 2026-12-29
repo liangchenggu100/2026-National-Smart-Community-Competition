@@ -1,0 +1,52 @@
+{
+  "status": "development_manual_plate_roi",
+  "mode": "hybrid",
+  "source": "camera",
+  "source_sha256": null,
+  "image_size": [
+    640,
+    480
+  ],
+  "plate_bbox_xyxy": [
+    256,
+    242,
+    400,
+    294
+  ],
+  "plate_width_px": 144,
+  "province_synthetic_top3": [
+    {
+      "character": "湘",
+      "score": 0.2423
+    },
+    {
+      "character": "浙",
+      "score": 0.2356
+    },
+    {
+      "character": "川",
+      "score": 0.0977
+    }
+  ],
+  "alnum_synthetic_candidate": {
+    "segmented_glyphs": 8,
+    "text": null,
+    "characters": []
+  },
+  "final_plate": "湘P73161",
+  "automatic_plate_detection_tested": false,
+  "note": "首字为合成模型候选；真实号码只用于结果核对，不参与识别。",
+  "hybrid": {
+    "latin_ocr_raw": "BP73161",
+    "latin_ocr_normalized": "BP73161",
+    "latin_ocr_last_six": "P73161",
+    "latin_ocr_ms": 97,
+    "selected_province": {
+      "character": "湘",
+      "score": 0.2423
+    },
+    "selection_rule": "highest_province_score_plus_ocr_last_six",
+    "suffix_valid": true,
+    "note": "score仅是省字模型分数，不是整串车牌置信度；需人工框牌，省字未有真实独立成绩。"
+  }
+}

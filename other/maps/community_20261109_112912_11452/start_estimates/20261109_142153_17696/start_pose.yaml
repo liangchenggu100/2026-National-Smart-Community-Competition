@@ -1,0 +1,58 @@
+alignment_status: user_reports_approximate_rviz_alignment
+amcl_covariance:
+- 0.10324976626474786
+- -0.025848577565730058
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+- -0.025848577565730054
+- 0.11693669758465133
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+- 0.05418943225798478
+amcl_stamp: 1794205313.2359934
+child_frame_id: base_footprint
+frame_id: map
+map_image_sha256: 2865ef7f07d361f45b17c3b1c6fb5789ada4ff153241afb320a62149e35bcb90
+map_yaml: /home/mowen/newznzc_ws/other/maps/community_20261109_112912_11452/map.yaml
+motion_validation: pending
+orientation:
+  w: 0.999981077806916
+  x: 0.0
+  y: 0.0
+  z: 0.006151750004551062
+position:
+  x: -0.006120243778785563
+  y: 0.05526351980337785
+  z: 0.0
+source: amcl_with_map_tf
+stamp: 1794205313.4529493
+verified: false
+yaw: 0.012303577612757091
+yaw_degrees: 0.704943070122626

@@ -1,0 +1,12 @@
+<launch>
+  <!-- Cold-start entry for the current raw-odometry debug stage.
+       roslaunch starts a ROS master automatically when needed.
+       Start the keyboard separately to publish motion commands. -->
+  <node pkg="car_bringup" type="newt.py" name="cmd_vel_listener"
+        output="log" required="true"/>
+  <node pkg="car_bringup" type="pubv.py" name="vel_raw_pub"
+        output="log" required="true"/>
+  <include file="$(find lslidar_driver)/launch/lslidar_serial.launch"/>
+  <include file="$(find wit_ros_imu)/launch/wit_imu.launch"/>
+  <include file="$(dirname)/debug_odometry.launch"/>
+</launch>

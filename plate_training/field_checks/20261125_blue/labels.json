@@ -1,0 +1,147 @@
+[
+ {
+  "image": "checks/seven_glyphs_10zgdoin/source.png",
+  "plate": "豫GA345B",
+  "bbox": [
+   198,
+   243,
+   350,
+   310
+  ]
+ },
+ {
+  "image": "checks/seven_glyphs_584gjci2/source.png",
+  "plate": "豫GA345B",
+  "bbox": [
+   197,
+   242,
+   350,
+   311
+  ]
+ },
+ {
+  "image": "checks/seven_glyphs_kejd_xjb/source.png",
+  "plate": "川HC678D",
+  "bbox": [
+   84,
+   243,
+   208,
+   307
+  ]
+ },
+ {
+  "image": "checks/seven_glyphs_2qmg9fnb/source.png",
+  "plate": "京AM8259",
+  "bbox": [
+   141,
+   249,
+   300,
+   319
+  ]
+ },
+ {
+  "image": "checks/seven_glyphs_m324_pho/source.png",
+  "plate": "京AM8259",
+  "bbox": [
+   141,
+   249,
+   300,
+   319
+  ]
+ },
+ {
+  "image": "checks/seven_glyphs_s188ysza/source.png",
+  "plate": "京AM8259",
+  "bbox": [
+   140,
+   249,
+   300,
+   319
+  ]
+ },
+ {
+  "image": "checks/seven_glyphs_avdpxo_2/source.png",
+  "plate": "京AM8259",
+  "bbox": [
+   140,
+   249,
+   300,
+   319
+  ]
+ },
+ {
+  "image": "checks/seven_glyphs_ga61lz5q/source.png",
+  "plate": "京AM8259",
+  "bbox": [
+   141,
+   249,
+   300,
+   319
+  ]
+ },
+ {
+  "image": "checks/seven_glyphs_cykam6wm/source.png",
+  "plate": "京AM8259",
+  "bbox": [
+   140,
+   249,
+   300,
+   319
+  ]
+ },
+ {
+  "image": "checks/seven_glyphs_2_ph19if/source.png",
+  "plate": "浙DL6183",
+  "bbox": [
+   214,
+   260,
+   341,
+   317
+  ]
+ },
+ {
+  "image": "checks/seven_glyphs_um05slrc/source.png",
+  "plate": "浙DL6183",
+  "bbox": [
+   214,
+   261,
+   341,
+   318
+  ]
+ },
+ {
+  "image": "checks/seven_glyphs_2ou4ghbd/source.png",
+  "plate": "浙DL6183",
+  "bbox": [
+   214,
+   261,
+   341,
+   318
+  ]
+ },
+ {
+  "image": "checks/20261119_150654_mz8mpnfs/camera_original.png",
+  "plate": "沪BP7316",
+  "bbox": null
+ },
+ {
+  "image": "checks/seven_glyphs_cgb5zmph/source.png",
+  "plate": "川HD1948",
+  "bbox": null
+ },
+ {
+  "image": "checks/seven_glyphs_onpol1lt/source.png",
+  "plate": "川HD1948",
+  "bbox": null
+ },
+ {
+  "image": "checks/seven_glyphs_twr77q63/source.png",
+  "plate": "川HD1948",
+  "bbox": null
+ },
+ {
+  "image": "checks/seven_glyphs_brvymtdd/source.png",
+  "plate": "鲁FX890Y",
+  "bbox": null
+ }
+]

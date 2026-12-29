@@ -1,0 +1,34 @@
+<launch>
+  <!-- Keep start and ekf running; stop gmapping before this launch. -->
+  <arg name="map_yaml"/>
+  <arg name="rviz" default="true"/>
+  <node pkg="map_server" type="map_server" name="map_server"
+        args="$(arg map_yaml)" output="screen" required="true"/>
+  <node pkg="amcl" type="amcl" name="amcl" output="screen" required="true" clear_params="true">
+    <remap from="scan" to="/scan"/>
+    <param name="odom_model_type" value="omni"/>
+    <param name="odom_frame_id" value="odom"/>
+    <param name="base_frame_id" value="base_footprint"/>
+    <param name="global_frame_id" value="map"/>
+    <param name="use_map_topic" value="true"/>
+    <param name="first_map_only" value="true"/>
+    <param name="tf_broadcast" value="true"/>
+    <param name="transform_tolerance" value="0.2"/>
+    <param name="min_particles" value="500"/>
+    <param name="max_particles" value="2000"/>
+    <param name="update_min_d" value="0.05"/>
+    <param name="update_min_a" value="0.05"/>
+    <param name="laser_model_type" value="likelihood_field"/>
+    <param name="laser_max_range" value="12.0"/>
+    <param name="laser_max_beams" value="60"/>
+    <param name="odom_alpha1" value="0.1"/>
+    <param name="odom_alpha2" value="0.1"/>
+    <param name="odom_alpha3" value="0.1"/>
+    <param name="odom_alpha4" value="0.1"/>
+    <param name="odom_alpha5" value="0.1"/>
+    <param name="recovery_alpha_slow" value="0.001"/>
+    <param name="recovery_alpha_fast" value="0.1"/>
+  </node>
+  <node if="$(arg rviz)" pkg="rviz" type="rviz" name="localization_rviz"
+        args="-d $(dirname)/localization_debug.rviz" output="log"/>
+</launch>

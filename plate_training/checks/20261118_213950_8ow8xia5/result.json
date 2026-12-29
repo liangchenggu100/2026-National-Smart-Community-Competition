@@ -1,0 +1,185 @@
+{
+  "status": "development_manual_plate_roi",
+  "mode": "hybrid",
+  "source": "camera",
+  "source_sha256": null,
+  "image_size": [
+    640,
+    480
+  ],
+  "plate_bbox_xyxy": [
+    120,
+    228,
+    388,
+    316
+  ],
+  "plate_width_px": 268,
+  "province_synthetic_top3": [
+    {
+      "character": "宁",
+      "score": 0.2837
+    },
+    {
+      "character": "甘",
+      "score": 0.152
+    },
+    {
+      "character": "鲁",
+      "score": 0.0992
+    }
+  ],
+  "alnum_synthetic_candidate": {
+    "segmented_glyphs": 7,
+    "text": "88K55J",
+    "characters": [
+      {
+        "bbox_xyxy": [
+          107,
+          17,
+          133,
+          74
+        ],
+        "top3": [
+          {
+            "character": "8",
+            "score": 0.2394
+          },
+          {
+            "character": "3",
+            "score": 0.0929
+          },
+          {
+            "character": "9",
+            "score": 0.0739
+          }
+        ]
+      },
+      {
+        "bbox_xyxy": [
+          135,
+          17,
+          160,
+          74
+        ],
+        "top3": [
+          {
+            "character": "8",
+            "score": 0.2178
+          },
+          {
+            "character": "9",
+            "score": 0.0824
+          },
+          {
+            "character": "3",
+            "score": 0.0774
+          }
+        ]
+      },
+      {
+        "bbox_xyxy": [
+          161,
+          16,
+          187,
+          74
+        ],
+        "top3": [
+          {
+            "character": "K",
+            "score": 0.1107
+          },
+          {
+            "character": "X",
+            "score": 0.0718
+          },
+          {
+            "character": "F",
+            "score": 0.0538
+          }
+        ]
+      },
+      {
+        "bbox_xyxy": [
+          188,
+          15,
+          214,
+          74
+        ],
+        "top3": [
+          {
+            "character": "5",
+            "score": 0.4199
+          },
+          {
+            "character": "F",
+            "score": 0.1
+          },
+          {
+            "character": "E",
+            "score": 0.071
+          }
+        ]
+      },
+      {
+        "bbox_xyxy": [
+          215,
+          14,
+          240,
+          74
+        ],
+        "top3": [
+          {
+            "character": "5",
+            "score": 0.4531
+          },
+          {
+            "character": "F",
+            "score": 0.071
+          },
+          {
+            "character": "3",
+            "score": 0.0663
+          }
+        ]
+      },
+      {
+        "bbox_xyxy": [
+          240,
+          14,
+          250,
+          74
+        ],
+        "top3": [
+          {
+            "character": "J",
+            "score": 0.3586
+          },
+          {
+            "character": "L",
+            "score": 0.2608
+          },
+          {
+            "character": "T",
+            "score": 0.1655
+          }
+        ]
+      }
+    ]
+  },
+  "final_plate": null,
+  "automatic_plate_detection_tested": false,
+  "note": "两模型均只完成合成训练；真实号码只用于结果核对，不参与识别。",
+  "hybrid": {
+    "latin_ocr_raw": "BC88K55",
+    "latin_ocr_normalized": "BC88K55",
+    "latin_ocr_ms": 122,
+    "province_top1": {
+      "character": "宁",
+      "score": 0.2837
+    },
+    "raw_candidate_for_review": null,
+    "province_preview_threshold": 0.5,
+    "preview_passed": false,
+    "note": "仅为人工框牌的开发候选，省字模型未有真实省字独立成绩。"
+  }
+}

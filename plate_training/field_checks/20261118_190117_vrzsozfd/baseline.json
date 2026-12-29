@@ -1,0 +1,279 @@
+{
+  "summary": {
+    "source_session": "/home/mowen/newznzc_ws/src/competition/datasets/07_车辆车牌/1号车位/20261118_190117_vrzsozfd",
+    "purpose": "development_sample_only",
+    "grouping": "same_physical_test_plate_and_adjacent_frames",
+    "competition_number_assumption": null,
+    "test_plate_truth": "学C88K55",
+    "competition_standard_province_character_tested": false,
+    "images": 10,
+    "unique_hashes": 10,
+    "visual_readable_images": 10,
+    "plate_width_range_px": [
+      97,
+      152
+    ],
+    "tesseract_full_exact": 0,
+    "tesseract_alnum_exact_with_manual_crop": 10,
+    "tesseract_first_character_exact_with_manual_crop": 2,
+    "independent_generalization_accuracy": null,
+    "note": "OCR uses manually reviewed plate boxes and manual character region crops; no plate detector evaluated. Ground truth is used only for scoring."
+  },
+  "ocr_configs": {
+    "full": "tight grayscale inversion, 4x cubic, white border, chi_sim+eng, PSM 7",
+    "latin": "manual Latin-region crop, grayscale inversion, 4x cubic, white border, eng, PSM 13, alnum whitelist",
+    "first_character": "manual first-character crop, grayscale inversion, 4x cubic, white border, chi_sim, PSM 10"
+  },
+  "items": [
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/07_车辆车牌/1号车位/20261118_190117_vrzsozfd/images/00001_20261118_190127_020496.png",
+      "sha256": "c1281ee8ce80530372b77f2961e9cc67e7dbd407643cbaae2d88eb22ab6079bf",
+      "image_size": [
+        640,
+        480
+      ],
+      "plate_bbox_xyxy": [
+        155,
+        270,
+        276,
+        318
+      ],
+      "bbox_source": "manual_review",
+      "plate_width_px": 121,
+      "ground_truth": "学C88K55",
+      "ground_truth_source": "user_confirmed_test_prop",
+      "ocr_full_raw": "#C-88K55",
+      "ocr_full_ms": 263,
+      "ocr_alnum_raw": "C88K55",
+      "ocr_alnum_ms": 114,
+      "ocr_first_character_raw": "总|",
+      "ocr_first_character_ms": 134,
+      "visual_readable": true
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/07_车辆车牌/1号车位/20261118_190117_vrzsozfd/images/00002_20261118_190133_130213.png",
+      "sha256": "c4664f464516a07d4fed733188c2125e9d10deb764e3f22e515e403d92e7f011",
+      "image_size": [
+        640,
+        480
+      ],
+      "plate_bbox_xyxy": [
+        175,
+        266,
+        305,
+        319
+      ],
+      "bbox_source": "manual_review",
+      "plate_width_px": 130,
+      "ground_truth": "学C88K55",
+      "ground_truth_source": "user_confirmed_test_prop",
+      "ocr_full_raw": "#0-88K55",
+      "ocr_full_ms": 277,
+      "ocr_alnum_raw": "C88K55",
+      "ocr_alnum_ms": 114,
+      "ocr_first_character_raw": "则",
+      "ocr_first_character_ms": 141,
+      "visual_readable": true
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/07_车辆车牌/1号车位/20261118_190117_vrzsozfd/images/00003_20261118_190137_884821.png",
+      "sha256": "ee9e73d612b8ce8f0d280f4984e5327a311475278e1076115f9e4cbd0bdc9f8b",
+      "image_size": [
+        640,
+        480
+      ],
+      "plate_bbox_xyxy": [
+        251,
+        258,
+        392,
+        316
+      ],
+      "bbox_source": "manual_review",
+      "plate_width_px": 141,
+      "ground_truth": "学C88K55",
+      "ground_truth_source": "user_confirmed_test_prop",
+      "ocr_full_raw": "",
+      "ocr_full_ms": 212,
+      "ocr_alnum_raw": "C88K55",
+      "ocr_alnum_ms": 105,
+      "ocr_first_character_raw": "训",
+      "ocr_first_character_ms": 130,
+      "visual_readable": true
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/07_车辆车牌/1号车位/20261118_190117_vrzsozfd/images/00004_20261118_190141_084584.png",
+      "sha256": "d12cafe1a3e0150474423facf87f9b3b816b058089d151510af146a5f894c850",
+      "image_size": [
+        640,
+        480
+      ],
+      "plate_bbox_xyxy": [
+        197,
+        268,
+        327,
+        321
+      ],
+      "bbox_source": "manual_review",
+      "plate_width_px": 130,
+      "ground_truth": "学C88K55",
+      "ground_truth_source": "user_confirmed_test_prop",
+      "ocr_full_raw": "3C-88K55",
+      "ocr_full_ms": 267,
+      "ocr_alnum_raw": "C88K55",
+      "ocr_alnum_ms": 110,
+      "ocr_first_character_raw": "于",
+      "ocr_first_character_ms": 144,
+      "visual_readable": true
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/07_车辆车牌/1号车位/20261118_190117_vrzsozfd/images/00005_20261118_190146_151117.png",
+      "sha256": "2a4f9facc82ba29bb56b202f8eceb8c8f56def6166a5ec0bbce74c215b8094f4",
+      "image_size": [
+        640,
+        480
+      ],
+      "plate_bbox_xyxy": [
+        159,
+        274,
+        287,
+        327
+      ],
+      "bbox_source": "manual_review",
+      "plate_width_px": 128,
+      "ground_truth": "学C88K55",
+      "ground_truth_source": "user_confirmed_test_prop",
+      "ocr_full_raw": "",
+      "ocr_full_ms": 212,
+      "ocr_alnum_raw": "C88K55",
+      "ocr_alnum_ms": 107,
+      "ocr_first_character_raw": "加",
+      "ocr_first_character_ms": 133,
+      "visual_readable": true
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/07_车辆车牌/1号车位/20261118_190117_vrzsozfd/images/00006_20261118_190149_821892.png",
+      "sha256": "ab65adf28cf02bdc42c273028805f79cbffd01669886388c37531901fc5a847e",
+      "image_size": [
+        640,
+        480
+      ],
+      "plate_bbox_xyxy": [
+        264,
+        272,
+        374,
+        319
+      ],
+      "bbox_source": "manual_review",
+      "plate_width_px": 110,
+      "ground_truth": "学C88K55",
+      "ground_truth_source": "user_confirmed_test_prop",
+      "ocr_full_raw": "#C0-88K59",
+      "ocr_full_ms": 256,
+      "ocr_alnum_raw": "C88K55",
+      "ocr_alnum_ms": 104,
+      "ocr_first_character_raw": "学",
+      "ocr_first_character_ms": 134,
+      "visual_readable": true
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/07_车辆车牌/1号车位/20261118_190117_vrzsozfd/images/00007_20261118_190152_817129.png",
+      "sha256": "ba2d941e857c35ba29deefd43e5522fb2058b9ee6afba23a1ecff44518898aea",
+      "image_size": [
+        640,
+        480
+      ],
+      "plate_bbox_xyxy": [
+        276,
+        275,
+        378,
+        318
+      ],
+      "bbox_source": "manual_review",
+      "plate_width_px": 102,
+      "ground_truth": "学C88K55",
+      "ground_truth_source": "user_confirmed_test_prop",
+      "ocr_full_raw": "#0-88K59",
+      "ocr_full_ms": 256,
+      "ocr_alnum_raw": "C88K55",
+      "ocr_alnum_ms": 113,
+      "ocr_first_character_raw": "浊",
+      "ocr_first_character_ms": 139,
+      "visual_readable": true
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/07_车辆车牌/1号车位/20261118_190117_vrzsozfd/images/00008_20261118_190156_148574.png",
+      "sha256": "1917c41ff6563241fc5d00160a18d42e592f8e4f20653359413ffd016c432236",
+      "image_size": [
+        640,
+        480
+      ],
+      "plate_bbox_xyxy": [
+        255,
+        278,
+        352,
+        316
+      ],
+      "bbox_source": "manual_review",
+      "plate_width_px": 97,
+      "ground_truth": "学C88K55",
+      "ground_truth_source": "user_confirmed_test_prop",
+      "ocr_full_raw": "#0-88K55'",
+      "ocr_full_ms": 255,
+      "ocr_alnum_raw": "C88K55",
+      "ocr_alnum_ms": 99,
+      "ocr_first_character_raw": "潮|",
+      "ocr_first_character_ms": 129,
+      "visual_readable": true
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/07_车辆车牌/1号车位/20261118_190117_vrzsozfd/images/00009_20261118_190159_883949.png",
+      "sha256": "7d2b42a58946ab3f905361b97c9f95d71f4f64850c13a2eb36bc0d7969688020",
+      "image_size": [
+        640,
+        480
+      ],
+      "plate_bbox_xyxy": [
+        289,
+        254,
+        428,
+        315
+      ],
+      "bbox_source": "manual_review",
+      "plate_width_px": 139,
+      "ground_truth": "学C88K55",
+      "ground_truth_source": "user_confirmed_test_prop",
+      "ocr_full_raw": "",
+      "ocr_full_ms": 206,
+      "ocr_alnum_raw": "C88K55",
+      "ocr_alnum_ms": 103,
+      "ocr_first_character_raw": "学",
+      "ocr_first_character_ms": 138,
+      "visual_readable": true
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/07_车辆车牌/1号车位/20261118_190117_vrzsozfd/images/00010_20261118_190201_836275.png",
+      "sha256": "54707ef8d182af741bf5ee26ec7e251b4a546feb93bfd420b57580901b8d1853",
+      "image_size": [
+        640,
+        480
+      ],
+      "plate_bbox_xyxy": [
+        297,
+        255,
+        449,
+        317
+      ],
+      "bbox_source": "manual_review",
+      "plate_width_px": 152,
+      "ground_truth": "学C88K55",
+      "ground_truth_source": "user_confirmed_test_prop",
+      "ocr_full_raw": "",
+      "ocr_full_ms": 210,
+      "ocr_alnum_raw": "C88K55",
+      "ocr_alnum_ms": 122,
+      "ocr_first_character_raw": "忆",
+      "ocr_first_character_ms": 137,
+      "visual_readable": true
+    }
+  ]
+}

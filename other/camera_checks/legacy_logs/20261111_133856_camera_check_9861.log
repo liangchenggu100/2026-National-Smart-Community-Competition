@@ -1,0 +1,6 @@
+车辆保持灯前停车，保留导航窗口；只预览和保存本地图片。
+采集30.0秒，每秒保存一帧；Q/ESC退出，S额外拍照。
+请确认画面能完整、清楚地看到红绿灯灯面；不要移动车辆。
+图像目录：/home/mowen/newznzc_ws/other/camera_checks/20261111_133856_9916
+Gtk-Message: 13:38:57.152: Failed to load module "canberra-gtk-module"
+已保存29帧：/home/mowen/newznzc_ws/other/camera_checks/20261111_133856_9916/record.json

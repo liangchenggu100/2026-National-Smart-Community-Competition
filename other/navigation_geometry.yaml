@@ -1,0 +1,20 @@
+# User measurement: overall 35 cm long, 30 cm wide, including protrusions.
+# User reference measurement: laser center to front 12 cm, to left edge 14 cm.
+# Vertices use the current base_footprint -> laser translation, not the body midpoint.
+body_length_m: 0.35
+body_width_m: 0.30
+reference_verified: true
+laser_to_front_m: 0.12
+laser_to_left_m: 0.14
+reference_frame: base_footprint
+laser_translation_m: [0.10, 0.0, 0.05]
+global_costmap:
+  footprint: [[0.22, 0.14], [-0.13, 0.14], [-0.13, -0.16], [0.22, -0.16]]
+  footprint_padding: 0.01
+local_costmap:
+  footprint: [[0.22, 0.14], [-0.13, 0.14], [-0.13, -0.16], [0.22, -0.16]]
+  footprint_padding: 0.01
+TebLocalPlannerROS:
+  footprint_model:
+    type: polygon
+    vertices: [[0.22, 0.14], [-0.13, 0.14], [-0.13, -0.16], [0.22, -0.16]]

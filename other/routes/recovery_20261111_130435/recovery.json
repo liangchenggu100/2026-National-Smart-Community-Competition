@@ -1,0 +1,10 @@
+{
+  "source": "/home/mowen/newznzc_ws/other/debug_results/20261111_124053_601284_sample_navigation_trial_6104.json",
+  "source_sha256": "e0c4b4492a4cb23d232ac3f1ace214f5c3f5bb361807320d8fd23b6ebcf33949",
+  "position_recovery": "All 5 positions exact from pre-clear run record",
+  "orientation_recovery": "Intermediate arrows rebuilt along outgoing segment; final yaw approximately 88.6 deg from pre-clear inspection, original exact quaternion unavailable",
+  "task_commands": "Empty before loss; restored empty",
+  "recovered_csv": "/home/mowen/newznzc_ws/other/routes/recovery_20261111_130435/recovered_route.csv",
+  "active_restored": true,
+  "live_rviz_changed": false
+}

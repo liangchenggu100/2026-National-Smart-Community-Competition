@@ -1,0 +1,398 @@
+{
+  "summary": {
+    "status": "development_only_not_enabled",
+    "source": "same_test_plate_10_adjacent_frames",
+    "manual_plate_bbox": true,
+    "automatic_plate_detection_tested": false,
+    "fixed_projection_character_segmentation": true,
+    "model": "plate_training/models/alnum_synth/20261118_corrected",
+    "segmentation_seven_glyphs": 10,
+    "alnum_exact": 1,
+    "correct_characters": 47,
+    "total_characters": 60,
+    "independent_real_accuracy": null,
+    "note": "The test prop was not used to train the model. Poor real C/K results show a synthetic-to-real gap; do not enable this model."
+  },
+  "items": [
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/07_车辆车牌/1号车位/20261118_190117_vrzsozfd/images/00001_20261118_190127_020496.png",
+      "plate_bbox_xyxy": [
+        155,
+        270,
+        276,
+        318
+      ],
+      "segmented_glyph_count": 7,
+      "alnum_truth": "C88K55",
+      "alnum_prediction": "U88K55",
+      "characters": [
+        {
+          "character": "U",
+          "confidence": 0.2364
+        },
+        {
+          "character": "8",
+          "confidence": 0.518
+        },
+        {
+          "character": "8",
+          "confidence": 0.472
+        },
+        {
+          "character": "K",
+          "confidence": 0.1882
+        },
+        {
+          "character": "5",
+          "confidence": 0.4965
+        },
+        {
+          "character": "5",
+          "confidence": 0.3825
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/07_车辆车牌/1号车位/20261118_190117_vrzsozfd/images/00002_20261118_190133_130213.png",
+      "plate_bbox_xyxy": [
+        175,
+        266,
+        305,
+        319
+      ],
+      "segmented_glyph_count": 7,
+      "alnum_truth": "C88K55",
+      "alnum_prediction": "G88K55",
+      "characters": [
+        {
+          "character": "G",
+          "confidence": 0.119
+        },
+        {
+          "character": "8",
+          "confidence": 0.5196
+        },
+        {
+          "character": "8",
+          "confidence": 0.5058
+        },
+        {
+          "character": "K",
+          "confidence": 0.2034
+        },
+        {
+          "character": "5",
+          "confidence": 0.3808
+        },
+        {
+          "character": "5",
+          "confidence": 0.4826
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/07_车辆车牌/1号车位/20261118_190117_vrzsozfd/images/00003_20261118_190137_884821.png",
+      "plate_bbox_xyxy": [
+        251,
+        258,
+        392,
+        316
+      ],
+      "segmented_glyph_count": 7,
+      "alnum_truth": "C88K55",
+      "alnum_prediction": "G88K55",
+      "characters": [
+        {
+          "character": "G",
+          "confidence": 0.0772
+        },
+        {
+          "character": "8",
+          "confidence": 0.405
+        },
+        {
+          "character": "8",
+          "confidence": 0.3329
+        },
+        {
+          "character": "K",
+          "confidence": 0.1325
+        },
+        {
+          "character": "5",
+          "confidence": 0.4037
+        },
+        {
+          "character": "5",
+          "confidence": 0.3487
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/07_车辆车牌/1号车位/20261118_190117_vrzsozfd/images/00004_20261118_190141_084584.png",
+      "plate_bbox_xyxy": [
+        197,
+        268,
+        327,
+        321
+      ],
+      "segmented_glyph_count": 7,
+      "alnum_truth": "C88K55",
+      "alnum_prediction": "F88K55",
+      "characters": [
+        {
+          "character": "F",
+          "confidence": 0.1201
+        },
+        {
+          "character": "8",
+          "confidence": 0.3348
+        },
+        {
+          "character": "8",
+          "confidence": 0.5413
+        },
+        {
+          "character": "K",
+          "confidence": 0.125
+        },
+        {
+          "character": "5",
+          "confidence": 0.4168
+        },
+        {
+          "character": "5",
+          "confidence": 0.4551
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/07_车辆车牌/1号车位/20261118_190117_vrzsozfd/images/00005_20261118_190146_151117.png",
+      "plate_bbox_xyxy": [
+        159,
+        274,
+        287,
+        327
+      ],
+      "segmented_glyph_count": 7,
+      "alnum_truth": "C88K55",
+      "alnum_prediction": "U88X55",
+      "characters": [
+        {
+          "character": "U",
+          "confidence": 0.1203
+        },
+        {
+          "character": "8",
+          "confidence": 0.5745
+        },
+        {
+          "character": "8",
+          "confidence": 0.232
+        },
+        {
+          "character": "X",
+          "confidence": 0.0667
+        },
+        {
+          "character": "5",
+          "confidence": 0.4532
+        },
+        {
+          "character": "5",
+          "confidence": 0.4245
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/07_车辆车牌/1号车位/20261118_190117_vrzsozfd/images/00006_20261118_190149_821892.png",
+      "plate_bbox_xyxy": [
+        264,
+        272,
+        374,
+        319
+      ],
+      "segmented_glyph_count": 7,
+      "alnum_truth": "C88K55",
+      "alnum_prediction": "088K55",
+      "characters": [
+        {
+          "character": "0",
+          "confidence": 0.1009
+        },
+        {
+          "character": "8",
+          "confidence": 0.6633
+        },
+        {
+          "character": "8",
+          "confidence": 0.6091
+        },
+        {
+          "character": "K",
+          "confidence": 0.2172
+        },
+        {
+          "character": "5",
+          "confidence": 0.3539
+        },
+        {
+          "character": "5",
+          "confidence": 0.3682
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/07_车辆车牌/1号车位/20261118_190117_vrzsozfd/images/00007_20261118_190152_817129.png",
+      "plate_bbox_xyxy": [
+        276,
+        275,
+        378,
+        318
+      ],
+      "segmented_glyph_count": 7,
+      "alnum_truth": "C88K55",
+      "alnum_prediction": "088X55",
+      "characters": [
+        {
+          "character": "0",
+          "confidence": 0.1889
+        },
+        {
+          "character": "8",
+          "confidence": 0.6818
+        },
+        {
+          "character": "8",
+          "confidence": 0.6515
+        },
+        {
+          "character": "X",
+          "confidence": 0.083
+        },
+        {
+          "character": "5",
+          "confidence": 0.4518
+        },
+        {
+          "character": "5",
+          "confidence": 0.4955
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/07_车辆车牌/1号车位/20261118_190117_vrzsozfd/images/00008_20261118_190156_148574.png",
+      "plate_bbox_xyxy": [
+        255,
+        278,
+        352,
+        316
+      ],
+      "segmented_glyph_count": 7,
+      "alnum_truth": "C88K55",
+      "alnum_prediction": "088M55",
+      "characters": [
+        {
+          "character": "0",
+          "confidence": 0.1982
+        },
+        {
+          "character": "8",
+          "confidence": 0.7854
+        },
+        {
+          "character": "8",
+          "confidence": 0.6603
+        },
+        {
+          "character": "M",
+          "confidence": 0.1299
+        },
+        {
+          "character": "5",
+          "confidence": 0.5366
+        },
+        {
+          "character": "5",
+          "confidence": 0.5283
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/07_车辆车牌/1号车位/20261118_190117_vrzsozfd/images/00009_20261118_190159_883949.png",
+      "plate_bbox_xyxy": [
+        289,
+        254,
+        428,
+        315
+      ],
+      "segmented_glyph_count": 7,
+      "alnum_truth": "C88K55",
+      "alnum_prediction": "F88A55",
+      "characters": [
+        {
+          "character": "F",
+          "confidence": 0.1907
+        },
+        {
+          "character": "8",
+          "confidence": 0.4481
+        },
+        {
+          "character": "8",
+          "confidence": 0.3074
+        },
+        {
+          "character": "A",
+          "confidence": 0.0846
+        },
+        {
+          "character": "5",
+          "confidence": 0.4174
+        },
+        {
+          "character": "5",
+          "confidence": 0.4244
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/07_车辆车牌/1号车位/20261118_190117_vrzsozfd/images/00010_20261118_190201_836275.png",
+      "plate_bbox_xyxy": [
+        297,
+        255,
+        449,
+        317
+      ],
+      "segmented_glyph_count": 7,
+      "alnum_truth": "C88K55",
+      "alnum_prediction": "C88K55",
+      "characters": [
+        {
+          "character": "C",
+          "confidence": 0.0885
+        },
+        {
+          "character": "8",
+          "confidence": 0.5442
+        },
+        {
+          "character": "8",
+          "confidence": 0.4392
+        },
+        {
+          "character": "K",
+          "confidence": 0.2
+        },
+        {
+          "character": "5",
+          "confidence": 0.493
+        },
+        {
+          "character": "5",
+          "confidence": 0.4936
+        }
+      ]
+    }
+  ]
+}

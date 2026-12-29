@@ -1,0 +1,43 @@
+# Planar debug configuration. Topics are explicit; no input remaps needed.
+frequency: 20
+sensor_timeout: 0.3
+two_d_mode: true
+publish_tf: true
+publish_acceleration: false
+print_diagnostics: true
+debug: false
+use_control: false
+transform_time_offset: 0.0
+transform_timeout: 0.0
+
+map_frame: map
+odom_frame: odom
+base_link_frame: base_footprint
+world_frame: odom
+
+# Use the measured body-frame vx/vy. Do not fuse the pose obtained by
+# integrating those same velocities a second time.
+odom0: /odom_raw
+odom0_config: [false, false, false,
+               false, false, false,
+               true,  true,  false,
+               false, false, false,
+               false, false, false]
+odom0_queue_size: 10
+odom0_nodelay: true
+odom0_differential: false
+odom0_relative: false
+
+# Start with gyro Z only. Absolute magnetic heading, mounting roll/pitch,
+# acceleration and its gravity compensation have not been calibrated.
+imu0: /wit/imu
+imu0_config: [false, false, false,
+              false, false, false,
+              false, false, false,
+              false, false, true,
+              false, false, false]
+imu0_queue_size: 10
+imu0_nodelay: true
+imu0_differential: false
+imu0_relative: false
+imu0_remove_gravitational_acceleration: false

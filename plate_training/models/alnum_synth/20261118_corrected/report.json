@@ -1,0 +1,146 @@
+{
+  "status": "synthetic_prototype_only",
+  "competition_ready": false,
+  "charset": "alnum",
+  "character_set": "ABCDEFGHJKLMNPQRSTUVWXYZ0123456789",
+  "character_count": 34,
+  "train_fonts": [
+    "/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc",
+    "/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc",
+    "/usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf",
+    "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf",
+    "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
+  ],
+  "validation_fonts": [
+    "/usr/share/fonts/opentype/noto/NotoSerifCJK-Regular.ttc",
+    "/usr/share/fonts/truetype/liberation/LiberationMono-Regular.ttf"
+  ],
+  "test_fonts": [
+    "/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf",
+    "/usr/share/fonts/truetype/ttf-bitstream-vera/VeraBd.ttf",
+    "/usr/share/fonts/truetype/liberation/LiberationSansNarrow-Regular.ttf"
+  ],
+  "train_images": 2040,
+  "validation_images": 680,
+  "test_images": 680,
+  "best_validation_correct": 640,
+  "test": {
+    "correct": 652,
+    "total": 680,
+    "accuracy": 0.9588235294117647,
+    "per_class_correct": [
+      20,
+      20,
+      20,
+      20,
+      17,
+      20,
+      10,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      12,
+      20,
+      20,
+      20,
+      20,
+      20,
+      13,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20
+    ],
+    "per_class_total": [
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20
+    ]
+  },
+  "export_reload_max_abs_diff": 0.0,
+  "train_seconds": 49.28,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 3.130476415858549,
+      "validation_correct": 21,
+      "validation_total": 680
+    },
+    {
+      "epoch": 2,
+      "train_loss": 2.234730152990304,
+      "validation_correct": 537,
+      "validation_total": 680
+    },
+    {
+      "epoch": 3,
+      "train_loss": 1.4174761650609036,
+      "validation_correct": 596,
+      "validation_total": 680
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.8225990194900363,
+      "validation_correct": 617,
+      "validation_total": 680
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.45441205489869213,
+      "validation_correct": 640,
+      "validation_total": 680
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.25641430143047783,
+      "validation_correct": 605,
+      "validation_total": 680
+    }
+  ],
+  "real_province_plate_images": 0,
+  "independent_real_accuracy": null
+}

@@ -1,0 +1,607 @@
+{
+  "source_archive": "ChatGPT 车牌图像 2026年11月28日 10_33_51.zip",
+  "archive_sha256": "2119fc9cebaa297ec405d282c30dc0ba1851baf870536fa5103e0df0504e044b",
+  "png_entries": 12,
+  "identical_duplicate": "10_34_14 (1).png",
+  "ignored_shortcuts": 1,
+  "method": "Unmodified competition plate_candidate.analyze. Original PNG and 640x480 area resize, single-frame output.",
+  "truth_source": "Visual reading of provided images; narrow vertical digit in K19 read as 1 using the supported plate format.",
+  "summary": {
+    "result": {
+      "total": 11,
+      "localized": 11,
+      "exact": 7,
+      "wrong": 2,
+      "rejected": 2
+    },
+    "result_640x480": {
+      "total": 11,
+      "localized": 11,
+      "exact": 8,
+      "wrong": 1,
+      "rejected": 2
+    }
+  },
+  "items": [
+    {
+      "name": "ChatGPT 图像 2026年11月28日 10_33_51.png",
+      "sha256": "8eadc01ac13596421e3d33f5991472288dffff2df40f4e91962a5151c845735f",
+      "width": 1448,
+      "height": 1086,
+      "elapsed_s": 0.456,
+      "result": {
+        "plate": "鲁Q73H56",
+        "bbox": [
+          268,
+          513,
+          556,
+          598
+        ],
+        "method": "province_tesseract",
+        "ocr": {
+          "selected_province": {
+            "character": "鲁",
+            "score": 0.9108
+          },
+          "latin_ocr_normalized": "Q73H56",
+          "latin_ocr_ms": 170
+        },
+        "reason": null
+      },
+      "label": "10_33_51",
+      "result_640x480": {
+        "plate": "鲁Q73H56",
+        "bbox": [
+          118,
+          226,
+          246,
+          265
+        ],
+        "method": "province_tesseract",
+        "ocr": {
+          "selected_province": {
+            "character": "鲁",
+            "score": 0.7917
+          },
+          "latin_ocr_normalized": "Q73H56",
+          "latin_ocr_ms": 101
+        },
+        "reason": null
+      },
+      "elapsed_640x480_s": 0.224,
+      "visual_reference": "鲁Q73H56",
+      "result_verdict": "exact",
+      "result_640x480_verdict": "exact"
+    },
+    {
+      "name": "ChatGPT 图像 2026年11月28日 10_34_01.png",
+      "sha256": "7b4ac8c35d24f55a48afdceef8761b24e52b64bdb85ff9b4a4a66f9acda6f3f8",
+      "width": 1448,
+      "height": 1086,
+      "elapsed_s": 0.221,
+      "result": {
+        "plate": "甘B57H26",
+        "candidate": "甘B57H26",
+        "bbox": [
+          645,
+          484,
+          974,
+          604
+        ],
+        "method": "seven_glyphs",
+        "scores": [
+          0.9874,
+          0.9994,
+          0.9999,
+          0.9999,
+          0.9998,
+          1.0,
+          0.9936
+        ],
+        "reason": null
+      },
+      "label": "10_34_01",
+      "result_640x480": {
+        "plate": "甘B57H26",
+        "candidate": "甘B57H26",
+        "bbox": [
+          285,
+          216,
+          430,
+          266
+        ],
+        "method": "seven_glyphs",
+        "scores": [
+          0.9732,
+          0.9995,
+          0.9999,
+          0.9999,
+          0.9995,
+          1.0,
+          0.995
+        ],
+        "reason": null
+      },
+      "elapsed_640x480_s": 0.076,
+      "visual_reference": "甘B57H26",
+      "result_verdict": "exact",
+      "result_640x480_verdict": "exact"
+    },
+    {
+      "name": "ChatGPT 图像 2026年11月28日 10_34_05.png",
+      "sha256": "18bbfb5903ce1f11431daab21661106eeef247fec4fefd3eb3b69b1a37004812",
+      "width": 1448,
+      "height": 1086,
+      "elapsed_s": 0.697,
+      "result": {
+        "plate": "甘B83K19",
+        "bbox": [
+          648,
+          491,
+          968,
+          588
+        ],
+        "method": "province_tesseract",
+        "ocr": {
+          "selected_province": {
+            "character": "甘",
+            "score": 0.9815
+          },
+          "latin_ocr_normalized": "B83K19",
+          "latin_ocr_ms": 166
+        },
+        "reason": null
+      },
+      "label": "10_34_05",
+      "result_640x480": {
+        "plate": "甘B83K19",
+        "bbox": [
+          286,
+          217,
+          428,
+          260
+        ],
+        "method": "province_tesseract",
+        "ocr": {
+          "selected_province": {
+            "character": "甘",
+            "score": 0.9894
+          },
+          "latin_ocr_normalized": "B83K19",
+          "latin_ocr_ms": 104
+        },
+        "reason": null
+      },
+      "elapsed_640x480_s": 0.443,
+      "visual_reference": "甘B83K19",
+      "result_verdict": "exact",
+      "result_640x480_verdict": "exact"
+    },
+    {
+      "name": "ChatGPT 图像 2026年11月28日 10_34_14.png",
+      "sha256": "ec0b3b25bc2ebecb7d4ff9b39db01257faa18b14202888b794c44226346543d4",
+      "width": 1448,
+      "height": 1086,
+      "elapsed_s": 0.193,
+      "result": {
+        "plate": "京A57H26",
+        "candidate": "京A57H26",
+        "bbox": [
+          642,
+          485,
+          975,
+          602
+        ],
+        "method": "seven_glyphs",
+        "scores": [
+          0.9979,
+          0.9992,
+          0.9994,
+          0.9999,
+          0.9994,
+          0.9999,
+          0.9974
+        ],
+        "reason": null
+      },
+      "label": "10_34_14",
+      "result_640x480": {
+        "plate": "京A57H26",
+        "candidate": "京A57H26",
+        "bbox": [
+          286,
+          216,
+          430,
+          265
+        ],
+        "method": "seven_glyphs",
+        "scores": [
+          0.9986,
+          0.999,
+          0.9995,
+          0.9999,
+          0.9998,
+          0.9999,
+          0.9984
+        ],
+        "reason": null
+      },
+      "elapsed_640x480_s": 0.059,
+      "visual_reference": "京A57H26",
+      "result_verdict": "exact",
+      "result_640x480_verdict": "exact"
+    },
+    {
+      "name": "ChatGPT 图像 2026年11月28日 10_34_24 (1).png",
+      "sha256": "5c8bde5e90a040466f7757cc90501b43f2dcc30983f51c639d575f2a986d374f",
+      "width": 1448,
+      "height": 1086,
+      "elapsed_s": 0.347,
+      "result": {
+        "plate": "沪B83K19",
+        "bbox": [
+          649,
+          491,
+          968,
+          586
+        ],
+        "method": "province_tesseract",
+        "ocr": {
+          "selected_province": {
+            "character": "沪",
+            "score": 0.6899
+          },
+          "latin_ocr_normalized": "B83K19",
+          "latin_ocr_ms": 144
+        },
+        "reason": null
+      },
+      "label": "10_34_24 (1)",
+      "result_640x480": {
+        "plate": "沪B83K19",
+        "bbox": [
+          287,
+          217,
+          428,
+          259
+        ],
+        "method": "province_tesseract",
+        "ocr": {
+          "selected_province": {
+            "character": "沪",
+            "score": 0.5316
+          },
+          "latin_ocr_normalized": "B83K19",
+          "latin_ocr_ms": 125
+        },
+        "reason": null
+      },
+      "elapsed_640x480_s": 0.188,
+      "visual_reference": "沪B83K19",
+      "result_verdict": "exact",
+      "result_640x480_verdict": "exact"
+    },
+    {
+      "name": "ChatGPT 图像 2026年11月28日 10_34_42.png",
+      "sha256": "7233cb654b706b86d3a9a3709e2e14780971553cb65f125803fdaed109c57691",
+      "width": 1448,
+      "height": 1086,
+      "elapsed_s": 0.175,
+      "result": {
+        "plate": "苏D62N55",
+        "candidate": "苏D62N55",
+        "bbox": [
+          267,
+          510,
+          562,
+          607
+        ],
+        "method": "seven_glyphs",
+        "scores": [
+          0.9991,
+          0.9989,
+          0.9982,
+          1.0,
+          0.9968,
+          0.9015,
+          0.9995
+        ],
+        "reason": null
+      },
+      "label": "10_34_42",
+      "result_640x480": {
+        "plate": "苏D62N55",
+        "candidate": "苏D62N55",
+        "bbox": [
+          119,
+          226,
+          248,
+          267
+        ],
+        "method": "seven_glyphs",
+        "scores": [
+          0.9968,
+          0.9979,
+          0.9943,
+          0.9999,
+          0.9886,
+          0.9097,
+          0.9996
+        ],
+        "reason": null
+      },
+      "elapsed_640x480_s": 0.052,
+      "visual_reference": "苏D62N35",
+      "result_verdict": "wrong",
+      "result_640x480_verdict": "wrong"
+    },
+    {
+      "name": "ChatGPT 图像 2026年11月28日 10_34_48.png",
+      "sha256": "720232195cdabf2be48d0ff033b4f2437860fc9f4075453eee3dddb84408f367",
+      "width": 1448,
+      "height": 1086,
+      "elapsed_s": 0.172,
+      "result": {
+        "plate": null,
+        "candidate": "粤C26N58",
+        "bbox": [
+          646,
+          486,
+          972,
+          598
+        ],
+        "method": "seven_glyphs",
+        "scores": [
+          0.9926,
+          0.9562,
+          1.0,
+          0.998,
+          0.4531,
+          0.9998,
+          0.9972
+        ],
+        "reason": "字符位置或置信度未通过"
+      },
+      "label": "10_34_48",
+      "result_640x480": {
+        "plate": null,
+        "candidate": "粤C26?58",
+        "bbox": [
+          285,
+          214,
+          429,
+          264
+        ],
+        "method": "seven_glyphs",
+        "scores": [
+          0.9935,
+          0.9772,
+          1.0,
+          0.9967,
+          0.8615,
+          0.9995,
+          0.9912
+        ],
+        "reason": "字符位置或置信度未通过"
+      },
+      "elapsed_640x480_s": 0.051,
+      "visual_reference": "粤C26M58",
+      "result_verdict": "rejected",
+      "result_640x480_verdict": "rejected"
+    },
+    {
+      "name": "ChatGPT 图像 2026年11月28日 10_35_28.png",
+      "sha256": "eb9e7a3e6c9a4e47bda1249043d98fc750f98e2b7c7d38a082375a706994cb26",
+      "width": 1448,
+      "height": 1086,
+      "elapsed_s": 0.169,
+      "result": {
+        "plate": "川F75H56",
+        "candidate": "川F75H56",
+        "bbox": [
+          262,
+          504,
+          562,
+          607
+        ],
+        "method": "seven_glyphs",
+        "scores": [
+          0.9987,
+          0.998,
+          0.9998,
+          0.8157,
+          0.9995,
+          0.9999,
+          0.9996
+        ],
+        "reason": null
+      },
+      "label": "10_35_28",
+      "result_640x480": {
+        "plate": "川F73H56",
+        "bbox": [
+          119,
+          226,
+          245,
+          264
+        ],
+        "method": "province_tesseract",
+        "ocr": {
+          "selected_province": {
+            "character": "川",
+            "score": 0.9952
+          },
+          "latin_ocr_normalized": "F73H56",
+          "latin_ocr_ms": 107
+        },
+        "reason": null
+      },
+      "elapsed_640x480_s": 0.161,
+      "visual_reference": "川F73H56",
+      "result_verdict": "wrong",
+      "result_640x480_verdict": "exact"
+    },
+    {
+      "name": "ChatGPT 图像 2026年11月28日 10_35_32.png",
+      "sha256": "94a16ec72fb87c362ed0f17030d331c5a36a6212b3f481a4a8baf131f5796c44",
+      "width": 1448,
+      "height": 1086,
+      "elapsed_s": 0.19,
+      "result": {
+        "plate": "闽J26N95",
+        "candidate": "闽J26N95",
+        "bbox": [
+          551,
+          499,
+          866,
+          600
+        ],
+        "method": "seven_glyphs",
+        "scores": [
+          0.885,
+          0.9738,
+          0.9999,
+          0.999,
+          0.9944,
+          0.9999,
+          0.9999
+        ],
+        "reason": null
+      },
+      "label": "10_35_32",
+      "result_640x480": {
+        "plate": "闽J26N95",
+        "candidate": "闽J26N95",
+        "bbox": [
+          244,
+          220,
+          383,
+          265
+        ],
+        "method": "seven_glyphs",
+        "scores": [
+          0.9957,
+          0.9959,
+          0.9999,
+          0.9979,
+          0.9965,
+          1.0,
+          0.9998
+        ],
+        "reason": null
+      },
+      "elapsed_640x480_s": 0.064,
+      "visual_reference": "闽J26N95",
+      "result_verdict": "exact",
+      "result_640x480_verdict": "exact"
+    },
+    {
+      "name": "ChatGPT 图像 2026年11月28日 10_35_35.png",
+      "sha256": "3c37177bc257a1e3789c95a3517434e5d2d2aa3f7684da67bedf6129282786a9",
+      "width": 1448,
+      "height": 1086,
+      "elapsed_s": 0.18,
+      "result": {
+        "plate": "浙E95K28",
+        "candidate": "浙E95K28",
+        "bbox": [
+          272,
+          511,
+          562,
+          604
+        ],
+        "method": "seven_glyphs",
+        "scores": [
+          0.9981,
+          0.6388,
+          0.9999,
+          0.9997,
+          0.9989,
+          1.0,
+          0.9997
+        ],
+        "reason": null
+      },
+      "label": "10_35_35",
+      "result_640x480": {
+        "plate": "浙E95K28",
+        "candidate": "浙E95K28",
+        "bbox": [
+          119,
+          223,
+          249,
+          268
+        ],
+        "method": "seven_glyphs",
+        "scores": [
+          0.9945,
+          0.8986,
+          0.9996,
+          0.9999,
+          0.9988,
+          0.9999,
+          0.9978
+        ],
+        "reason": null
+      },
+      "elapsed_640x480_s": 0.054,
+      "visual_reference": "浙E95K28",
+      "result_verdict": "exact",
+      "result_640x480_verdict": "exact"
+    },
+    {
+      "name": "ChatGPT 图像 2026年11月28日 10_35_37.png",
+      "sha256": "1ddafb01fe4127ad8ee967f2901e5cf5ab9b56fa1b9302c7864793a307be61f0",
+      "width": 1448,
+      "height": 1086,
+      "elapsed_s": 0.162,
+      "result": {
+        "plate": null,
+        "candidate": "湘H57?85",
+        "bbox": [
+          549,
+          497,
+          868,
+          603
+        ],
+        "method": "seven_glyphs",
+        "scores": [
+          0.9969,
+          0.9997,
+          0.9999,
+          0.9995,
+          0.6973,
+          0.997,
+          0.8286
+        ],
+        "reason": "字符位置或置信度未通过"
+      },
+      "label": "10_35_37",
+      "result_640x480": {
+        "plate": null,
+        "candidate": "湘H57?85",
+        "bbox": [
+          244,
+          221,
+          383,
+          266
+        ],
+        "method": "seven_glyphs",
+        "scores": [
+          0.9968,
+          0.9997,
+          1.0,
+          0.9991,
+          0.8483,
+          0.9993,
+          0.7524
+        ],
+        "reason": "字符位置或置信度未通过"
+      },
+      "elapsed_640x480_s": 0.067,
+      "visual_reference": "湘H57M83",
+      "result_verdict": "rejected",
+      "result_640x480_verdict": "rejected"
+    }
+  ]
+}

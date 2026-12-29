@@ -1,0 +1,21 @@
+{
+  "active_csv_changed": false,
+  "change": "Use accepted light-1 stopping pose for point 1, keep original start, remaining corners and final heading",
+  "display_and_navigation": "Load WPs full_route.csv, Start Nav from original start",
+  "intermediate_task_commands_executed": false,
+  "length_m": 6.098551849120758,
+  "light_calibration": "/home/mowen/newznzc_ws/other/traffic_stops/traffic_light_1/latest.json",
+  "motion_sent": false,
+  "offline_replay": {
+    "physical_test": false,
+    "record": "other/debug_results/full_route_replay.log",
+    "summary": "finished=1 samples=445 turns=4 modeled_elapsed_s=62.8 max_drive_w_over_v=0.8"
+  },
+  "physical_acceptance": "pending combined-route test; automatic traffic/sign logic not integrated",
+  "points": 5,
+  "prepared_at": "2026-11-11T13:59:24.007255",
+  "route": "/home/mowen/newznzc_ws/other/routes/full_route.csv",
+  "source_route": "/home/mowen/newznzc_ws/other/traffic_stops/traffic_light_1/20261111_131147_8198/full_route_backup.csv",
+  "source_sha256": "1617bf3ff116a5d568d7f6bc5cdf4032ecf67fd033b73c5a56ecf69b95ede5fd",
+  "traffic_light_1_behavior": "Visible labelled waypoint; straight traversal does not wait for light"
+}

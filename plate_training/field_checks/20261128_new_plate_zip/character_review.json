@@ -1,0 +1,1249 @@
+{
+  "source_archive_sha256": "2119fc9cebaa297ec405d282c30dc0ba1851baf870536fa5103e0df0504e044b",
+  "truth_source": "目读原图",
+  "summary": {
+    "native_correct": 11,
+    "640x480_correct": 11,
+    "box_changes": 0
+  },
+  "items": [
+    {
+      "image": "ChatGPT 图像 2026年11月28日 10_33_51.png",
+      "size": [
+        1448,
+        1086
+      ],
+      "visual_reference": "鲁Q73H56",
+      "before": {
+        "plate": "鲁Q73H56",
+        "bbox": [
+          268,
+          513,
+          556,
+          598
+        ],
+        "method": "province_tesseract",
+        "ocr": {
+          "selected_province": {
+            "character": "鲁",
+            "score": 0.9108
+          },
+          "latin_ocr_normalized": "Q73H56",
+          "latin_ocr_ms": 170
+        },
+        "reason": null
+      },
+      "after": {
+        "plate": "鲁Q73H56",
+        "bbox": [
+          268,
+          513,
+          556,
+          598
+        ],
+        "method": "province_tesseract",
+        "ocr": {
+          "selected_province": {
+            "character": "鲁",
+            "score": 0.9108
+          },
+          "latin_ocr_normalized": "Q73H56",
+          "latin_ocr_ms": 133
+        },
+        "reason": null
+      }
+    },
+    {
+      "image": "ChatGPT 图像 2026年11月28日 10_33_51.png",
+      "size": [
+        640,
+        480
+      ],
+      "visual_reference": "鲁Q73H56",
+      "before": {
+        "plate": "鲁Q73H56",
+        "bbox": [
+          118,
+          226,
+          246,
+          265
+        ],
+        "method": "province_tesseract",
+        "ocr": {
+          "selected_province": {
+            "character": "鲁",
+            "score": 0.7917
+          },
+          "latin_ocr_normalized": "Q73H56",
+          "latin_ocr_ms": 101
+        },
+        "reason": null
+      },
+      "after": {
+        "plate": "鲁Q73H56",
+        "bbox": [
+          118,
+          226,
+          246,
+          265
+        ],
+        "method": "province_tesseract",
+        "ocr": {
+          "selected_province": {
+            "character": "鲁",
+            "score": 0.7917
+          },
+          "latin_ocr_normalized": "Q73H56",
+          "latin_ocr_ms": 128
+        },
+        "reason": null
+      }
+    },
+    {
+      "image": "ChatGPT 图像 2026年11月28日 10_34_01.png",
+      "size": [
+        1448,
+        1086
+      ],
+      "visual_reference": "甘B57H26",
+      "before": {
+        "plate": "甘B57H26",
+        "candidate": "甘B57H26",
+        "bbox": [
+          645,
+          484,
+          974,
+          604
+        ],
+        "method": "seven_glyphs",
+        "scores": [
+          0.9874,
+          0.9994,
+          0.9999,
+          0.9999,
+          0.9998,
+          1.0,
+          0.9936
+        ],
+        "reason": null
+      },
+      "after": {
+        "plate": "甘B57H26",
+        "candidate": "甘B57H26",
+        "bbox": [
+          645,
+          484,
+          974,
+          604
+        ],
+        "method": "seven_glyphs",
+        "scores": [
+          0.9874,
+          0.9994,
+          0.9999,
+          0.9999,
+          0.9998,
+          1.0,
+          0.9936
+        ],
+        "reason": null
+      }
+    },
+    {
+      "image": "ChatGPT 图像 2026年11月28日 10_34_01.png",
+      "size": [
+        640,
+        480
+      ],
+      "visual_reference": "甘B57H26",
+      "before": {
+        "plate": "甘B57H26",
+        "candidate": "甘B57H26",
+        "bbox": [
+          285,
+          216,
+          430,
+          266
+        ],
+        "method": "seven_glyphs",
+        "scores": [
+          0.9732,
+          0.9995,
+          0.9999,
+          0.9999,
+          0.9995,
+          1.0,
+          0.995
+        ],
+        "reason": null
+      },
+      "after": {
+        "plate": "甘B57H26",
+        "candidate": "甘B57H26",
+        "bbox": [
+          285,
+          216,
+          430,
+          266
+        ],
+        "method": "seven_glyphs",
+        "scores": [
+          0.9732,
+          0.9995,
+          0.9999,
+          0.9999,
+          0.9995,
+          1.0,
+          0.995
+        ],
+        "reason": null
+      }
+    },
+    {
+      "image": "ChatGPT 图像 2026年11月28日 10_34_05.png",
+      "size": [
+        1448,
+        1086
+      ],
+      "visual_reference": "甘B83K19",
+      "before": {
+        "plate": "甘B83K19",
+        "bbox": [
+          648,
+          491,
+          968,
+          588
+        ],
+        "method": "province_tesseract",
+        "ocr": {
+          "selected_province": {
+            "character": "甘",
+            "score": 0.9815
+          },
+          "latin_ocr_normalized": "B83K19",
+          "latin_ocr_ms": 166
+        },
+        "reason": null
+      },
+      "after": {
+        "plate": "甘B83K19",
+        "bbox": [
+          648,
+          491,
+          968,
+          588
+        ],
+        "method": "province_tesseract",
+        "ocr": {
+          "selected_province": {
+            "character": "甘",
+            "score": 0.9815
+          },
+          "latin_ocr_normalized": "B83K19",
+          "latin_ocr_ms": 185
+        },
+        "reason": null
+      }
+    },
+    {
+      "image": "ChatGPT 图像 2026年11月28日 10_34_05.png",
+      "size": [
+        640,
+        480
+      ],
+      "visual_reference": "甘B83K19",
+      "before": {
+        "plate": "甘B83K19",
+        "bbox": [
+          286,
+          217,
+          428,
+          260
+        ],
+        "method": "province_tesseract",
+        "ocr": {
+          "selected_province": {
+            "character": "甘",
+            "score": 0.9894
+          },
+          "latin_ocr_normalized": "B83K19",
+          "latin_ocr_ms": 104
+        },
+        "reason": null
+      },
+      "after": {
+        "plate": "甘B83K19",
+        "bbox": [
+          286,
+          217,
+          428,
+          260
+        ],
+        "method": "province_tesseract",
+        "ocr": {
+          "selected_province": {
+            "character": "甘",
+            "score": 0.9894
+          },
+          "latin_ocr_normalized": "B83K19",
+          "latin_ocr_ms": 126
+        },
+        "reason": null
+      }
+    },
+    {
+      "image": "ChatGPT 图像 2026年11月28日 10_34_14.png",
+      "size": [
+        1448,
+        1086
+      ],
+      "visual_reference": "京A57H26",
+      "before": {
+        "plate": "京A57H26",
+        "candidate": "京A57H26",
+        "bbox": [
+          642,
+          485,
+          975,
+          602
+        ],
+        "method": "seven_glyphs",
+        "scores": [
+          0.9979,
+          0.9992,
+          0.9994,
+          0.9999,
+          0.9994,
+          0.9999,
+          0.9974
+        ],
+        "reason": null
+      },
+      "after": {
+        "plate": "京A57H26",
+        "candidate": "京A57H26",
+        "bbox": [
+          642,
+          485,
+          975,
+          602
+        ],
+        "method": "seven_glyphs",
+        "scores": [
+          0.9979,
+          0.9992,
+          0.9994,
+          0.9999,
+          0.9994,
+          0.9999,
+          0.9974
+        ],
+        "reason": null
+      }
+    },
+    {
+      "image": "ChatGPT 图像 2026年11月28日 10_34_14.png",
+      "size": [
+        640,
+        480
+      ],
+      "visual_reference": "京A57H26",
+      "before": {
+        "plate": "京A57H26",
+        "candidate": "京A57H26",
+        "bbox": [
+          286,
+          216,
+          430,
+          265
+        ],
+        "method": "seven_glyphs",
+        "scores": [
+          0.9986,
+          0.999,
+          0.9995,
+          0.9999,
+          0.9998,
+          0.9999,
+          0.9984
+        ],
+        "reason": null
+      },
+      "after": {
+        "plate": "京A57H26",
+        "candidate": "京A57H26",
+        "bbox": [
+          286,
+          216,
+          430,
+          265
+        ],
+        "method": "seven_glyphs",
+        "scores": [
+          0.9986,
+          0.999,
+          0.9995,
+          0.9999,
+          0.9998,
+          0.9999,
+          0.9984
+        ],
+        "reason": null
+      }
+    },
+    {
+      "image": "ChatGPT 图像 2026年11月28日 10_34_24 (1).png",
+      "size": [
+        1448,
+        1086
+      ],
+      "visual_reference": "沪B83K19",
+      "before": {
+        "plate": "沪B83K19",
+        "bbox": [
+          649,
+          491,
+          968,
+          586
+        ],
+        "method": "province_tesseract",
+        "ocr": {
+          "selected_province": {
+            "character": "沪",
+            "score": 0.6899
+          },
+          "latin_ocr_normalized": "B83K19",
+          "latin_ocr_ms": 144
+        },
+        "reason": null
+      },
+      "after": {
+        "plate": "沪B83K19",
+        "bbox": [
+          649,
+          491,
+          968,
+          586
+        ],
+        "method": "province_tesseract",
+        "ocr": {
+          "selected_province": {
+            "character": "沪",
+            "score": 0.6899
+          },
+          "latin_ocr_normalized": "B83K19",
+          "latin_ocr_ms": 145
+        },
+        "reason": null
+      }
+    },
+    {
+      "image": "ChatGPT 图像 2026年11月28日 10_34_24 (1).png",
+      "size": [
+        640,
+        480
+      ],
+      "visual_reference": "沪B83K19",
+      "before": {
+        "plate": "沪B83K19",
+        "bbox": [
+          287,
+          217,
+          428,
+          259
+        ],
+        "method": "province_tesseract",
+        "ocr": {
+          "selected_province": {
+            "character": "沪",
+            "score": 0.5316
+          },
+          "latin_ocr_normalized": "B83K19",
+          "latin_ocr_ms": 125
+        },
+        "reason": null
+      },
+      "after": {
+        "plate": "沪B83K19",
+        "bbox": [
+          287,
+          217,
+          428,
+          259
+        ],
+        "method": "province_tesseract",
+        "ocr": {
+          "selected_province": {
+            "character": "沪",
+            "score": 0.5316
+          },
+          "latin_ocr_normalized": "B83K19",
+          "latin_ocr_ms": 112
+        },
+        "reason": null
+      }
+    },
+    {
+      "image": "ChatGPT 图像 2026年11月28日 10_34_42.png",
+      "size": [
+        1448,
+        1086
+      ],
+      "visual_reference": "苏D62N35",
+      "before": {
+        "plate": "苏D62N55",
+        "candidate": "苏D62N55",
+        "bbox": [
+          267,
+          510,
+          562,
+          607
+        ],
+        "method": "seven_glyphs",
+        "scores": [
+          0.9991,
+          0.9989,
+          0.9982,
+          1.0,
+          0.9968,
+          0.9015,
+          0.9995
+        ],
+        "reason": null
+      },
+      "after": {
+        "plate": "苏D62N35",
+        "candidate": "苏D62N55",
+        "bbox": [
+          267,
+          510,
+          562,
+          607
+        ],
+        "method": "blue_model_ocr_review",
+        "scores": [
+          0.9991,
+          0.9989,
+          0.9982,
+          1.0,
+          0.9968,
+          0.9015,
+          0.9995
+        ],
+        "reason": null,
+        "ocr": {
+          "selected_province": {
+            "character": "苏",
+            "score": 0.9598
+          },
+          "latin_ocr_normalized": "D62N35",
+          "latin_ocr_ms": 169
+        }
+      }
+    },
+    {
+      "image": "ChatGPT 图像 2026年11月28日 10_34_42.png",
+      "size": [
+        640,
+        480
+      ],
+      "visual_reference": "苏D62N35",
+      "before": {
+        "plate": "苏D62N55",
+        "candidate": "苏D62N55",
+        "bbox": [
+          119,
+          226,
+          248,
+          267
+        ],
+        "method": "seven_glyphs",
+        "scores": [
+          0.9968,
+          0.9979,
+          0.9943,
+          0.9999,
+          0.9886,
+          0.9097,
+          0.9996
+        ],
+        "reason": null
+      },
+      "after": {
+        "plate": "苏D62N35",
+        "candidate": "苏D62N55",
+        "bbox": [
+          119,
+          226,
+          248,
+          267
+        ],
+        "method": "blue_model_ocr_review",
+        "scores": [
+          0.9968,
+          0.9979,
+          0.9943,
+          0.9999,
+          0.9886,
+          0.9097,
+          0.9996
+        ],
+        "reason": null,
+        "ocr": {
+          "selected_province": {
+            "character": "苏",
+            "score": 0.9638
+          },
+          "latin_ocr_normalized": "D62N35",
+          "latin_ocr_ms": 125
+        }
+      }
+    },
+    {
+      "image": "ChatGPT 图像 2026年11月28日 10_34_48.png",
+      "size": [
+        1448,
+        1086
+      ],
+      "visual_reference": "粤C26M58",
+      "before": {
+        "plate": null,
+        "candidate": "粤C26N58",
+        "bbox": [
+          646,
+          486,
+          972,
+          598
+        ],
+        "method": "seven_glyphs",
+        "scores": [
+          0.9926,
+          0.9562,
+          1.0,
+          0.998,
+          0.4531,
+          0.9998,
+          0.9972
+        ],
+        "reason": "字符位置或置信度未通过"
+      },
+      "after": {
+        "plate": "粤C26M58",
+        "candidate": "粤C26N58",
+        "bbox": [
+          646,
+          486,
+          972,
+          598
+        ],
+        "method": "blue_model_ocr_review",
+        "scores": [
+          0.9926,
+          0.9562,
+          1.0,
+          0.998,
+          0.4531,
+          0.9998,
+          0.9972
+        ],
+        "reason": null,
+        "ocr": {
+          "selected_province": {
+            "character": "粤",
+            "score": 0.9517
+          },
+          "latin_ocr_normalized": "C26M58",
+          "latin_ocr_ms": 163
+        }
+      }
+    },
+    {
+      "image": "ChatGPT 图像 2026年11月28日 10_34_48.png",
+      "size": [
+        640,
+        480
+      ],
+      "visual_reference": "粤C26M58",
+      "before": {
+        "plate": null,
+        "candidate": "粤C26?58",
+        "bbox": [
+          285,
+          214,
+          429,
+          264
+        ],
+        "method": "seven_glyphs",
+        "scores": [
+          0.9935,
+          0.9772,
+          1.0,
+          0.9967,
+          0.8615,
+          0.9995,
+          0.9912
+        ],
+        "reason": "字符位置或置信度未通过"
+      },
+      "after": {
+        "plate": "粤C26M58",
+        "candidate": "粤C26?58",
+        "bbox": [
+          285,
+          214,
+          429,
+          264
+        ],
+        "method": "blue_model_ocr_review",
+        "scores": [
+          0.9935,
+          0.9772,
+          1.0,
+          0.9967,
+          0.8615,
+          0.9995,
+          0.9912
+        ],
+        "reason": null,
+        "ocr": {
+          "selected_province": {
+            "character": "粤",
+            "score": 0.903
+          },
+          "latin_ocr_normalized": "C26M58",
+          "latin_ocr_ms": 117
+        }
+      }
+    },
+    {
+      "image": "ChatGPT 图像 2026年11月28日 10_35_28.png",
+      "size": [
+        1448,
+        1086
+      ],
+      "visual_reference": "川F73H56",
+      "before": {
+        "plate": "川F75H56",
+        "candidate": "川F75H56",
+        "bbox": [
+          262,
+          504,
+          562,
+          607
+        ],
+        "method": "seven_glyphs",
+        "scores": [
+          0.9987,
+          0.998,
+          0.9998,
+          0.8157,
+          0.9995,
+          0.9999,
+          0.9996
+        ],
+        "reason": null
+      },
+      "after": {
+        "plate": "川F73H56",
+        "candidate": "川F75H56",
+        "bbox": [
+          262,
+          504,
+          562,
+          607
+        ],
+        "method": "blue_model_ocr_review",
+        "scores": [
+          0.9987,
+          0.998,
+          0.9998,
+          0.8157,
+          0.9995,
+          0.9999,
+          0.9996
+        ],
+        "reason": null,
+        "ocr": {
+          "selected_province": {
+            "character": "川",
+            "score": 0.9973
+          },
+          "latin_ocr_normalized": "F73H56",
+          "latin_ocr_ms": 141
+        }
+      }
+    },
+    {
+      "image": "ChatGPT 图像 2026年11月28日 10_35_28.png",
+      "size": [
+        640,
+        480
+      ],
+      "visual_reference": "川F73H56",
+      "before": {
+        "plate": "川F73H56",
+        "bbox": [
+          119,
+          226,
+          245,
+          264
+        ],
+        "method": "province_tesseract",
+        "ocr": {
+          "selected_province": {
+            "character": "川",
+            "score": 0.9952
+          },
+          "latin_ocr_normalized": "F73H56",
+          "latin_ocr_ms": 107
+        },
+        "reason": null
+      },
+      "after": {
+        "plate": "川F73H56",
+        "bbox": [
+          119,
+          226,
+          245,
+          264
+        ],
+        "method": "province_tesseract",
+        "ocr": {
+          "selected_province": {
+            "character": "川",
+            "score": 0.9952
+          },
+          "latin_ocr_normalized": "F73H56",
+          "latin_ocr_ms": 107
+        },
+        "reason": null
+      }
+    },
+    {
+      "image": "ChatGPT 图像 2026年11月28日 10_35_32.png",
+      "size": [
+        1448,
+        1086
+      ],
+      "visual_reference": "闽J26N95",
+      "before": {
+        "plate": "闽J26N95",
+        "candidate": "闽J26N95",
+        "bbox": [
+          551,
+          499,
+          866,
+          600
+        ],
+        "method": "seven_glyphs",
+        "scores": [
+          0.885,
+          0.9738,
+          0.9999,
+          0.999,
+          0.9944,
+          0.9999,
+          0.9999
+        ],
+        "reason": null
+      },
+      "after": {
+        "plate": "闽J26N95",
+        "candidate": "闽J26N95",
+        "bbox": [
+          551,
+          499,
+          866,
+          600
+        ],
+        "method": "seven_glyphs",
+        "scores": [
+          0.885,
+          0.9738,
+          0.9999,
+          0.999,
+          0.9944,
+          0.9999,
+          0.9999
+        ],
+        "reason": null
+      }
+    },
+    {
+      "image": "ChatGPT 图像 2026年11月28日 10_35_32.png",
+      "size": [
+        640,
+        480
+      ],
+      "visual_reference": "闽J26N95",
+      "before": {
+        "plate": "闽J26N95",
+        "candidate": "闽J26N95",
+        "bbox": [
+          244,
+          220,
+          383,
+          265
+        ],
+        "method": "seven_glyphs",
+        "scores": [
+          0.9957,
+          0.9959,
+          0.9999,
+          0.9979,
+          0.9965,
+          1.0,
+          0.9998
+        ],
+        "reason": null
+      },
+      "after": {
+        "plate": "闽J26N95",
+        "candidate": "闽J26N95",
+        "bbox": [
+          244,
+          220,
+          383,
+          265
+        ],
+        "method": "seven_glyphs",
+        "scores": [
+          0.9957,
+          0.9959,
+          0.9999,
+          0.9979,
+          0.9965,
+          1.0,
+          0.9998
+        ],
+        "reason": null
+      }
+    },
+    {
+      "image": "ChatGPT 图像 2026年11月28日 10_35_35.png",
+      "size": [
+        1448,
+        1086
+      ],
+      "visual_reference": "浙E95K28",
+      "before": {
+        "plate": "浙E95K28",
+        "candidate": "浙E95K28",
+        "bbox": [
+          272,
+          511,
+          562,
+          604
+        ],
+        "method": "seven_glyphs",
+        "scores": [
+          0.9981,
+          0.6388,
+          0.9999,
+          0.9997,
+          0.9989,
+          1.0,
+          0.9997
+        ],
+        "reason": null
+      },
+      "after": {
+        "plate": "浙E95K28",
+        "candidate": "浙E95K28",
+        "bbox": [
+          272,
+          511,
+          562,
+          604
+        ],
+        "method": "seven_glyphs",
+        "scores": [
+          0.9981,
+          0.6388,
+          0.9999,
+          0.9997,
+          0.9989,
+          1.0,
+          0.9997
+        ],
+        "reason": null
+      }
+    },
+    {
+      "image": "ChatGPT 图像 2026年11月28日 10_35_35.png",
+      "size": [
+        640,
+        480
+      ],
+      "visual_reference": "浙E95K28",
+      "before": {
+        "plate": "浙E95K28",
+        "candidate": "浙E95K28",
+        "bbox": [
+          119,
+          223,
+          249,
+          268
+        ],
+        "method": "seven_glyphs",
+        "scores": [
+          0.9945,
+          0.8986,
+          0.9996,
+          0.9999,
+          0.9988,
+          0.9999,
+          0.9978
+        ],
+        "reason": null
+      },
+      "after": {
+        "plate": "浙E95K28",
+        "candidate": "浙E95K28",
+        "bbox": [
+          119,
+          223,
+          249,
+          268
+        ],
+        "method": "seven_glyphs",
+        "scores": [
+          0.9945,
+          0.8986,
+          0.9996,
+          0.9999,
+          0.9988,
+          0.9999,
+          0.9978
+        ],
+        "reason": null
+      }
+    },
+    {
+      "image": "ChatGPT 图像 2026年11月28日 10_35_37.png",
+      "size": [
+        1448,
+        1086
+      ],
+      "visual_reference": "湘H57M83",
+      "before": {
+        "plate": null,
+        "candidate": "湘H57?85",
+        "bbox": [
+          549,
+          497,
+          868,
+          603
+        ],
+        "method": "seven_glyphs",
+        "scores": [
+          0.9969,
+          0.9997,
+          0.9999,
+          0.9995,
+          0.6973,
+          0.997,
+          0.8286
+        ],
+        "reason": "字符位置或置信度未通过"
+      },
+      "after": {
+        "plate": "湘H57M83",
+        "candidate": "湘H57?85",
+        "bbox": [
+          549,
+          497,
+          868,
+          603
+        ],
+        "method": "blue_model_ocr_review",
+        "scores": [
+          0.9969,
+          0.9997,
+          0.9999,
+          0.9995,
+          0.6973,
+          0.997,
+          0.8286
+        ],
+        "reason": null,
+        "ocr": {
+          "selected_province": {
+            "character": "湘",
+            "score": 0.9116
+          },
+          "latin_ocr_normalized": "H57M83",
+          "latin_ocr_ms": 156
+        }
+      }
+    },
+    {
+      "image": "ChatGPT 图像 2026年11月28日 10_35_37.png",
+      "size": [
+        640,
+        480
+      ],
+      "visual_reference": "湘H57M83",
+      "before": {
+        "plate": null,
+        "candidate": "湘H57?85",
+        "bbox": [
+          244,
+          221,
+          383,
+          266
+        ],
+        "method": "seven_glyphs",
+        "scores": [
+          0.9968,
+          0.9997,
+          1.0,
+          0.9991,
+          0.8483,
+          0.9993,
+          0.7524
+        ],
+        "reason": "字符位置或置信度未通过"
+      },
+      "after": {
+        "plate": "湘H57M83",
+        "candidate": "湘H57?85",
+        "bbox": [
+          244,
+          221,
+          383,
+          266
+        ],
+        "method": "blue_model_ocr_review",
+        "scores": [
+          0.9968,
+          0.9997,
+          1.0,
+          0.9991,
+          0.8483,
+          0.9993,
+          0.7524
+        ],
+        "reason": null,
+        "ocr": {
+          "selected_province": {
+            "character": "湘",
+            "score": 0.8789
+          },
+          "latin_ocr_normalized": "H57M83",
+          "latin_ocr_ms": 116
+        }
+      }
+    }
+  ],
+  "nov27_originals": [
+    {
+      "run": "20261127_131331",
+      "slot": 1,
+      "before": [
+        "鲁Q38M77",
+        "鲁Q38M77",
+        "鲁Q38M77",
+        "鲁Q38M77",
+        "鲁Q38M77"
+      ],
+      "after": [
+        "鲁Q38M77",
+        "鲁Q38M77",
+        "鲁Q38M77",
+        "鲁Q38M77",
+        "鲁Q38M77"
+      ]
+    },
+    {
+      "run": "20261127_131331",
+      "slot": 2,
+      "before": [
+        "鲁V8V991",
+        "鲁V8V991",
+        "鲁V8V991",
+        "鲁V8V991",
+        "鲁V8V991"
+      ],
+      "after": [
+        "鲁V8V991",
+        "鲁V8V991",
+        "鲁V8V991",
+        "鲁V8V991",
+        "鲁V8V991"
+      ]
+    },
+    {
+      "run": "20261127_131331",
+      "slot": 3,
+      "before": [
+        "琼N574J4",
+        "琼N574J4",
+        "琼N574J4",
+        "琼N574J4",
+        "琼N574J4"
+      ],
+      "after": [
+        "琼N374J4",
+        "琼N374J4",
+        "琼N374J4",
+        "琼N374J4",
+        "琼N374J4"
+      ]
+    },
+    {
+      "run": "20261127_182500",
+      "slot": 1,
+      "before": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "after": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "run": "20261127_182500",
+      "slot": 2,
+      "before": [
+        "甘U2492K",
+        "甘U2492K",
+        "甘U2492K",
+        "甘U2492K",
+        "甘U2492K"
+      ],
+      "after": [
+        "甘U2492K",
+        "甘U2492K",
+        "甘U2492K",
+        "甘U2492K",
+        "甘U2492K"
+      ]
+    },
+    {
+      "run": "20261127_182500",
+      "slot": 3,
+      "before": [
+        "甘B29K1Z",
+        "甘B29K1Z",
+        "甘B29K1Z",
+        "甘B29K1Z",
+        "甘B29K1Z"
+      ],
+      "after": [
+        "甘B29K1Z",
+        "甘B29K1Z",
+        "甘B29K1Z",
+        "甘B29K1Z",
+        "甘B29K1Z"
+      ]
+    }
+  ]
+}

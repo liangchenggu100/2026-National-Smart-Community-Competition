@@ -1,0 +1,14 @@
+{
+  "aligned_at": "2026-11-15T18:17:30.247344",
+  "alignment_report": "/home/mowen/newznzc_ws/other/maps/community_20261115_181023_aligned_bjgzhcz_/alignment.json",
+  "map_image": "/home/mowen/newznzc_ws/other/maps/community_20261115_181023_aligned_bjgzhcz_/map.pgm",
+  "map_yaml": "/home/mowen/newznzc_ws/other/maps/community_20261115_181023_aligned_bjgzhcz_/map.yaml",
+  "pose_source": null,
+  "pose_status": "pending_localization",
+  "previous_map_backup": "/home/mowen/newznzc_ws/backups/before_map_switch_rxtt_ksp.tar.gz",
+  "raw_map_yaml": "/home/mowen/newznzc_ws/other/maps/community_20261115_181023__xOOuJ/map.yaml",
+  "reference_map_yaml": "/home/mowen/newznzc_ws/other/maps/community_20261114_205847_g93sCp/map.yaml",
+  "routes_need_revalidation": true,
+  "saved_at": "2026-11-15T18:10:23.694670",
+  "start_pose_yaml": null
+}

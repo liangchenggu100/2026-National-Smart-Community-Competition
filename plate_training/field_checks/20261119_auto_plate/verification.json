@@ -1,0 +1,870 @@
+{
+  "scope": "offline_saved_images_not_independent_random_plate_test",
+  "province_model": "/home/mowen/newznzc_ws/plate_training/models/province_plate/20261119_narrow_v3/province.torchscript.pt",
+  "old_province_model": "/home/mowen/newznzc_ws/plate_training/models/province_synth/20261118_hk_mac_tw/province.torchscript.pt",
+  "real_province_plate_images_used_for_training": 0,
+  "model_comparison": {
+    "heldout_serif_plate_style": {
+      "previous": {
+        "correct": 567,
+        "total": 680
+      },
+      "candidate": {
+        "correct": 670,
+        "total": 680
+      }
+    },
+    "heldout_droid_plate_style": {
+      "previous": {
+        "correct": 613,
+        "total": 680
+      },
+      "candidate": {
+        "correct": 677,
+        "total": 680
+      }
+    }
+  },
+  "known_prop_scope": "ten adjacent frames of one user test plate; prefix outside 34 classes",
+  "known_prop_images": 10,
+  "known_prop_auto_box_iou_at_least_0_5": 10,
+  "known_prop_min_box_iou": 0.9007,
+  "known_prop_ocr_suffix_correct": 10,
+  "known_prop_rejected_without_fallback": 10,
+  "known_prop_results": [
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/07_车辆车牌/1号车位/20261118_190117_vrzsozfd/images/00001_20261118_190127_020496.png",
+      "source_sha256": "c1281ee8ce80530372b77f2961e9cc67e7dbd407643cbaae2d88eb22ab6079bf",
+      "manual_box_for_evaluation": [
+        155,
+        270,
+        276,
+        318
+      ],
+      "automatic_box": [
+        154,
+        267,
+        278,
+        319
+      ],
+      "box_iou": 0.9007,
+      "ocr_suffix_matches_user_test_prop": true,
+      "first_character_outside_competition_charset": true,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/07_车辆车牌/1号车位/20261118_190117_vrzsozfd/images/00002_20261118_190133_130213.png",
+      "source_sha256": "c4664f464516a07d4fed733188c2125e9d10deb764e3f22e515e403d92e7f011",
+      "manual_box_for_evaluation": [
+        175,
+        266,
+        305,
+        319
+      ],
+      "automatic_box": [
+        174,
+        265,
+        306,
+        320
+      ],
+      "box_iou": 0.949,
+      "ocr_suffix_matches_user_test_prop": true,
+      "first_character_outside_competition_charset": true,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/07_车辆车牌/1号车位/20261118_190117_vrzsozfd/images/00003_20261118_190137_884821.png",
+      "source_sha256": "ee9e73d612b8ce8f0d280f4984e5327a311475278e1076115f9e4cbd0bdc9f8b",
+      "manual_box_for_evaluation": [
+        251,
+        258,
+        392,
+        316
+      ],
+      "automatic_box": [
+        249,
+        256,
+        394,
+        318
+      ],
+      "box_iou": 0.9097,
+      "ocr_suffix_matches_user_test_prop": true,
+      "first_character_outside_competition_charset": true,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/07_车辆车牌/1号车位/20261118_190117_vrzsozfd/images/00004_20261118_190141_084584.png",
+      "source_sha256": "d12cafe1a3e0150474423facf87f9b3b816b058089d151510af146a5f894c850",
+      "manual_box_for_evaluation": [
+        197,
+        268,
+        327,
+        321
+      ],
+      "automatic_box": [
+        197,
+        269,
+        329,
+        323
+      ],
+      "box_iou": 0.9314,
+      "ocr_suffix_matches_user_test_prop": true,
+      "first_character_outside_competition_charset": true,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/07_车辆车牌/1号车位/20261118_190117_vrzsozfd/images/00005_20261118_190146_151117.png",
+      "source_sha256": "2a4f9facc82ba29bb56b202f8eceb8c8f56def6166a5ec0bbce74c215b8094f4",
+      "manual_box_for_evaluation": [
+        159,
+        274,
+        287,
+        327
+      ],
+      "automatic_box": [
+        159,
+        273,
+        287,
+        326
+      ],
+      "box_iou": 0.963,
+      "ocr_suffix_matches_user_test_prop": true,
+      "first_character_outside_competition_charset": true,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/07_车辆车牌/1号车位/20261118_190117_vrzsozfd/images/00006_20261118_190149_821892.png",
+      "source_sha256": "ab65adf28cf02bdc42c273028805f79cbffd01669886388c37531901fc5a847e",
+      "manual_box_for_evaluation": [
+        264,
+        272,
+        374,
+        319
+      ],
+      "automatic_box": [
+        263,
+        270,
+        376,
+        319
+      ],
+      "box_iou": 0.9337,
+      "ocr_suffix_matches_user_test_prop": true,
+      "first_character_outside_competition_charset": true,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/07_车辆车牌/1号车位/20261118_190117_vrzsozfd/images/00007_20261118_190152_817129.png",
+      "source_sha256": "ba2d941e857c35ba29deefd43e5522fb2058b9ee6afba23a1ecff44518898aea",
+      "manual_box_for_evaluation": [
+        276,
+        275,
+        378,
+        318
+      ],
+      "automatic_box": [
+        276,
+        273,
+        379,
+        316
+      ],
+      "box_iou": 0.9027,
+      "ocr_suffix_matches_user_test_prop": true,
+      "first_character_outside_competition_charset": true,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/07_车辆车牌/1号车位/20261118_190117_vrzsozfd/images/00008_20261118_190156_148574.png",
+      "source_sha256": "1917c41ff6563241fc5d00160a18d42e592f8e4f20653359413ffd016c432236",
+      "manual_box_for_evaluation": [
+        255,
+        278,
+        352,
+        316
+      ],
+      "automatic_box": [
+        255,
+        276,
+        350,
+        316
+      ],
+      "box_iou": 0.9314,
+      "ocr_suffix_matches_user_test_prop": true,
+      "first_character_outside_competition_charset": true,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/07_车辆车牌/1号车位/20261118_190117_vrzsozfd/images/00009_20261118_190159_883949.png",
+      "source_sha256": "7d2b42a58946ab3f905361b97c9f95d71f4f64850c13a2eb36bc0d7969688020",
+      "manual_box_for_evaluation": [
+        289,
+        254,
+        428,
+        315
+      ],
+      "automatic_box": [
+        288,
+        254,
+        429,
+        314
+      ],
+      "box_iou": 0.9699,
+      "ocr_suffix_matches_user_test_prop": true,
+      "first_character_outside_competition_charset": true,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/07_车辆车牌/1号车位/20261118_190117_vrzsozfd/images/00010_20261118_190201_836275.png",
+      "source_sha256": "54707ef8d182af741bf5ee26ec7e251b4a546feb93bfd420b57580901b8d1853",
+      "manual_box_for_evaluation": [
+        297,
+        255,
+        449,
+        317
+      ],
+      "automatic_box": [
+        294,
+        252,
+        450,
+        316
+      ],
+      "box_iou": 0.9148,
+      "ocr_suffix_matches_user_test_prop": true,
+      "first_character_outside_competition_charset": true,
+      "final_plate": null
+    }
+  ],
+  "new_blue_plate": {
+    "source": "/home/mowen/newznzc_ws/plate_training/checks/20261119_150654_mz8mpnfs/camera_original.png",
+    "source_sha256": "a8b316ac6d74e0e0612d1da75fc06a9a1580ada778bb5972d7fd27bb3bec46ac",
+    "automatic_box": [
+      255,
+      239,
+      394,
+      300
+    ],
+    "detector_score": 4.2501,
+    "output": "沪BP7316",
+    "province_top3": [
+      {
+        "character": "沪",
+        "score": 0.7407
+      },
+      {
+        "character": "湘",
+        "score": 0.0729
+      },
+      {
+        "character": "川",
+        "score": 0.0459
+      }
+    ],
+    "ocr_suffix": "BP7316",
+    "user_confirmed_truth": null
+  },
+  "no_plate_frames": 120,
+  "no_plate_candidate_boxes": 38,
+  "no_plate_final_outputs": 0,
+  "no_plate_results": [
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第2部分/20261113_192910_pdg3ude0/images/00001_20261113_193120_724001.png",
+      "candidate_box": false,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第2部分/20261113_192910_pdg3ude0/images/00002_20261113_193144_456553.png",
+      "candidate_box": false,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第2部分/20261113_192910_pdg3ude0/images/00003_20261113_193148_566799.png",
+      "candidate_box": false,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第2部分/20261113_192910_pdg3ude0/images/00004_20261113_193324_568753.png",
+      "candidate_box": false,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第2部分/20261113_192910_pdg3ude0/images/00005_20261113_193352_169379.png",
+      "candidate_box": false,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第2部分/20261113_192910_pdg3ude0/images/00006_20261113_193408_695243.png",
+      "candidate_box": false,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第2部分/20261113_192910_pdg3ude0/images/00007_20261113_193432_261054.png",
+      "candidate_box": false,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第2部分/20261113_192910_pdg3ude0/images/00008_20261113_193543_017233.png",
+      "candidate_box": false,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第2部分/20261113_192910_pdg3ude0/images/00009_20261113_193552_473837.png",
+      "candidate_box": false,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第2部分/20261113_192910_pdg3ude0/images/00010_20261113_193711_915410.png",
+      "candidate_box": false,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第2部分/20261113_192910_pdg3ude0/images/00011_20261113_193726_118630.png",
+      "candidate_box": false,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第2部分/20261113_192910_pdg3ude0/images/00012_20261113_193741_571578.png",
+      "candidate_box": false,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第2部分/20261113_192910_pdg3ude0/images/00013_20261113_193810_620920.png",
+      "candidate_box": false,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第2部分/20261113_192910_pdg3ude0/images/00014_20261113_193815_868777.png",
+      "candidate_box": false,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第2部分/20261113_192910_pdg3ude0/images/00015_20261113_193822_065189.png",
+      "candidate_box": false,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第2部分/20261113_192910_pdg3ude0/images/00016_20261113_193824_789686.png",
+      "candidate_box": false,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第2部分/20261113_192910_pdg3ude0/images/00017_20261113_193828_965632.png",
+      "candidate_box": false,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第2部分/20261113_192910_pdg3ude0/images/00018_20261113_193831_793477.png",
+      "candidate_box": false,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第2部分/20261113_192910_pdg3ude0/images/00019_20261113_193835_193914.png",
+      "candidate_box": false,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/01_人偶数量/A街区/第2部分/20261113_192910_pdg3ude0/images/00020_20261113_193840_373276.png",
+      "candidate_box": false,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_153713_4p6vye4c/images/00001_20261116_154106_111851.png",
+      "candidate_box": true,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_153713_4p6vye4c/images/00002_20261116_154112_839674.png",
+      "candidate_box": false,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_153713_4p6vye4c/images/00003_20261116_154117_436496.png",
+      "candidate_box": true,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_153713_4p6vye4c/images/00004_20261116_154159_487314.png",
+      "candidate_box": true,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_153713_4p6vye4c/images/00005_20261116_154207_054702.png",
+      "candidate_box": true,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_153713_4p6vye4c/images/00006_20261116_154305_942773.png",
+      "candidate_box": true,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_153713_4p6vye4c/images/00007_20261116_154311_281585.png",
+      "candidate_box": true,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_153713_4p6vye4c/images/00008_20261116_154317_119086.png",
+      "candidate_box": false,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_153713_4p6vye4c/images/00009_20261116_154331_355537.png",
+      "candidate_box": false,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_153713_4p6vye4c/images/00010_20261116_154336_354933.png",
+      "candidate_box": true,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_153713_4p6vye4c/images/00011_20261116_154415_970728.png",
+      "candidate_box": false,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_153713_4p6vye4c/images/00012_20261116_154438_364353.png",
+      "candidate_box": false,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_153713_4p6vye4c/images/00013_20261116_154456_875660.png",
+      "candidate_box": false,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_153713_4p6vye4c/images/00014_20261116_154503_063350.png",
+      "candidate_box": false,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_153713_4p6vye4c/images/00015_20261116_154524_357924.png",
+      "candidate_box": false,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_153713_4p6vye4c/images/00016_20261116_154529_485199.png",
+      "candidate_box": false,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_153713_4p6vye4c/images/00017_20261116_154533_360201.png",
+      "candidate_box": false,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_153713_4p6vye4c/images/00018_20261116_154557_964110.png",
+      "candidate_box": false,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_153713_4p6vye4c/images/00019_20261116_154602_746511.png",
+      "candidate_box": true,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_153713_4p6vye4c/images/00020_20261116_154603_292783.png",
+      "candidate_box": true,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/仪表全景/20261116_125949_31pctued/images/00001_20261116_130132_171584.png",
+      "candidate_box": false,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/仪表全景/20261116_125949_31pctued/images/00002_20261116_130145_070301.png",
+      "candidate_box": false,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/仪表全景/20261116_125949_31pctued/images/00003_20261116_130227_660265.png",
+      "candidate_box": false,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/仪表全景/20261116_125949_31pctued/images/00004_20261116_130235_047582.png",
+      "candidate_box": false,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/仪表全景/20261116_125949_31pctued/images/00005_20261116_130302_077453.png",
+      "candidate_box": false,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/仪表全景/20261116_125949_31pctued/images/00006_20261116_130314_287649.png",
+      "candidate_box": false,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/仪表全景/20261116_125949_31pctued/images/00007_20261116_130322_305166.png",
+      "candidate_box": false,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/仪表全景/20261116_125949_31pctued/images/00008_20261116_130330_396894.png",
+      "candidate_box": false,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/仪表全景/20261116_125949_31pctued/images/00009_20261116_130338_290108.png",
+      "candidate_box": false,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/仪表全景/20261116_125949_31pctued/images/00010_20261116_130345_558841.png",
+      "candidate_box": true,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/仪表全景/20261116_125949_31pctued/images/00011_20261116_130448_305748.png",
+      "candidate_box": false,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/仪表全景/20261116_125949_31pctued/images/00012_20261116_130510_037044.png",
+      "candidate_box": true,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/仪表全景/20261116_125949_31pctued/images/00013_20261116_130518_045496.png",
+      "candidate_box": false,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/仪表全景/20261116_125949_31pctued/images/00014_20261116_130527_351296.png",
+      "candidate_box": false,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/仪表全景/20261116_125949_31pctued/images/00015_20261116_130534_778671.png",
+      "candidate_box": false,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/仪表全景/20261116_125949_31pctued/images/00016_20261116_130550_035074.png",
+      "candidate_box": true,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/仪表全景/20261116_125949_31pctued/images/00017_20261116_130612_107480.png",
+      "candidate_box": false,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/仪表全景/20261116_125949_31pctued/images/00018_20261116_130621_767493.png",
+      "candidate_box": false,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/湿度表/20261116_131312_nr1r23xe/images/00001_20261116_131450_227807.png",
+      "candidate_box": false,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/湿度表/20261116_131312_nr1r23xe/images/00002_20261116_131543_432457.png",
+      "candidate_box": false,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261116_151640_m7xqcgb1/images/00001_20261116_151754_366337.png",
+      "candidate_box": true,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261116_151640_m7xqcgb1/images/00002_20261116_151835_595338.png",
+      "candidate_box": true,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261116_151640_m7xqcgb1/images/00003_20261116_151850_194582.png",
+      "candidate_box": true,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261116_151640_m7xqcgb1/images/00004_20261116_151912_930059.png",
+      "candidate_box": true,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261116_151640_m7xqcgb1/images/00005_20261116_151921_572517.png",
+      "candidate_box": true,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261116_151640_m7xqcgb1/images/00006_20261116_151936_169958.png",
+      "candidate_box": true,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261116_151640_m7xqcgb1/images/00007_20261116_151939_226095.png",
+      "candidate_box": true,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261116_151640_m7xqcgb1/images/00008_20261116_151943_324448.png",
+      "candidate_box": true,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261116_151640_m7xqcgb1/images/00009_20261116_151959_174107.png",
+      "candidate_box": false,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261116_151640_m7xqcgb1/images/00010_20261116_152004_098092.png",
+      "candidate_box": false,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261116_151640_m7xqcgb1/images/00011_20261116_152006_559347.png",
+      "candidate_box": true,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261116_151640_m7xqcgb1/images/00012_20261116_152018_156913.png",
+      "candidate_box": true,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261116_151640_m7xqcgb1/images/00013_20261116_152022_865105.png",
+      "candidate_box": false,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261116_151640_m7xqcgb1/images/00014_20261116_152028_881485.png",
+      "candidate_box": false,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261116_151640_m7xqcgb1/images/00015_20261116_152041_635609.png",
+      "candidate_box": true,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261116_151640_m7xqcgb1/images/00016_20261116_152052_890843.png",
+      "candidate_box": true,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261116_151640_m7xqcgb1/images/00017_20261116_152102_787357.png",
+      "candidate_box": true,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261116_151640_m7xqcgb1/images/00018_20261116_152105_967732.png",
+      "candidate_box": false,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261116_151640_m7xqcgb1/images/00019_20261116_152109_994885.png",
+      "candidate_box": true,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261116_151640_m7xqcgb1/images/00020_20261116_152113_763098.png",
+      "candidate_box": false,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/street_A/20261112_203004_flkuiedj/images/00001_20261112_203106_434872.png",
+      "candidate_box": true,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/street_A/20261112_203004_flkuiedj/images/00002_20261112_203108_600866.png",
+      "candidate_box": true,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/street_A/20261112_203453_esl_xn7s/images/00001_20261112_203456_954434.png",
+      "candidate_box": true,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/street_A/20261112_203453_esl_xn7s/images/00002_20261112_203457_490837.png",
+      "candidate_box": true,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/street_A/20261112_203453_esl_xn7s/images/00003_20261112_203458_738693.png",
+      "candidate_box": true,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/street_A/20261112_203453_esl_xn7s/images/00004_20261112_203459_207772.png",
+      "candidate_box": true,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/street_A/20261112_203453_esl_xn7s/images/00005_20261112_203459_673149.png",
+      "candidate_box": true,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/street_A/20261112_203453_esl_xn7s/images/00006_20261112_203459_883096.png",
+      "candidate_box": true,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/street_A/20261112_203453_esl_xn7s/images/00007_20261112_203516_267449.png",
+      "candidate_box": false,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/street_A/20261112_203453_esl_xn7s/images/00008_20261112_203516_745373.png",
+      "candidate_box": true,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/street_A/20261112_203453_esl_xn7s/images/00009_20261112_203547_065449.png",
+      "candidate_box": false,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/street_A/20261112_203453_esl_xn7s/images/00010_20261112_203548_601021.png",
+      "candidate_box": false,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/street_A/20261112_203453_esl_xn7s/images/00011_20261112_203550_096815.png",
+      "candidate_box": false,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/street_A/20261112_203453_esl_xn7s/images/00012_20261112_203553_431157.png",
+      "candidate_box": false,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/street_A/20261112_203453_esl_xn7s/images/00013_20261112_203609_882608.png",
+      "candidate_box": true,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/street_A/20261112_203453_esl_xn7s/images/00014_20261112_203610_450012.png",
+      "candidate_box": true,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/street_A/20261112_203453_esl_xn7s/images/00015_20261112_203611_204076.png",
+      "candidate_box": false,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/street_A/20261112_203453_esl_xn7s/images/00016_20261112_203626_753248.png",
+      "candidate_box": false,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/street_A/20261112_203453_esl_xn7s/images/00017_20261112_203627_258492.png",
+      "candidate_box": false,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/street_A/20261112_203453_esl_xn7s/images/00018_20261112_203648_193234.png",
+      "candidate_box": false,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/trash/20261112_134858_xntau4mp/images/00001_20261112_135141_202509.png",
+      "candidate_box": false,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/trash/20261112_134858_xntau4mp/images/00002_20261112_135244_990326.png",
+      "candidate_box": false,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/trash/20261112_134858_xntau4mp/images/00003_20261112_135520_555303.png",
+      "candidate_box": false,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/trash/20261112_134858_xntau4mp/images/00004_20261112_135530_249572.png",
+      "candidate_box": false,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/trash/20261112_134858_xntau4mp/images/00005_20261112_135548_090252.png",
+      "candidate_box": false,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/trash/20261112_134858_xntau4mp/images/00006_20261112_135603_983339.png",
+      "candidate_box": false,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/trash/20261112_134858_xntau4mp/images/00007_20261112_135618_688313.png",
+      "candidate_box": false,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/trash/20261112_134858_xntau4mp/images/00008_20261112_135626_227685.png",
+      "candidate_box": false,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/trash/20261112_134858_xntau4mp/images/00009_20261112_135641_405995.png",
+      "candidate_box": false,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/trash/20261112_134858_xntau4mp/images/00010_20261112_135646_521745.png",
+      "candidate_box": false,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/trash/20261112_134858_xntau4mp/images/00011_20261112_135654_805334.png",
+      "candidate_box": false,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/trash/20261112_134858_xntau4mp/images/00012_20261112_135706_793227.png",
+      "candidate_box": false,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/trash/20261112_134858_xntau4mp/images/00013_20261112_135719_269537.png",
+      "candidate_box": false,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/trash/20261112_134858_xntau4mp/images/00014_20261112_135729_506609.png",
+      "candidate_box": false,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/trash/20261112_134858_xntau4mp/images/00015_20261112_135735_938011.png",
+      "candidate_box": false,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/trash/20261112_134858_xntau4mp/images/00016_20261112_135801_208974.png",
+      "candidate_box": false,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/trash/20261112_134858_xntau4mp/images/00017_20261112_135808_108858.png",
+      "candidate_box": false,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/trash/20261112_134858_xntau4mp/images/00018_20261112_135841_004886.png",
+      "candidate_box": false,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/trash/20261112_141619_m5x6w92v/images/00001_20261112_141726_699495.png",
+      "candidate_box": true,
+      "final_plate": null
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/trash/20261112_141619_m5x6w92v/images/00002_20261112_141747_151739.png",
+      "candidate_box": false,
+      "final_plate": null
+    }
+  ],
+  "independent_real_plate_accuracy": null
+}

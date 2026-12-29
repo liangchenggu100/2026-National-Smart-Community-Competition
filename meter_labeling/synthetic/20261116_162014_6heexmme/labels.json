@@ -1,0 +1,3535 @@
+{
+  "schema_version": 1,
+  "synthetic": true,
+  "status": "supplemental_synthetic",
+  "ready_for_training": false,
+  "independent_evaluation": false,
+  "limitations": [
+    "Repaired dial texture is synthetic and may show seams.",
+    "Numeric labels are target printed ticks; real reading accuracy is not established.",
+    "All derivatives and the source must remain in one split group."
+  ],
+  "source_image": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/湿度表/20261116_131312_nr1r23xe/images/00008_20261116_131945_057710.png",
+  "source_sha256": "cb666a3d891d2ee5d24b669db2f995a3b24652e4eb3d9666071587717ef519e5",
+  "source_group": "source_sha256:cb666a3d891d2ee5d24b669db2f995a3b24652e4eb3d9666071587717ef519e5",
+  "scale_method": "individual_manually_located_printed_ticks_no_angle_interpolation",
+  "repair_method": "local_exemplar_patch_11px_original_only",
+  "all_ticks_reviewed": false,
+  "pointer_mask_classes": {
+    "1": "temperature",
+    "2": "humidity"
+  },
+  "images": [
+    {
+      "image": "images/00001.png",
+      "pointer_mask": "pointer_masks/00001.png",
+      "sha256": "46029620e6d758bad39e2aeb438e2d81e10e796f483134041b26ebaa446fa186",
+      "synthetic": true,
+      "source_group": "source_sha256:cb666a3d891d2ee5d24b669db2f995a3b24652e4eb3d9666071587717ef519e5",
+      "gauges": {
+        "temperature": {
+          "value": -30,
+          "unit": "℃",
+          "center_px": [
+            336.0,
+            264.0
+          ],
+          "tip_px": [
+            231.4026919185313,
+            342.20359482726633
+          ],
+          "tail_px": [
+            346.4116649803023,
+            256.21557758482066
+          ],
+          "scale_point_px": [
+            229.0,
+            344.0
+          ],
+          "angle_deg_image_clockwise": 143.21587441510312,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            231,
+            254,
+            349,
+            344
+          ]
+        },
+        "humidity": {
+          "value": 0,
+          "unit": "%RH",
+          "center_px": [
+            344.0,
+            356.0
+          ],
+          "tip_px": [
+            390.767853865413,
+            314.00437612085364
+          ],
+          "tail_px": [
+            336.55951288471,
+            362.6812537361788
+          ],
+          "scale_point_px": [
+            393.0,
+            312.0
+          ],
+          "angle_deg_image_clockwise": 318.07745539942437,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            335,
+            314,
+            392,
+            366
+          ]
+        }
+      }
+    },
+    {
+      "image": "images/00002.png",
+      "pointer_mask": "pointer_masks/00002.png",
+      "sha256": "25bfe22392756f1bb15cb0d5ace94b6e37ff77044bc0dc7796365af3467b7642",
+      "synthetic": true,
+      "source_group": "source_sha256:cb666a3d891d2ee5d24b669db2f995a3b24652e4eb3d9666071587717ef519e5",
+      "gauges": {
+        "temperature": {
+          "value": -30,
+          "unit": "℃",
+          "center_px": [
+            336.0,
+            264.0
+          ],
+          "tip_px": [
+            231.4026919185313,
+            342.20359482726633
+          ],
+          "tail_px": [
+            346.4116649803023,
+            256.21557758482066
+          ],
+          "scale_point_px": [
+            229.0,
+            344.0
+          ],
+          "angle_deg_image_clockwise": 143.21587441510312,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            231,
+            254,
+            349,
+            344
+          ]
+        },
+        "humidity": {
+          "value": 20,
+          "unit": "%RH",
+          "center_px": [
+            344.0,
+            356.0
+          ],
+          "tip_px": [
+            403.06384915082344,
+            368.38435546710815
+          ],
+          "tail_px": [
+            334.21283050274474,
+            353.9478515570271
+          ],
+          "scale_point_px": [
+            406.0,
+            369.0
+          ],
+          "angle_deg_image_clockwise": 11.842076115327767,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            334,
+            351,
+            404,
+            370
+          ]
+        }
+      }
+    },
+    {
+      "image": "images/00003.png",
+      "pointer_mask": "pointer_masks/00003.png",
+      "sha256": "79d0a05fdb2057a2dd8dab9870124523e72ca282f0fb25cd62495e17c0a784b3",
+      "synthetic": true,
+      "source_group": "source_sha256:cb666a3d891d2ee5d24b669db2f995a3b24652e4eb3d9666071587717ef519e5",
+      "gauges": {
+        "temperature": {
+          "value": -30,
+          "unit": "℃",
+          "center_px": [
+            336.0,
+            264.0
+          ],
+          "tip_px": [
+            231.4026919185313,
+            342.20359482726633
+          ],
+          "tail_px": [
+            346.4116649803023,
+            256.21557758482066
+          ],
+          "scale_point_px": [
+            229.0,
+            344.0
+          ],
+          "angle_deg_image_clockwise": 143.21587441510312,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            231,
+            254,
+            349,
+            344
+          ]
+        },
+        "humidity": {
+          "value": 40,
+          "unit": "%RH",
+          "center_px": [
+            344.0,
+            356.0
+          ],
+          "tip_px": [
+            365.92619196510265,
+            413.19876164809386
+          ],
+          "tail_px": [
+            340.42063988367545,
+            346.6625388269795
+          ],
+          "scale_point_px": [
+            367.0,
+            416.0
+          ],
+          "angle_deg_image_clockwise": 69.0265065786792,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            338,
+            346,
+            367,
+            414
+          ]
+        }
+      }
+    },
+    {
+      "image": "images/00004.png",
+      "pointer_mask": "pointer_masks/00004.png",
+      "sha256": "b663d3a06f9499cf796eedbd35ce2ec32463a1fec2260da7d3826908cb4e5a4a",
+      "synthetic": true,
+      "source_group": "source_sha256:cb666a3d891d2ee5d24b669db2f995a3b24652e4eb3d9666071587717ef519e5",
+      "gauges": {
+        "temperature": {
+          "value": -30,
+          "unit": "℃",
+          "center_px": [
+            336.0,
+            264.0
+          ],
+          "tip_px": [
+            231.4026919185313,
+            342.20359482726633
+          ],
+          "tail_px": [
+            346.4116649803023,
+            256.21557758482066
+          ],
+          "scale_point_px": [
+            229.0,
+            344.0
+          ],
+          "angle_deg_image_clockwise": 143.21587441510312,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            231,
+            254,
+            349,
+            344
+          ]
+        },
+        "humidity": {
+          "value": 60,
+          "unit": "%RH",
+          "center_px": [
+            344.0,
+            356.0
+          ],
+          "tip_px": [
+            306.9157174087919,
+            400.6913149176097
+          ],
+          "tail_px": [
+            350.3857246959731,
+            348.30438305869905
+          ],
+          "scale_point_px": [
+            305.0,
+            403.0
+          ],
+          "angle_deg_image_clockwise": 129.68545433005525,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            307,
+            347,
+            353,
+            402
+          ]
+        }
+      }
+    },
+    {
+      "image": "images/00005.png",
+      "pointer_mask": "pointer_masks/00005.png",
+      "sha256": "f046cf6d4827027ddf298a795abb536cc2e74a7115204942996c589b8686d941",
+      "synthetic": true,
+      "source_group": "source_sha256:cb666a3d891d2ee5d24b669db2f995a3b24652e4eb3d9666071587717ef519e5",
+      "gauges": {
+        "temperature": {
+          "value": -30,
+          "unit": "℃",
+          "center_px": [
+            336.0,
+            264.0
+          ],
+          "tip_px": [
+            231.4026919185313,
+            342.20359482726633
+          ],
+          "tail_px": [
+            346.4116649803023,
+            256.21557758482066
+          ],
+          "scale_point_px": [
+            229.0,
+            344.0
+          ],
+          "angle_deg_image_clockwise": 143.21587441510312,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            231,
+            254,
+            349,
+            344
+          ]
+        },
+        "humidity": {
+          "value": 80,
+          "unit": "%RH",
+          "center_px": [
+            344.0,
+            356.0
+          ],
+          "tip_px": [
+            283.990596177729,
+            351.23734890299437
+          ],
+          "tail_px": [
+            353.96865392576336,
+            356.79116300998123
+          ],
+          "scale_point_px": [
+            281.0,
+            351.0
+          ],
+          "angle_deg_image_clockwise": 184.53777250790662,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            284,
+            351,
+            355,
+            362
+          ]
+        }
+      }
+    },
+    {
+      "image": "images/00006.png",
+      "pointer_mask": "pointer_masks/00006.png",
+      "sha256": "bbc8d1c2ec3a39fa72fc0b287e0c1deae7e089814c4309dcf55f3190f79c4746",
+      "synthetic": true,
+      "source_group": "source_sha256:cb666a3d891d2ee5d24b669db2f995a3b24652e4eb3d9666071587717ef519e5",
+      "gauges": {
+        "temperature": {
+          "value": -30,
+          "unit": "℃",
+          "center_px": [
+            336.0,
+            264.0
+          ],
+          "tip_px": [
+            231.4026919185313,
+            342.20359482726633
+          ],
+          "tail_px": [
+            346.4116649803023,
+            256.21557758482066
+          ],
+          "scale_point_px": [
+            229.0,
+            344.0
+          ],
+          "angle_deg_image_clockwise": 143.21587441510312,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            231,
+            254,
+            349,
+            344
+          ]
+        },
+        "humidity": {
+          "value": 100,
+          "unit": "%RH",
+          "center_px": [
+            344.0,
+            356.0
+          ],
+          "tip_px": [
+            305.92055319899345,
+            310.3046638387921
+          ],
+          "tail_px": [
+            350.4018439966448,
+            363.6822127959738
+          ],
+          "scale_point_px": [
+            304.0,
+            308.0
+          ],
+          "angle_deg_image_clockwise": 230.1944289077348,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            306,
+            310,
+            353,
+            366
+          ]
+        }
+      }
+    },
+    {
+      "image": "images/00007.png",
+      "pointer_mask": "pointer_masks/00007.png",
+      "sha256": "f4e6a66cc640ec7a0a53e3800d66ecd3bf924000c66cb9aa53892a166954f800",
+      "synthetic": true,
+      "source_group": "source_sha256:cb666a3d891d2ee5d24b669db2f995a3b24652e4eb3d9666071587717ef519e5",
+      "gauges": {
+        "temperature": {
+          "value": -20,
+          "unit": "℃",
+          "center_px": [
+            336.0,
+            264.0
+          ],
+          "tip_px": [
+            207.97787095933018,
+            279.6362905698528
+          ],
+          "tail_px": [
+            348.90410749043076,
+            262.42392580269546
+          ],
+          "scale_point_px": [
+            205.0,
+            280.0
+          ],
+          "angle_deg_image_clockwise": 173.03653147351199,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            208,
+            259,
+            350,
+            281
+          ]
+        },
+        "humidity": {
+          "value": 0,
+          "unit": "%RH",
+          "center_px": [
+            344.0,
+            356.0
+          ],
+          "tip_px": [
+            390.767853865413,
+            314.00437612085364
+          ],
+          "tail_px": [
+            336.55951288471,
+            362.6812537361788
+          ],
+          "scale_point_px": [
+            393.0,
+            312.0
+          ],
+          "angle_deg_image_clockwise": 318.07745539942437,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            335,
+            314,
+            392,
+            366
+          ]
+        }
+      }
+    },
+    {
+      "image": "images/00008.png",
+      "pointer_mask": "pointer_masks/00008.png",
+      "sha256": "2e711a91f10c8387a9a6f705713a28e56309fc0693a3ecda5d4aa0e0e146d197",
+      "synthetic": true,
+      "source_group": "source_sha256:cb666a3d891d2ee5d24b669db2f995a3b24652e4eb3d9666071587717ef519e5",
+      "gauges": {
+        "temperature": {
+          "value": -20,
+          "unit": "℃",
+          "center_px": [
+            336.0,
+            264.0
+          ],
+          "tip_px": [
+            207.97787095933018,
+            279.6362905698528
+          ],
+          "tail_px": [
+            348.90410749043076,
+            262.42392580269546
+          ],
+          "scale_point_px": [
+            205.0,
+            280.0
+          ],
+          "angle_deg_image_clockwise": 173.03653147351199,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            208,
+            259,
+            350,
+            281
+          ]
+        },
+        "humidity": {
+          "value": 20,
+          "unit": "%RH",
+          "center_px": [
+            344.0,
+            356.0
+          ],
+          "tip_px": [
+            403.06384915082344,
+            368.38435546710815
+          ],
+          "tail_px": [
+            334.21283050274474,
+            353.9478515570271
+          ],
+          "scale_point_px": [
+            406.0,
+            369.0
+          ],
+          "angle_deg_image_clockwise": 11.842076115327767,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            334,
+            351,
+            404,
+            370
+          ]
+        }
+      }
+    },
+    {
+      "image": "images/00009.png",
+      "pointer_mask": "pointer_masks/00009.png",
+      "sha256": "1037389d4c9797049ea250af96998362a3c3a088926be99bf65463e720b43214",
+      "synthetic": true,
+      "source_group": "source_sha256:cb666a3d891d2ee5d24b669db2f995a3b24652e4eb3d9666071587717ef519e5",
+      "gauges": {
+        "temperature": {
+          "value": -20,
+          "unit": "℃",
+          "center_px": [
+            336.0,
+            264.0
+          ],
+          "tip_px": [
+            207.97787095933018,
+            279.6362905698528
+          ],
+          "tail_px": [
+            348.90410749043076,
+            262.42392580269546
+          ],
+          "scale_point_px": [
+            205.0,
+            280.0
+          ],
+          "angle_deg_image_clockwise": 173.03653147351199,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            208,
+            259,
+            350,
+            281
+          ]
+        },
+        "humidity": {
+          "value": 40,
+          "unit": "%RH",
+          "center_px": [
+            344.0,
+            356.0
+          ],
+          "tip_px": [
+            365.92619196510265,
+            413.19876164809386
+          ],
+          "tail_px": [
+            340.42063988367545,
+            346.6625388269795
+          ],
+          "scale_point_px": [
+            367.0,
+            416.0
+          ],
+          "angle_deg_image_clockwise": 69.0265065786792,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            338,
+            346,
+            367,
+            414
+          ]
+        }
+      }
+    },
+    {
+      "image": "images/00010.png",
+      "pointer_mask": "pointer_masks/00010.png",
+      "sha256": "5bfa762f8a173b2cf458c53c9d9dc89313fbbe6e9026bf90bbcf77dfc519e665",
+      "synthetic": true,
+      "source_group": "source_sha256:cb666a3d891d2ee5d24b669db2f995a3b24652e4eb3d9666071587717ef519e5",
+      "gauges": {
+        "temperature": {
+          "value": -20,
+          "unit": "℃",
+          "center_px": [
+            336.0,
+            264.0
+          ],
+          "tip_px": [
+            207.97787095933018,
+            279.6362905698528
+          ],
+          "tail_px": [
+            348.90410749043076,
+            262.42392580269546
+          ],
+          "scale_point_px": [
+            205.0,
+            280.0
+          ],
+          "angle_deg_image_clockwise": 173.03653147351199,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            208,
+            259,
+            350,
+            281
+          ]
+        },
+        "humidity": {
+          "value": 60,
+          "unit": "%RH",
+          "center_px": [
+            344.0,
+            356.0
+          ],
+          "tip_px": [
+            306.9157174087919,
+            400.6913149176097
+          ],
+          "tail_px": [
+            350.3857246959731,
+            348.30438305869905
+          ],
+          "scale_point_px": [
+            305.0,
+            403.0
+          ],
+          "angle_deg_image_clockwise": 129.68545433005525,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            307,
+            347,
+            353,
+            402
+          ]
+        }
+      }
+    },
+    {
+      "image": "images/00011.png",
+      "pointer_mask": "pointer_masks/00011.png",
+      "sha256": "2880067ed0fbeb06b8523db5bff96e0e2d5b766ef2d146e2e3acc768e48807a7",
+      "synthetic": true,
+      "source_group": "source_sha256:cb666a3d891d2ee5d24b669db2f995a3b24652e4eb3d9666071587717ef519e5",
+      "gauges": {
+        "temperature": {
+          "value": -20,
+          "unit": "℃",
+          "center_px": [
+            336.0,
+            264.0
+          ],
+          "tip_px": [
+            207.97787095933018,
+            279.6362905698528
+          ],
+          "tail_px": [
+            348.90410749043076,
+            262.42392580269546
+          ],
+          "scale_point_px": [
+            205.0,
+            280.0
+          ],
+          "angle_deg_image_clockwise": 173.03653147351199,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            208,
+            259,
+            350,
+            281
+          ]
+        },
+        "humidity": {
+          "value": 80,
+          "unit": "%RH",
+          "center_px": [
+            344.0,
+            356.0
+          ],
+          "tip_px": [
+            283.990596177729,
+            351.23734890299437
+          ],
+          "tail_px": [
+            353.96865392576336,
+            356.79116300998123
+          ],
+          "scale_point_px": [
+            281.0,
+            351.0
+          ],
+          "angle_deg_image_clockwise": 184.53777250790662,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            284,
+            351,
+            355,
+            362
+          ]
+        }
+      }
+    },
+    {
+      "image": "images/00012.png",
+      "pointer_mask": "pointer_masks/00012.png",
+      "sha256": "bd642a5dcc34a88281df43d1fb2ed7a7a7f3581427d7d714a56c1b2e683a6851",
+      "synthetic": true,
+      "source_group": "source_sha256:cb666a3d891d2ee5d24b669db2f995a3b24652e4eb3d9666071587717ef519e5",
+      "gauges": {
+        "temperature": {
+          "value": -20,
+          "unit": "℃",
+          "center_px": [
+            336.0,
+            264.0
+          ],
+          "tip_px": [
+            207.97787095933018,
+            279.6362905698528
+          ],
+          "tail_px": [
+            348.90410749043076,
+            262.42392580269546
+          ],
+          "scale_point_px": [
+            205.0,
+            280.0
+          ],
+          "angle_deg_image_clockwise": 173.03653147351199,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            208,
+            259,
+            350,
+            281
+          ]
+        },
+        "humidity": {
+          "value": 100,
+          "unit": "%RH",
+          "center_px": [
+            344.0,
+            356.0
+          ],
+          "tip_px": [
+            305.92055319899345,
+            310.3046638387921
+          ],
+          "tail_px": [
+            350.4018439966448,
+            363.6822127959738
+          ],
+          "scale_point_px": [
+            304.0,
+            308.0
+          ],
+          "angle_deg_image_clockwise": 230.1944289077348,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            306,
+            310,
+            353,
+            366
+          ]
+        }
+      }
+    },
+    {
+      "image": "images/00013.png",
+      "pointer_mask": "pointer_masks/00013.png",
+      "sha256": "1228a38d260c3ba1e7e622db70c69a4fdf043186372f76717f6f57fcc2cc5d40",
+      "synthetic": true,
+      "source_group": "source_sha256:cb666a3d891d2ee5d24b669db2f995a3b24652e4eb3d9666071587717ef519e5",
+      "gauges": {
+        "temperature": {
+          "value": -10,
+          "unit": "℃",
+          "center_px": [
+            336.0,
+            264.0
+          ],
+          "tip_px": [
+            218.80123835190614,
+            219.07380803489735
+          ],
+          "tail_px": [
+            348.13869952492666,
+            268.6531681512219
+          ],
+          "scale_point_px": [
+            216.0,
+            218.0
+          ],
+          "angle_deg_image_clockwise": 200.9734934213208,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            219,
+            219,
+            350,
+            273
+          ]
+        },
+        "humidity": {
+          "value": 0,
+          "unit": "%RH",
+          "center_px": [
+            344.0,
+            356.0
+          ],
+          "tip_px": [
+            390.767853865413,
+            314.00437612085364
+          ],
+          "tail_px": [
+            336.55951288471,
+            362.6812537361788
+          ],
+          "scale_point_px": [
+            393.0,
+            312.0
+          ],
+          "angle_deg_image_clockwise": 318.07745539942437,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            335,
+            314,
+            392,
+            366
+          ]
+        }
+      }
+    },
+    {
+      "image": "images/00014.png",
+      "pointer_mask": "pointer_masks/00014.png",
+      "sha256": "c3206a273f74e8a3a5cd4a2d78b7845b67518ad5e71f432d186b95f4e618bef0",
+      "synthetic": true,
+      "source_group": "source_sha256:cb666a3d891d2ee5d24b669db2f995a3b24652e4eb3d9666071587717ef519e5",
+      "gauges": {
+        "temperature": {
+          "value": -10,
+          "unit": "℃",
+          "center_px": [
+            336.0,
+            264.0
+          ],
+          "tip_px": [
+            218.80123835190614,
+            219.07380803489735
+          ],
+          "tail_px": [
+            348.13869952492666,
+            268.6531681512219
+          ],
+          "scale_point_px": [
+            216.0,
+            218.0
+          ],
+          "angle_deg_image_clockwise": 200.9734934213208,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            219,
+            219,
+            350,
+            273
+          ]
+        },
+        "humidity": {
+          "value": 20,
+          "unit": "%RH",
+          "center_px": [
+            344.0,
+            356.0
+          ],
+          "tip_px": [
+            403.06384915082344,
+            368.38435546710815
+          ],
+          "tail_px": [
+            334.21283050274474,
+            353.9478515570271
+          ],
+          "scale_point_px": [
+            406.0,
+            369.0
+          ],
+          "angle_deg_image_clockwise": 11.842076115327767,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            334,
+            351,
+            404,
+            370
+          ]
+        }
+      }
+    },
+    {
+      "image": "images/00015.png",
+      "pointer_mask": "pointer_masks/00015.png",
+      "sha256": "4d70c82427445dedd377157c96725dfe4c72fe70d2ec1d8a9fb9ff66e3de8f9b",
+      "synthetic": true,
+      "source_group": "source_sha256:cb666a3d891d2ee5d24b669db2f995a3b24652e4eb3d9666071587717ef519e5",
+      "gauges": {
+        "temperature": {
+          "value": -10,
+          "unit": "℃",
+          "center_px": [
+            336.0,
+            264.0
+          ],
+          "tip_px": [
+            218.80123835190614,
+            219.07380803489735
+          ],
+          "tail_px": [
+            348.13869952492666,
+            268.6531681512219
+          ],
+          "scale_point_px": [
+            216.0,
+            218.0
+          ],
+          "angle_deg_image_clockwise": 200.9734934213208,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            219,
+            219,
+            350,
+            273
+          ]
+        },
+        "humidity": {
+          "value": 40,
+          "unit": "%RH",
+          "center_px": [
+            344.0,
+            356.0
+          ],
+          "tip_px": [
+            365.92619196510265,
+            413.19876164809386
+          ],
+          "tail_px": [
+            340.42063988367545,
+            346.6625388269795
+          ],
+          "scale_point_px": [
+            367.0,
+            416.0
+          ],
+          "angle_deg_image_clockwise": 69.0265065786792,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            338,
+            346,
+            367,
+            414
+          ]
+        }
+      }
+    },
+    {
+      "image": "images/00016.png",
+      "pointer_mask": "pointer_masks/00016.png",
+      "sha256": "c0a435f911c923d22e46eaf32089ee665764e99115e786377595e0805ad5f2c2",
+      "synthetic": true,
+      "source_group": "source_sha256:cb666a3d891d2ee5d24b669db2f995a3b24652e4eb3d9666071587717ef519e5",
+      "gauges": {
+        "temperature": {
+          "value": -10,
+          "unit": "℃",
+          "center_px": [
+            336.0,
+            264.0
+          ],
+          "tip_px": [
+            218.80123835190614,
+            219.07380803489735
+          ],
+          "tail_px": [
+            348.13869952492666,
+            268.6531681512219
+          ],
+          "scale_point_px": [
+            216.0,
+            218.0
+          ],
+          "angle_deg_image_clockwise": 200.9734934213208,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            219,
+            219,
+            350,
+            273
+          ]
+        },
+        "humidity": {
+          "value": 60,
+          "unit": "%RH",
+          "center_px": [
+            344.0,
+            356.0
+          ],
+          "tip_px": [
+            306.9157174087919,
+            400.6913149176097
+          ],
+          "tail_px": [
+            350.3857246959731,
+            348.30438305869905
+          ],
+          "scale_point_px": [
+            305.0,
+            403.0
+          ],
+          "angle_deg_image_clockwise": 129.68545433005525,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            307,
+            347,
+            353,
+            402
+          ]
+        }
+      }
+    },
+    {
+      "image": "images/00017.png",
+      "pointer_mask": "pointer_masks/00017.png",
+      "sha256": "7fd6b0b5a1e4590d7e653ebaea0e05d2edf200e17500bc37f26c66ecb1916cea",
+      "synthetic": true,
+      "source_group": "source_sha256:cb666a3d891d2ee5d24b669db2f995a3b24652e4eb3d9666071587717ef519e5",
+      "gauges": {
+        "temperature": {
+          "value": -10,
+          "unit": "℃",
+          "center_px": [
+            336.0,
+            264.0
+          ],
+          "tip_px": [
+            218.80123835190614,
+            219.07380803489735
+          ],
+          "tail_px": [
+            348.13869952492666,
+            268.6531681512219
+          ],
+          "scale_point_px": [
+            216.0,
+            218.0
+          ],
+          "angle_deg_image_clockwise": 200.9734934213208,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            219,
+            219,
+            350,
+            273
+          ]
+        },
+        "humidity": {
+          "value": 80,
+          "unit": "%RH",
+          "center_px": [
+            344.0,
+            356.0
+          ],
+          "tip_px": [
+            283.990596177729,
+            351.23734890299437
+          ],
+          "tail_px": [
+            353.96865392576336,
+            356.79116300998123
+          ],
+          "scale_point_px": [
+            281.0,
+            351.0
+          ],
+          "angle_deg_image_clockwise": 184.53777250790662,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            284,
+            351,
+            355,
+            362
+          ]
+        }
+      }
+    },
+    {
+      "image": "images/00018.png",
+      "pointer_mask": "pointer_masks/00018.png",
+      "sha256": "dc424afe7943194080dfcd0b73ec5d10a74c14d0cb6c916c0f3401b62824aa91",
+      "synthetic": true,
+      "source_group": "source_sha256:cb666a3d891d2ee5d24b669db2f995a3b24652e4eb3d9666071587717ef519e5",
+      "gauges": {
+        "temperature": {
+          "value": -10,
+          "unit": "℃",
+          "center_px": [
+            336.0,
+            264.0
+          ],
+          "tip_px": [
+            218.80123835190614,
+            219.07380803489735
+          ],
+          "tail_px": [
+            348.13869952492666,
+            268.6531681512219
+          ],
+          "scale_point_px": [
+            216.0,
+            218.0
+          ],
+          "angle_deg_image_clockwise": 200.9734934213208,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            219,
+            219,
+            350,
+            273
+          ]
+        },
+        "humidity": {
+          "value": 100,
+          "unit": "%RH",
+          "center_px": [
+            344.0,
+            356.0
+          ],
+          "tip_px": [
+            305.92055319899345,
+            310.3046638387921
+          ],
+          "tail_px": [
+            350.4018439966448,
+            363.6822127959738
+          ],
+          "scale_point_px": [
+            304.0,
+            308.0
+          ],
+          "angle_deg_image_clockwise": 230.1944289077348,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            306,
+            310,
+            353,
+            366
+          ]
+        }
+      }
+    },
+    {
+      "image": "images/00019.png",
+      "pointer_mask": "pointer_masks/00019.png",
+      "sha256": "eac858b578ce353287e30ae935166b1b68f2722aa75e11e45fbd4b9f06ac28a9",
+      "synthetic": true,
+      "source_group": "source_sha256:cb666a3d891d2ee5d24b669db2f995a3b24652e4eb3d9666071587717ef519e5",
+      "gauges": {
+        "temperature": {
+          "value": 0,
+          "unit": "℃",
+          "center_px": [
+            336.0,
+            264.0
+          ],
+          "tip_px": [
+            260.7851281723782,
+            162.41108220684853
+          ],
+          "tail_px": [
+            343.735555413639,
+            274.4480228963436
+          ],
+          "scale_point_px": [
+            259.0,
+            160.0
+          ],
+          "angle_deg_image_clockwise": 233.4843221349704,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            260,
+            162,
+            347,
+            277
+          ]
+        },
+        "humidity": {
+          "value": 0,
+          "unit": "%RH",
+          "center_px": [
+            344.0,
+            356.0
+          ],
+          "tip_px": [
+            390.767853865413,
+            314.00437612085364
+          ],
+          "tail_px": [
+            336.55951288471,
+            362.6812537361788
+          ],
+          "scale_point_px": [
+            393.0,
+            312.0
+          ],
+          "angle_deg_image_clockwise": 318.07745539942437,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            335,
+            314,
+            392,
+            366
+          ]
+        }
+      }
+    },
+    {
+      "image": "images/00020.png",
+      "pointer_mask": "pointer_masks/00020.png",
+      "sha256": "ff3522729b407dde7c758bb3eed8793d32155e91668c96518f0b252c964980fe",
+      "synthetic": true,
+      "source_group": "source_sha256:cb666a3d891d2ee5d24b669db2f995a3b24652e4eb3d9666071587717ef519e5",
+      "gauges": {
+        "temperature": {
+          "value": 0,
+          "unit": "℃",
+          "center_px": [
+            336.0,
+            264.0
+          ],
+          "tip_px": [
+            260.7851281723782,
+            162.41108220684853
+          ],
+          "tail_px": [
+            343.735555413639,
+            274.4480228963436
+          ],
+          "scale_point_px": [
+            259.0,
+            160.0
+          ],
+          "angle_deg_image_clockwise": 233.4843221349704,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            260,
+            162,
+            347,
+            277
+          ]
+        },
+        "humidity": {
+          "value": 20,
+          "unit": "%RH",
+          "center_px": [
+            344.0,
+            356.0
+          ],
+          "tip_px": [
+            403.06384915082344,
+            368.38435546710815
+          ],
+          "tail_px": [
+            334.21283050274474,
+            353.9478515570271
+          ],
+          "scale_point_px": [
+            406.0,
+            369.0
+          ],
+          "angle_deg_image_clockwise": 11.842076115327767,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            334,
+            351,
+            404,
+            370
+          ]
+        }
+      }
+    },
+    {
+      "image": "images/00021.png",
+      "pointer_mask": "pointer_masks/00021.png",
+      "sha256": "c435a5655325823722e53337596912561053f3cc9f63f0f709e6ee6008f720e3",
+      "synthetic": true,
+      "source_group": "source_sha256:cb666a3d891d2ee5d24b669db2f995a3b24652e4eb3d9666071587717ef519e5",
+      "gauges": {
+        "temperature": {
+          "value": 0,
+          "unit": "℃",
+          "center_px": [
+            336.0,
+            264.0
+          ],
+          "tip_px": [
+            260.7851281723782,
+            162.41108220684853
+          ],
+          "tail_px": [
+            343.735555413639,
+            274.4480228963436
+          ],
+          "scale_point_px": [
+            259.0,
+            160.0
+          ],
+          "angle_deg_image_clockwise": 233.4843221349704,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            260,
+            162,
+            347,
+            277
+          ]
+        },
+        "humidity": {
+          "value": 40,
+          "unit": "%RH",
+          "center_px": [
+            344.0,
+            356.0
+          ],
+          "tip_px": [
+            365.92619196510265,
+            413.19876164809386
+          ],
+          "tail_px": [
+            340.42063988367545,
+            346.6625388269795
+          ],
+          "scale_point_px": [
+            367.0,
+            416.0
+          ],
+          "angle_deg_image_clockwise": 69.0265065786792,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            338,
+            346,
+            367,
+            414
+          ]
+        }
+      }
+    },
+    {
+      "image": "images/00022.png",
+      "pointer_mask": "pointer_masks/00022.png",
+      "sha256": "512ab9c697e990a3ab1608eab10c6b39f76ed189c06ae38da7f56a69ecb21fd2",
+      "synthetic": true,
+      "source_group": "source_sha256:cb666a3d891d2ee5d24b669db2f995a3b24652e4eb3d9666071587717ef519e5",
+      "gauges": {
+        "temperature": {
+          "value": 0,
+          "unit": "℃",
+          "center_px": [
+            336.0,
+            264.0
+          ],
+          "tip_px": [
+            260.7851281723782,
+            162.41108220684853
+          ],
+          "tail_px": [
+            343.735555413639,
+            274.4480228963436
+          ],
+          "scale_point_px": [
+            259.0,
+            160.0
+          ],
+          "angle_deg_image_clockwise": 233.4843221349704,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            260,
+            162,
+            347,
+            277
+          ]
+        },
+        "humidity": {
+          "value": 60,
+          "unit": "%RH",
+          "center_px": [
+            344.0,
+            356.0
+          ],
+          "tip_px": [
+            306.9157174087919,
+            400.6913149176097
+          ],
+          "tail_px": [
+            350.3857246959731,
+            348.30438305869905
+          ],
+          "scale_point_px": [
+            305.0,
+            403.0
+          ],
+          "angle_deg_image_clockwise": 129.68545433005525,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            307,
+            347,
+            353,
+            402
+          ]
+        }
+      }
+    },
+    {
+      "image": "images/00023.png",
+      "pointer_mask": "pointer_masks/00023.png",
+      "sha256": "00788542681240f96902f3f7c04612e686da33bb8e90d099e9737875c8ab8b71",
+      "synthetic": true,
+      "source_group": "source_sha256:cb666a3d891d2ee5d24b669db2f995a3b24652e4eb3d9666071587717ef519e5",
+      "gauges": {
+        "temperature": {
+          "value": 0,
+          "unit": "℃",
+          "center_px": [
+            336.0,
+            264.0
+          ],
+          "tip_px": [
+            260.7851281723782,
+            162.41108220684853
+          ],
+          "tail_px": [
+            343.735555413639,
+            274.4480228963436
+          ],
+          "scale_point_px": [
+            259.0,
+            160.0
+          ],
+          "angle_deg_image_clockwise": 233.4843221349704,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            260,
+            162,
+            347,
+            277
+          ]
+        },
+        "humidity": {
+          "value": 80,
+          "unit": "%RH",
+          "center_px": [
+            344.0,
+            356.0
+          ],
+          "tip_px": [
+            283.990596177729,
+            351.23734890299437
+          ],
+          "tail_px": [
+            353.96865392576336,
+            356.79116300998123
+          ],
+          "scale_point_px": [
+            281.0,
+            351.0
+          ],
+          "angle_deg_image_clockwise": 184.53777250790662,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            284,
+            351,
+            355,
+            362
+          ]
+        }
+      }
+    },
+    {
+      "image": "images/00024.png",
+      "pointer_mask": "pointer_masks/00024.png",
+      "sha256": "4083d413ae528a09a26283cf6e5161e06a03b851c1231ccc09b6b87553e8210c",
+      "synthetic": true,
+      "source_group": "source_sha256:cb666a3d891d2ee5d24b669db2f995a3b24652e4eb3d9666071587717ef519e5",
+      "gauges": {
+        "temperature": {
+          "value": 0,
+          "unit": "℃",
+          "center_px": [
+            336.0,
+            264.0
+          ],
+          "tip_px": [
+            260.7851281723782,
+            162.41108220684853
+          ],
+          "tail_px": [
+            343.735555413639,
+            274.4480228963436
+          ],
+          "scale_point_px": [
+            259.0,
+            160.0
+          ],
+          "angle_deg_image_clockwise": 233.4843221349704,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            260,
+            162,
+            347,
+            277
+          ]
+        },
+        "humidity": {
+          "value": 100,
+          "unit": "%RH",
+          "center_px": [
+            344.0,
+            356.0
+          ],
+          "tip_px": [
+            305.92055319899345,
+            310.3046638387921
+          ],
+          "tail_px": [
+            350.4018439966448,
+            363.6822127959738
+          ],
+          "scale_point_px": [
+            304.0,
+            308.0
+          ],
+          "angle_deg_image_clockwise": 230.1944289077348,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            306,
+            310,
+            353,
+            366
+          ]
+        }
+      }
+    },
+    {
+      "image": "images/00025.png",
+      "pointer_mask": "pointer_masks/00025.png",
+      "sha256": "e2a281a93db1d73401ea805aded53fdf1c363f7a5150b0705c3a434e714a37af",
+      "synthetic": true,
+      "source_group": "source_sha256:cb666a3d891d2ee5d24b669db2f995a3b24652e4eb3d9666071587717ef519e5",
+      "gauges": {
+        "temperature": {
+          "value": 10,
+          "unit": "℃",
+          "center_px": [
+            336.0,
+            264.0
+          ],
+          "tip_px": [
+            316.4071564638745,
+            120.97224218628382
+          ],
+          "tail_px": [
+            337.7643446767895,
+            276.87971614056323
+          ],
+          "scale_point_px": [
+            316.0,
+            118.0
+          ],
+          "angle_deg_image_clockwise": 262.1998121158183,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            316,
+            121,
+            342,
+            278
+          ]
+        },
+        "humidity": {
+          "value": 0,
+          "unit": "%RH",
+          "center_px": [
+            344.0,
+            356.0
+          ],
+          "tip_px": [
+            390.767853865413,
+            314.00437612085364
+          ],
+          "tail_px": [
+            336.55951288471,
+            362.6812537361788
+          ],
+          "scale_point_px": [
+            393.0,
+            312.0
+          ],
+          "angle_deg_image_clockwise": 318.07745539942437,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            335,
+            314,
+            392,
+            366
+          ]
+        }
+      }
+    },
+    {
+      "image": "images/00026.png",
+      "pointer_mask": "pointer_masks/00026.png",
+      "sha256": "80c03963c47eb12398fe1e22710c97fdac07165a0afc0c06f35c5a18c5fe4d0c",
+      "synthetic": true,
+      "source_group": "source_sha256:cb666a3d891d2ee5d24b669db2f995a3b24652e4eb3d9666071587717ef519e5",
+      "gauges": {
+        "temperature": {
+          "value": 10,
+          "unit": "℃",
+          "center_px": [
+            336.0,
+            264.0
+          ],
+          "tip_px": [
+            316.4071564638745,
+            120.97224218628382
+          ],
+          "tail_px": [
+            337.7643446767895,
+            276.87971614056323
+          ],
+          "scale_point_px": [
+            316.0,
+            118.0
+          ],
+          "angle_deg_image_clockwise": 262.1998121158183,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            316,
+            121,
+            342,
+            278
+          ]
+        },
+        "humidity": {
+          "value": 20,
+          "unit": "%RH",
+          "center_px": [
+            344.0,
+            356.0
+          ],
+          "tip_px": [
+            403.06384915082344,
+            368.38435546710815
+          ],
+          "tail_px": [
+            334.21283050274474,
+            353.9478515570271
+          ],
+          "scale_point_px": [
+            406.0,
+            369.0
+          ],
+          "angle_deg_image_clockwise": 11.842076115327767,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            334,
+            351,
+            404,
+            370
+          ]
+        }
+      }
+    },
+    {
+      "image": "images/00027.png",
+      "pointer_mask": "pointer_masks/00027.png",
+      "sha256": "b0132f1d53af2c2c378b31010ae61fdbfc72c1fb06085cb19f65860e8161a2c5",
+      "synthetic": true,
+      "source_group": "source_sha256:cb666a3d891d2ee5d24b669db2f995a3b24652e4eb3d9666071587717ef519e5",
+      "gauges": {
+        "temperature": {
+          "value": 10,
+          "unit": "℃",
+          "center_px": [
+            336.0,
+            264.0
+          ],
+          "tip_px": [
+            316.4071564638745,
+            120.97224218628382
+          ],
+          "tail_px": [
+            337.7643446767895,
+            276.87971614056323
+          ],
+          "scale_point_px": [
+            316.0,
+            118.0
+          ],
+          "angle_deg_image_clockwise": 262.1998121158183,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            316,
+            121,
+            342,
+            278
+          ]
+        },
+        "humidity": {
+          "value": 40,
+          "unit": "%RH",
+          "center_px": [
+            344.0,
+            356.0
+          ],
+          "tip_px": [
+            365.92619196510265,
+            413.19876164809386
+          ],
+          "tail_px": [
+            340.42063988367545,
+            346.6625388269795
+          ],
+          "scale_point_px": [
+            367.0,
+            416.0
+          ],
+          "angle_deg_image_clockwise": 69.0265065786792,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            338,
+            346,
+            367,
+            414
+          ]
+        }
+      }
+    },
+    {
+      "image": "images/00028.png",
+      "pointer_mask": "pointer_masks/00028.png",
+      "sha256": "099d3471e091f664ec66236982e8a88fa09edbd95c6a54b9c73143a66dc79d5c",
+      "synthetic": true,
+      "source_group": "source_sha256:cb666a3d891d2ee5d24b669db2f995a3b24652e4eb3d9666071587717ef519e5",
+      "gauges": {
+        "temperature": {
+          "value": 10,
+          "unit": "℃",
+          "center_px": [
+            336.0,
+            264.0
+          ],
+          "tip_px": [
+            316.4071564638745,
+            120.97224218628382
+          ],
+          "tail_px": [
+            337.7643446767895,
+            276.87971614056323
+          ],
+          "scale_point_px": [
+            316.0,
+            118.0
+          ],
+          "angle_deg_image_clockwise": 262.1998121158183,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            316,
+            121,
+            342,
+            278
+          ]
+        },
+        "humidity": {
+          "value": 60,
+          "unit": "%RH",
+          "center_px": [
+            344.0,
+            356.0
+          ],
+          "tip_px": [
+            306.9157174087919,
+            400.6913149176097
+          ],
+          "tail_px": [
+            350.3857246959731,
+            348.30438305869905
+          ],
+          "scale_point_px": [
+            305.0,
+            403.0
+          ],
+          "angle_deg_image_clockwise": 129.68545433005525,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            307,
+            347,
+            353,
+            402
+          ]
+        }
+      }
+    },
+    {
+      "image": "images/00029.png",
+      "pointer_mask": "pointer_masks/00029.png",
+      "sha256": "37b5c1ff41820cb215540c82553484ba5fa73f052b2e99f5d3860ee201504f50",
+      "synthetic": true,
+      "source_group": "source_sha256:cb666a3d891d2ee5d24b669db2f995a3b24652e4eb3d9666071587717ef519e5",
+      "gauges": {
+        "temperature": {
+          "value": 10,
+          "unit": "℃",
+          "center_px": [
+            336.0,
+            264.0
+          ],
+          "tip_px": [
+            316.4071564638745,
+            120.97224218628382
+          ],
+          "tail_px": [
+            337.7643446767895,
+            276.87971614056323
+          ],
+          "scale_point_px": [
+            316.0,
+            118.0
+          ],
+          "angle_deg_image_clockwise": 262.1998121158183,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            316,
+            121,
+            342,
+            278
+          ]
+        },
+        "humidity": {
+          "value": 80,
+          "unit": "%RH",
+          "center_px": [
+            344.0,
+            356.0
+          ],
+          "tip_px": [
+            283.990596177729,
+            351.23734890299437
+          ],
+          "tail_px": [
+            353.96865392576336,
+            356.79116300998123
+          ],
+          "scale_point_px": [
+            281.0,
+            351.0
+          ],
+          "angle_deg_image_clockwise": 184.53777250790662,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            284,
+            351,
+            355,
+            362
+          ]
+        }
+      }
+    },
+    {
+      "image": "images/00030.png",
+      "pointer_mask": "pointer_masks/00030.png",
+      "sha256": "ed3cdef80bdd7fac8a96cedf886b175536d29acfc834a5b930a04bc72e1cfc69",
+      "synthetic": true,
+      "source_group": "source_sha256:cb666a3d891d2ee5d24b669db2f995a3b24652e4eb3d9666071587717ef519e5",
+      "gauges": {
+        "temperature": {
+          "value": 10,
+          "unit": "℃",
+          "center_px": [
+            336.0,
+            264.0
+          ],
+          "tip_px": [
+            316.4071564638745,
+            120.97224218628382
+          ],
+          "tail_px": [
+            337.7643446767895,
+            276.87971614056323
+          ],
+          "scale_point_px": [
+            316.0,
+            118.0
+          ],
+          "angle_deg_image_clockwise": 262.1998121158183,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            316,
+            121,
+            342,
+            278
+          ]
+        },
+        "humidity": {
+          "value": 100,
+          "unit": "%RH",
+          "center_px": [
+            344.0,
+            356.0
+          ],
+          "tip_px": [
+            305.92055319899345,
+            310.3046638387921
+          ],
+          "tail_px": [
+            350.4018439966448,
+            363.6822127959738
+          ],
+          "scale_point_px": [
+            304.0,
+            308.0
+          ],
+          "angle_deg_image_clockwise": 230.1944289077348,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            306,
+            310,
+            353,
+            366
+          ]
+        }
+      }
+    },
+    {
+      "image": "images/00031.png",
+      "pointer_mask": "pointer_masks/00031.png",
+      "sha256": "16dec449c09ad61063b11feacb19ff12d6310d2af9952178d18cbbe61ab7f665",
+      "synthetic": true,
+      "source_group": "source_sha256:cb666a3d891d2ee5d24b669db2f995a3b24652e4eb3d9666071587717ef519e5",
+      "gauges": {
+        "temperature": {
+          "value": 20,
+          "unit": "℃",
+          "center_px": [
+            336.0,
+            264.0
+          ],
+          "tip_px": [
+            381.03240651279475,
+            131.8396765385371
+          ],
+          "tail_px": [
+            331.8070948887773,
+            276.30526500032744
+          ],
+          "scale_point_px": [
+            382.0,
+            129.0
+          ],
+          "angle_deg_image_clockwise": 288.81606812094316,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            329,
+            132,
+            383,
+            278
+          ]
+        },
+        "humidity": {
+          "value": 0,
+          "unit": "%RH",
+          "center_px": [
+            344.0,
+            356.0
+          ],
+          "tip_px": [
+            390.767853865413,
+            314.00437612085364
+          ],
+          "tail_px": [
+            336.55951288471,
+            362.6812537361788
+          ],
+          "scale_point_px": [
+            393.0,
+            312.0
+          ],
+          "angle_deg_image_clockwise": 318.07745539942437,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            335,
+            314,
+            392,
+            366
+          ]
+        }
+      }
+    },
+    {
+      "image": "images/00032.png",
+      "pointer_mask": "pointer_masks/00032.png",
+      "sha256": "778b187912a0a33f5db06802e59dfcbcb42b57d465fe7814ed0fd8bcf490b1e7",
+      "synthetic": true,
+      "source_group": "source_sha256:cb666a3d891d2ee5d24b669db2f995a3b24652e4eb3d9666071587717ef519e5",
+      "gauges": {
+        "temperature": {
+          "value": 20,
+          "unit": "℃",
+          "center_px": [
+            336.0,
+            264.0
+          ],
+          "tip_px": [
+            381.03240651279475,
+            131.8396765385371
+          ],
+          "tail_px": [
+            331.8070948887773,
+            276.30526500032744
+          ],
+          "scale_point_px": [
+            382.0,
+            129.0
+          ],
+          "angle_deg_image_clockwise": 288.81606812094316,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            329,
+            132,
+            383,
+            278
+          ]
+        },
+        "humidity": {
+          "value": 20,
+          "unit": "%RH",
+          "center_px": [
+            344.0,
+            356.0
+          ],
+          "tip_px": [
+            403.06384915082344,
+            368.38435546710815
+          ],
+          "tail_px": [
+            334.21283050274474,
+            353.9478515570271
+          ],
+          "scale_point_px": [
+            406.0,
+            369.0
+          ],
+          "angle_deg_image_clockwise": 11.842076115327767,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            334,
+            351,
+            404,
+            370
+          ]
+        }
+      }
+    },
+    {
+      "image": "images/00033.png",
+      "pointer_mask": "pointer_masks/00033.png",
+      "sha256": "2dba490e611d82c7213d24f15217a6cabd5db6a2e0854dc3bf521c23fdc8bb33",
+      "synthetic": true,
+      "source_group": "source_sha256:cb666a3d891d2ee5d24b669db2f995a3b24652e4eb3d9666071587717ef519e5",
+      "gauges": {
+        "temperature": {
+          "value": 20,
+          "unit": "℃",
+          "center_px": [
+            336.0,
+            264.0
+          ],
+          "tip_px": [
+            381.03240651279475,
+            131.8396765385371
+          ],
+          "tail_px": [
+            331.8070948887773,
+            276.30526500032744
+          ],
+          "scale_point_px": [
+            382.0,
+            129.0
+          ],
+          "angle_deg_image_clockwise": 288.81606812094316,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            329,
+            132,
+            383,
+            278
+          ]
+        },
+        "humidity": {
+          "value": 40,
+          "unit": "%RH",
+          "center_px": [
+            344.0,
+            356.0
+          ],
+          "tip_px": [
+            365.92619196510265,
+            413.19876164809386
+          ],
+          "tail_px": [
+            340.42063988367545,
+            346.6625388269795
+          ],
+          "scale_point_px": [
+            367.0,
+            416.0
+          ],
+          "angle_deg_image_clockwise": 69.0265065786792,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            338,
+            346,
+            367,
+            414
+          ]
+        }
+      }
+    },
+    {
+      "image": "images/00034.png",
+      "pointer_mask": "pointer_masks/00034.png",
+      "sha256": "db4c1e17ff9d9fe4f3acdc9cd24c1437b31a15ac7fd4076b22f9c90ba9ad003c",
+      "synthetic": true,
+      "source_group": "source_sha256:cb666a3d891d2ee5d24b669db2f995a3b24652e4eb3d9666071587717ef519e5",
+      "gauges": {
+        "temperature": {
+          "value": 20,
+          "unit": "℃",
+          "center_px": [
+            336.0,
+            264.0
+          ],
+          "tip_px": [
+            381.03240651279475,
+            131.8396765385371
+          ],
+          "tail_px": [
+            331.8070948887773,
+            276.30526500032744
+          ],
+          "scale_point_px": [
+            382.0,
+            129.0
+          ],
+          "angle_deg_image_clockwise": 288.81606812094316,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            329,
+            132,
+            383,
+            278
+          ]
+        },
+        "humidity": {
+          "value": 60,
+          "unit": "%RH",
+          "center_px": [
+            344.0,
+            356.0
+          ],
+          "tip_px": [
+            306.9157174087919,
+            400.6913149176097
+          ],
+          "tail_px": [
+            350.3857246959731,
+            348.30438305869905
+          ],
+          "scale_point_px": [
+            305.0,
+            403.0
+          ],
+          "angle_deg_image_clockwise": 129.68545433005525,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            307,
+            347,
+            353,
+            402
+          ]
+        }
+      }
+    },
+    {
+      "image": "images/00035.png",
+      "pointer_mask": "pointer_masks/00035.png",
+      "sha256": "9778739029a71794e85fd19d971849412953c57076d3dd8b7873494fca668d6e",
+      "synthetic": true,
+      "source_group": "source_sha256:cb666a3d891d2ee5d24b669db2f995a3b24652e4eb3d9666071587717ef519e5",
+      "gauges": {
+        "temperature": {
+          "value": 20,
+          "unit": "℃",
+          "center_px": [
+            336.0,
+            264.0
+          ],
+          "tip_px": [
+            381.03240651279475,
+            131.8396765385371
+          ],
+          "tail_px": [
+            331.8070948887773,
+            276.30526500032744
+          ],
+          "scale_point_px": [
+            382.0,
+            129.0
+          ],
+          "angle_deg_image_clockwise": 288.81606812094316,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            329,
+            132,
+            383,
+            278
+          ]
+        },
+        "humidity": {
+          "value": 80,
+          "unit": "%RH",
+          "center_px": [
+            344.0,
+            356.0
+          ],
+          "tip_px": [
+            283.990596177729,
+            351.23734890299437
+          ],
+          "tail_px": [
+            353.96865392576336,
+            356.79116300998123
+          ],
+          "scale_point_px": [
+            281.0,
+            351.0
+          ],
+          "angle_deg_image_clockwise": 184.53777250790662,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            284,
+            351,
+            355,
+            362
+          ]
+        }
+      }
+    },
+    {
+      "image": "images/00036.png",
+      "pointer_mask": "pointer_masks/00036.png",
+      "sha256": "df32d2d9ac85661eb370df43a40b63fd7bcd8dd9cf2ad59dbc8d92ee4846d7f9",
+      "synthetic": true,
+      "source_group": "source_sha256:cb666a3d891d2ee5d24b669db2f995a3b24652e4eb3d9666071587717ef519e5",
+      "gauges": {
+        "temperature": {
+          "value": 20,
+          "unit": "℃",
+          "center_px": [
+            336.0,
+            264.0
+          ],
+          "tip_px": [
+            381.03240651279475,
+            131.8396765385371
+          ],
+          "tail_px": [
+            331.8070948887773,
+            276.30526500032744
+          ],
+          "scale_point_px": [
+            382.0,
+            129.0
+          ],
+          "angle_deg_image_clockwise": 288.81606812094316,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            329,
+            132,
+            383,
+            278
+          ]
+        },
+        "humidity": {
+          "value": 100,
+          "unit": "%RH",
+          "center_px": [
+            344.0,
+            356.0
+          ],
+          "tip_px": [
+            305.92055319899345,
+            310.3046638387921
+          ],
+          "tail_px": [
+            350.4018439966448,
+            363.6822127959738
+          ],
+          "scale_point_px": [
+            304.0,
+            308.0
+          ],
+          "angle_deg_image_clockwise": 230.1944289077348,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            306,
+            310,
+            353,
+            366
+          ]
+        }
+      }
+    },
+    {
+      "image": "images/00037.png",
+      "pointer_mask": "pointer_masks/00037.png",
+      "sha256": "c9610c9fb3f35df87a6048de23981d51bacf9d5361c31464fe62a7b69e18acca",
+      "synthetic": true,
+      "source_group": "source_sha256:cb666a3d891d2ee5d24b669db2f995a3b24652e4eb3d9666071587717ef519e5",
+      "gauges": {
+        "temperature": {
+          "value": 30,
+          "unit": "℃",
+          "center_px": [
+            336.0,
+            264.0
+          ],
+          "tip_px": [
+            443.78017977981216,
+            166.01801838198892
+          ],
+          "tail_px": [
+            326.3807790458527,
+            272.74474632195205
+          ],
+          "scale_point_px": [
+            446.0,
+            164.0
+          ],
+          "angle_deg_image_clockwise": 317.7263109939063,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            324,
+            166,
+            445,
+            276
+          ]
+        },
+        "humidity": {
+          "value": 0,
+          "unit": "%RH",
+          "center_px": [
+            344.0,
+            356.0
+          ],
+          "tip_px": [
+            390.767853865413,
+            314.00437612085364
+          ],
+          "tail_px": [
+            336.55951288471,
+            362.6812537361788
+          ],
+          "scale_point_px": [
+            393.0,
+            312.0
+          ],
+          "angle_deg_image_clockwise": 318.07745539942437,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            335,
+            314,
+            392,
+            366
+          ]
+        }
+      }
+    },
+    {
+      "image": "images/00038.png",
+      "pointer_mask": "pointer_masks/00038.png",
+      "sha256": "6c6de545793429f9f53d163831cc4556cfc877b292da1c17199537cd37b6c7ce",
+      "synthetic": true,
+      "source_group": "source_sha256:cb666a3d891d2ee5d24b669db2f995a3b24652e4eb3d9666071587717ef519e5",
+      "gauges": {
+        "temperature": {
+          "value": 30,
+          "unit": "℃",
+          "center_px": [
+            336.0,
+            264.0
+          ],
+          "tip_px": [
+            443.78017977981216,
+            166.01801838198892
+          ],
+          "tail_px": [
+            326.3807790458527,
+            272.74474632195205
+          ],
+          "scale_point_px": [
+            446.0,
+            164.0
+          ],
+          "angle_deg_image_clockwise": 317.7263109939063,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            324,
+            166,
+            445,
+            276
+          ]
+        },
+        "humidity": {
+          "value": 20,
+          "unit": "%RH",
+          "center_px": [
+            344.0,
+            356.0
+          ],
+          "tip_px": [
+            403.06384915082344,
+            368.38435546710815
+          ],
+          "tail_px": [
+            334.21283050274474,
+            353.9478515570271
+          ],
+          "scale_point_px": [
+            406.0,
+            369.0
+          ],
+          "angle_deg_image_clockwise": 11.842076115327767,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            334,
+            351,
+            404,
+            370
+          ]
+        }
+      }
+    },
+    {
+      "image": "images/00039.png",
+      "pointer_mask": "pointer_masks/00039.png",
+      "sha256": "a516ff947c5a4e1646d4a500f8df2632dcc4baf3b2d2cd39fc21915a7e9454ec",
+      "synthetic": true,
+      "source_group": "source_sha256:cb666a3d891d2ee5d24b669db2f995a3b24652e4eb3d9666071587717ef519e5",
+      "gauges": {
+        "temperature": {
+          "value": 30,
+          "unit": "℃",
+          "center_px": [
+            336.0,
+            264.0
+          ],
+          "tip_px": [
+            443.78017977981216,
+            166.01801838198892
+          ],
+          "tail_px": [
+            326.3807790458527,
+            272.74474632195205
+          ],
+          "scale_point_px": [
+            446.0,
+            164.0
+          ],
+          "angle_deg_image_clockwise": 317.7263109939063,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            324,
+            166,
+            445,
+            276
+          ]
+        },
+        "humidity": {
+          "value": 40,
+          "unit": "%RH",
+          "center_px": [
+            344.0,
+            356.0
+          ],
+          "tip_px": [
+            365.92619196510265,
+            413.19876164809386
+          ],
+          "tail_px": [
+            340.42063988367545,
+            346.6625388269795
+          ],
+          "scale_point_px": [
+            367.0,
+            416.0
+          ],
+          "angle_deg_image_clockwise": 69.0265065786792,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            338,
+            346,
+            367,
+            414
+          ]
+        }
+      }
+    },
+    {
+      "image": "images/00040.png",
+      "pointer_mask": "pointer_masks/00040.png",
+      "sha256": "30a88494ce4a5436ae9eb4c8cae9eebd233ea130e7087a5d577d5d227580942b",
+      "synthetic": true,
+      "source_group": "source_sha256:cb666a3d891d2ee5d24b669db2f995a3b24652e4eb3d9666071587717ef519e5",
+      "gauges": {
+        "temperature": {
+          "value": 30,
+          "unit": "℃",
+          "center_px": [
+            336.0,
+            264.0
+          ],
+          "tip_px": [
+            443.78017977981216,
+            166.01801838198892
+          ],
+          "tail_px": [
+            326.3807790458527,
+            272.74474632195205
+          ],
+          "scale_point_px": [
+            446.0,
+            164.0
+          ],
+          "angle_deg_image_clockwise": 317.7263109939063,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            324,
+            166,
+            445,
+            276
+          ]
+        },
+        "humidity": {
+          "value": 60,
+          "unit": "%RH",
+          "center_px": [
+            344.0,
+            356.0
+          ],
+          "tip_px": [
+            306.9157174087919,
+            400.6913149176097
+          ],
+          "tail_px": [
+            350.3857246959731,
+            348.30438305869905
+          ],
+          "scale_point_px": [
+            305.0,
+            403.0
+          ],
+          "angle_deg_image_clockwise": 129.68545433005525,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            307,
+            347,
+            353,
+            402
+          ]
+        }
+      }
+    },
+    {
+      "image": "images/00041.png",
+      "pointer_mask": "pointer_masks/00041.png",
+      "sha256": "a1abce177d37baa1996f57bece4bca7aa72189127d521de77c28f9687bfc319c",
+      "synthetic": true,
+      "source_group": "source_sha256:cb666a3d891d2ee5d24b669db2f995a3b24652e4eb3d9666071587717ef519e5",
+      "gauges": {
+        "temperature": {
+          "value": 30,
+          "unit": "℃",
+          "center_px": [
+            336.0,
+            264.0
+          ],
+          "tip_px": [
+            443.78017977981216,
+            166.01801838198892
+          ],
+          "tail_px": [
+            326.3807790458527,
+            272.74474632195205
+          ],
+          "scale_point_px": [
+            446.0,
+            164.0
+          ],
+          "angle_deg_image_clockwise": 317.7263109939063,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            324,
+            166,
+            445,
+            276
+          ]
+        },
+        "humidity": {
+          "value": 80,
+          "unit": "%RH",
+          "center_px": [
+            344.0,
+            356.0
+          ],
+          "tip_px": [
+            283.990596177729,
+            351.23734890299437
+          ],
+          "tail_px": [
+            353.96865392576336,
+            356.79116300998123
+          ],
+          "scale_point_px": [
+            281.0,
+            351.0
+          ],
+          "angle_deg_image_clockwise": 184.53777250790662,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            284,
+            351,
+            355,
+            362
+          ]
+        }
+      }
+    },
+    {
+      "image": "images/00042.png",
+      "pointer_mask": "pointer_masks/00042.png",
+      "sha256": "c18efa9becf96d6f352206be8bf46f10db327bf6612e6cd06ae9f5a8963d98b4",
+      "synthetic": true,
+      "source_group": "source_sha256:cb666a3d891d2ee5d24b669db2f995a3b24652e4eb3d9666071587717ef519e5",
+      "gauges": {
+        "temperature": {
+          "value": 30,
+          "unit": "℃",
+          "center_px": [
+            336.0,
+            264.0
+          ],
+          "tip_px": [
+            443.78017977981216,
+            166.01801838198892
+          ],
+          "tail_px": [
+            326.3807790458527,
+            272.74474632195205
+          ],
+          "scale_point_px": [
+            446.0,
+            164.0
+          ],
+          "angle_deg_image_clockwise": 317.7263109939063,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            324,
+            166,
+            445,
+            276
+          ]
+        },
+        "humidity": {
+          "value": 100,
+          "unit": "%RH",
+          "center_px": [
+            344.0,
+            356.0
+          ],
+          "tip_px": [
+            305.92055319899345,
+            310.3046638387921
+          ],
+          "tail_px": [
+            350.4018439966448,
+            363.6822127959738
+          ],
+          "scale_point_px": [
+            304.0,
+            308.0
+          ],
+          "angle_deg_image_clockwise": 230.1944289077348,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            306,
+            310,
+            353,
+            366
+          ]
+        }
+      }
+    },
+    {
+      "image": "images/00043.png",
+      "pointer_mask": "pointer_masks/00043.png",
+      "sha256": "f71dc9f230e07fa3d7cd491f91ab1b1567ec83207314284487a45c6e3e6f3a8c",
+      "synthetic": true,
+      "source_group": "source_sha256:cb666a3d891d2ee5d24b669db2f995a3b24652e4eb3d9666071587717ef519e5",
+      "gauges": {
+        "temperature": {
+          "value": 40,
+          "unit": "℃",
+          "center_px": [
+            336.0,
+            264.0
+          ],
+          "tip_px": [
+            483.0474500280789,
+            237.5314589949458
+          ],
+          "tail_px": [
+            323.20561678834196,
+            266.3029889780984
+          ],
+          "scale_point_px": [
+            486.0,
+            237.0
+          ],
+          "angle_deg_image_clockwise": 349.7960262782683,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            323,
+            237,
+            484,
+            271
+          ]
+        },
+        "humidity": {
+          "value": 0,
+          "unit": "%RH",
+          "center_px": [
+            344.0,
+            356.0
+          ],
+          "tip_px": [
+            390.767853865413,
+            314.00437612085364
+          ],
+          "tail_px": [
+            336.55951288471,
+            362.6812537361788
+          ],
+          "scale_point_px": [
+            393.0,
+            312.0
+          ],
+          "angle_deg_image_clockwise": 318.07745539942437,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            335,
+            314,
+            392,
+            366
+          ]
+        }
+      }
+    },
+    {
+      "image": "images/00044.png",
+      "pointer_mask": "pointer_masks/00044.png",
+      "sha256": "ee68ec1e7fa98f7c6f7324816d02b3af6e77439e2dbbd648ffeec74f2746b861",
+      "synthetic": true,
+      "source_group": "source_sha256:cb666a3d891d2ee5d24b669db2f995a3b24652e4eb3d9666071587717ef519e5",
+      "gauges": {
+        "temperature": {
+          "value": 40,
+          "unit": "℃",
+          "center_px": [
+            336.0,
+            264.0
+          ],
+          "tip_px": [
+            483.0474500280789,
+            237.5314589949458
+          ],
+          "tail_px": [
+            323.20561678834196,
+            266.3029889780984
+          ],
+          "scale_point_px": [
+            486.0,
+            237.0
+          ],
+          "angle_deg_image_clockwise": 349.7960262782683,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            323,
+            237,
+            484,
+            271
+          ]
+        },
+        "humidity": {
+          "value": 20,
+          "unit": "%RH",
+          "center_px": [
+            344.0,
+            356.0
+          ],
+          "tip_px": [
+            403.06384915082344,
+            368.38435546710815
+          ],
+          "tail_px": [
+            334.21283050274474,
+            353.9478515570271
+          ],
+          "scale_point_px": [
+            406.0,
+            369.0
+          ],
+          "angle_deg_image_clockwise": 11.842076115327767,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            334,
+            351,
+            404,
+            370
+          ]
+        }
+      }
+    },
+    {
+      "image": "images/00045.png",
+      "pointer_mask": "pointer_masks/00045.png",
+      "sha256": "a7bf4abf85037daf0f48f885bbf32239392cdd3c867ce6d9cb96f9387aa9a244",
+      "synthetic": true,
+      "source_group": "source_sha256:cb666a3d891d2ee5d24b669db2f995a3b24652e4eb3d9666071587717ef519e5",
+      "gauges": {
+        "temperature": {
+          "value": 40,
+          "unit": "℃",
+          "center_px": [
+            336.0,
+            264.0
+          ],
+          "tip_px": [
+            483.0474500280789,
+            237.5314589949458
+          ],
+          "tail_px": [
+            323.20561678834196,
+            266.3029889780984
+          ],
+          "scale_point_px": [
+            486.0,
+            237.0
+          ],
+          "angle_deg_image_clockwise": 349.7960262782683,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            323,
+            237,
+            484,
+            271
+          ]
+        },
+        "humidity": {
+          "value": 40,
+          "unit": "%RH",
+          "center_px": [
+            344.0,
+            356.0
+          ],
+          "tip_px": [
+            365.92619196510265,
+            413.19876164809386
+          ],
+          "tail_px": [
+            340.42063988367545,
+            346.6625388269795
+          ],
+          "scale_point_px": [
+            367.0,
+            416.0
+          ],
+          "angle_deg_image_clockwise": 69.0265065786792,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            338,
+            346,
+            367,
+            414
+          ]
+        }
+      }
+    },
+    {
+      "image": "images/00046.png",
+      "pointer_mask": "pointer_masks/00046.png",
+      "sha256": "b7b319d5988147289ca2f5328ea3effa3bc42b3907a70d760a684e40ff53aefa",
+      "synthetic": true,
+      "source_group": "source_sha256:cb666a3d891d2ee5d24b669db2f995a3b24652e4eb3d9666071587717ef519e5",
+      "gauges": {
+        "temperature": {
+          "value": 40,
+          "unit": "℃",
+          "center_px": [
+            336.0,
+            264.0
+          ],
+          "tip_px": [
+            483.0474500280789,
+            237.5314589949458
+          ],
+          "tail_px": [
+            323.20561678834196,
+            266.3029889780984
+          ],
+          "scale_point_px": [
+            486.0,
+            237.0
+          ],
+          "angle_deg_image_clockwise": 349.7960262782683,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            323,
+            237,
+            484,
+            271
+          ]
+        },
+        "humidity": {
+          "value": 60,
+          "unit": "%RH",
+          "center_px": [
+            344.0,
+            356.0
+          ],
+          "tip_px": [
+            306.9157174087919,
+            400.6913149176097
+          ],
+          "tail_px": [
+            350.3857246959731,
+            348.30438305869905
+          ],
+          "scale_point_px": [
+            305.0,
+            403.0
+          ],
+          "angle_deg_image_clockwise": 129.68545433005525,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            307,
+            347,
+            353,
+            402
+          ]
+        }
+      }
+    },
+    {
+      "image": "images/00047.png",
+      "pointer_mask": "pointer_masks/00047.png",
+      "sha256": "6e587a19ed1f1ced401ffb67c1fd0c050b714786f5a559fe8d86755e34a87991",
+      "synthetic": true,
+      "source_group": "source_sha256:cb666a3d891d2ee5d24b669db2f995a3b24652e4eb3d9666071587717ef519e5",
+      "gauges": {
+        "temperature": {
+          "value": 40,
+          "unit": "℃",
+          "center_px": [
+            336.0,
+            264.0
+          ],
+          "tip_px": [
+            483.0474500280789,
+            237.5314589949458
+          ],
+          "tail_px": [
+            323.20561678834196,
+            266.3029889780984
+          ],
+          "scale_point_px": [
+            486.0,
+            237.0
+          ],
+          "angle_deg_image_clockwise": 349.7960262782683,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            323,
+            237,
+            484,
+            271
+          ]
+        },
+        "humidity": {
+          "value": 80,
+          "unit": "%RH",
+          "center_px": [
+            344.0,
+            356.0
+          ],
+          "tip_px": [
+            283.990596177729,
+            351.23734890299437
+          ],
+          "tail_px": [
+            353.96865392576336,
+            356.79116300998123
+          ],
+          "scale_point_px": [
+            281.0,
+            351.0
+          ],
+          "angle_deg_image_clockwise": 184.53777250790662,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            284,
+            351,
+            355,
+            362
+          ]
+        }
+      }
+    },
+    {
+      "image": "images/00048.png",
+      "pointer_mask": "pointer_masks/00048.png",
+      "sha256": "d498c1f1003e005f2ebf4d4c496c10738e763e0a034da1dad1d37218aaad065d",
+      "synthetic": true,
+      "source_group": "source_sha256:cb666a3d891d2ee5d24b669db2f995a3b24652e4eb3d9666071587717ef519e5",
+      "gauges": {
+        "temperature": {
+          "value": 40,
+          "unit": "℃",
+          "center_px": [
+            336.0,
+            264.0
+          ],
+          "tip_px": [
+            483.0474500280789,
+            237.5314589949458
+          ],
+          "tail_px": [
+            323.20561678834196,
+            266.3029889780984
+          ],
+          "scale_point_px": [
+            486.0,
+            237.0
+          ],
+          "angle_deg_image_clockwise": 349.7960262782683,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            323,
+            237,
+            484,
+            271
+          ]
+        },
+        "humidity": {
+          "value": 100,
+          "unit": "%RH",
+          "center_px": [
+            344.0,
+            356.0
+          ],
+          "tip_px": [
+            305.92055319899345,
+            310.3046638387921
+          ],
+          "tail_px": [
+            350.4018439966448,
+            363.6822127959738
+          ],
+          "scale_point_px": [
+            304.0,
+            308.0
+          ],
+          "angle_deg_image_clockwise": 230.1944289077348,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            306,
+            310,
+            353,
+            366
+          ]
+        }
+      }
+    },
+    {
+      "image": "images/00049.png",
+      "pointer_mask": "pointer_masks/00049.png",
+      "sha256": "5b649843457640fdacba7eb58e11ef39f009915b647f480e546a8e702b4073b4",
+      "synthetic": true,
+      "source_group": "source_sha256:cb666a3d891d2ee5d24b669db2f995a3b24652e4eb3d9666071587717ef519e5",
+      "gauges": {
+        "temperature": {
+          "value": 50,
+          "unit": "℃",
+          "center_px": [
+            336.0,
+            264.0
+          ],
+          "tip_px": [
+            475.24356994720273,
+            323.81589976605187
+          ],
+          "tail_px": [
+            324.0554697712118,
+            258.8688989862248
+          ],
+          "scale_point_px": [
+            478.0,
+            325.0
+          ],
+          "angle_deg_image_clockwise": 23.24727000874315,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            323,
+            256,
+            476,
+            325
+          ]
+        },
+        "humidity": {
+          "value": 0,
+          "unit": "%RH",
+          "center_px": [
+            344.0,
+            356.0
+          ],
+          "tip_px": [
+            390.767853865413,
+            314.00437612085364
+          ],
+          "tail_px": [
+            336.55951288471,
+            362.6812537361788
+          ],
+          "scale_point_px": [
+            393.0,
+            312.0
+          ],
+          "angle_deg_image_clockwise": 318.07745539942437,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            335,
+            314,
+            392,
+            366
+          ]
+        }
+      }
+    },
+    {
+      "image": "images/00050.png",
+      "pointer_mask": "pointer_masks/00050.png",
+      "sha256": "69b3c6883fd7151a766b52b5930829755e8b2b4e881a8493f4f59d4897dc66fd",
+      "synthetic": true,
+      "source_group": "source_sha256:cb666a3d891d2ee5d24b669db2f995a3b24652e4eb3d9666071587717ef519e5",
+      "gauges": {
+        "temperature": {
+          "value": 50,
+          "unit": "℃",
+          "center_px": [
+            336.0,
+            264.0
+          ],
+          "tip_px": [
+            475.24356994720273,
+            323.81589976605187
+          ],
+          "tail_px": [
+            324.0554697712118,
+            258.8688989862248
+          ],
+          "scale_point_px": [
+            478.0,
+            325.0
+          ],
+          "angle_deg_image_clockwise": 23.24727000874315,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            323,
+            256,
+            476,
+            325
+          ]
+        },
+        "humidity": {
+          "value": 20,
+          "unit": "%RH",
+          "center_px": [
+            344.0,
+            356.0
+          ],
+          "tip_px": [
+            403.06384915082344,
+            368.38435546710815
+          ],
+          "tail_px": [
+            334.21283050274474,
+            353.9478515570271
+          ],
+          "scale_point_px": [
+            406.0,
+            369.0
+          ],
+          "angle_deg_image_clockwise": 11.842076115327767,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            334,
+            351,
+            404,
+            370
+          ]
+        }
+      }
+    },
+    {
+      "image": "images/00051.png",
+      "pointer_mask": "pointer_masks/00051.png",
+      "sha256": "0736e5b2aa6c6e771cad1f164640f7df417fe1bf607d7da3ebb5a812e58e2db6",
+      "synthetic": true,
+      "source_group": "source_sha256:cb666a3d891d2ee5d24b669db2f995a3b24652e4eb3d9666071587717ef519e5",
+      "gauges": {
+        "temperature": {
+          "value": 50,
+          "unit": "℃",
+          "center_px": [
+            336.0,
+            264.0
+          ],
+          "tip_px": [
+            475.24356994720273,
+            323.81589976605187
+          ],
+          "tail_px": [
+            324.0554697712118,
+            258.8688989862248
+          ],
+          "scale_point_px": [
+            478.0,
+            325.0
+          ],
+          "angle_deg_image_clockwise": 23.24727000874315,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            323,
+            256,
+            476,
+            325
+          ]
+        },
+        "humidity": {
+          "value": 40,
+          "unit": "%RH",
+          "center_px": [
+            344.0,
+            356.0
+          ],
+          "tip_px": [
+            365.92619196510265,
+            413.19876164809386
+          ],
+          "tail_px": [
+            340.42063988367545,
+            346.6625388269795
+          ],
+          "scale_point_px": [
+            367.0,
+            416.0
+          ],
+          "angle_deg_image_clockwise": 69.0265065786792,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            338,
+            346,
+            367,
+            414
+          ]
+        }
+      }
+    },
+    {
+      "image": "images/00052.png",
+      "pointer_mask": "pointer_masks/00052.png",
+      "sha256": "a3c3cd4161482a2bbf0049cb88fa37baf00740d2ca8af7628ead588a529b663f",
+      "synthetic": true,
+      "source_group": "source_sha256:cb666a3d891d2ee5d24b669db2f995a3b24652e4eb3d9666071587717ef519e5",
+      "gauges": {
+        "temperature": {
+          "value": 50,
+          "unit": "℃",
+          "center_px": [
+            336.0,
+            264.0
+          ],
+          "tip_px": [
+            475.24356994720273,
+            323.81589976605187
+          ],
+          "tail_px": [
+            324.0554697712118,
+            258.8688989862248
+          ],
+          "scale_point_px": [
+            478.0,
+            325.0
+          ],
+          "angle_deg_image_clockwise": 23.24727000874315,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            323,
+            256,
+            476,
+            325
+          ]
+        },
+        "humidity": {
+          "value": 60,
+          "unit": "%RH",
+          "center_px": [
+            344.0,
+            356.0
+          ],
+          "tip_px": [
+            306.9157174087919,
+            400.6913149176097
+          ],
+          "tail_px": [
+            350.3857246959731,
+            348.30438305869905
+          ],
+          "scale_point_px": [
+            305.0,
+            403.0
+          ],
+          "angle_deg_image_clockwise": 129.68545433005525,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            307,
+            347,
+            353,
+            402
+          ]
+        }
+      }
+    },
+    {
+      "image": "images/00053.png",
+      "pointer_mask": "pointer_masks/00053.png",
+      "sha256": "3ca56019a8648de446418e37e63bc3a53b7c4fe910ce09262aa07476b14273af",
+      "synthetic": true,
+      "source_group": "source_sha256:cb666a3d891d2ee5d24b669db2f995a3b24652e4eb3d9666071587717ef519e5",
+      "gauges": {
+        "temperature": {
+          "value": 50,
+          "unit": "℃",
+          "center_px": [
+            336.0,
+            264.0
+          ],
+          "tip_px": [
+            475.24356994720273,
+            323.81589976605187
+          ],
+          "tail_px": [
+            324.0554697712118,
+            258.8688989862248
+          ],
+          "scale_point_px": [
+            478.0,
+            325.0
+          ],
+          "angle_deg_image_clockwise": 23.24727000874315,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            323,
+            256,
+            476,
+            325
+          ]
+        },
+        "humidity": {
+          "value": 80,
+          "unit": "%RH",
+          "center_px": [
+            344.0,
+            356.0
+          ],
+          "tip_px": [
+            283.990596177729,
+            351.23734890299437
+          ],
+          "tail_px": [
+            353.96865392576336,
+            356.79116300998123
+          ],
+          "scale_point_px": [
+            281.0,
+            351.0
+          ],
+          "angle_deg_image_clockwise": 184.53777250790662,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            284,
+            351,
+            355,
+            362
+          ]
+        }
+      }
+    },
+    {
+      "image": "images/00054.png",
+      "pointer_mask": "pointer_masks/00054.png",
+      "sha256": "de93de24aa4607835901064b3726913396e8f56ab6b54dc047088d187755af43",
+      "synthetic": true,
+      "source_group": "source_sha256:cb666a3d891d2ee5d24b669db2f995a3b24652e4eb3d9666071587717ef519e5",
+      "gauges": {
+        "temperature": {
+          "value": 50,
+          "unit": "℃",
+          "center_px": [
+            336.0,
+            264.0
+          ],
+          "tip_px": [
+            475.24356994720273,
+            323.81589976605187
+          ],
+          "tail_px": [
+            324.0554697712118,
+            258.8688989862248
+          ],
+          "scale_point_px": [
+            478.0,
+            325.0
+          ],
+          "angle_deg_image_clockwise": 23.24727000874315,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            323,
+            256,
+            476,
+            325
+          ]
+        },
+        "humidity": {
+          "value": 100,
+          "unit": "%RH",
+          "center_px": [
+            344.0,
+            356.0
+          ],
+          "tip_px": [
+            305.92055319899345,
+            310.3046638387921
+          ],
+          "tail_px": [
+            350.4018439966448,
+            363.6822127959738
+          ],
+          "scale_point_px": [
+            304.0,
+            308.0
+          ],
+          "angle_deg_image_clockwise": 230.1944289077348,
+          "tick_reviewed": false,
+          "bbox_xyxy": [
+            306,
+            310,
+            353,
+            366
+          ]
+        }
+      }
+    }
+  ],
+  "count": 54
+}

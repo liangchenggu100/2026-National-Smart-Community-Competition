@@ -1,0 +1,94 @@
+{
+  "method": "multistart point-cloud ICP then symmetric robust occupancy distance-field refinement; visual overlay and nominal-route checks",
+  "nearest_occupied_center_distances_m": {
+    "after_rigid_alignment": {
+      "fraction_within_4cm": 0.9548229548229549,
+      "median": 0.009534691188635832,
+      "p90": 0.018810706595346904
+    },
+    "before": {
+      "fraction_within_4cm": 0.22283272283272285,
+      "median": 0.09999999999999964,
+      "p90": 0.17546597177041767
+    }
+  },
+  "nominal_footprint_check": {
+    "examples": [],
+    "intersections": 0,
+    "limitations": "occupied cell centres, nominal path/headings only; real localization/body clearance not verified",
+    "margin_m": 0.015,
+    "pose_samples": 4661
+  },
+  "occupied_points_inside_output_grid": true,
+  "origin": [
+    -5.0,
+    -5.0,
+    0.0
+  ],
+  "reference_map_yaml": "/home/mowen/newznzc_ws/other/maps/community_20261114_205847_g93sCp/map.yaml",
+  "resolution": 0.02,
+  "rotation_matrix": [
+    [
+      0.9984062138326159,
+      -0.05643608934379587
+    ],
+    [
+      0.05643608934379587,
+      0.9984062138326159
+    ]
+  ],
+  "routes": {
+    "route_1": {
+      "aligned": {
+        "free": 2018,
+        "min_center_to_occupied_m": 0.2408,
+        "occupied": 0,
+        "samples": 2018,
+        "unknown": 0
+      },
+      "old": {
+        "free": 2018,
+        "min_center_to_occupied_m": 0.2474,
+        "occupied": 0,
+        "samples": 2018,
+        "unknown": 0
+      }
+    },
+    "route_2": {
+      "aligned": {
+        "free": 2015,
+        "min_center_to_occupied_m": 0.0,
+        "occupied": 6,
+        "samples": 2021,
+        "unknown": 0
+      },
+      "old": {
+        "free": 2021,
+        "min_center_to_occupied_m": 0.3,
+        "occupied": 0,
+        "samples": 2021,
+        "unknown": 0
+      }
+    }
+  },
+  "shape": [
+    480,
+    480
+  ],
+  "source_map_yaml": "/home/mowen/newznzc_ws/other/maps/community_20261115_181023__xOOuJ/map.yaml",
+  "source_sha256": {
+    "other/maps/community_20261114_205847_g93sCp/map.pgm": "420409177731893919b21d7337e0151dcaaf03b2beb749de5e1eab3407be87a0",
+    "other/maps/community_20261114_205847_g93sCp/map.yaml": "08723a4e17293cc36c8a7ecae5307034b5dcf9c51d28e1ec503591a9fc7153de",
+    "other/maps/community_20261114_205847_g93sCp/record.json": "261e573cb433311c7acac58980a437d79c31b9c9b1a60278e52ea31026495fc9",
+    "other/maps/community_20261115_181023__xOOuJ/map.pgm": "5a0e9fa19e6f1fa3c5d4ae4846d1d09d8e8f9c5e63033d323d6b5703b13cb151",
+    "other/maps/community_20261115_181023__xOOuJ/map.yaml": "a65596fd0e6926f048cd0cfba8e1cb7b4faa823d9b4075c60eaba70d3718705b",
+    "other/maps/community_20261115_181023__xOOuJ/record.json": "dd6976c9a22c46332710dc265e7a6cc895e0e33294bcc9bf1d0deab1f6250142"
+  },
+  "transform_convention": "p_old = R * p_raw_new + translation; PGM inverse nearest-neighbor resampling on old zero-yaw grid",
+  "translation_new_to_old_m": [
+    -0.042089487295225395,
+    0.009039843470414814
+  ],
+  "verified_on_robot": false,
+  "yaw_new_to_old_deg": 3.235268689811316
+}

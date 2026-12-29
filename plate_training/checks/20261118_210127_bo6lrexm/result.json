@@ -1,0 +1,51 @@
+{
+  "status": "development_manual_plate_roi",
+  "source": "/home/mowen/newznzc_ws/src/competition/datasets/07_车辆车牌/1号车位/20261118_205351__qk2bf4s/images/00001_20261118_205357_691922.png",
+  "source_sha256": "b9f389f5de730d0befc6c7f456e9bd3be600a01f9d2431659c9c4b539670b406",
+  "image_size": [
+    640,
+    480
+  ],
+  "plate_bbox_xyxy": [
+    164,
+    260,
+    320,
+    315
+  ],
+  "plate_width_px": 156,
+  "full_ocr_raw": "# \\-BCDEF|",
+  "latin_ocr_raw": "ABCDEF",
+  "first_character_ocr_raw": "学",
+  "province_synthetic_top3": [
+    {
+      "character": "新",
+      "score": 0.2146
+    },
+    {
+      "character": "宁",
+      "score": 0.1597
+    },
+    {
+      "character": "苏",
+      "score": 0.0975
+    }
+  ],
+  "alnum_synthetic_candidate": {
+    "segmented_glyphs": 8,
+    "text": null,
+    "characters": []
+  },
+  "ocr_ms": {
+    "full": 285,
+    "latin": 119,
+    "first_character": 138
+  },
+  "final_plate": null,
+  "automatic_plate_detection_tested": false,
+  "note": "省字候选只经过合成字体测试；真实号码只用于结果核对，不参与识别。",
+  "truth_for_scoring_only": "学ABCDEF",
+  "full_ocr_exact": false,
+  "latin_ocr_exact": true,
+  "first_character_ocr_exact": true,
+  "alnum_synthetic_exact": false
+}

@@ -1,0 +1,10 @@
+{
+  "map_image": "/home/mowen/newznzc_ws/other/maps/community_20261127_130915_1O4XLF/map.pgm", 
+  "map_yaml": "/home/mowen/newznzc_ws/other/maps/community_20261127_130915_1O4XLF/map.yaml", 
+  "pose_source": null, 
+  "pose_status": "pending_localization", 
+  "previous_map_backup": "/home/mowen/newznzc_ws/backups/before_map_switch_JdNtoM.tar.gz", 
+  "routes_need_revalidation": true, 
+  "saved_at": "2026-11-27T13:09:15.937536", 
+  "start_pose_yaml": null
+}

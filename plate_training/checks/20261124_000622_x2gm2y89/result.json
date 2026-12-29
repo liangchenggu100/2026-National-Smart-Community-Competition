@@ -1,0 +1,83 @@
+{
+  "status": "automatic_candidate_unrecognized",
+  "mode": "hybrid",
+  "source": "camera",
+  "source_sha256": null,
+  "image_size": [
+    640,
+    480
+  ],
+  "plate_bbox_xyxy": [
+    232,
+    261,
+    368,
+    315
+  ],
+  "bbox_source": "automatic",
+  "plate_detection": {
+    "bbox_xyxy": [
+      232,
+      261,
+      368,
+      315
+    ],
+    "score": 4.1166,
+    "contrast": 131.0,
+    "stroke_density": 0.5237,
+    "raw_bbox_xyxy": [
+      234,
+      264,
+      366,
+      312
+    ],
+    "short_contour_extended": false,
+    "method": "stroke_edge_geometry_v1",
+    "plate_brightness": 115.0
+  },
+  "plate_width_px": 136,
+  "province_synthetic_top3": [
+    {
+      "character": "川",
+      "score": 0.5573
+    },
+    {
+      "character": "黑",
+      "score": 0.1315
+    },
+    {
+      "character": "闽",
+      "score": 0.0613
+    }
+  ],
+  "alnum_synthetic_candidate": {
+    "segmented_glyphs": null,
+    "text": null,
+    "characters": []
+  },
+  "final_plate": null,
+  "automatic_plate_detection_tested": true,
+  "province_model": "/home/mowen/newznzc_ws/plate_training/models/province_plate/20261119_narrow_v3/province.torchscript.pt",
+  "note": "首字为合成模型候选；真实号码只用于结果核对，不参与识别或回填。",
+  "hybrid": {
+    "latin_ocr_raw": "HLCP",
+    "latin_ocr_normalized": "HLCP",
+    "latin_ocr_last_six": null,
+    "latin_ocr_ms": 105,
+    "selected_province": {
+      "character": "川",
+      "score": 0.5573
+    },
+    "minimum_province_score": 0.35,
+    "province_score_passed": true,
+    "selection_rule": "highest_province_score_plus_ocr_last_six",
+    "suffix_valid": false,
+    "note": "score仅是省字模型分数，不是整串车牌置信度；低于合成留出集设定的门槛则拒识。省字未有不同真实号码的独立成绩。",
+    "latin_ocr_last_six_exact": false
+  },
+  "plate_confirmed_by_full_read": false,
+  "truth_for_scoring_only": "真实完整车牌号",
+  "first_character_in_training_charset": false,
+  "province_synthetic_exact": null,
+  "alnum_synthetic_exact": false,
+  "final_plate_exact": false
+}

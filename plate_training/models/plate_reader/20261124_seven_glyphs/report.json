@@ -1,0 +1,1004 @@
+{
+  "characters": "京津沪渝冀豫云辽黑湘皖鲁新苏浙赣鄂桂甘晋蒙陕吉闽贵粤青藏川宁琼港澳台ABCDEFGHJKLMNPQRSTUVWXYZ0123456789",
+  "reject_index": 68,
+  "minimum_score": 0.58,
+  "synthetic_training_examples": 6120,
+  "field_training_examples": 2168,
+  "field_sources": [
+    {
+      "image": "src/competition/datasets/07_车辆车牌/1号车位/20261124_203956_m8fixe34/images/00002_20261124_204153_288948.png",
+      "plate": "鄂AK6293",
+      "slots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "image": "src/competition/datasets/07_车辆车牌/1号车位/20261124_203956_m8fixe34/images/00003_20261124_204251_102015.png",
+      "plate": "桂AM5803",
+      "slots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "image": "src/competition/datasets/07_车辆车牌/1号车位/20261124_203956_m8fixe34/images/00004_20261124_204303_860910.png",
+      "plate": "晋AM7305",
+      "slots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "image": "src/competition/datasets/07_车辆车牌/1号车位/20261124_203956_m8fixe34/images/00005_20261124_204351_054367.png",
+      "plate": "川AL8046",
+      "slots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "image": "src/competition/datasets/07_车辆车牌/1号车位/20261124_203956_m8fixe34/images/00006_20261124_204400_752964.png",
+      "plate": "藏AD4703",
+      "slots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "image": "src/competition/datasets/07_车辆车牌/1号车位/20261124_203956_m8fixe34/images/00007_20261124_204408_527150.png",
+      "plate": "粤AB9352",
+      "slots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "image": "src/competition/datasets/07_车辆车牌/1号车位/20261124_203956_m8fixe34/images/00009_20261124_204427_982545.png",
+      "plate": "青AH7269",
+      "slots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "image": "src/competition/datasets/07_车辆车牌/1号车位/20261124_203956_m8fixe34/images/00010_20261124_204441_789234.png",
+      "plate": "贵AP2765",
+      "slots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "image": "src/competition/datasets/07_车辆车牌/1号车位/20261124_203956_m8fixe34/images/00011_20261124_204452_439532.png",
+      "plate": "甘AF3872",
+      "slots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "image": "src/competition/datasets/07_车辆车牌/2号车位/20261124_204528_5uhxwt84/images/00003_20261124_204719_313360.png",
+      "plate": "京AH7628",
+      "slots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "image": "src/competition/datasets/07_车辆车牌/2号车位/20261124_204528_5uhxwt84/images/00094_20261124_205115_524408.png",
+      "plate": "赣AH8705",
+      "slots": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "image": "src/competition/datasets/07_车辆车牌/2号车位/20261124_204528_5uhxwt84/images/00138_20261124_205238_631241.png",
+      "plate": "沪AB5286",
+      "slots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "image": "src/competition/datasets/07_车辆车牌/2号车位/20261124_204528_5uhxwt84/images/00141_20261124_205300_239889.png",
+      "plate": "闽AF2938",
+      "slots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "image": "src/competition/datasets/07_车辆车牌/2号车位/20261124_204528_5uhxwt84/images/00149_20261124_205400_121055.png",
+      "plate": "皖AD6517",
+      "slots": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "image": "src/competition/datasets/07_车辆车牌/3号车位/20261124_205449_q6t7pepg/images/00006_20261124_205709_993171.png",
+      "plate": "粤AB9352",
+      "slots": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "image": "src/competition/datasets/07_车辆车牌/3号车位/20261124_205449_q6t7pepg/images/00012_20261124_205815_007095.png",
+      "plate": "川AL8046",
+      "slots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    }
+  ],
+  "font_history": [
+    {
+      "epoch": 1,
+      "loss": 0.6011,
+      "province": [
+        537,
+        544
+      ],
+      "letter": [
+        375,
+        384
+      ],
+      "digit": [
+        156,
+        160
+      ],
+      "reject": [
+        62,
+        64
+      ]
+    },
+    {
+      "epoch": 2,
+      "loss": 0.0182,
+      "province": [
+        539,
+        544
+      ],
+      "letter": [
+        376,
+        384
+      ],
+      "digit": [
+        160,
+        160
+      ],
+      "reject": [
+        63,
+        64
+      ]
+    },
+    {
+      "epoch": 3,
+      "loss": 0.007,
+      "province": [
+        543,
+        544
+      ],
+      "letter": [
+        377,
+        384
+      ],
+      "digit": [
+        160,
+        160
+      ],
+      "reject": [
+        62,
+        64
+      ]
+    },
+    {
+      "epoch": 4,
+      "loss": 0.0043,
+      "province": [
+        543,
+        544
+      ],
+      "letter": [
+        377,
+        384
+      ],
+      "digit": [
+        160,
+        160
+      ],
+      "reject": [
+        63,
+        64
+      ]
+    }
+  ],
+  "reload_max_diff": 0.0,
+  "training": {
+    "frames": 20,
+    "numbers": 14,
+    "localized_iou_ge_0_70": 17,
+    "province_candidate": 17,
+    "suffix_candidate": 16,
+    "exact": 19,
+    "rejected": 0,
+    "wrong_emitted": 1
+  },
+  "holdout": {
+    "frames": 8,
+    "numbers": 6,
+    "localized_iou_ge_0_70": 8,
+    "province_candidate": 7,
+    "suffix_candidate": 6,
+    "exact": 6,
+    "rejected": 2,
+    "wrong_emitted": 0
+  },
+  "training_rows": [
+    {
+      "image": "src/competition/datasets/07_车辆车牌/1号车位/20261124_203956_m8fixe34/images/00002_20261124_204153_288948.png",
+      "truth": "鄂AK6293",
+      "plate": "鄂AK6293",
+      "candidate": "鄂AK6293",
+      "bbox": [
+        211,
+        267,
+        359,
+        326
+      ],
+      "scores": [
+        0.9999,
+        0.9998,
+        0.9998,
+        0.9999,
+        1.0,
+        0.9998,
+        0.9999
+      ],
+      "reason": null,
+      "box_iou": 0.9254,
+      "elapsed_s": 0.056
+    },
+    {
+      "image": "src/competition/datasets/07_车辆车牌/1号车位/20261124_203956_m8fixe34/images/00003_20261124_204251_102015.png",
+      "truth": "桂AM5803",
+      "plate": "桂AM5803",
+      "candidate": "桂AM5803",
+      "bbox": [
+        206,
+        273,
+        355,
+        332
+      ],
+      "scores": [
+        0.9999,
+        0.9996,
+        0.9958,
+        1.0,
+        0.9993,
+        0.9978,
+        0.9997
+      ],
+      "reason": null,
+      "box_iou": 0.9439,
+      "elapsed_s": 0.0495
+    },
+    {
+      "image": "src/competition/datasets/07_车辆车牌/1号车位/20261124_203956_m8fixe34/images/00004_20261124_204303_860910.png",
+      "truth": "晋AM7305",
+      "plate": "晋AM7305",
+      "candidate": "晋AM7305",
+      "bbox": [
+        192,
+        272,
+        344,
+        334
+      ],
+      "scores": [
+        0.9999,
+        0.9983,
+        0.9978,
+        0.9999,
+        0.9994,
+        0.9983,
+        0.9999
+      ],
+      "reason": null,
+      "box_iou": 0.941,
+      "elapsed_s": 0.0709
+    },
+    {
+      "image": "src/competition/datasets/07_车辆车牌/1号车位/20261124_203956_m8fixe34/images/00005_20261124_204351_054367.png",
+      "truth": "川AL8046",
+      "plate": "川AL8046",
+      "candidate": "川AL8046",
+      "bbox": [
+        171,
+        265,
+        323,
+        328
+      ],
+      "scores": [
+        0.9999,
+        0.9994,
+        0.9992,
+        0.9994,
+        0.9993,
+        0.9999,
+        0.9997
+      ],
+      "reason": null,
+      "box_iou": 0.8476,
+      "elapsed_s": 0.0653
+    },
+    {
+      "image": "src/competition/datasets/07_车辆车牌/1号车位/20261124_203956_m8fixe34/images/00006_20261124_204400_752964.png",
+      "truth": "藏AD4703",
+      "plate": "藏AD4703",
+      "candidate": "藏AD4703",
+      "bbox": [
+        172,
+        272,
+        322,
+        331
+      ],
+      "scores": [
+        0.9998,
+        0.9994,
+        0.9995,
+        1.0,
+        0.9999,
+        0.9994,
+        0.9999
+      ],
+      "reason": null,
+      "box_iou": 0.8668,
+      "elapsed_s": 0.0648
+    },
+    {
+      "image": "src/competition/datasets/07_车辆车牌/1号车位/20261124_203956_m8fixe34/images/00007_20261124_204408_527150.png",
+      "truth": "粤AB9352",
+      "plate": "粤AB9352",
+      "candidate": "粤AB9352",
+      "bbox": [
+        164,
+        271,
+        313,
+        329
+      ],
+      "scores": [
+        0.9967,
+        0.9989,
+        0.9993,
+        0.9995,
+        0.9996,
+        0.9999,
+        0.9999
+      ],
+      "reason": null,
+      "box_iou": 0.8493,
+      "elapsed_s": 0.0541
+    },
+    {
+      "image": "src/competition/datasets/07_车辆车牌/1号车位/20261124_203956_m8fixe34/images/00009_20261124_204427_982545.png",
+      "truth": "青AH7269",
+      "plate": "青AH7269",
+      "candidate": "青AH7269",
+      "bbox": [
+        171,
+        273,
+        320,
+        334
+      ],
+      "scores": [
+        0.9996,
+        0.9994,
+        0.9988,
+        0.9999,
+        1.0,
+        0.9997,
+        0.9999
+      ],
+      "reason": null,
+      "box_iou": 0.9253,
+      "elapsed_s": 0.0596
+    },
+    {
+      "image": "src/competition/datasets/07_车辆车牌/1号车位/20261124_203956_m8fixe34/images/00010_20261124_204441_789234.png",
+      "truth": "贵AP2765",
+      "plate": "贵AP2765",
+      "candidate": "贵AP2765",
+      "bbox": [
+        165,
+        279,
+        298,
+        334
+      ],
+      "scores": [
+        1.0,
+        0.9993,
+        0.9967,
+        0.9999,
+        0.9995,
+        0.9996,
+        0.9999
+      ],
+      "reason": null,
+      "box_iou": 0.9394,
+      "elapsed_s": 0.0678
+    },
+    {
+      "image": "src/competition/datasets/07_车辆车牌/1号车位/20261124_203956_m8fixe34/images/00011_20261124_204452_439532.png",
+      "truth": "甘AF3872",
+      "plate": "甘AF3872",
+      "candidate": "甘AF3872",
+      "bbox": [
+        194,
+        285,
+        307,
+        327
+      ],
+      "scores": [
+        1.0,
+        0.9997,
+        0.999,
+        0.9997,
+        0.989,
+        0.9999,
+        0.9999
+      ],
+      "reason": null,
+      "box_iou": 0.9682,
+      "elapsed_s": 0.0801
+    },
+    {
+      "image": "src/competition/datasets/07_车辆车牌/2号车位/20261124_204528_5uhxwt84/images/00003_20261124_204719_313360.png",
+      "truth": "京AH7628",
+      "plate": "京AH7628",
+      "candidate": "京AH7628",
+      "bbox": [
+        273,
+        250,
+        450,
+        315
+      ],
+      "scores": [
+        0.9976,
+        0.9997,
+        0.9997,
+        0.9997,
+        0.9998,
+        0.9983,
+        0.9999
+      ],
+      "reason": null,
+      "box_iou": 0.8922,
+      "elapsed_s": 0.0652
+    },
+    {
+      "image": "src/competition/datasets/07_车辆车牌/2号车位/20261124_204528_5uhxwt84/images/00094_20261124_205115_524408.png",
+      "truth": "赣AH8705",
+      "plate": "赣AH8705",
+      "candidate": "赣AH8705",
+      "bbox": [
+        258,
+        262,
+        432,
+        332
+      ],
+      "scores": [
+        0.9962,
+        0.9997,
+        0.9998,
+        0.9978,
+        0.9999,
+        0.9765,
+        0.9999
+      ],
+      "reason": null,
+      "box_iou": 0.8051,
+      "elapsed_s": 0.0781
+    },
+    {
+      "image": "src/competition/datasets/07_车辆车牌/2号车位/20261124_204528_5uhxwt84/images/00138_20261124_205238_631241.png",
+      "truth": "沪AB5286",
+      "plate": "沪AB5286",
+      "candidate": "沪AB5286",
+      "bbox": [
+        205,
+        274,
+        351,
+        333
+      ],
+      "scores": [
+        0.9994,
+        0.9997,
+        0.9982,
+        0.9999,
+        0.9998,
+        0.9998,
+        0.9998
+      ],
+      "reason": null,
+      "box_iou": 0.7667,
+      "elapsed_s": 0.0838
+    },
+    {
+      "image": "src/competition/datasets/07_车辆车牌/2号车位/20261124_204528_5uhxwt84/images/00141_20261124_205300_239889.png",
+      "truth": "闽AF2938",
+      "plate": "闽AF2938",
+      "candidate": "闽AF2938",
+      "bbox": [
+        246,
+        265,
+        396,
+        342
+      ],
+      "scores": [
+        0.9997,
+        0.9999,
+        0.9991,
+        0.9998,
+        1.0,
+        0.9995,
+        0.9993
+      ],
+      "reason": null,
+      "box_iou": 0.8286,
+      "elapsed_s": 0.0686
+    },
+    {
+      "image": "src/competition/datasets/07_车辆车牌/2号车位/20261124_204528_5uhxwt84/images/00149_20261124_205400_121055.png",
+      "truth": "皖AD6517",
+      "plate": "皖AD6517",
+      "candidate": "皖AD6517",
+      "bbox": [
+        166,
+        264,
+        323,
+        321
+      ],
+      "scores": [
+        0.9698,
+        0.9998,
+        0.9874,
+        0.9994,
+        0.9999,
+        0.9912,
+        0.9999
+      ],
+      "reason": null,
+      "box_iou": 0.7412,
+      "elapsed_s": 0.0618
+    },
+    {
+      "image": "src/competition/datasets/07_车辆车牌/3号车位/20261124_205449_q6t7pepg/images/00004_20261124_205629_068710.png",
+      "truth": "赣AH8705",
+      "plate": "赣AH8705",
+      "candidate": "赣AH8705",
+      "bbox": [
+        184,
+        269,
+        356,
+        336
+      ],
+      "scores": [
+        0.9321,
+        0.9998,
+        0.9997,
+        0.9995,
+        0.9997,
+        0.959,
+        1.0
+      ],
+      "reason": null,
+      "box_iou": 0.7355,
+      "elapsed_s": 0.0547
+    },
+    {
+      "image": "src/competition/datasets/07_车辆车牌/3号车位/20261124_205449_q6t7pepg/images/00006_20261124_205709_993171.png",
+      "truth": "粤AB9352",
+      "plate": "粤AB935Z",
+      "candidate": "粤AB935Z",
+      "bbox": [
+        196,
+        272,
+        322,
+        327
+      ],
+      "scores": [
+        0.9909,
+        0.9999,
+        0.9995,
+        0.9997,
+        0.9996,
+        0.9976,
+        0.7189
+      ],
+      "reason": null,
+      "box_iou": 0.8032,
+      "elapsed_s": 0.0453
+    },
+    {
+      "image": "src/competition/datasets/07_车辆车牌/3号车位/20261124_205449_q6t7pepg/images/00007_20261124_205725_946780.png",
+      "truth": "贵AP2765",
+      "plate": "贵AP2765",
+      "candidate": "贵AP2765",
+      "bbox": [
+        195,
+        268,
+        326,
+        338
+      ],
+      "scores": [
+        0.9998,
+        0.9983,
+        0.9959,
+        0.9998,
+        0.9997,
+        0.9983,
+        0.9681
+      ],
+      "reason": null,
+      "box_iou": 0.6466,
+      "elapsed_s": 0.048
+    },
+    {
+      "image": "src/competition/datasets/07_车辆车牌/3号车位/20261124_205449_q6t7pepg/images/00008_20261124_205740_088820.png",
+      "truth": "鄂AK6293",
+      "plate": "鄂AK6293",
+      "candidate": "鄂AK6293",
+      "bbox": [
+        203,
+        272,
+        333,
+        343
+      ],
+      "scores": [
+        0.9754,
+        0.999,
+        0.9998,
+        0.9999,
+        0.9997,
+        0.9996,
+        0.9996
+      ],
+      "reason": null,
+      "box_iou": 0.6212,
+      "elapsed_s": 0.05
+    },
+    {
+      "image": "src/competition/datasets/07_车辆车牌/3号车位/20261124_205449_q6t7pepg/images/00010_20261124_205756_650874.png",
+      "truth": "桂AM5803",
+      "plate": "桂AM5803",
+      "candidate": "桂AM5803",
+      "bbox": [
+        212,
+        281,
+        332,
+        337
+      ],
+      "scores": [
+        0.9999,
+        0.9998,
+        0.9957,
+        0.9993,
+        0.9998,
+        0.9936,
+        0.9997
+      ],
+      "reason": null,
+      "box_iou": 0.5698,
+      "elapsed_s": 0.0492
+    },
+    {
+      "image": "src/competition/datasets/07_车辆车牌/3号车位/20261124_205449_q6t7pepg/images/00012_20261124_205815_007095.png",
+      "truth": "川AL8046",
+      "plate": "川AL8046",
+      "candidate": "川AL8046",
+      "bbox": [
+        263,
+        265,
+        387,
+        323
+      ],
+      "scores": [
+        1.0,
+        0.9998,
+        0.9994,
+        0.9995,
+        0.9983,
+        0.9998,
+        0.9986
+      ],
+      "reason": null,
+      "box_iou": 0.9266,
+      "elapsed_s": 0.0572
+    }
+  ],
+  "holdout_rows": [
+    {
+      "image": "src/competition/datasets/07_车辆车牌/1号车位/20261124_203956_m8fixe34/images/00001_20261124_204127_069844.png",
+      "truth": "黑AP7593",
+      "plate": "黑AP7593",
+      "candidate": "黑AP7593",
+      "bbox": [
+        207,
+        266,
+        365,
+        327
+      ],
+      "scores": [
+        0.9999,
+        0.9976,
+        0.9992,
+        0.9995,
+        0.9999,
+        0.9999,
+        0.9984
+      ],
+      "reason": null,
+      "box_iou": 0.9672,
+      "elapsed_s": 0.0525
+    },
+    {
+      "image": "src/competition/datasets/07_车辆车牌/1号车位/20261124_203956_m8fixe34/images/00008_20261124_204416_170393.png",
+      "truth": "陕AK9516",
+      "plate": "陕AK9516",
+      "candidate": "陕AK9516",
+      "bbox": [
+        165,
+        269,
+        318,
+        335
+      ],
+      "scores": [
+        0.9998,
+        0.9998,
+        0.9995,
+        0.9997,
+        1.0,
+        0.954,
+        0.9981
+      ],
+      "reason": null,
+      "box_iou": 0.9639,
+      "elapsed_s": 0.0524
+    },
+    {
+      "image": "src/competition/datasets/07_车辆车牌/2号车位/20261124_204528_5uhxwt84/images/00001_20261124_204558_846888.png",
+      "truth": "辽AD8217",
+      "plate": "辽AD8217",
+      "candidate": "辽AD8217",
+      "bbox": [
+        251,
+        262,
+        409,
+        332
+      ],
+      "scores": [
+        0.9856,
+        0.999,
+        0.9981,
+        0.9972,
+        1.0,
+        0.9632,
+        0.9999
+      ],
+      "reason": null,
+      "box_iou": 0.7624,
+      "elapsed_s": 0.0491
+    },
+    {
+      "image": "src/competition/datasets/07_车辆车牌/2号车位/20261124_204528_5uhxwt84/images/00002_20261124_204631_870958.png",
+      "truth": "渝AD3519",
+      "plate": "渝AD3519",
+      "candidate": "渝AD3519",
+      "bbox": [
+        281,
+        262,
+        434,
+        327
+      ],
+      "scores": [
+        0.9933,
+        0.9994,
+        0.9946,
+        0.9997,
+        0.9998,
+        0.9949,
+        0.9998
+      ],
+      "reason": null,
+      "box_iou": 0.7927,
+      "elapsed_s": 0.0513
+    },
+    {
+      "image": "src/competition/datasets/07_车辆车牌/2号车位/20261124_204528_5uhxwt84/images/00145_20261124_205332_352138.png",
+      "truth": "鲁AM4162",
+      "plate": "鲁AM4162",
+      "candidate": "鲁AM4162",
+      "bbox": [
+        173,
+        276,
+        318,
+        328
+      ],
+      "scores": [
+        0.9843,
+        0.999,
+        0.8822,
+        1.0,
+        0.995,
+        0.9999,
+        0.9999
+      ],
+      "reason": null,
+      "box_iou": 0.9597,
+      "elapsed_s": 0.0575
+    },
+    {
+      "image": "src/competition/datasets/07_车辆车牌/3号车位/20261124_205449_q6t7pepg/images/00001_20261124_205514_593183.png",
+      "truth": "津AF3916",
+      "plate": "津AF3916",
+      "candidate": "津AF3916",
+      "bbox": [
+        169,
+        271,
+        316,
+        323
+      ],
+      "scores": [
+        0.9999,
+        0.9993,
+        0.9822,
+        0.9971,
+        0.9999,
+        0.9801,
+        0.9997
+      ],
+      "reason": null,
+      "box_iou": 0.9042,
+      "elapsed_s": 0.0519
+    },
+    {
+      "image": "src/competition/datasets/07_车辆车牌/3号车位/20261124_205449_q6t7pepg/images/00009_20261124_205748_706052.png",
+      "truth": "陕AK9516",
+      "plate": null,
+      "candidate": "陕AK956?",
+      "bbox": [
+        210,
+        272,
+        335,
+        333
+      ],
+      "scores": [
+        0.9991,
+        1.0,
+        0.9993,
+        0.9995,
+        0.9997,
+        0.9991,
+        0.9322
+      ],
+      "reason": "字符位置或置信度未通过",
+      "box_iou": 0.752,
+      "elapsed_s": 0.055
+    },
+    {
+      "image": "src/competition/datasets/07_车辆车牌/3号车位/20261124_205449_q6t7pepg/images/00014_20261124_205831_223073.png",
+      "truth": "津AF3916",
+      "plate": null,
+      "candidate": "?F3916W",
+      "bbox": [
+        296,
+        273,
+        397,
+        321
+      ],
+      "scores": [
+        0.9198,
+        0.9986,
+        0.9985,
+        0.9995,
+        0.7271,
+        0.9995,
+        0.6921
+      ],
+      "reason": "字符位置或置信度未通过",
+      "box_iou": 0.7108,
+      "elapsed_s": 0.0521
+    }
+  ],
+  "reject_rows": [
+    {
+      "image": "src/competition/datasets/07_车辆车牌/2号车位/20261124_204528_5uhxwt84/images/00016_20261124_205102_061699.png",
+      "truth": "学",
+      "plate": null,
+      "reason": "未找到完整的七字符牌面",
+      "bbox": null,
+      "box_iou": 0.0,
+      "elapsed_s": 0.0277
+    }
+  ],
+  "holdout_note": "按完整号码隔离字形训练；同批场地开发回放，不是独立实车或比赛准确率。",
+  "elapsed_s": 31.99
+}

@@ -1,0 +1,10 @@
+{
+  "map_image": "/home/mowen/newznzc_ws/other/maps/community_20261115_203357__hPB4W/map.pgm", 
+  "map_yaml": "/home/mowen/newznzc_ws/other/maps/community_20261115_203357__hPB4W/map.yaml", 
+  "pose_source": null, 
+  "pose_status": "pending_localization", 
+  "previous_map_backup": "/home/mowen/newznzc_ws/backups/before_map_switch_4yDmJg.tar.gz", 
+  "routes_need_revalidation": true, 
+  "saved_at": "2026-11-15T20:33:58.111501", 
+  "start_pose_yaml": null
+}

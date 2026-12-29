@@ -1,0 +1,175 @@
+{
+  "status": "development_synthetic_models_manual_plate_roi",
+  "source": "/home/mowen/newznzc_ws/src/competition/datasets/07_车辆车牌/1号车位/20261118_205351__qk2bf4s/images/00001_20261118_205357_691922.png",
+  "source_sha256": "b9f389f5de730d0befc6c7f456e9bd3be600a01f9d2431659c9c4b539670b406",
+  "image_size": [
+    640,
+    480
+  ],
+  "plate_bbox_xyxy": [
+    164,
+    260,
+    320,
+    315
+  ],
+  "plate_width_px": 156,
+  "province_synthetic_top3": [
+    {
+      "character": "新",
+      "score": 0.2146
+    },
+    {
+      "character": "宁",
+      "score": 0.1597
+    },
+    {
+      "character": "苏",
+      "score": 0.0975
+    }
+  ],
+  "alnum_synthetic_candidate": {
+    "segmented_glyphs": 7,
+    "text": "APUDEF",
+    "characters": [
+      {
+        "bbox_xyxy": [
+          24,
+          8,
+          43,
+          43
+        ],
+        "top3": [
+          {
+            "character": "A",
+            "score": 0.2409
+          },
+          {
+            "character": "4",
+            "score": 0.1492
+          },
+          {
+            "character": "1",
+            "score": 0.1342
+          }
+        ]
+      },
+      {
+        "bbox_xyxy": [
+          51,
+          8,
+          71,
+          47
+        ],
+        "top3": [
+          {
+            "character": "P",
+            "score": 0.2976
+          },
+          {
+            "character": "B",
+            "score": 0.1881
+          },
+          {
+            "character": "D",
+            "score": 0.1348
+          }
+        ]
+      },
+      {
+        "bbox_xyxy": [
+          70,
+          8,
+          90,
+          47
+        ],
+        "top3": [
+          {
+            "character": "U",
+            "score": 0.1226
+          },
+          {
+            "character": "L",
+            "score": 0.0929
+          },
+          {
+            "character": "H",
+            "score": 0.0796
+          }
+        ]
+      },
+      {
+        "bbox_xyxy": [
+          90,
+          8,
+          110,
+          47
+        ],
+        "top3": [
+          {
+            "character": "D",
+            "score": 0.2215
+          },
+          {
+            "character": "U",
+            "score": 0.156
+          },
+          {
+            "character": "H",
+            "score": 0.1422
+          }
+        ]
+      },
+      {
+        "bbox_xyxy": [
+          109,
+          8,
+          129,
+          47
+        ],
+        "top3": [
+          {
+            "character": "E",
+            "score": 0.6891
+          },
+          {
+            "character": "F",
+            "score": 0.2193
+          },
+          {
+            "character": "5",
+            "score": 0.0206
+          }
+        ]
+      },
+      {
+        "bbox_xyxy": [
+          128,
+          8,
+          147,
+          47
+        ],
+        "top3": [
+          {
+            "character": "F",
+            "score": 0.5644
+          },
+          {
+            "character": "E",
+            "score": 0.1145
+          },
+          {
+            "character": "L",
+            "score": 0.084
+          }
+        ]
+      }
+    ]
+  },
+  "final_plate": null,
+  "automatic_plate_detection_tested": false,
+  "note": "两模型均只完成合成训练；真实号码只用于结果核对，不参与识别。",
+  "truth_for_scoring_only": "学ABCDEF",
+  "first_character_in_training_charset": false,
+  "province_synthetic_exact": null,
+  "alnum_synthetic_exact": false
+}

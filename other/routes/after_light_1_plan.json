@@ -1,0 +1,71 @@
+{
+  "active_route_modified": false,
+  "automatic_light_or_sign_control": false,
+  "calibration_record": "/home/mowen/newznzc_ws/other/traffic_stops/traffic_light_1/latest.json",
+  "map_yaml": "/home/mowen/newznzc_ws/other/maps/community_20261109_112912_11452/map.yaml",
+  "motion_sent": false,
+  "next_step": "Load after_light_1_turn.csv from current accepted light stop; visually confirm green before Start Nav",
+  "prepared_at": "2026-11-11T13:52:49.792872",
+  "segments": {
+    "after_first_turn.csv": {
+      "goal": {
+        "pose_x": 1.75142,
+        "pose_y": 1.08259,
+        "pose_z": 0.0,
+        "rot_w": 0.715693,
+        "rot_x": 0.0,
+        "rot_y": 0.0,
+        "rot_z": 0.698415
+      },
+      "offline_controller_replay": {
+        "physical_test": false,
+        "record": "/home/mowen/newznzc_ws/other/debug_results/after_first_turn_replay.log",
+        "summary": "finished=1 samples=232 turns=3 modeled_elapsed_s=33.3 max_drive_w_over_v=0.8"
+      },
+      "path": "/home/mowen/newznzc_ws/other/routes/after_first_turn.csv",
+      "translation_length_m": 2.8005937925788524,
+      "waypoints": 3
+    },
+    "after_light_1.csv": {
+      "goal": {
+        "pose_x": 1.75142,
+        "pose_y": 1.08259,
+        "pose_z": 0.0,
+        "rot_w": 0.715693,
+        "rot_x": 0.0,
+        "rot_y": 0.0,
+        "rot_z": 0.698415
+      },
+      "offline_controller_replay": {
+        "physical_test": false,
+        "record": "/home/mowen/newznzc_ws/other/debug_results/after_light_1_replay.log",
+        "summary": "finished=1 samples=396 turns=4 modeled_elapsed_s=56.15 max_drive_w_over_v=0.8"
+      },
+      "path": "/home/mowen/newznzc_ws/other/routes/after_light_1.csv",
+      "translation_length_m": 5.137527004512785,
+      "waypoints": 4
+    },
+    "after_light_1_turn.csv": {
+      "goal": {
+        "pose_x": 3.37365,
+        "pose_y": -0.153924,
+        "pose_z": 0.0,
+        "rot_w": 0.720724,
+        "rot_x": 0.0,
+        "rot_y": 0.0,
+        "rot_z": 0.693222
+      },
+      "offline_controller_replay": {
+        "physical_test": false,
+        "record": "/home/mowen/newznzc_ws/other/debug_results/after_light_1_turn_replay.log",
+        "summary": "finished=1 samples=166 turns=2 modeled_elapsed_s=23.45 max_drive_w_over_v=0.8"
+      },
+      "path": "/home/mowen/newznzc_ws/other/routes/after_light_1_turn.csv",
+      "translation_length_m": 2.336933211933933,
+      "waypoints": 2
+    }
+  },
+  "source_backup": "/home/mowen/newznzc_ws/other/traffic_stops/traffic_light_1/20261111_131147_8198/full_route_backup.csv",
+  "source_sha256": "1617bf3ff116a5d568d7f6bc5cdf4032ecf67fd033b73c5a56ecf69b95ede5fd",
+  "status": "prepared for manual navigation-only testing; field acceptance pending"
+}

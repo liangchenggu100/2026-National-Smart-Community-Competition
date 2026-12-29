@@ -1,0 +1,133 @@
+{
+  "status": "synthetic_plate_glyph_candidate",
+  "competition_ready": false,
+  "character_set": "京津沪渝冀豫云辽黑湘皖鲁新苏浙赣鄂桂甘晋蒙陕吉闽贵粤青藏川宁琼港澳台",
+  "train_fonts": [
+    "/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc",
+    "/usr/share/fonts/opentype/noto/NotoSansCJK-Medium.ttc",
+    "/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc",
+    "/usr/share/fonts/opentype/noto/NotoSansCJK-Black.ttc",
+    "/usr/share/fonts/truetype/arphic/ukai.ttc",
+    "/usr/share/fonts/truetype/arphic/uming.ttc"
+  ],
+  "validation_fonts": [
+    "/usr/share/fonts/opentype/noto/NotoSerifCJK-Regular.ttc",
+    "/usr/share/fonts/opentype/noto/NotoSerifCJK-Bold.ttc"
+  ],
+  "test_fonts": [
+    "/usr/share/fonts/truetype/droid/DroidSansFallbackFull.ttf"
+  ],
+  "train_images": 2720,
+  "validation_images": 680,
+  "test_images": 680,
+  "best_validation_correct": 670,
+  "test": {
+    "correct": 677,
+    "total": 680,
+    "accuracy": 0.9955882352941177,
+    "per_class_correct": [
+      19,
+      20,
+      20,
+      19,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      19,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20
+    ],
+    "per_class_total": [
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20
+    ]
+  },
+  "export_reload_max_abs_diff": 0.0,
+  "train_seconds": 58.11,
+  "history": [
+    {
+      "epoch": 1,
+      "validation_correct": 657,
+      "validation_total": 680
+    },
+    {
+      "epoch": 2,
+      "validation_correct": 653,
+      "validation_total": 680
+    },
+    {
+      "epoch": 3,
+      "validation_correct": 664,
+      "validation_total": 680
+    },
+    {
+      "epoch": 4,
+      "validation_correct": 665,
+      "validation_total": 680
+    },
+    {
+      "epoch": 5,
+      "validation_correct": 670,
+      "validation_total": 680
+    }
+  ],
+  "real_plate_images_used_for_training": 0,
+  "warm_start_weights": "plate_training/models/province_synth/20261118_hk_mac_tw/province_weights.pt",
+  "real_province_accuracy": null
+}

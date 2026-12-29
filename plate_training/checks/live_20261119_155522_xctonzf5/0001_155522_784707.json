@@ -1,0 +1,53 @@
+{
+  "status": "recognized",
+  "final_plate": "鄂D1SEET",
+  "plate_bbox_xyxy": [
+    219,
+    225,
+    480,
+    327
+  ],
+  "hybrid": {
+    "latin_ocr_raw": "FD1SEET",
+    "latin_ocr_normalized": "FD1SEET",
+    "latin_ocr_last_six": "D1SEET",
+    "latin_ocr_ms": 203,
+    "selected_province": {
+      "character": "鄂",
+      "score": 0.41
+    },
+    "minimum_province_score": 0.35,
+    "province_score_passed": true,
+    "selection_rule": "highest_province_score_plus_ocr_last_six",
+    "suffix_valid": true,
+    "note": "score仅是省字模型分数，不是整串车牌置信度；低于合成留出集设定的门槛则拒识。省字未有不同真实号码的独立成绩。"
+  },
+  "source": "live_automatic_plate_roi",
+  "plate_detection": {
+    "bbox_xyxy": [
+      219,
+      225,
+      480,
+      327
+    ],
+    "score": 4.3491,
+    "contrast": 162.0,
+    "stroke_density": 0.3488,
+    "raw_bbox_xyxy": [
+      224,
+      231,
+      416,
+      321
+    ],
+    "short_contour_extended": true,
+    "method": "stroke_edge_geometry_v1",
+    "plate_brightness": 125.0
+  },
+  "automatic_plate_detection_tested": true,
+  "truth_used_in_prediction": false,
+  "generation": 0,
+  "captured_at": 1795074915.1560829,
+  "inference_ms": 212,
+  "raw_sha256": "1f35f82c906f2bb2337ebe6a6868839d65abf42d002d6ac06f8aaba52e6d8429",
+  "note": "动态自动找牌测试；score仅属省字模型，结果未经过不同号码独立验收。"
+}

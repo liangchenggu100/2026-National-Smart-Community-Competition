@@ -1,0 +1,12 @@
+<launch>
+  <!-- Uses an already-running /vel_raw publisher. Does not start hardware,
+       publish /cmd_vel, or broadcast odom TF. -->
+  <node pkg="car_bringup" type="base_node" name="odometry_publisher" output="screen">
+    <param name="odom_frame" value="odom"/>
+    <param name="base_footprint_frame" value="base_footprint"/>
+    <param name="linear_scale_x" value="1.0"/>
+    <param name="linear_scale_y" value="1.0"/>
+    <remap from="/sub_vel" to="/vel_raw"/>
+    <remap from="/pub_odom" to="/odom_raw"/>
+  </node>
+</launch>

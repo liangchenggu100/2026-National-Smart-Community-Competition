@@ -1,0 +1,440 @@
+{
+  "holdout": {
+    "frames": 8,
+    "numbers": 6,
+    "localized_iou_ge_0_70": 8,
+    "province_candidate": 7,
+    "suffix_candidate": 6,
+    "exact": 6,
+    "rejected": 2,
+    "wrong_emitted": 0
+  },
+  "holdout_frames": [
+    {
+      "image": "src/competition/datasets/07_车辆车牌/1号车位/20261124_203956_m8fixe34/images/00001_20261124_204127_069844.png",
+      "truth": "黑AP7593",
+      "plate": "黑AP7593",
+      "candidate": "黑AP7593",
+      "bbox": [
+        207,
+        266,
+        365,
+        327
+      ],
+      "scores": [
+        0.9999,
+        0.9976,
+        0.9992,
+        0.9995,
+        0.9999,
+        0.9999,
+        0.9984
+      ],
+      "reason": null,
+      "box_iou": 0.9672,
+      "elapsed_s": 0.2293
+    },
+    {
+      "image": "src/competition/datasets/07_车辆车牌/1号车位/20261124_203956_m8fixe34/images/00008_20261124_204416_170393.png",
+      "truth": "陕AK9516",
+      "plate": "陕AK9516",
+      "candidate": "陕AK9516",
+      "bbox": [
+        165,
+        269,
+        318,
+        335
+      ],
+      "scores": [
+        0.9998,
+        0.9998,
+        0.9995,
+        0.9997,
+        1.0,
+        0.954,
+        0.9981
+      ],
+      "reason": null,
+      "box_iou": 0.9639,
+      "elapsed_s": 0.0921
+    },
+    {
+      "image": "src/competition/datasets/07_车辆车牌/2号车位/20261124_204528_5uhxwt84/images/00001_20261124_204558_846888.png",
+      "truth": "辽AD8217",
+      "plate": "辽AD8217",
+      "candidate": "辽AD8217",
+      "bbox": [
+        251,
+        262,
+        409,
+        332
+      ],
+      "scores": [
+        0.9856,
+        0.999,
+        0.9981,
+        0.9972,
+        1.0,
+        0.9632,
+        0.9999
+      ],
+      "reason": null,
+      "box_iou": 0.7624,
+      "elapsed_s": 0.1158
+    },
+    {
+      "image": "src/competition/datasets/07_车辆车牌/2号车位/20261124_204528_5uhxwt84/images/00002_20261124_204631_870958.png",
+      "truth": "渝AD3519",
+      "plate": "渝AD3519",
+      "candidate": "渝AD3519",
+      "bbox": [
+        281,
+        262,
+        434,
+        327
+      ],
+      "scores": [
+        0.9933,
+        0.9994,
+        0.9946,
+        0.9997,
+        0.9998,
+        0.9949,
+        0.9998
+      ],
+      "reason": null,
+      "box_iou": 0.7927,
+      "elapsed_s": 0.0604
+    },
+    {
+      "image": "src/competition/datasets/07_车辆车牌/2号车位/20261124_204528_5uhxwt84/images/00145_20261124_205332_352138.png",
+      "truth": "鲁AM4162",
+      "plate": "鲁AM4162",
+      "candidate": "鲁AM4162",
+      "bbox": [
+        173,
+        276,
+        318,
+        328
+      ],
+      "scores": [
+        0.9843,
+        0.999,
+        0.8822,
+        1.0,
+        0.995,
+        0.9999,
+        0.9999
+      ],
+      "reason": null,
+      "box_iou": 0.9597,
+      "elapsed_s": 0.0768
+    },
+    {
+      "image": "src/competition/datasets/07_车辆车牌/3号车位/20261124_205449_q6t7pepg/images/00001_20261124_205514_593183.png",
+      "truth": "津AF3916",
+      "plate": "津AF3916",
+      "candidate": "津AF3916",
+      "bbox": [
+        169,
+        271,
+        316,
+        323
+      ],
+      "scores": [
+        0.9999,
+        0.9993,
+        0.9822,
+        0.9971,
+        0.9999,
+        0.9801,
+        0.9997
+      ],
+      "reason": null,
+      "box_iou": 0.9042,
+      "elapsed_s": 0.062
+    },
+    {
+      "image": "src/competition/datasets/07_车辆车牌/3号车位/20261124_205449_q6t7pepg/images/00009_20261124_205748_706052.png",
+      "truth": "陕AK9516",
+      "plate": null,
+      "candidate": "陕AK956?",
+      "bbox": [
+        210,
+        272,
+        335,
+        333
+      ],
+      "scores": [
+        0.9991,
+        1.0,
+        0.9993,
+        0.9995,
+        0.9997,
+        0.9991,
+        0.9322
+      ],
+      "reason": "字符位置或置信度未通过",
+      "box_iou": 0.752,
+      "elapsed_s": 0.0687
+    },
+    {
+      "image": "src/competition/datasets/07_车辆车牌/3号车位/20261124_205449_q6t7pepg/images/00014_20261124_205831_223073.png",
+      "truth": "津AF3916",
+      "plate": null,
+      "candidate": "?F3916W",
+      "bbox": [
+        296,
+        273,
+        397,
+        321
+      ],
+      "scores": [
+        0.9198,
+        0.9986,
+        0.9985,
+        0.9995,
+        0.7271,
+        0.9995,
+        0.6921
+      ],
+      "reason": "字符位置或置信度未通过",
+      "box_iou": 0.7108,
+      "elapsed_s": 0.064
+    }
+  ],
+  "negatives": {
+    "frames": 120,
+    "emitted": []
+  },
+  "excluded_prefix": {
+    "frames": 11,
+    "emitted": []
+  },
+  "archived_mission": {
+    "run": "20261124_202017",
+    "slots": {
+      "1": {
+        "truth": "黑AP7593",
+        "exact": 3,
+        "rejected": 0,
+        "frames": [
+          {
+            "image": "/home/mowen/newznzc_ws/src/competition/runs/20261124_202017/raw/012_plate_1_0.jpg",
+            "plate": "黑AP7593",
+            "candidate": "黑AP7593",
+            "bbox": [
+              70,
+              268,
+              251,
+              336
+            ],
+            "scores": [
+              0.9999,
+              0.991,
+              0.9976,
+              0.9999,
+              0.9997,
+              0.9998,
+              0.9962
+            ],
+            "reason": null,
+            "elapsed_s": 0.0498
+          },
+          {
+            "image": "/home/mowen/newznzc_ws/src/competition/runs/20261124_202017/raw/012_plate_1_1.jpg",
+            "plate": "黑AP7593",
+            "candidate": "黑AP7593",
+            "bbox": [
+              69,
+              268,
+              251,
+              337
+            ],
+            "scores": [
+              1.0,
+              0.9989,
+              0.9974,
+              0.9998,
+              0.9998,
+              0.9998,
+              0.9957
+            ],
+            "reason": null,
+            "elapsed_s": 0.078
+          },
+          {
+            "image": "/home/mowen/newznzc_ws/src/competition/runs/20261124_202017/raw/012_plate_1_2.jpg",
+            "plate": "黑AP7593",
+            "candidate": "黑AP7593",
+            "bbox": [
+              70,
+              268,
+              251,
+              335
+            ],
+            "scores": [
+              0.9997,
+              0.9932,
+              0.9986,
+              0.9999,
+              0.9998,
+              0.9999,
+              0.9974
+            ],
+            "reason": null,
+            "elapsed_s": 0.0791
+          }
+        ]
+      },
+      "2": {
+        "truth": "辽AD8217",
+        "exact": 3,
+        "rejected": 0,
+        "frames": [
+          {
+            "image": "/home/mowen/newznzc_ws/src/competition/runs/20261124_202017/raw/013_plate_2_0.jpg",
+            "plate": "辽AD8217",
+            "candidate": "辽AD8217",
+            "bbox": [
+              139,
+              265,
+              322,
+              330
+            ],
+            "scores": [
+              0.9993,
+              0.9992,
+              0.9977,
+              0.9951,
+              0.9999,
+              0.9501,
+              0.9997
+            ],
+            "reason": null,
+            "elapsed_s": 0.0842
+          },
+          {
+            "image": "/home/mowen/newznzc_ws/src/competition/runs/20261124_202017/raw/013_plate_2_1.jpg",
+            "plate": "辽AD8217",
+            "candidate": "辽AD8217",
+            "bbox": [
+              139,
+              265,
+              322,
+              329
+            ],
+            "scores": [
+              0.9984,
+              0.9993,
+              0.9989,
+              0.9749,
+              1.0,
+              0.8663,
+              0.9998
+            ],
+            "reason": null,
+            "elapsed_s": 0.0724
+          },
+          {
+            "image": "/home/mowen/newznzc_ws/src/competition/runs/20261124_202017/raw/013_plate_2_2.jpg",
+            "plate": "辽AD8217",
+            "candidate": "辽AD8217",
+            "bbox": [
+              143,
+              265,
+              322,
+              328
+            ],
+            "scores": [
+              0.9992,
+              0.9995,
+              0.9951,
+              0.9983,
+              1.0,
+              0.942,
+              0.9998
+            ],
+            "reason": null,
+            "elapsed_s": 0.0698
+          }
+        ]
+      },
+      "3": {
+        "truth": "津AF3916",
+        "exact": 3,
+        "rejected": 0,
+        "frames": [
+          {
+            "image": "/home/mowen/newznzc_ws/src/competition/runs/20261124_202017/raw/015_plate_3_0.jpg",
+            "plate": "津AF3916",
+            "candidate": "津AF3916",
+            "bbox": [
+              261,
+              262,
+              442,
+              328
+            ],
+            "scores": [
+              0.9999,
+              0.9987,
+              0.9972,
+              0.9992,
+              0.9999,
+              0.9138,
+              0.9992
+            ],
+            "reason": null,
+            "elapsed_s": 0.0654
+          },
+          {
+            "image": "/home/mowen/newznzc_ws/src/competition/runs/20261124_202017/raw/015_plate_3_1.jpg",
+            "plate": "津AF3916",
+            "candidate": "津AF3916",
+            "bbox": [
+              261,
+              262,
+              443,
+              328
+            ],
+            "scores": [
+              0.9999,
+              0.9995,
+              0.9988,
+              0.9976,
+              0.9999,
+              0.8898,
+              0.9979
+            ],
+            "reason": null,
+            "elapsed_s": 0.0768
+          },
+          {
+            "image": "/home/mowen/newznzc_ws/src/competition/runs/20261124_202017/raw/015_plate_3_2.jpg",
+            "plate": "津AF3916",
+            "candidate": "津AF3916",
+            "bbox": [
+              261,
+              262,
+              443,
+              327
+            ],
+            "scores": [
+              0.9999,
+              0.9995,
+              0.999,
+              0.9993,
+              0.9999,
+              0.8971,
+              0.999
+            ],
+            "reason": null,
+            "elapsed_s": 0.0776
+          }
+        ]
+      }
+    },
+    "scope": "本轮独立离线重放旧巡航图，同一号码3帧，不是新实车成绩"
+  },
+  "infer_median_s": 0.07275
+}

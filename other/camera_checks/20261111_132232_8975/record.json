@@ -1,0 +1,10 @@
+{
+  "device": "/dev/video0",
+  "directory": "/home/mowen/newznzc_ws/other/camera_checks/20261111_132232_8975",
+  "error": "\u6ca1\u6709\u4fdd\u5b58\u5230\u6709\u6548\u56fe\u50cf\uff0c\u8bf7\u4fdd\u6301\u9884\u89c8\u81f3\u5c111\u79d2\u540e\u518d\u9000\u51fa\u3002",
+  "frames": [],
+  "motion_sent": false,
+  "result": "error",
+  "started_at": "2026-11-11T13:22:32.724479",
+  "uploads": false
+}

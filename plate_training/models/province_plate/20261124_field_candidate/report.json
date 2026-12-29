@@ -1,0 +1,996 @@
+{
+  "status": "offline_candidate_not_enabled",
+  "character_set": "京津沪渝冀豫云辽黑湘皖鲁新苏浙赣鄂桂甘晋蒙陕吉闽贵粤青藏川宁琼港澳台",
+  "annotations": "plate_training/field_checks/20261124_province_retrain/annotations.json",
+  "train_plates": [
+    "京AH7628",
+    "川AL8046",
+    "晋AM7305",
+    "桂AM5803",
+    "沪AB5286",
+    "甘AF3872",
+    "皖AD6517",
+    "粤AB9352",
+    "藏AD4703",
+    "贵AP2765",
+    "赣AH8705",
+    "鄂AK6293",
+    "闽AF2938",
+    "青AH7269"
+  ],
+  "train_frames": 20,
+  "synthetic_train": 2176,
+  "augmented_train": 1120,
+  "epochs": 4,
+  "reload_max_abs_diff": 0.0,
+  "synthetic_holdout": {
+    "baseline": {
+      "correct": 673,
+      "total": 680,
+      "accuracy": 0.9897058823529412,
+      "per_class_correct": [
+        20,
+        20,
+        20,
+        20,
+        20,
+        19,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        18,
+        20,
+        20,
+        20,
+        20,
+        18,
+        20,
+        20,
+        20,
+        20,
+        20,
+        18,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20
+      ],
+      "per_class_total": [
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20
+      ]
+    },
+    "candidate": {
+      "correct": 671,
+      "total": 680,
+      "accuracy": 0.986764705882353,
+      "per_class_correct": [
+        20,
+        19,
+        20,
+        20,
+        20,
+        19,
+        20,
+        20,
+        20,
+        20,
+        20,
+        19,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        19,
+        20,
+        20,
+        20,
+        20,
+        19,
+        17,
+        20,
+        20,
+        20,
+        20,
+        20,
+        19,
+        20
+      ],
+      "per_class_total": [
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20
+      ]
+    }
+  },
+  "real_holdout": {
+    "auto_crop": {
+      "baseline": {
+        "frames": 8,
+        "plates": 6,
+        "province_top1": 0,
+        "suffix_correct": 0,
+        "complete_correct": 0
+      },
+      "candidate": {
+        "frames": 8,
+        "plates": 6,
+        "province_top1": 0,
+        "suffix_correct": 0,
+        "complete_correct": 0
+      }
+    },
+    "manual_crop": {
+      "baseline": {
+        "frames": 8,
+        "plates": 6,
+        "province_top1": 5,
+        "suffix_correct": 4,
+        "complete_correct": 1
+      },
+      "candidate": {
+        "frames": 8,
+        "plates": 6,
+        "province_top1": 4,
+        "suffix_correct": 4,
+        "complete_correct": 1
+      }
+    }
+  },
+  "field_rows": [
+    {
+      "image": "src/competition/datasets/07_车辆车牌/1号车位/20261124_203956_m8fixe34/images/00001_20261124_204127_069844.png",
+      "truth": "黑AP7593",
+      "box": [
+        207,
+        266,
+        365,
+        325
+      ],
+      "auto_box": [
+        252,
+        272,
+        328,
+        296
+      ],
+      "iou": 0.19566616605878567,
+      "auto_crop": {
+        "ocr_raw": "A",
+        "models": {
+          "baseline": {
+            "top3": [
+              {
+                "character": "宁",
+                "score": 0.6283
+              },
+              {
+                "character": "甘",
+                "score": 0.1284
+              },
+              {
+                "character": "辽",
+                "score": 0.0616
+              }
+            ],
+            "final": null,
+            "suffix": null
+          },
+          "candidate": {
+            "top3": [
+              {
+                "character": "宁",
+                "score": 0.4634
+              },
+              {
+                "character": "甘",
+                "score": 0.3233
+              },
+              {
+                "character": "台",
+                "score": 0.0332
+              }
+            ],
+            "final": null,
+            "suffix": null
+          }
+        }
+      },
+      "manual_crop": {
+        "ocr_raw": "1AP7593",
+        "models": {
+          "baseline": {
+            "top3": [
+              {
+                "character": "黑",
+                "score": 0.1874
+              },
+              {
+                "character": "晋",
+                "score": 0.1695
+              },
+              {
+                "character": "青",
+                "score": 0.1216
+              }
+            ],
+            "final": null,
+            "suffix": "AP7593"
+          },
+          "candidate": {
+            "top3": [
+              {
+                "character": "鄂",
+                "score": 0.3662
+              },
+              {
+                "character": "黑",
+                "score": 0.1893
+              },
+              {
+                "character": "晋",
+                "score": 0.1084
+              }
+            ],
+            "final": "鄂AP7593",
+            "suffix": "AP7593"
+          }
+        }
+      }
+    },
+    {
+      "image": "src/competition/datasets/07_车辆车牌/1号车位/20261124_203956_m8fixe34/images/00008_20261124_204416_170393.png",
+      "truth": "陕AK9516",
+      "box": [
+        164,
+        270,
+        318,
+        336
+      ],
+      "auto_box": [
+        429,
+        429,
+        640,
+        480
+      ],
+      "iou": 0.0,
+      "auto_crop": {
+        "ocr_raw": "SS",
+        "models": {
+          "baseline": {
+            "top3": [],
+            "final": null,
+            "suffix": null
+          },
+          "candidate": {
+            "top3": [],
+            "final": null,
+            "suffix": null
+          }
+        }
+      },
+      "manual_crop": {
+        "ocr_raw": "EAK9516",
+        "models": {
+          "baseline": {
+            "top3": [
+              {
+                "character": "闽",
+                "score": 0.1548
+              },
+              {
+                "character": "新",
+                "score": 0.1277
+              },
+              {
+                "character": "鄂",
+                "score": 0.0869
+              }
+            ],
+            "final": null,
+            "suffix": "AK9516"
+          },
+          "candidate": {
+            "top3": [
+              {
+                "character": "闽",
+                "score": 0.3524
+              },
+              {
+                "character": "晋",
+                "score": 0.1403
+              },
+              {
+                "character": "青",
+                "score": 0.0958
+              }
+            ],
+            "final": "闽AK9516",
+            "suffix": "AK9516"
+          }
+        }
+      }
+    },
+    {
+      "image": "src/competition/datasets/07_车辆车牌/2号车位/20261124_204528_5uhxwt84/images/00001_20261124_204558_846888.png",
+      "truth": "辽AD8217",
+      "box": [
+        255,
+        260,
+        407,
+        319
+      ],
+      "auto_box": [
+        295,
+        266,
+        376,
+        292
+      ],
+      "iou": 0.2348349687778769,
+      "auto_crop": {
+        "ocr_raw": "0",
+        "models": {
+          "baseline": {
+            "top3": [
+              {
+                "character": "晋",
+                "score": 0.2046
+              },
+              {
+                "character": "宁",
+                "score": 0.159
+              },
+              {
+                "character": "云",
+                "score": 0.1184
+              }
+            ],
+            "final": null,
+            "suffix": null
+          },
+          "candidate": {
+            "top3": [
+              {
+                "character": "宁",
+                "score": 0.1556
+              },
+              {
+                "character": "云",
+                "score": 0.1091
+              },
+              {
+                "character": "贵",
+                "score": 0.1078
+              }
+            ],
+            "final": null,
+            "suffix": null
+          }
+        }
+      },
+      "manual_crop": {
+        "ocr_raw": "108217",
+        "models": {
+          "baseline": {
+            "top3": [
+              {
+                "character": "辽",
+                "score": 0.9198
+              },
+              {
+                "character": "沪",
+                "score": 0.0157
+              },
+              {
+                "character": "云",
+                "score": 0.0143
+              }
+            ],
+            "final": null,
+            "suffix": "108217"
+          },
+          "candidate": {
+            "top3": [
+              {
+                "character": "辽",
+                "score": 0.6769
+              },
+              {
+                "character": "云",
+                "score": 0.0649
+              },
+              {
+                "character": "贵",
+                "score": 0.0436
+              }
+            ],
+            "final": null,
+            "suffix": "108217"
+          }
+        }
+      }
+    },
+    {
+      "image": "src/competition/datasets/07_车辆车牌/2号车位/20261124_204528_5uhxwt84/images/00002_20261124_204631_870958.png",
+      "truth": "渝AD3519",
+      "box": [
+        281,
+        261,
+        432,
+        315
+      ],
+      "auto_box": [
+        317,
+        260,
+        434,
+        314
+      ],
+      "iou": 0.7275874418049421,
+      "auto_crop": {
+        "ocr_raw": "D3519",
+        "models": {
+          "baseline": {
+            "top3": [
+              {
+                "character": "鲁",
+                "score": 0.2264
+              },
+              {
+                "character": "台",
+                "score": 0.2234
+              },
+              {
+                "character": "青",
+                "score": 0.0703
+              }
+            ],
+            "final": null,
+            "suffix": null
+          },
+          "candidate": {
+            "top3": [
+              {
+                "character": "鲁",
+                "score": 0.1622
+              },
+              {
+                "character": "台",
+                "score": 0.1449
+              },
+              {
+                "character": "冀",
+                "score": 0.143
+              }
+            ],
+            "final": null,
+            "suffix": null
+          }
+        }
+      },
+      "manual_crop": {
+        "ocr_raw": "1AD3519",
+        "models": {
+          "baseline": {
+            "top3": [
+              {
+                "character": "浙",
+                "score": 0.3341
+              },
+              {
+                "character": "川",
+                "score": 0.3295
+              },
+              {
+                "character": "辽",
+                "score": 0.0826
+              }
+            ],
+            "final": null,
+            "suffix": "AD3519"
+          },
+          "candidate": {
+            "top3": [
+              {
+                "character": "渝",
+                "score": 0.2896
+              },
+              {
+                "character": "沪",
+                "score": 0.1887
+              },
+              {
+                "character": "浙",
+                "score": 0.0736
+              }
+            ],
+            "final": null,
+            "suffix": "AD3519"
+          }
+        }
+      }
+    },
+    {
+      "image": "src/competition/datasets/07_车辆车牌/2号车位/20261124_204528_5uhxwt84/images/00145_20261124_205332_352138.png",
+      "truth": "鲁AM4162",
+      "box": [
+        169,
+        276,
+        316,
+        328
+      ],
+      "auto_box": [
+        213,
+        301,
+        287,
+        325
+      ],
+      "iou": 0.23233908948194662,
+      "auto_crop": {
+        "ocr_raw": "1",
+        "models": {
+          "baseline": {
+            "top3": [
+              {
+                "character": "宁",
+                "score": 0.3386
+              },
+              {
+                "character": "甘",
+                "score": 0.1444
+              },
+              {
+                "character": "粤",
+                "score": 0.0723
+              }
+            ],
+            "final": null,
+            "suffix": null
+          },
+          "candidate": {
+            "top3": [
+              {
+                "character": "甘",
+                "score": 0.283
+              },
+              {
+                "character": "宁",
+                "score": 0.1976
+              },
+              {
+                "character": "台",
+                "score": 0.0944
+              }
+            ],
+            "final": null,
+            "suffix": null
+          }
+        }
+      },
+      "manual_crop": {
+        "ocr_raw": "1AM4162",
+        "models": {
+          "baseline": {
+            "top3": [
+              {
+                "character": "鲁",
+                "score": 0.4548
+              },
+              {
+                "character": "青",
+                "score": 0.2693
+              },
+              {
+                "character": "川",
+                "score": 0.1337
+              }
+            ],
+            "final": "鲁AM4162",
+            "suffix": "AM4162"
+          },
+          "candidate": {
+            "top3": [
+              {
+                "character": "鲁",
+                "score": 0.7923
+              },
+              {
+                "character": "青",
+                "score": 0.1042
+              },
+              {
+                "character": "贵",
+                "score": 0.0408
+              }
+            ],
+            "final": "鲁AM4162",
+            "suffix": "AM4162"
+          }
+        }
+      }
+    },
+    {
+      "image": "src/competition/datasets/07_车辆车牌/3号车位/20261124_205449_q6t7pepg/images/00001_20261124_205514_593183.png",
+      "truth": "津AF3916",
+      "box": [
+        166,
+        267,
+        315,
+        323
+      ],
+      "auto_box": null,
+      "iou": 0.0,
+      "auto_crop": null,
+      "manual_crop": {
+        "ocr_raw": "1DF39161",
+        "models": {
+          "baseline": {
+            "top3": [
+              {
+                "character": "沪",
+                "score": 0.2218
+              },
+              {
+                "character": "津",
+                "score": 0.1037
+              },
+              {
+                "character": "辽",
+                "score": 0.0902
+              }
+            ],
+            "final": null,
+            "suffix": "F39161"
+          },
+          "candidate": {
+            "top3": [
+              {
+                "character": "沪",
+                "score": 0.3365
+              },
+              {
+                "character": "闽",
+                "score": 0.0786
+              },
+              {
+                "character": "藏",
+                "score": 0.0736
+              }
+            ],
+            "final": null,
+            "suffix": "F39161"
+          }
+        }
+      }
+    },
+    {
+      "image": "src/competition/datasets/07_车辆车牌/3号车位/20261124_205449_q6t7pepg/images/00009_20261124_205748_706052.png",
+      "truth": "陕AK9516",
+      "box": [
+        211,
+        274,
+        333,
+        321
+      ],
+      "auto_box": null,
+      "iou": 0.0,
+      "auto_crop": null,
+      "manual_crop": {
+        "ocr_raw": "AK9576",
+        "models": {
+          "baseline": {
+            "top3": [
+              {
+                "character": "陕",
+                "score": 0.3327
+              },
+              {
+                "character": "浙",
+                "score": 0.1307
+              },
+              {
+                "character": "皖",
+                "score": 0.1088
+              }
+            ],
+            "final": null,
+            "suffix": "AK9576"
+          },
+          "candidate": {
+            "top3": [
+              {
+                "character": "皖",
+                "score": 0.8785
+              },
+              {
+                "character": "陕",
+                "score": 0.0268
+              },
+              {
+                "character": "桂",
+                "score": 0.0268
+              }
+            ],
+            "final": "皖AK9576",
+            "suffix": "AK9576"
+          }
+        }
+      }
+    },
+    {
+      "image": "src/competition/datasets/07_车辆车牌/3号车位/20261124_205449_q6t7pepg/images/00014_20261124_205831_223073.png",
+      "truth": "津AF3916",
+      "box": [
+        270,
+        271,
+        395,
+        318
+      ],
+      "auto_box": [
+        179,
+        271,
+        443,
+        342
+      ],
+      "iou": 0.31343363209560393,
+      "auto_crop": {
+        "ocr_raw": "4F3916",
+        "models": {
+          "baseline": {
+            "top3": [
+              {
+                "character": "川",
+                "score": 0.5941
+              },
+              {
+                "character": "甘",
+                "score": 0.1428
+              },
+              {
+                "character": "宁",
+                "score": 0.1181
+              }
+            ],
+            "final": null,
+            "suffix": "4F3916"
+          },
+          "candidate": {
+            "top3": [
+              {
+                "character": "甘",
+                "score": 0.3737
+              },
+              {
+                "character": "川",
+                "score": 0.2192
+              },
+              {
+                "character": "青",
+                "score": 0.1346
+              }
+            ],
+            "final": null,
+            "suffix": "4F3916"
+          }
+        }
+      },
+      "manual_crop": {
+        "ocr_raw": "EF3916",
+        "models": {
+          "baseline": {
+            "top3": [
+              {
+                "character": "津",
+                "score": 0.3994
+              },
+              {
+                "character": "沪",
+                "score": 0.2086
+              },
+              {
+                "character": "闽",
+                "score": 0.068
+              }
+            ],
+            "final": "津EF3916",
+            "suffix": "EF3916"
+          },
+          "candidate": {
+            "top3": [
+              {
+                "character": "津",
+                "score": 0.2737
+              },
+              {
+                "character": "藏",
+                "score": 0.1963
+              },
+              {
+                "character": "沪",
+                "score": 0.1322
+              }
+            ],
+            "final": null,
+            "suffix": "EF3916"
+          }
+        }
+      }
+    }
+  ],
+  "reject_rows": [
+    {
+      "image": "src/competition/datasets/07_车辆车牌/2号车位/20261124_204528_5uhxwt84/images/00016_20261124_205102_061699.png",
+      "truth": "学",
+      "box": [
+        361,
+        250,
+        497,
+        305
+      ],
+      "auto_box": [
+        359,
+        248,
+        495,
+        309
+      ],
+      "iou": 0.8767546990245063,
+      "auto_crop": {
+        "ocr_raw": "ABCTE",
+        "models": {
+          "baseline": {
+            "top3": [
+              {
+                "character": "晋",
+                "score": 0.1582
+              },
+              {
+                "character": "津",
+                "score": 0.1454
+              },
+              {
+                "character": "闽",
+                "score": 0.1192
+              }
+            ],
+            "final": null,
+            "suffix": null
+          },
+          "candidate": {
+            "top3": [
+              {
+                "character": "赣",
+                "score": 0.3002
+              },
+              {
+                "character": "闽",
+                "score": 0.1696
+              },
+              {
+                "character": "晋",
+                "score": 0.1434
+              }
+            ],
+            "final": null,
+            "suffix": null
+          }
+        }
+      },
+      "manual_crop": {
+        "ocr_raw": "ABCD",
+        "models": {
+          "baseline": {
+            "top3": [
+              {
+                "character": "晋",
+                "score": 0.1285
+              },
+              {
+                "character": "青",
+                "score": 0.1052
+              },
+              {
+                "character": "津",
+                "score": 0.0834
+              }
+            ],
+            "final": null,
+            "suffix": null
+          },
+          "candidate": {
+            "top3": [
+              {
+                "character": "赣",
+                "score": 0.3299
+              },
+              {
+                "character": "吉",
+                "score": 0.1078
+              },
+              {
+                "character": "鄂",
+                "score": 0.0632
+              }
+            ],
+            "final": null,
+            "suffix": null
+          }
+        }
+      }
+    }
+  ],
+  "seconds": 107.93
+}

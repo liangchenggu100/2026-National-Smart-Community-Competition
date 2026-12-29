@@ -1,0 +1,8 @@
+{
+  "map_image": "/home/mowen/newznzc_ws/other/maps/community_20261109_112912_11452/map.pgm", 
+  "map_yaml": "/home/mowen/newznzc_ws/other/maps/community_20261109_112912_11452/map.yaml", 
+  "pose_source": "amcl_with_map_tf", 
+  "pose_status": "estimated_user_aligned_motion_check_pending", 
+  "saved_at": "2026-11-09T11:29:13.528257", 
+  "start_pose_yaml": "/home/mowen/newznzc_ws/other/maps/community_20261109_112912_11452/start_estimates/20261109_142153_17696/start_pose.yaml"
+}

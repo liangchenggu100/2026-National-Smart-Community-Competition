@@ -1,0 +1,16 @@
+<launch>
+  <!-- Run after the raw-odometry checks. Sensors and /odom_raw must already
+       be running. This file does not start hardware or motion controllers. -->
+  <arg name="publish_base_tf" default="true"/>
+
+  <!-- Matches the existing mowen URDF's fixed base_joint. Disable this node
+       if robot_state_publisher already provides the same transform. -->
+  <node if="$(arg publish_base_tf)" pkg="tf2_ros" type="static_transform_publisher"
+        name="debug_base_footprint_to_base_link"
+        args="0 0 0 0 0 0 base_footprint base_link"/>
+
+  <node pkg="robot_localization" type="ekf_localization_node" name="ekf_debug" output="screen">
+    <rosparam command="load" file="$(dirname)/ekf_debug.yaml"/>
+    <remap from="odometry/filtered" to="/odom"/>
+  </node>
+</launch>

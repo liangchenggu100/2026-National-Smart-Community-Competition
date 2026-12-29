@@ -1,0 +1,155 @@
+{
+  "status": "synthetic_prototype_only",
+  "competition_ready": false,
+  "charset": "alnum",
+  "character_set": "ABCDEFGHJKLMNPQRSTUVWXYZ0123456789",
+  "character_count": 34,
+  "train_fonts": [
+    "/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc",
+    "/usr/share/fonts/opentype/noto/NotoSansCJK-Medium.ttc",
+    "/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc",
+    "/usr/share/fonts/opentype/noto/NotoSansCJK-Black.ttc"
+  ],
+  "validation_fonts": [
+    "/usr/share/fonts/opentype/noto/NotoSerifCJK-Regular.ttc",
+    "/usr/share/fonts/opentype/noto/NotoSerifCJK-Bold.ttc"
+  ],
+  "test_fonts": [
+    "/usr/share/fonts/truetype/droid/DroidSansFallbackFull.ttf"
+  ],
+  "train_images": 3400,
+  "validation_images": 680,
+  "test_images": 680,
+  "best_validation_correct": 645,
+  "test": {
+    "correct": 20,
+    "total": 680,
+    "accuracy": 0.029411764705882353,
+    "per_class_correct": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      20,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "per_class_total": [
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20
+    ]
+  },
+  "export_reload_max_abs_diff": 0.0,
+  "train_seconds": 106.95,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 2.779795384687536,
+      "validation_correct": 126,
+      "validation_total": 680
+    },
+    {
+      "epoch": 2,
+      "train_loss": 1.3705761028738583,
+      "validation_correct": 635,
+      "validation_total": 680
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.5311270339348737,
+      "validation_correct": 515,
+      "validation_total": 680
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.23830605391193838,
+      "validation_correct": 632,
+      "validation_total": 680
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.10786273707361782,
+      "validation_correct": 645,
+      "validation_total": 680
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.06802481651306153,
+      "validation_correct": 637,
+      "validation_total": 680
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.047131410416434795,
+      "validation_correct": 630,
+      "validation_total": 680
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.03189501483650768,
+      "validation_correct": 613,
+      "validation_total": 680
+    }
+  ],
+  "real_province_plate_images": 0,
+  "independent_real_accuracy": null
+}

@@ -1,0 +1,185 @@
+{
+  "status": "development_manual_plate_roi",
+  "mode": "hybrid",
+  "source": "camera",
+  "source_sha256": null,
+  "image_size": [
+    640,
+    480
+  ],
+  "plate_bbox_xyxy": [
+    119,
+    205,
+    432,
+    304
+  ],
+  "plate_width_px": 313,
+  "province_synthetic_top3": [
+    {
+      "character": "晋",
+      "score": 0.1444
+    },
+    {
+      "character": "宁",
+      "score": 0.085
+    },
+    {
+      "character": "黑",
+      "score": 0.0791
+    }
+  ],
+  "alnum_synthetic_candidate": {
+    "segmented_glyphs": 7,
+    "text": "PUDEF7",
+    "characters": [
+      {
+        "bbox_xyxy": [
+          125,
+          15,
+          152,
+          84
+        ],
+        "top3": [
+          {
+            "character": "P",
+            "score": 0.1737
+          },
+          {
+            "character": "B",
+            "score": 0.1032
+          },
+          {
+            "character": "5",
+            "score": 0.0884
+          }
+        ]
+      },
+      {
+        "bbox_xyxy": [
+          154,
+          22,
+          181,
+          84
+        ],
+        "top3": [
+          {
+            "character": "U",
+            "score": 0.1385
+          },
+          {
+            "character": "L",
+            "score": 0.1209
+          },
+          {
+            "character": "H",
+            "score": 0.0789
+          }
+        ]
+      },
+      {
+        "bbox_xyxy": [
+          182,
+          20,
+          211,
+          84
+        ],
+        "top3": [
+          {
+            "character": "D",
+            "score": 0.1966
+          },
+          {
+            "character": "H",
+            "score": 0.1212
+          },
+          {
+            "character": "U",
+            "score": 0.1128
+          }
+        ]
+      },
+      {
+        "bbox_xyxy": [
+          211,
+          18,
+          241,
+          84
+        ],
+        "top3": [
+          {
+            "character": "E",
+            "score": 0.5476
+          },
+          {
+            "character": "F",
+            "score": 0.3421
+          },
+          {
+            "character": "5",
+            "score": 0.0309
+          }
+        ]
+      },
+      {
+        "bbox_xyxy": [
+          241,
+          17,
+          269,
+          84
+        ],
+        "top3": [
+          {
+            "character": "F",
+            "score": 0.7886
+          },
+          {
+            "character": "T",
+            "score": 0.0732
+          },
+          {
+            "character": "E",
+            "score": 0.0427
+          }
+        ]
+      },
+      {
+        "bbox_xyxy": [
+          270,
+          15,
+          310,
+          84
+        ],
+        "top3": [
+          {
+            "character": "7",
+            "score": 0.4363
+          },
+          {
+            "character": "Y",
+            "score": 0.1837
+          },
+          {
+            "character": "V",
+            "score": 0.1631
+          }
+        ]
+      }
+    ]
+  },
+  "final_plate": "晋BCDEFY",
+  "automatic_plate_detection_tested": false,
+  "note": "首字为合成模型候选；真实号码只用于结果核对，不参与识别。",
+  "hybrid": {
+    "latin_ocr_raw": "ABCDEFY",
+    "latin_ocr_normalized": "ABCDEFY",
+    "latin_ocr_last_six": "BCDEFY",
+    "latin_ocr_ms": 130,
+    "selected_province": {
+      "character": "晋",
+      "score": 0.1444
+    },
+    "selection_rule": "highest_province_score_plus_ocr_last_six",
+    "suffix_valid": true,
+    "note": "score仅是省字模型分数，不是整串车牌置信度；需人工框牌，省字未有真实独立成绩。"
+  }
+}

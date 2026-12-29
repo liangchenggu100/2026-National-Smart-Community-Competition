@@ -1,0 +1,52 @@
+{
+  "status": "development_manual_plate_roi",
+  "mode": "hybrid",
+  "source": "camera",
+  "source_sha256": null,
+  "image_size": [
+    640,
+    480
+  ],
+  "plate_bbox_xyxy": [
+    165,
+    200,
+    459,
+    276
+  ],
+  "plate_width_px": 294,
+  "province_synthetic_top3": [
+    {
+      "character": "晋",
+      "score": 0.2104
+    },
+    {
+      "character": "鲁",
+      "score": 0.0712
+    },
+    {
+      "character": "黑",
+      "score": 0.0669
+    }
+  ],
+  "alnum_synthetic_candidate": {
+    "segmented_glyphs": 8,
+    "text": null,
+    "characters": []
+  },
+  "final_plate": "晋ABCDEF",
+  "automatic_plate_detection_tested": false,
+  "note": "首字为合成模型候选；真实号码只用于结果核对，不参与识别。",
+  "hybrid": {
+    "latin_ocr_raw": "1ABCDEF",
+    "latin_ocr_normalized": "1ABCDEF",
+    "latin_ocr_last_six": "ABCDEF",
+    "latin_ocr_ms": 120,
+    "selected_province": {
+      "character": "晋",
+      "score": 0.2104
+    },
+    "selection_rule": "highest_province_score_plus_ocr_last_six",
+    "suffix_valid": true,
+    "note": "score仅是省字模型分数，不是整串车牌置信度；需人工框牌，省字未有真实独立成绩。"
+  }
+}

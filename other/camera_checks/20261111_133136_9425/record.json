@@ -1,0 +1,184 @@
+{
+  "device": "/dev/video0",
+  "directory": "/home/mowen/newznzc_ws/other/camera_checks/20261111_133136_9425",
+  "frames": [
+    {
+      "elapsed_s": 0.599,
+      "height": 480,
+      "path": "/home/mowen/newznzc_ws/other/camera_checks/20261111_133136_9425/frame_000.jpg",
+      "width": 640
+    },
+    {
+      "elapsed_s": 1.643,
+      "height": 480,
+      "path": "/home/mowen/newznzc_ws/other/camera_checks/20261111_133136_9425/frame_001.jpg",
+      "width": 640
+    },
+    {
+      "elapsed_s": 2.655,
+      "height": 480,
+      "path": "/home/mowen/newznzc_ws/other/camera_checks/20261111_133136_9425/frame_002.jpg",
+      "width": 640
+    },
+    {
+      "elapsed_s": 3.699,
+      "height": 480,
+      "path": "/home/mowen/newznzc_ws/other/camera_checks/20261111_133136_9425/frame_003.jpg",
+      "width": 640
+    },
+    {
+      "elapsed_s": 4.743,
+      "height": 480,
+      "path": "/home/mowen/newznzc_ws/other/camera_checks/20261111_133136_9425/frame_004.jpg",
+      "width": 640
+    },
+    {
+      "elapsed_s": 5.783,
+      "height": 480,
+      "path": "/home/mowen/newznzc_ws/other/camera_checks/20261111_133136_9425/frame_005.jpg",
+      "width": 640
+    },
+    {
+      "elapsed_s": 6.795,
+      "height": 480,
+      "path": "/home/mowen/newznzc_ws/other/camera_checks/20261111_133136_9425/frame_006.jpg",
+      "width": 640
+    },
+    {
+      "elapsed_s": 7.839,
+      "height": 480,
+      "path": "/home/mowen/newznzc_ws/other/camera_checks/20261111_133136_9425/frame_007.jpg",
+      "width": 640
+    },
+    {
+      "elapsed_s": 8.883,
+      "height": 480,
+      "path": "/home/mowen/newznzc_ws/other/camera_checks/20261111_133136_9425/frame_008.jpg",
+      "width": 640
+    },
+    {
+      "elapsed_s": 9.923,
+      "height": 480,
+      "path": "/home/mowen/newznzc_ws/other/camera_checks/20261111_133136_9425/frame_009.jpg",
+      "width": 640
+    },
+    {
+      "elapsed_s": 10.936,
+      "height": 480,
+      "path": "/home/mowen/newznzc_ws/other/camera_checks/20261111_133136_9425/frame_010.jpg",
+      "width": 640
+    },
+    {
+      "elapsed_s": 11.98,
+      "height": 480,
+      "path": "/home/mowen/newznzc_ws/other/camera_checks/20261111_133136_9425/frame_011.jpg",
+      "width": 640
+    },
+    {
+      "elapsed_s": 13.024,
+      "height": 480,
+      "path": "/home/mowen/newznzc_ws/other/camera_checks/20261111_133136_9425/frame_012.jpg",
+      "width": 640
+    },
+    {
+      "elapsed_s": 14.064,
+      "height": 480,
+      "path": "/home/mowen/newznzc_ws/other/camera_checks/20261111_133136_9425/frame_013.jpg",
+      "width": 640
+    },
+    {
+      "elapsed_s": 15.076,
+      "height": 480,
+      "path": "/home/mowen/newznzc_ws/other/camera_checks/20261111_133136_9425/frame_014.jpg",
+      "width": 640
+    },
+    {
+      "elapsed_s": 16.12,
+      "height": 480,
+      "path": "/home/mowen/newznzc_ws/other/camera_checks/20261111_133136_9425/frame_015.jpg",
+      "width": 640
+    },
+    {
+      "elapsed_s": 17.164,
+      "height": 480,
+      "path": "/home/mowen/newznzc_ws/other/camera_checks/20261111_133136_9425/frame_016.jpg",
+      "width": 640
+    },
+    {
+      "elapsed_s": 18.204,
+      "height": 480,
+      "path": "/home/mowen/newznzc_ws/other/camera_checks/20261111_133136_9425/frame_017.jpg",
+      "width": 640
+    },
+    {
+      "elapsed_s": 19.216,
+      "height": 480,
+      "path": "/home/mowen/newznzc_ws/other/camera_checks/20261111_133136_9425/frame_018.jpg",
+      "width": 640
+    },
+    {
+      "elapsed_s": 20.26,
+      "height": 480,
+      "path": "/home/mowen/newznzc_ws/other/camera_checks/20261111_133136_9425/frame_019.jpg",
+      "width": 640
+    },
+    {
+      "elapsed_s": 21.304,
+      "height": 480,
+      "path": "/home/mowen/newznzc_ws/other/camera_checks/20261111_133136_9425/frame_020.jpg",
+      "width": 640
+    },
+    {
+      "elapsed_s": 22.344,
+      "height": 480,
+      "path": "/home/mowen/newznzc_ws/other/camera_checks/20261111_133136_9425/frame_021.jpg",
+      "width": 640
+    },
+    {
+      "elapsed_s": 23.356,
+      "height": 480,
+      "path": "/home/mowen/newznzc_ws/other/camera_checks/20261111_133136_9425/frame_022.jpg",
+      "width": 640
+    },
+    {
+      "elapsed_s": 24.364,
+      "height": 480,
+      "path": "/home/mowen/newznzc_ws/other/camera_checks/20261111_133136_9425/frame_023.jpg",
+      "width": 640
+    },
+    {
+      "elapsed_s": 25.376,
+      "height": 480,
+      "path": "/home/mowen/newznzc_ws/other/camera_checks/20261111_133136_9425/frame_024.jpg",
+      "width": 640
+    },
+    {
+      "elapsed_s": 26.42,
+      "height": 480,
+      "path": "/home/mowen/newznzc_ws/other/camera_checks/20261111_133136_9425/frame_025.jpg",
+      "width": 640
+    },
+    {
+      "elapsed_s": 27.464,
+      "height": 480,
+      "path": "/home/mowen/newznzc_ws/other/camera_checks/20261111_133136_9425/frame_026.jpg",
+      "width": 640
+    },
+    {
+      "elapsed_s": 28.505,
+      "height": 480,
+      "path": "/home/mowen/newznzc_ws/other/camera_checks/20261111_133136_9425/frame_027.jpg",
+      "width": 640
+    },
+    {
+      "elapsed_s": 29.517,
+      "height": 480,
+      "path": "/home/mowen/newznzc_ws/other/camera_checks/20261111_133136_9425/frame_028.jpg",
+      "width": 640
+    }
+  ],
+  "motion_sent": false,
+  "result": "captured",
+  "started_at": "2026-11-11T13:31:36.306926",
+  "uploads": false
+}

@@ -1,0 +1,161 @@
+{
+  "scope": "same_test_prop_development_replay_not_independent",
+  "images": 10,
+  "source_baseline": "/home/mowen/newznzc_ws/plate_training/field_checks/20261118_190117_vrzsozfd/baseline.json",
+  "ocr_last_six_exact_images": 9,
+  "full_plate_exact_images": 0,
+  "ground_truth_first_character_in_training_charset": false,
+  "note": "同一块测试牌的10张相邻帧；学不在比赛34省字训练类内，整串为零不能外推到比赛真实省字。",
+  "results": [
+    {
+      "index": 1,
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/07_车辆车牌/1号车位/20261118_190117_vrzsozfd/images/00001_20261118_190127_020496.png",
+      "sha256": "c1281ee8ce80530372b77f2961e9cc67e7dbd407643cbaae2d88eb22ab6079bf",
+      "ground_truth_for_scoring_only": "学C88K55",
+      "province_highest": {
+        "character": "新",
+        "score": 0.4043
+      },
+      "ocr_raw": "C88K55",
+      "ocr_last_six": "C88K55",
+      "ocr_last_six_exact": true,
+      "final_plate": "新C88K55",
+      "final_plate_exact": false
+    },
+    {
+      "index": 2,
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/07_车辆车牌/1号车位/20261118_190117_vrzsozfd/images/00002_20261118_190133_130213.png",
+      "sha256": "c4664f464516a07d4fed733188c2125e9d10deb764e3f22e515e403d92e7f011",
+      "ground_truth_for_scoring_only": "学C88K55",
+      "province_highest": {
+        "character": "新",
+        "score": 0.3158
+      },
+      "ocr_raw": "C88K55",
+      "ocr_last_six": "C88K55",
+      "ocr_last_six_exact": true,
+      "final_plate": "新C88K55",
+      "final_plate_exact": false
+    },
+    {
+      "index": 3,
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/07_车辆车牌/1号车位/20261118_190117_vrzsozfd/images/00003_20261118_190137_884821.png",
+      "sha256": "ee9e73d612b8ce8f0d280f4984e5327a311475278e1076115f9e4cbd0bdc9f8b",
+      "ground_truth_for_scoring_only": "学C88K55",
+      "province_highest": {
+        "character": "新",
+        "score": 0.3046
+      },
+      "ocr_raw": "C88K55",
+      "ocr_last_six": "C88K55",
+      "ocr_last_six_exact": true,
+      "final_plate": "新C88K55",
+      "final_plate_exact": false
+    },
+    {
+      "index": 4,
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/07_车辆车牌/1号车位/20261118_190117_vrzsozfd/images/00004_20261118_190141_084584.png",
+      "sha256": "d12cafe1a3e0150474423facf87f9b3b816b058089d151510af146a5f894c850",
+      "ground_truth_for_scoring_only": "学C88K55",
+      "province_highest": {
+        "character": "新",
+        "score": 0.2591
+      },
+      "ocr_raw": "C88K55",
+      "ocr_last_six": "C88K55",
+      "ocr_last_six_exact": true,
+      "final_plate": "新C88K55",
+      "final_plate_exact": false
+    },
+    {
+      "index": 5,
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/07_车辆车牌/1号车位/20261118_190117_vrzsozfd/images/00005_20261118_190146_151117.png",
+      "sha256": "2a4f9facc82ba29bb56b202f8eceb8c8f56def6166a5ec0bbce74c215b8094f4",
+      "ground_truth_for_scoring_only": "学C88K55",
+      "province_highest": {
+        "character": "宁",
+        "score": 0.4063
+      },
+      "ocr_raw": "C88K55",
+      "ocr_last_six": "C88K55",
+      "ocr_last_six_exact": true,
+      "final_plate": "宁C88K55",
+      "final_plate_exact": false
+    },
+    {
+      "index": 6,
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/07_车辆车牌/1号车位/20261118_190117_vrzsozfd/images/00006_20261118_190149_821892.png",
+      "sha256": "ab65adf28cf02bdc42c273028805f79cbffd01669886388c37531901fc5a847e",
+      "ground_truth_for_scoring_only": "学C88K55",
+      "province_highest": {
+        "character": "新",
+        "score": 0.3957
+      },
+      "ocr_raw": "88K55",
+      "ocr_last_six": null,
+      "ocr_last_six_exact": false,
+      "final_plate": null,
+      "final_plate_exact": false
+    },
+    {
+      "index": 7,
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/07_车辆车牌/1号车位/20261118_190117_vrzsozfd/images/00007_20261118_190152_817129.png",
+      "sha256": "ba2d941e857c35ba29deefd43e5522fb2058b9ee6afba23a1ecff44518898aea",
+      "ground_truth_for_scoring_only": "学C88K55",
+      "province_highest": {
+        "character": "新",
+        "score": 0.2211
+      },
+      "ocr_raw": "C88K55",
+      "ocr_last_six": "C88K55",
+      "ocr_last_six_exact": true,
+      "final_plate": "新C88K55",
+      "final_plate_exact": false
+    },
+    {
+      "index": 8,
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/07_车辆车牌/1号车位/20261118_190117_vrzsozfd/images/00008_20261118_190156_148574.png",
+      "sha256": "1917c41ff6563241fc5d00160a18d42e592f8e4f20653359413ffd016c432236",
+      "ground_truth_for_scoring_only": "学C88K55",
+      "province_highest": {
+        "character": "新",
+        "score": 0.2739
+      },
+      "ocr_raw": "C88K55",
+      "ocr_last_six": "C88K55",
+      "ocr_last_six_exact": true,
+      "final_plate": "新C88K55",
+      "final_plate_exact": false
+    },
+    {
+      "index": 9,
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/07_车辆车牌/1号车位/20261118_190117_vrzsozfd/images/00009_20261118_190159_883949.png",
+      "sha256": "7d2b42a58946ab3f905361b97c9f95d71f4f64850c13a2eb36bc0d7969688020",
+      "ground_truth_for_scoring_only": "学C88K55",
+      "province_highest": {
+        "character": "宁",
+        "score": 0.2577
+      },
+      "ocr_raw": "C88K55",
+      "ocr_last_six": "C88K55",
+      "ocr_last_six_exact": true,
+      "final_plate": "宁C88K55",
+      "final_plate_exact": false
+    },
+    {
+      "index": 10,
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/07_车辆车牌/1号车位/20261118_190117_vrzsozfd/images/00010_20261118_190201_836275.png",
+      "sha256": "54707ef8d182af741bf5ee26ec7e251b4a546feb93bfd420b57580901b8d1853",
+      "ground_truth_for_scoring_only": "学C88K55",
+      "province_highest": {
+        "character": "新",
+        "score": 0.3444
+      },
+      "ocr_raw": "C88K55",
+      "ocr_last_six": "C88K55",
+      "ocr_last_six_exact": true,
+      "final_plate": "新C88K55",
+      "final_plate_exact": false
+    }
+  ]
+}
