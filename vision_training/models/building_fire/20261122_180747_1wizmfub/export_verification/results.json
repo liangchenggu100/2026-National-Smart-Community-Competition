@@ -1,0 +1,4368 @@
+{
+  "scope": "training_replay_only_not_independent_accuracy",
+  "count": 100,
+  "all_labels_and_boxes_match": 76,
+  "matched_boxes": 239,
+  "expected_boxes": 239,
+  "confidence": 0.25,
+  "matching_iou": 0.5,
+  "results": [
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_122916_0wm29_z9/images/00001_20261120_123151_458231.png",
+      "matched_boxes": 2,
+      "expected_boxes": 2,
+      "predicted_boxes": 2,
+      "all_labels_and_boxes_match": true,
+      "expected": {
+        "nameplate": 1,
+        "fire_icon": 1
+      },
+      "predicted": {
+        "fire_icon": 1,
+        "nameplate": 1
+      },
+      "detections": [
+        {
+          "label": "fire_icon",
+          "confidence": 0.9286531209945679,
+          "bbox": [
+            238.16,
+            209.81,
+            262.2,
+            241.43
+          ]
+        },
+        {
+          "label": "nameplate",
+          "confidence": 0.8720322847366333,
+          "bbox": [
+            217.19,
+            120.07,
+            353.6,
+            164.33
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_122916_0wm29_z9/images/00002_20261120_123204_926693.png",
+      "matched_boxes": 1,
+      "expected_boxes": 1,
+      "predicted_boxes": 1,
+      "all_labels_and_boxes_match": true,
+      "expected": {
+        "nameplate": 1
+      },
+      "predicted": {
+        "nameplate": 1
+      },
+      "detections": [
+        {
+          "label": "nameplate",
+          "confidence": 0.8591087460517883,
+          "bbox": [
+            226.4,
+            119.56,
+            361.59,
+            166.77
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_122916_0wm29_z9/images/00003_20261120_123217_113350.png",
+      "matched_boxes": 2,
+      "expected_boxes": 2,
+      "predicted_boxes": 2,
+      "all_labels_and_boxes_match": true,
+      "expected": {
+        "nameplate": 1,
+        "fire_icon": 1
+      },
+      "predicted": {
+        "fire_icon": 1,
+        "nameplate": 1
+      },
+      "detections": [
+        {
+          "label": "fire_icon",
+          "confidence": 0.9759742617607117,
+          "bbox": [
+            330.12,
+            290.8,
+            353.92,
+            322.64
+          ]
+        },
+        {
+          "label": "nameplate",
+          "confidence": 0.8453842997550964,
+          "bbox": [
+            225.61,
+            119.32,
+            361.97,
+            165.87
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_122916_0wm29_z9/images/00004_20261120_123233_662099.png",
+      "matched_boxes": 3,
+      "expected_boxes": 3,
+      "predicted_boxes": 3,
+      "all_labels_and_boxes_match": true,
+      "expected": {
+        "nameplate": 1,
+        "fire_icon": 2
+      },
+      "predicted": {
+        "fire_icon": 2,
+        "nameplate": 1
+      },
+      "detections": [
+        {
+          "label": "fire_icon",
+          "confidence": 0.9393498301506042,
+          "bbox": [
+            329.09,
+            291.02,
+            354.45,
+            325.31
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.8940334320068359,
+          "bbox": [
+            230.13,
+            223.14,
+            256.04,
+            254.36
+          ]
+        },
+        {
+          "label": "nameplate",
+          "confidence": 0.8169711232185364,
+          "bbox": [
+            226.55,
+            120.95,
+            354.95,
+            163.33
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_122916_0wm29_z9/images/00005_20261120_123311_965461.png",
+      "matched_boxes": 3,
+      "expected_boxes": 3,
+      "predicted_boxes": 3,
+      "all_labels_and_boxes_match": true,
+      "expected": {
+        "nameplate": 1,
+        "fire_icon": 2
+      },
+      "predicted": {
+        "nameplate": 1,
+        "fire_icon": 2
+      },
+      "detections": [
+        {
+          "label": "nameplate",
+          "confidence": 0.9041160941123962,
+          "bbox": [
+            217.26,
+            119.3,
+            353.22,
+            166.74
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.9020995497703552,
+          "bbox": [
+            327.84,
+            290.4,
+            351.84,
+            323.44
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.8643559217453003,
+          "bbox": [
+            226.6,
+            222.15,
+            252.59,
+            255.13
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_122916_0wm29_z9/images/00006_20261120_123336_477038.png",
+      "matched_boxes": 3,
+      "expected_boxes": 3,
+      "predicted_boxes": 3,
+      "all_labels_and_boxes_match": true,
+      "expected": {
+        "nameplate": 1,
+        "fire_icon": 2
+      },
+      "predicted": {
+        "nameplate": 1,
+        "fire_icon": 2
+      },
+      "detections": [
+        {
+          "label": "nameplate",
+          "confidence": 0.9728536009788513,
+          "bbox": [
+            210.28,
+            111.44,
+            353.45,
+            161.02
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.9530196189880371,
+          "bbox": [
+            330.64,
+            284.24,
+            353.8,
+            316.2
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.8840526938438416,
+          "bbox": [
+            229.72,
+            214.23,
+            256.23,
+            247.63
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_122916_0wm29_z9/images/00007_20261120_123352_381246.png",
+      "matched_boxes": 2,
+      "expected_boxes": 2,
+      "predicted_boxes": 2,
+      "all_labels_and_boxes_match": true,
+      "expected": {
+        "nameplate": 1,
+        "fire_icon": 1
+      },
+      "predicted": {
+        "fire_icon": 1,
+        "nameplate": 1
+      },
+      "detections": [
+        {
+          "label": "fire_icon",
+          "confidence": 0.9791070818901062,
+          "bbox": [
+            329.96,
+            291.15,
+            352.86,
+            322.38
+          ]
+        },
+        {
+          "label": "nameplate",
+          "confidence": 0.8061389327049255,
+          "bbox": [
+            221.03,
+            120.16,
+            355.2,
+            166.28
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_122916_0wm29_z9/images/00008_20261120_123432_994107.png",
+      "matched_boxes": 2,
+      "expected_boxes": 2,
+      "predicted_boxes": 2,
+      "all_labels_and_boxes_match": true,
+      "expected": {
+        "nameplate": 1,
+        "fire_icon": 1
+      },
+      "predicted": {
+        "nameplate": 1,
+        "fire_icon": 1
+      },
+      "detections": [
+        {
+          "label": "nameplate",
+          "confidence": 0.9650734663009644,
+          "bbox": [
+            284.99,
+            150.91,
+            407.03,
+            200.44
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.9444124698638916,
+          "bbox": [
+            385.96,
+            292.13,
+            405.82,
+            318.19
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_122916_0wm29_z9/images/00009_20261120_123446_585657.png",
+      "matched_boxes": 2,
+      "expected_boxes": 2,
+      "predicted_boxes": 2,
+      "all_labels_and_boxes_match": true,
+      "expected": {
+        "nameplate": 1,
+        "fire_icon": 1
+      },
+      "predicted": {
+        "fire_icon": 1,
+        "nameplate": 1
+      },
+      "detections": [
+        {
+          "label": "fire_icon",
+          "confidence": 0.9781540036201477,
+          "bbox": [
+            415.34,
+            291.08,
+            439.71,
+            323.29
+          ]
+        },
+        {
+          "label": "nameplate",
+          "confidence": 0.8199860453605652,
+          "bbox": [
+            296.03,
+            119.82,
+            440.6,
+            176.11
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_122916_0wm29_z9/images/00010_20261120_123456_232852.png",
+      "matched_boxes": 1,
+      "expected_boxes": 1,
+      "predicted_boxes": 1,
+      "all_labels_and_boxes_match": true,
+      "expected": {
+        "nameplate": 1
+      },
+      "predicted": {
+        "nameplate": 1
+      },
+      "detections": [
+        {
+          "label": "nameplate",
+          "confidence": 0.9455533623695374,
+          "bbox": [
+            332.07,
+            152.31,
+            452.51,
+            206.32
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_122916_0wm29_z9/images/00011_20261120_123511_909159.png",
+      "matched_boxes": 1,
+      "expected_boxes": 1,
+      "predicted_boxes": 1,
+      "all_labels_and_boxes_match": true,
+      "expected": {
+        "nameplate": 1
+      },
+      "predicted": {
+        "nameplate": 1
+      },
+      "detections": [
+        {
+          "label": "nameplate",
+          "confidence": 0.9144724607467651,
+          "bbox": [
+            336.34,
+            160.88,
+            457.02,
+            204.87
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_122916_0wm29_z9/images/00012_20261120_123520_168710.png",
+      "matched_boxes": 2,
+      "expected_boxes": 2,
+      "predicted_boxes": 2,
+      "all_labels_and_boxes_match": true,
+      "expected": {
+        "nameplate": 1,
+        "fire_icon": 1
+      },
+      "predicted": {
+        "nameplate": 1,
+        "fire_icon": 1
+      },
+      "detections": [
+        {
+          "label": "nameplate",
+          "confidence": 0.891085684299469,
+          "bbox": [
+            336.17,
+            162.93,
+            454.93,
+            203.66
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.812576413154602,
+          "bbox": [
+            350.19,
+            279.68,
+            372.83,
+            304.96
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_133529_ryr9ccce/images/00001_20261120_133707_202594.png",
+      "matched_boxes": 2,
+      "expected_boxes": 2,
+      "predicted_boxes": 2,
+      "all_labels_and_boxes_match": true,
+      "expected": {
+        "nameplate": 1,
+        "fire_icon": 1
+      },
+      "predicted": {
+        "fire_icon": 1,
+        "nameplate": 1
+      },
+      "detections": [
+        {
+          "label": "fire_icon",
+          "confidence": 0.9397468566894531,
+          "bbox": [
+            407.8,
+            269.43,
+            429.55,
+            295.94
+          ]
+        },
+        {
+          "label": "nameplate",
+          "confidence": 0.9314163327217102,
+          "bbox": [
+            317.11,
+            197.38,
+            423.07,
+            244.53
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_133529_ryr9ccce/images/00002_20261120_133719_230840.png",
+      "matched_boxes": 2,
+      "expected_boxes": 2,
+      "predicted_boxes": 2,
+      "all_labels_and_boxes_match": true,
+      "expected": {
+        "nameplate": 1,
+        "fire_icon": 1
+      },
+      "predicted": {
+        "nameplate": 1,
+        "fire_icon": 1
+      },
+      "detections": [
+        {
+          "label": "nameplate",
+          "confidence": 0.9692294597625732,
+          "bbox": [
+            321.54,
+            202.16,
+            431.62,
+            249.14
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.9355666041374207,
+          "bbox": [
+            413.97,
+            269.93,
+            435.54,
+            295.55
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_133529_ryr9ccce/images/00003_20261120_133724_749501.png",
+      "matched_boxes": 2,
+      "expected_boxes": 2,
+      "predicted_boxes": 2,
+      "all_labels_and_boxes_match": true,
+      "expected": {
+        "nameplate": 1,
+        "fire_icon": 1
+      },
+      "predicted": {
+        "fire_icon": 1,
+        "nameplate": 1
+      },
+      "detections": [
+        {
+          "label": "fire_icon",
+          "confidence": 0.930620014667511,
+          "bbox": [
+            389.38,
+            271.75,
+            407.75,
+            295.4
+          ]
+        },
+        {
+          "label": "nameplate",
+          "confidence": 0.9168674349784851,
+          "bbox": [
+            303.41,
+            206.44,
+            406.28,
+            252.22
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_133529_ryr9ccce/images/00004_20261120_133729_805719.png",
+      "matched_boxes": 2,
+      "expected_boxes": 2,
+      "predicted_boxes": 2,
+      "all_labels_and_boxes_match": true,
+      "expected": {
+        "nameplate": 1,
+        "fire_icon": 1
+      },
+      "predicted": {
+        "nameplate": 1,
+        "fire_icon": 1
+      },
+      "detections": [
+        {
+          "label": "nameplate",
+          "confidence": 0.9504473805427551,
+          "bbox": [
+            297.09,
+            123.19,
+            452.0,
+            216.07
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.9255929589271545,
+          "bbox": [
+            428.66,
+            242.57,
+            457.07,
+            279.94
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_133529_ryr9ccce/images/00005_20261120_133744_837469.png",
+      "matched_boxes": 3,
+      "expected_boxes": 3,
+      "predicted_boxes": 7,
+      "all_labels_and_boxes_match": false,
+      "expected": {
+        "nameplate": 1,
+        "fire_icon": 2
+      },
+      "predicted": {
+        "fire_icon": 4,
+        "nameplate": 3
+      },
+      "detections": [
+        {
+          "label": "fire_icon",
+          "confidence": 0.9759814143180847,
+          "bbox": [
+            430.38,
+            245.17,
+            459.52,
+            280.99
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.9488227963447571,
+          "bbox": [
+            385.35,
+            249.07,
+            412.4,
+            285.41
+          ]
+        },
+        {
+          "label": "nameplate",
+          "confidence": 0.8928834795951843,
+          "bbox": [
+            292.7,
+            127.32,
+            443.11,
+            214.46
+          ]
+        },
+        {
+          "label": "nameplate",
+          "confidence": 0.7658209204673767,
+          "bbox": [
+            309.72,
+            139.27,
+            395.26,
+            196.89
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.496512770652771,
+          "bbox": [
+            344.77,
+            243.07,
+            407.9,
+            287.04
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.34331387281417847,
+          "bbox": [
+            301.58,
+            145.61,
+            327.53,
+            177.47
+          ]
+        },
+        {
+          "label": "nameplate",
+          "confidence": 0.259932279586792,
+          "bbox": [
+            273.2,
+            126.64,
+            357.81,
+            209.31
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_133529_ryr9ccce/images/00006_20261120_133751_167532.png",
+      "matched_boxes": 3,
+      "expected_boxes": 3,
+      "predicted_boxes": 4,
+      "all_labels_and_boxes_match": false,
+      "expected": {
+        "nameplate": 1,
+        "fire_icon": 2
+      },
+      "predicted": {
+        "fire_icon": 2,
+        "nameplate": 2
+      },
+      "detections": [
+        {
+          "label": "fire_icon",
+          "confidence": 0.9313260316848755,
+          "bbox": [
+            430.48,
+            246.16,
+            459.78,
+            281.61
+          ]
+        },
+        {
+          "label": "nameplate",
+          "confidence": 0.9311807751655579,
+          "bbox": [
+            290.36,
+            127.35,
+            437.5,
+            207.75
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.8324673175811768,
+          "bbox": [
+            298.22,
+            439.59,
+            329.24,
+            480
+          ]
+        },
+        {
+          "label": "nameplate",
+          "confidence": 0.29457980394363403,
+          "bbox": [
+            331.79,
+            123.33,
+            476.44,
+            180.64
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_133529_ryr9ccce/images/00007_20261120_133755_468095.png",
+      "matched_boxes": 3,
+      "expected_boxes": 3,
+      "predicted_boxes": 4,
+      "all_labels_and_boxes_match": false,
+      "expected": {
+        "nameplate": 1,
+        "fire_icon": 2
+      },
+      "predicted": {
+        "fire_icon": 3,
+        "nameplate": 1
+      },
+      "detections": [
+        {
+          "label": "fire_icon",
+          "confidence": 0.9605341553688049,
+          "bbox": [
+            315.9,
+            417.09,
+            345.0,
+            455.72
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.9478288888931274,
+          "bbox": [
+            426.45,
+            256.88,
+            451.31,
+            288.69
+          ]
+        },
+        {
+          "label": "nameplate",
+          "confidence": 0.9113456010818481,
+          "bbox": [
+            303.85,
+            158.07,
+            442.39,
+            223.83
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.3609437644481659,
+          "bbox": [
+            321.96,
+            421.35,
+            337.15,
+            445.72
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_133529_ryr9ccce/images/00008_20261120_133800_610524.png",
+      "matched_boxes": 3,
+      "expected_boxes": 3,
+      "predicted_boxes": 3,
+      "all_labels_and_boxes_match": true,
+      "expected": {
+        "nameplate": 1,
+        "fire_icon": 2
+      },
+      "predicted": {
+        "fire_icon": 2,
+        "nameplate": 1
+      },
+      "detections": [
+        {
+          "label": "fire_icon",
+          "confidence": 0.9544970989227295,
+          "bbox": [
+            426.17,
+            256.73,
+            450.94,
+            288.2
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.9405094981193542,
+          "bbox": [
+            408.17,
+            410.79,
+            433.3,
+            447.17
+          ]
+        },
+        {
+          "label": "nameplate",
+          "confidence": 0.9399871826171875,
+          "bbox": [
+            307.64,
+            158.47,
+            442.72,
+            220.78
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_133529_ryr9ccce/images/00009_20261120_133814_869024.png",
+      "matched_boxes": 3,
+      "expected_boxes": 3,
+      "predicted_boxes": 3,
+      "all_labels_and_boxes_match": true,
+      "expected": {
+        "nameplate": 1,
+        "fire_icon": 2
+      },
+      "predicted": {
+        "fire_icon": 2,
+        "nameplate": 1
+      },
+      "detections": [
+        {
+          "label": "fire_icon",
+          "confidence": 0.9565694332122803,
+          "bbox": [
+            387.13,
+            395.09,
+            410.35,
+            424.39
+          ]
+        },
+        {
+          "label": "nameplate",
+          "confidence": 0.908737063407898,
+          "bbox": [
+            310.71,
+            206.93,
+            421.4,
+            250.5
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.8214654922485352,
+          "bbox": [
+            334.23,
+            397.65,
+            357.26,
+            429.79
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_133529_ryr9ccce/images/00010_20261120_133818_532074.png",
+      "matched_boxes": 3,
+      "expected_boxes": 3,
+      "predicted_boxes": 3,
+      "all_labels_and_boxes_match": true,
+      "expected": {
+        "nameplate": 1,
+        "fire_icon": 2
+      },
+      "predicted": {
+        "fire_icon": 2,
+        "nameplate": 1
+      },
+      "detections": [
+        {
+          "label": "fire_icon",
+          "confidence": 0.9760912656784058,
+          "bbox": [
+            290.85,
+            404.57,
+            315.87,
+            436.07
+          ]
+        },
+        {
+          "label": "nameplate",
+          "confidence": 0.9679123163223267,
+          "bbox": [
+            214.37,
+            194.31,
+            329.1,
+            241.13
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.7184170484542847,
+          "bbox": [
+            233.12,
+            404.39,
+            258.67,
+            439.85
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_133529_ryr9ccce/images/00011_20261120_133826_694693.png",
+      "matched_boxes": 3,
+      "expected_boxes": 3,
+      "predicted_boxes": 3,
+      "all_labels_and_boxes_match": true,
+      "expected": {
+        "nameplate": 1,
+        "fire_icon": 2
+      },
+      "predicted": {
+        "nameplate": 1,
+        "fire_icon": 2
+      },
+      "detections": [
+        {
+          "label": "nameplate",
+          "confidence": 0.9549826383590698,
+          "bbox": [
+            174.21,
+            197.91,
+            279.78,
+            239.54
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.8900043368339539,
+          "bbox": [
+            240.77,
+            370.05,
+            261.11,
+            396.68
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.8506965041160583,
+          "bbox": [
+            190.78,
+            379.08,
+            214.24,
+            403.18
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_133529_ryr9ccce/images/00012_20261120_133840_771921.png",
+      "matched_boxes": 3,
+      "expected_boxes": 3,
+      "predicted_boxes": 3,
+      "all_labels_and_boxes_match": true,
+      "expected": {
+        "nameplate": 1,
+        "fire_icon": 2
+      },
+      "predicted": {
+        "fire_icon": 2,
+        "nameplate": 1
+      },
+      "detections": [
+        {
+          "label": "fire_icon",
+          "confidence": 0.9350659847259521,
+          "bbox": [
+            241.13,
+            372.32,
+            260.26,
+            396.61
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.8806880116462708,
+          "bbox": [
+            190.01,
+            381.68,
+            213.49,
+            403.49
+          ]
+        },
+        {
+          "label": "nameplate",
+          "confidence": 0.8608666658401489,
+          "bbox": [
+            173.76,
+            203.34,
+            273.6,
+            241.21
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_133529_ryr9ccce/images/00013_20261120_133848_645792.png",
+      "matched_boxes": 3,
+      "expected_boxes": 3,
+      "predicted_boxes": 3,
+      "all_labels_and_boxes_match": true,
+      "expected": {
+        "nameplate": 1,
+        "fire_icon": 2
+      },
+      "predicted": {
+        "nameplate": 1,
+        "fire_icon": 2
+      },
+      "detections": [
+        {
+          "label": "nameplate",
+          "confidence": 0.9659817814826965,
+          "bbox": [
+            173.99,
+            197.93,
+            272.92,
+            238.9
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.9602943658828735,
+          "bbox": [
+            240.34,
+            371.55,
+            261.14,
+            398.07
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.8655232787132263,
+          "bbox": [
+            183.04,
+            287.22,
+            210.5,
+            312.86
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_133529_ryr9ccce/images/00014_20261120_133858_089779.png",
+      "matched_boxes": 3,
+      "expected_boxes": 3,
+      "predicted_boxes": 3,
+      "all_labels_and_boxes_match": true,
+      "expected": {
+        "nameplate": 1,
+        "fire_icon": 2
+      },
+      "predicted": {
+        "nameplate": 1,
+        "fire_icon": 2
+      },
+      "detections": [
+        {
+          "label": "nameplate",
+          "confidence": 0.9670789241790771,
+          "bbox": [
+            174.45,
+            195.73,
+            272.52,
+            236.41
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.8994522094726562,
+          "bbox": [
+            246.77,
+            296.36,
+            270.19,
+            322.85
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.8430324196815491,
+          "bbox": [
+            179.41,
+            286.98,
+            210.72,
+            313.78
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_133529_ryr9ccce/images/00015_20261120_133915_488987.png",
+      "matched_boxes": 3,
+      "expected_boxes": 3,
+      "predicted_boxes": 3,
+      "all_labels_and_boxes_match": true,
+      "expected": {
+        "nameplate": 1,
+        "fire_icon": 2
+      },
+      "predicted": {
+        "nameplate": 1,
+        "fire_icon": 2
+      },
+      "detections": [
+        {
+          "label": "nameplate",
+          "confidence": 0.9580540060997009,
+          "bbox": [
+            202.22,
+            162.46,
+            330.57,
+            220.37
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.9397728443145752,
+          "bbox": [
+            295.09,
+            299.99,
+            323.5,
+            329.97
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.9353832602500916,
+          "bbox": [
+            220.67,
+            287.8,
+            254.72,
+            313.94
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_133529_ryr9ccce/images/00016_20261120_133918_647030.png",
+      "matched_boxes": 3,
+      "expected_boxes": 3,
+      "predicted_boxes": 3,
+      "all_labels_and_boxes_match": true,
+      "expected": {
+        "nameplate": 1,
+        "fire_icon": 2
+      },
+      "predicted": {
+        "fire_icon": 2,
+        "nameplate": 1
+      },
+      "detections": [
+        {
+          "label": "fire_icon",
+          "confidence": 0.9761043190956116,
+          "bbox": [
+            316.25,
+            280.58,
+            348.25,
+            317.23
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.8518034219741821,
+          "bbox": [
+            220.09,
+            265.04,
+            261.17,
+            295.23
+          ]
+        },
+        {
+          "label": "nameplate",
+          "confidence": 0.8208146691322327,
+          "bbox": [
+            198.24,
+            120.71,
+            352.33,
+            184.81
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_133529_ryr9ccce/images/00017_20261120_133925_179674.png",
+      "matched_boxes": 3,
+      "expected_boxes": 3,
+      "predicted_boxes": 3,
+      "all_labels_and_boxes_match": true,
+      "expected": {
+        "nameplate": 1,
+        "fire_icon": 2
+      },
+      "predicted": {
+        "nameplate": 1,
+        "fire_icon": 2
+      },
+      "detections": [
+        {
+          "label": "nameplate",
+          "confidence": 0.9841007590293884,
+          "bbox": [
+            270.21,
+            154.25,
+            392.91,
+            204.67
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.8609704375267029,
+          "bbox": [
+            294.5,
+            263.9,
+            325.66,
+            288.68
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.8259105086326599,
+          "bbox": [
+            361.34,
+            275.05,
+            387.1,
+            302.71
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00001_20261120_124339_684818.png",
+      "matched_boxes": 1,
+      "expected_boxes": 1,
+      "predicted_boxes": 2,
+      "all_labels_and_boxes_match": false,
+      "expected": {
+        "nameplate": 1
+      },
+      "predicted": {
+        "nameplate": 1,
+        "fire_icon": 1
+      },
+      "detections": [
+        {
+          "label": "nameplate",
+          "confidence": 0.8320302963256836,
+          "bbox": [
+            352.17,
+            130.46,
+            465.22,
+            181.21
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.5159294009208679,
+          "bbox": [
+            342.28,
+            134.16,
+            362.29,
+            165.61
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00002_20261120_124348_623455.png",
+      "matched_boxes": 2,
+      "expected_boxes": 2,
+      "predicted_boxes": 3,
+      "all_labels_and_boxes_match": false,
+      "expected": {
+        "nameplate": 1,
+        "fire_icon": 1
+      },
+      "predicted": {
+        "fire_icon": 2,
+        "nameplate": 1
+      },
+      "detections": [
+        {
+          "label": "fire_icon",
+          "confidence": 0.9270037412643433,
+          "bbox": [
+            350.38,
+            248.73,
+            373.84,
+            282.45
+          ]
+        },
+        {
+          "label": "nameplate",
+          "confidence": 0.810817539691925,
+          "bbox": [
+            354.01,
+            131.27,
+            463.66,
+            179.27
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.6880611777305603,
+          "bbox": [
+            336.83,
+            134.71,
+            360.25,
+            168.86
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00003_20261120_124356_734877.png",
+      "matched_boxes": 2,
+      "expected_boxes": 2,
+      "predicted_boxes": 3,
+      "all_labels_and_boxes_match": false,
+      "expected": {
+        "nameplate": 1,
+        "fire_icon": 1
+      },
+      "predicted": {
+        "fire_icon": 1,
+        "nameplate": 2
+      },
+      "detections": [
+        {
+          "label": "fire_icon",
+          "confidence": 0.9501752257347107,
+          "bbox": [
+            434.38,
+            282.24,
+            454.62,
+            311.5
+          ]
+        },
+        {
+          "label": "nameplate",
+          "confidence": 0.8240944743156433,
+          "bbox": [
+            349.63,
+            131.45,
+            462.33,
+            184.07
+          ]
+        },
+        {
+          "label": "nameplate",
+          "confidence": 0.28947222232818604,
+          "bbox": [
+            312.49,
+            116.04,
+            431.09,
+            182.43
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00004_20261120_124414_466847.png",
+      "matched_boxes": 2,
+      "expected_boxes": 2,
+      "predicted_boxes": 3,
+      "all_labels_and_boxes_match": false,
+      "expected": {
+        "nameplate": 1,
+        "fire_icon": 1
+      },
+      "predicted": {
+        "fire_icon": 2,
+        "nameplate": 1
+      },
+      "detections": [
+        {
+          "label": "fire_icon",
+          "confidence": 0.9617867469787598,
+          "bbox": [
+            480.23,
+            280.26,
+            502.95,
+            310.76
+          ]
+        },
+        {
+          "label": "nameplate",
+          "confidence": 0.9283319115638733,
+          "bbox": [
+            381.5,
+            125.58,
+            502.24,
+            176.01
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.332828551530838,
+          "bbox": [
+            487.48,
+            178.35,
+            504.3,
+            200.22
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00005_20261120_124452_741009.png",
+      "matched_boxes": 2,
+      "expected_boxes": 2,
+      "predicted_boxes": 3,
+      "all_labels_and_boxes_match": false,
+      "expected": {
+        "nameplate": 1,
+        "fire_icon": 1
+      },
+      "predicted": {
+        "fire_icon": 2,
+        "nameplate": 1
+      },
+      "detections": [
+        {
+          "label": "fire_icon",
+          "confidence": 0.9743026494979858,
+          "bbox": [
+            499.13,
+            281.98,
+            522.21,
+            312.98
+          ]
+        },
+        {
+          "label": "nameplate",
+          "confidence": 0.7914140224456787,
+          "bbox": [
+            388.71,
+            118.59,
+            521.35,
+            175.9
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.44407889246940613,
+          "bbox": [
+            505.06,
+            176.63,
+            522.37,
+            198.3
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00006_20261120_124517_909328.png",
+      "matched_boxes": 3,
+      "expected_boxes": 3,
+      "predicted_boxes": 4,
+      "all_labels_and_boxes_match": false,
+      "expected": {
+        "nameplate": 1,
+        "fire_icon": 2
+      },
+      "predicted": {
+        "fire_icon": 3,
+        "nameplate": 1
+      },
+      "detections": [
+        {
+          "label": "fire_icon",
+          "confidence": 0.9822139739990234,
+          "bbox": [
+            488.53,
+            280.43,
+            511.8,
+            311.69
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.9449913501739502,
+          "bbox": [
+            482.23,
+            209.86,
+            503.95,
+            240.51
+          ]
+        },
+        {
+          "label": "nameplate",
+          "confidence": 0.9349341988563538,
+          "bbox": [
+            371.59,
+            127.34,
+            509.36,
+            176.93
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.25462397933006287,
+          "bbox": [
+            495.36,
+            211.53,
+            517.98,
+            244.15
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00007_20261120_124531_038267.png",
+      "matched_boxes": 3,
+      "expected_boxes": 3,
+      "predicted_boxes": 4,
+      "all_labels_and_boxes_match": false,
+      "expected": {
+        "nameplate": 1,
+        "fire_icon": 2
+      },
+      "predicted": {
+        "fire_icon": 3,
+        "nameplate": 1
+      },
+      "detections": [
+        {
+          "label": "fire_icon",
+          "confidence": 0.9826918244361877,
+          "bbox": [
+            483.62,
+            283.15,
+            507.75,
+            312.39
+          ]
+        },
+        {
+          "label": "nameplate",
+          "confidence": 0.9776926040649414,
+          "bbox": [
+            366.2,
+            125.97,
+            507.29,
+            176.32
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.94050133228302,
+          "bbox": [
+            435.67,
+            215.41,
+            459.79,
+            247.92
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.2862567603588104,
+          "bbox": [
+            366.11,
+            144.54,
+            382.22,
+            175.15
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00008_20261120_124708_177905.png",
+      "matched_boxes": 3,
+      "expected_boxes": 3,
+      "predicted_boxes": 3,
+      "all_labels_and_boxes_match": true,
+      "expected": {
+        "nameplate": 1,
+        "fire_icon": 2
+      },
+      "predicted": {
+        "fire_icon": 2,
+        "nameplate": 1
+      },
+      "detections": [
+        {
+          "label": "fire_icon",
+          "confidence": 0.9597779512405396,
+          "bbox": [
+            387.03,
+            282.36,
+            409.92,
+            312.63
+          ]
+        },
+        {
+          "label": "nameplate",
+          "confidence": 0.9167047142982483,
+          "bbox": [
+            279.73,
+            139.17,
+            408.01,
+            191.56
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.8909150958061218,
+          "bbox": [
+            345.99,
+            223.82,
+            366.65,
+            249.93
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00009_20261120_124717_097907.png",
+      "matched_boxes": 1,
+      "expected_boxes": 1,
+      "predicted_boxes": 1,
+      "all_labels_and_boxes_match": true,
+      "expected": {
+        "nameplate": 1
+      },
+      "predicted": {
+        "nameplate": 1
+      },
+      "detections": [
+        {
+          "label": "nameplate",
+          "confidence": 0.9335084557533264,
+          "bbox": [
+            277.3,
+            142.55,
+            402.38,
+            197.27
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00010_20261120_124732_750666.png",
+      "matched_boxes": 1,
+      "expected_boxes": 1,
+      "predicted_boxes": 1,
+      "all_labels_and_boxes_match": true,
+      "expected": {
+        "nameplate": 1
+      },
+      "predicted": {
+        "nameplate": 1
+      },
+      "detections": [
+        {
+          "label": "nameplate",
+          "confidence": 0.9542509317398071,
+          "bbox": [
+            320.05,
+            121.59,
+            449.46,
+            178.29
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00011_20261120_124801_136291.png",
+      "matched_boxes": 2,
+      "expected_boxes": 2,
+      "predicted_boxes": 2,
+      "all_labels_and_boxes_match": true,
+      "expected": {
+        "nameplate": 1,
+        "fire_icon": 1
+      },
+      "predicted": {
+        "fire_icon": 1,
+        "nameplate": 1
+      },
+      "detections": [
+        {
+          "label": "fire_icon",
+          "confidence": 0.9282692670822144,
+          "bbox": [
+            379.81,
+            322.15,
+            404.01,
+            356.43
+          ]
+        },
+        {
+          "label": "nameplate",
+          "confidence": 0.9218823313713074,
+          "bbox": [
+            319.23,
+            129.33,
+            443.54,
+            181.88
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00012_20261120_124812_734337.png",
+      "matched_boxes": 2,
+      "expected_boxes": 2,
+      "predicted_boxes": 2,
+      "all_labels_and_boxes_match": true,
+      "expected": {
+        "nameplate": 1,
+        "fire_icon": 1
+      },
+      "predicted": {
+        "nameplate": 1,
+        "fire_icon": 1
+      },
+      "detections": [
+        {
+          "label": "nameplate",
+          "confidence": 0.9676060080528259,
+          "bbox": [
+            303.47,
+            139.94,
+            423.9,
+            195.21
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.8683721423149109,
+          "bbox": [
+            365.03,
+            322.81,
+            388.78,
+            353.55
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00013_20261120_124827_421831.png",
+      "matched_boxes": 2,
+      "expected_boxes": 2,
+      "predicted_boxes": 2,
+      "all_labels_and_boxes_match": true,
+      "expected": {
+        "nameplate": 1,
+        "fire_icon": 1
+      },
+      "predicted": {
+        "fire_icon": 1,
+        "nameplate": 1
+      },
+      "detections": [
+        {
+          "label": "fire_icon",
+          "confidence": 0.9691025614738464,
+          "bbox": [
+            366.33,
+            321.7,
+            391.32,
+            353.09
+          ]
+        },
+        {
+          "label": "nameplate",
+          "confidence": 0.8652874231338501,
+          "bbox": [
+            308.0,
+            122.08,
+            435.8,
+            192.37
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00014_20261120_124845_047557.png",
+      "matched_boxes": 2,
+      "expected_boxes": 2,
+      "predicted_boxes": 2,
+      "all_labels_and_boxes_match": true,
+      "expected": {
+        "nameplate": 1,
+        "fire_icon": 1
+      },
+      "predicted": {
+        "fire_icon": 1,
+        "nameplate": 1
+      },
+      "detections": [
+        {
+          "label": "fire_icon",
+          "confidence": 0.9528049230575562,
+          "bbox": [
+            381.0,
+            243.76,
+            403.78,
+            270.74
+          ]
+        },
+        {
+          "label": "nameplate",
+          "confidence": 0.9082988500595093,
+          "bbox": [
+            287.63,
+            160.26,
+            395.39,
+            204.76
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00015_20261120_124848_224432.png",
+      "matched_boxes": 2,
+      "expected_boxes": 2,
+      "predicted_boxes": 2,
+      "all_labels_and_boxes_match": true,
+      "expected": {
+        "nameplate": 1,
+        "fire_icon": 1
+      },
+      "predicted": {
+        "fire_icon": 1,
+        "nameplate": 1
+      },
+      "detections": [
+        {
+          "label": "fire_icon",
+          "confidence": 0.9636328220367432,
+          "bbox": [
+            443.96,
+            226.48,
+            470.64,
+            261.58
+          ]
+        },
+        {
+          "label": "nameplate",
+          "confidence": 0.8087735772132874,
+          "bbox": [
+            296.26,
+            103.18,
+            452.54,
+            177.73
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00016_20261120_124904_534009.png",
+      "matched_boxes": 2,
+      "expected_boxes": 2,
+      "predicted_boxes": 3,
+      "all_labels_and_boxes_match": false,
+      "expected": {
+        "nameplate": 1,
+        "fire_icon": 1
+      },
+      "predicted": {
+        "fire_icon": 2,
+        "nameplate": 1
+      },
+      "detections": [
+        {
+          "label": "fire_icon",
+          "confidence": 0.959714412689209,
+          "bbox": [
+            444.06,
+            228.23,
+            472.14,
+            263.66
+          ]
+        },
+        {
+          "label": "nameplate",
+          "confidence": 0.9082426428794861,
+          "bbox": [
+            303.02,
+            101.39,
+            450.97,
+            172.44
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.3962819576263428,
+          "bbox": [
+            447.54,
+            161.89,
+            467.43,
+            185.25
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00017_20261120_124925_095812.png",
+      "matched_boxes": 3,
+      "expected_boxes": 3,
+      "predicted_boxes": 4,
+      "all_labels_and_boxes_match": false,
+      "expected": {
+        "nameplate": 1,
+        "fire_icon": 2
+      },
+      "predicted": {
+        "nameplate": 1,
+        "fire_icon": 3
+      },
+      "detections": [
+        {
+          "label": "nameplate",
+          "confidence": 0.9224481582641602,
+          "bbox": [
+            304.78,
+            101.73,
+            448.97,
+            172.67
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.9179252982139587,
+          "bbox": [
+            420.37,
+            275.3,
+            450.54,
+            312.26
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.8510440587997437,
+          "bbox": [
+            364.8,
+            267.32,
+            392.29,
+            305.23
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.6261866092681885,
+          "bbox": [
+            364.48,
+            255.96,
+            392.01,
+            285.69
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00018_20261120_124947_750330.png",
+      "matched_boxes": 3,
+      "expected_boxes": 3,
+      "predicted_boxes": 5,
+      "all_labels_and_boxes_match": false,
+      "expected": {
+        "nameplate": 1,
+        "fire_icon": 2
+      },
+      "predicted": {
+        "fire_icon": 4,
+        "nameplate": 1
+      },
+      "detections": [
+        {
+          "label": "fire_icon",
+          "confidence": 0.9463241696357727,
+          "bbox": [
+            417.69,
+            277.16,
+            450.88,
+            312.5
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.8708508610725403,
+          "bbox": [
+            417.63,
+            224.02,
+            448.21,
+            258.35
+          ]
+        },
+        {
+          "label": "nameplate",
+          "confidence": 0.835892915725708,
+          "bbox": [
+            300.54,
+            102.74,
+            453.87,
+            169.63
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.2970893085002899,
+          "bbox": [
+            448.51,
+            159.99,
+            472.37,
+            188.84
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.2930532693862915,
+          "bbox": [
+            416.99,
+            250.58,
+            503.47,
+            312.67
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00019_20261120_124954_916713.png",
+      "matched_boxes": 3,
+      "expected_boxes": 3,
+      "predicted_boxes": 3,
+      "all_labels_and_boxes_match": true,
+      "expected": {
+        "nameplate": 1,
+        "fire_icon": 2
+      },
+      "predicted": {
+        "fire_icon": 2,
+        "nameplate": 1
+      },
+      "detections": [
+        {
+          "label": "fire_icon",
+          "confidence": 0.9493390321731567,
+          "bbox": [
+            340.98,
+            234.41,
+            365.63,
+            266.43
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.9455999135971069,
+          "bbox": [
+            345.6,
+            278.53,
+            368.39,
+            306.58
+          ]
+        },
+        {
+          "label": "nameplate",
+          "confidence": 0.9370742440223694,
+          "bbox": [
+            249.74,
+            135.41,
+            371.08,
+            187.9
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00020_20261120_125028_640309.png",
+      "matched_boxes": 3,
+      "expected_boxes": 3,
+      "predicted_boxes": 4,
+      "all_labels_and_boxes_match": false,
+      "expected": {
+        "nameplate": 1,
+        "fire_icon": 2
+      },
+      "predicted": {
+        "fire_icon": 3,
+        "nameplate": 1
+      },
+      "detections": [
+        {
+          "label": "fire_icon",
+          "confidence": 0.9757223725318909,
+          "bbox": [
+            283.98,
+            321.69,
+            309.2,
+            352.51
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.970138669013977,
+          "bbox": [
+            320.79,
+            316.68,
+            347.56,
+            348.89
+          ]
+        },
+        {
+          "label": "nameplate",
+          "confidence": 0.8952335715293884,
+          "bbox": [
+            261.33,
+            145.67,
+            379.45,
+            196.94
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.28702569007873535,
+          "bbox": [
+            281.07,
+            319.59,
+            327.61,
+            356.86
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00021_20261120_125041_059035.png",
+      "matched_boxes": 3,
+      "expected_boxes": 3,
+      "predicted_boxes": 3,
+      "all_labels_and_boxes_match": true,
+      "expected": {
+        "nameplate": 1,
+        "fire_icon": 2
+      },
+      "predicted": {
+        "fire_icon": 2,
+        "nameplate": 1
+      },
+      "detections": [
+        {
+          "label": "fire_icon",
+          "confidence": 0.9219179153442383,
+          "bbox": [
+            350.81,
+            206.17,
+            371.31,
+            235.04
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.8998579978942871,
+          "bbox": [
+            381.98,
+            194.4,
+            399.06,
+            222.6
+          ]
+        },
+        {
+          "label": "nameplate",
+          "confidence": 0.881645143032074,
+          "bbox": [
+            262.13,
+            144.94,
+            380.84,
+            195.6
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00022_20261120_125043_930736.png",
+      "matched_boxes": 3,
+      "expected_boxes": 3,
+      "predicted_boxes": 3,
+      "all_labels_and_boxes_match": true,
+      "expected": {
+        "nameplate": 1,
+        "fire_icon": 2
+      },
+      "predicted": {
+        "fire_icon": 2,
+        "nameplate": 1
+      },
+      "detections": [
+        {
+          "label": "fire_icon",
+          "confidence": 0.9193280935287476,
+          "bbox": [
+            475.1,
+            182.99,
+            496.89,
+            211.59
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.8951048851013184,
+          "bbox": [
+            436.47,
+            198.22,
+            461.16,
+            229.4
+          ]
+        },
+        {
+          "label": "nameplate",
+          "confidence": 0.8808586597442627,
+          "bbox": [
+            343.63,
+            137.63,
+            475.28,
+            190.21
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_125258_aylwau2f/images/00001_20261120_125359_253972.png",
+      "matched_boxes": 3,
+      "expected_boxes": 3,
+      "predicted_boxes": 4,
+      "all_labels_and_boxes_match": false,
+      "expected": {
+        "nameplate": 1,
+        "fire_icon": 2
+      },
+      "predicted": {
+        "nameplate": 1,
+        "fire_icon": 3
+      },
+      "detections": [
+        {
+          "label": "nameplate",
+          "confidence": 0.9319136142730713,
+          "bbox": [
+            285.29,
+            202.53,
+            373.57,
+            247.46
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.912434995174408,
+          "bbox": [
+            333.58,
+            290.57,
+            357.92,
+            319.09
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.8866354823112488,
+          "bbox": [
+            326.28,
+            291.2,
+            346.67,
+            317.89
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.8782123327255249,
+          "bbox": [
+            304.0,
+            289.23,
+            323.8,
+            316.47
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_125258_aylwau2f/images/00002_20261120_125419_618660.png",
+      "matched_boxes": 3,
+      "expected_boxes": 3,
+      "predicted_boxes": 3,
+      "all_labels_and_boxes_match": true,
+      "expected": {
+        "nameplate": 1,
+        "fire_icon": 2
+      },
+      "predicted": {
+        "fire_icon": 2,
+        "nameplate": 1
+      },
+      "detections": [
+        {
+          "label": "fire_icon",
+          "confidence": 0.98004549741745,
+          "bbox": [
+            440.63,
+            289.47,
+            467.4,
+            322.98
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.9421935677528381,
+          "bbox": [
+            399.05,
+            285.65,
+            426.46,
+            317.07
+          ]
+        },
+        {
+          "label": "nameplate",
+          "confidence": 0.8959264755249023,
+          "bbox": [
+            381.58,
+            183.8,
+            489.47,
+            236.94
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_125258_aylwau2f/images/00003_20261120_125421_779781.png",
+      "matched_boxes": 3,
+      "expected_boxes": 3,
+      "predicted_boxes": 3,
+      "all_labels_and_boxes_match": true,
+      "expected": {
+        "nameplate": 1,
+        "fire_icon": 2
+      },
+      "predicted": {
+        "fire_icon": 2,
+        "nameplate": 1
+      },
+      "detections": [
+        {
+          "label": "fire_icon",
+          "confidence": 0.980317234992981,
+          "bbox": [
+            445.66,
+            290.05,
+            467.89,
+            320.88
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.9090705513954163,
+          "bbox": [
+            401.5,
+            285.85,
+            427.2,
+            317.76
+          ]
+        },
+        {
+          "label": "nameplate",
+          "confidence": 0.8970704078674316,
+          "bbox": [
+            382.84,
+            182.91,
+            489.34,
+            235.09
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_125258_aylwau2f/images/00004_20261120_125422_281219.png",
+      "matched_boxes": 3,
+      "expected_boxes": 3,
+      "predicted_boxes": 3,
+      "all_labels_and_boxes_match": true,
+      "expected": {
+        "nameplate": 1,
+        "fire_icon": 2
+      },
+      "predicted": {
+        "fire_icon": 2,
+        "nameplate": 1
+      },
+      "detections": [
+        {
+          "label": "fire_icon",
+          "confidence": 0.9686456918716431,
+          "bbox": [
+            444.74,
+            290.35,
+            468.01,
+            320.35
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.9345690011978149,
+          "bbox": [
+            399.79,
+            286.4,
+            425.99,
+            317.91
+          ]
+        },
+        {
+          "label": "nameplate",
+          "confidence": 0.882317304611206,
+          "bbox": [
+            382.51,
+            184.88,
+            488.85,
+            236.06
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00001_20261120_130240_347155.png",
+      "matched_boxes": 2,
+      "expected_boxes": 2,
+      "predicted_boxes": 2,
+      "all_labels_and_boxes_match": true,
+      "expected": {
+        "nameplate": 1,
+        "fire_icon": 1
+      },
+      "predicted": {
+        "fire_icon": 1,
+        "nameplate": 1
+      },
+      "detections": [
+        {
+          "label": "fire_icon",
+          "confidence": 0.9607781767845154,
+          "bbox": [
+            476.61,
+            317.97,
+            496.45,
+            346.95
+          ]
+        },
+        {
+          "label": "nameplate",
+          "confidence": 0.9368517994880676,
+          "bbox": [
+            391.97,
+            198.79,
+            497.12,
+            248.47
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00002_20261120_130259_569450.png",
+      "matched_boxes": 2,
+      "expected_boxes": 2,
+      "predicted_boxes": 2,
+      "all_labels_and_boxes_match": true,
+      "expected": {
+        "nameplate": 1,
+        "fire_icon": 1
+      },
+      "predicted": {
+        "nameplate": 1,
+        "fire_icon": 1
+      },
+      "detections": [
+        {
+          "label": "nameplate",
+          "confidence": 0.9569935202598572,
+          "bbox": [
+            392.88,
+            196.8,
+            502.47,
+            247.01
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.916400671005249,
+          "bbox": [
+            476.45,
+            317.82,
+            497.39,
+            347.53
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00003_20261120_130301_476529.png",
+      "matched_boxes": 2,
+      "expected_boxes": 2,
+      "predicted_boxes": 2,
+      "all_labels_and_boxes_match": true,
+      "expected": {
+        "nameplate": 1,
+        "fire_icon": 1
+      },
+      "predicted": {
+        "nameplate": 1,
+        "fire_icon": 1
+      },
+      "detections": [
+        {
+          "label": "nameplate",
+          "confidence": 0.9652820229530334,
+          "bbox": [
+            233.64,
+            217.35,
+            322.19,
+            262.25
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.9567611813545227,
+          "bbox": [
+            308.24,
+            325.83,
+            326.78,
+            350.74
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00004_20261120_130308_903233.png",
+      "matched_boxes": 2,
+      "expected_boxes": 2,
+      "predicted_boxes": 2,
+      "all_labels_and_boxes_match": true,
+      "expected": {
+        "nameplate": 1,
+        "fire_icon": 1
+      },
+      "predicted": {
+        "fire_icon": 1,
+        "nameplate": 1
+      },
+      "detections": [
+        {
+          "label": "fire_icon",
+          "confidence": 0.9553417563438416,
+          "bbox": [
+            331.72,
+            324.27,
+            348.98,
+            350.0
+          ]
+        },
+        {
+          "label": "nameplate",
+          "confidence": 0.8706139326095581,
+          "bbox": [
+            261.85,
+            211.1,
+            350.72,
+            263.77
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00005_20261120_130345_829116.png",
+      "matched_boxes": 2,
+      "expected_boxes": 2,
+      "predicted_boxes": 2,
+      "all_labels_and_boxes_match": true,
+      "expected": {
+        "nameplate": 1,
+        "fire_icon": 1
+      },
+      "predicted": {
+        "nameplate": 1,
+        "fire_icon": 1
+      },
+      "detections": [
+        {
+          "label": "nameplate",
+          "confidence": 0.9613156914710999,
+          "bbox": [
+            130.16,
+            224.5,
+            221.75,
+            269.14
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.9598662853240967,
+          "bbox": [
+            206.5,
+            335.01,
+            220.8,
+            358.72
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00006_20261120_130351_296123.png",
+      "matched_boxes": 2,
+      "expected_boxes": 2,
+      "predicted_boxes": 3,
+      "all_labels_and_boxes_match": false,
+      "expected": {
+        "nameplate": 1,
+        "fire_icon": 1
+      },
+      "predicted": {
+        "nameplate": 1,
+        "fire_icon": 2
+      },
+      "detections": [
+        {
+          "label": "nameplate",
+          "confidence": 0.9280225038528442,
+          "bbox": [
+            260.88,
+            219.89,
+            335.54,
+            260.53
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.8599380254745483,
+          "bbox": [
+            330.19,
+            328.85,
+            345.59,
+            353.05
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.2568933367729187,
+          "bbox": [
+            341.84,
+            322.47,
+            366.75,
+            344.27
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00007_20261120_130402_167491.png",
+      "matched_boxes": 2,
+      "expected_boxes": 2,
+      "predicted_boxes": 2,
+      "all_labels_and_boxes_match": true,
+      "expected": {
+        "nameplate": 1,
+        "fire_icon": 1
+      },
+      "predicted": {
+        "nameplate": 1,
+        "fire_icon": 1
+      },
+      "detections": [
+        {
+          "label": "nameplate",
+          "confidence": 0.9089251756668091,
+          "bbox": [
+            335.67,
+            225.67,
+            416.05,
+            264.89
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.8801068067550659,
+          "bbox": [
+            409.69,
+            325.71,
+            425.01,
+            349.96
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00008_20261120_130407_128582.png",
+      "matched_boxes": 2,
+      "expected_boxes": 2,
+      "predicted_boxes": 2,
+      "all_labels_and_boxes_match": true,
+      "expected": {
+        "nameplate": 1,
+        "fire_icon": 1
+      },
+      "predicted": {
+        "nameplate": 1,
+        "fire_icon": 1
+      },
+      "detections": [
+        {
+          "label": "nameplate",
+          "confidence": 0.9020962715148926,
+          "bbox": [
+            272.57,
+            218.04,
+            362.29,
+            261.68
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.8542115092277527,
+          "bbox": [
+            351.49,
+            330.19,
+            368.6,
+            357.73
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00009_20261120_130436_783886.png",
+      "matched_boxes": 2,
+      "expected_boxes": 2,
+      "predicted_boxes": 2,
+      "all_labels_and_boxes_match": true,
+      "expected": {
+        "nameplate": 1,
+        "fire_icon": 1
+      },
+      "predicted": {
+        "fire_icon": 1,
+        "nameplate": 1
+      },
+      "detections": [
+        {
+          "label": "fire_icon",
+          "confidence": 0.9172173738479614,
+          "bbox": [
+            329.87,
+            273.75,
+            346.62,
+            296.42
+          ]
+        },
+        {
+          "label": "nameplate",
+          "confidence": 0.8839922547340393,
+          "bbox": [
+            307.44,
+            230.68,
+            372.93,
+            263.55
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00010_20261120_130441_155417.png",
+      "matched_boxes": 2,
+      "expected_boxes": 2,
+      "predicted_boxes": 3,
+      "all_labels_and_boxes_match": false,
+      "expected": {
+        "nameplate": 1,
+        "fire_icon": 1
+      },
+      "predicted": {
+        "fire_icon": 2,
+        "nameplate": 1
+      },
+      "detections": [
+        {
+          "label": "fire_icon",
+          "confidence": 0.9565126895904541,
+          "bbox": [
+            294.74,
+            264.89,
+            314.69,
+            292.48
+          ]
+        },
+        {
+          "label": "nameplate",
+          "confidence": 0.9109941720962524,
+          "bbox": [
+            253.18,
+            211.34,
+            354.8,
+            259.55
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.2711268961429596,
+          "bbox": [
+            280.15,
+            255.85,
+            328.78,
+            294.61
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00011_20261120_130447_086221.png",
+      "matched_boxes": 2,
+      "expected_boxes": 2,
+      "predicted_boxes": 3,
+      "all_labels_and_boxes_match": false,
+      "expected": {
+        "nameplate": 1,
+        "fire_icon": 1
+      },
+      "predicted": {
+        "fire_icon": 1,
+        "nameplate": 2
+      },
+      "detections": [
+        {
+          "label": "fire_icon",
+          "confidence": 0.9409068822860718,
+          "bbox": [
+            354.69,
+            261.51,
+            375.54,
+            289.49
+          ]
+        },
+        {
+          "label": "nameplate",
+          "confidence": 0.8918396830558777,
+          "bbox": [
+            318.72,
+            210.79,
+            416.7,
+            262.27
+          ]
+        },
+        {
+          "label": "nameplate",
+          "confidence": 0.2511207163333893,
+          "bbox": [
+            358.98,
+            216.61,
+            406.65,
+            251.73
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00012_20261120_130521_064146.png",
+      "matched_boxes": 3,
+      "expected_boxes": 3,
+      "predicted_boxes": 3,
+      "all_labels_and_boxes_match": true,
+      "expected": {
+        "nameplate": 1,
+        "fire_icon": 2
+      },
+      "predicted": {
+        "fire_icon": 2,
+        "nameplate": 1
+      },
+      "detections": [
+        {
+          "label": "fire_icon",
+          "confidence": 0.929264485836029,
+          "bbox": [
+            275.76,
+            271.32,
+            292.64,
+            295.84
+          ]
+        },
+        {
+          "label": "nameplate",
+          "confidence": 0.8674649596214294,
+          "bbox": [
+            245.77,
+            219.01,
+            329.49,
+            259.32
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.7644491791725159,
+          "bbox": [
+            293.47,
+            314.33,
+            313.27,
+            338.48
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00013_20261120_130526_862445.png",
+      "matched_boxes": 3,
+      "expected_boxes": 3,
+      "predicted_boxes": 3,
+      "all_labels_and_boxes_match": true,
+      "expected": {
+        "nameplate": 1,
+        "fire_icon": 2
+      },
+      "predicted": {
+        "fire_icon": 2,
+        "nameplate": 1
+      },
+      "detections": [
+        {
+          "label": "fire_icon",
+          "confidence": 0.9167435765266418,
+          "bbox": [
+            371.28,
+            309.07,
+            390.5,
+            335.94
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.8471044898033142,
+          "bbox": [
+            353.4,
+            269.13,
+            370.86,
+            293.66
+          ]
+        },
+        {
+          "label": "nameplate",
+          "confidence": 0.8126591444015503,
+          "bbox": [
+            327.55,
+            221.64,
+            405.55,
+            261.75
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00014_20261120_130527_757701.png",
+      "matched_boxes": 3,
+      "expected_boxes": 3,
+      "predicted_boxes": 3,
+      "all_labels_and_boxes_match": true,
+      "expected": {
+        "nameplate": 1,
+        "fire_icon": 2
+      },
+      "predicted": {
+        "nameplate": 1,
+        "fire_icon": 2
+      },
+      "detections": [
+        {
+          "label": "nameplate",
+          "confidence": 0.9798856973648071,
+          "bbox": [
+            338.18,
+            207.07,
+            437.16,
+            253.17
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.9361401796340942,
+          "bbox": [
+            372.27,
+            259.53,
+            393.09,
+            288.88
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.9328439831733704,
+          "bbox": [
+            395.38,
+            310.63,
+            417.47,
+            339.12
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00015_20261120_130550_739815.png",
+      "matched_boxes": 3,
+      "expected_boxes": 3,
+      "predicted_boxes": 4,
+      "all_labels_and_boxes_match": false,
+      "expected": {
+        "nameplate": 1,
+        "fire_icon": 2
+      },
+      "predicted": {
+        "fire_icon": 2,
+        "nameplate": 2
+      },
+      "detections": [
+        {
+          "label": "fire_icon",
+          "confidence": 0.9635829329490662,
+          "bbox": [
+            364.61,
+            376.3,
+            391.2,
+            412.86
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.9599565267562866,
+          "bbox": [
+            370.96,
+            313.33,
+            398.01,
+            345.51
+          ]
+        },
+        {
+          "label": "nameplate",
+          "confidence": 0.9249127507209778,
+          "bbox": [
+            314.77,
+            193.08,
+            421.72,
+            241.54
+          ]
+        },
+        {
+          "label": "nameplate",
+          "confidence": 0.7863097786903381,
+          "bbox": [
+            312.74,
+            214.99,
+            422.96,
+            262.67
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00016_20261120_130553_874900.png",
+      "matched_boxes": 3,
+      "expected_boxes": 3,
+      "predicted_boxes": 3,
+      "all_labels_and_boxes_match": true,
+      "expected": {
+        "nameplate": 1,
+        "fire_icon": 2
+      },
+      "predicted": {
+        "fire_icon": 2,
+        "nameplate": 1
+      },
+      "detections": [
+        {
+          "label": "fire_icon",
+          "confidence": 0.97811359167099,
+          "bbox": [
+            309.06,
+            315.17,
+            336.79,
+            346.97
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.960793137550354,
+          "bbox": [
+            296.94,
+            381.77,
+            323.31,
+            416.13
+          ]
+        },
+        {
+          "label": "nameplate",
+          "confidence": 0.9485669136047363,
+          "bbox": [
+            250.68,
+            192.76,
+            359.97,
+            241.09
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00017_20261120_130609_452335.png",
+      "matched_boxes": 1,
+      "expected_boxes": 1,
+      "predicted_boxes": 3,
+      "all_labels_and_boxes_match": false,
+      "expected": {
+        "nameplate": 1
+      },
+      "predicted": {
+        "nameplate": 3
+      },
+      "detections": [
+        {
+          "label": "nameplate",
+          "confidence": 0.8329495787620544,
+          "bbox": [
+            260.78,
+            231.96,
+            360.26,
+            282.46
+          ]
+        },
+        {
+          "label": "nameplate",
+          "confidence": 0.5681129693984985,
+          "bbox": [
+            252.52,
+            251.09,
+            366.87,
+            297.12
+          ]
+        },
+        {
+          "label": "nameplate",
+          "confidence": 0.39502274990081787,
+          "bbox": [
+            248.0,
+            192.99,
+            373.72,
+            242.73
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00018_20261120_130611_717251.png",
+      "matched_boxes": 1,
+      "expected_boxes": 1,
+      "predicted_boxes": 2,
+      "all_labels_and_boxes_match": false,
+      "expected": {
+        "nameplate": 1
+      },
+      "predicted": {
+        "nameplate": 2
+      },
+      "detections": [
+        {
+          "label": "nameplate",
+          "confidence": 0.6870062947273254,
+          "bbox": [
+            310.38,
+            238.68,
+            419.22,
+            288.38
+          ]
+        },
+        {
+          "label": "nameplate",
+          "confidence": 0.321333110332489,
+          "bbox": [
+            320.8,
+            215.4,
+            416.17,
+            251.65
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00019_20261120_130615_653561.png",
+      "matched_boxes": 1,
+      "expected_boxes": 1,
+      "predicted_boxes": 2,
+      "all_labels_and_boxes_match": false,
+      "expected": {
+        "nameplate": 1
+      },
+      "predicted": {
+        "nameplate": 2
+      },
+      "detections": [
+        {
+          "label": "nameplate",
+          "confidence": 0.9096257090568542,
+          "bbox": [
+            98.88,
+            241.97,
+            218.54,
+            296.66
+          ]
+        },
+        {
+          "label": "nameplate",
+          "confidence": 0.5986826419830322,
+          "bbox": [
+            96.12,
+            198.12,
+            224.09,
+            251.21
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00020_20261120_130630_149331.png",
+      "matched_boxes": 1,
+      "expected_boxes": 1,
+      "predicted_boxes": 2,
+      "all_labels_and_boxes_match": false,
+      "expected": {
+        "nameplate": 1
+      },
+      "predicted": {
+        "nameplate": 2
+      },
+      "detections": [
+        {
+          "label": "nameplate",
+          "confidence": 0.9475119113922119,
+          "bbox": [
+            239.2,
+            225.38,
+            353.16,
+            285.31
+          ]
+        },
+        {
+          "label": "nameplate",
+          "confidence": 0.6377962827682495,
+          "bbox": [
+            233.44,
+            186.05,
+            362.56,
+            235.29
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00021_20261120_130636_238665.png",
+      "matched_boxes": 1,
+      "expected_boxes": 1,
+      "predicted_boxes": 1,
+      "all_labels_and_boxes_match": true,
+      "expected": {
+        "nameplate": 1
+      },
+      "predicted": {
+        "nameplate": 1
+      },
+      "detections": [
+        {
+          "label": "nameplate",
+          "confidence": 0.7952218651771545,
+          "bbox": [
+            230.43,
+            222.87,
+            346.58,
+            279.49
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/现场纠错/20261122_174529_64ilxhg6/images/0001_174603_417655_raw.png",
+      "matched_boxes": 3,
+      "expected_boxes": 3,
+      "predicted_boxes": 3,
+      "all_labels_and_boxes_match": true,
+      "expected": {
+        "nameplate": 1,
+        "fire_icon": 2
+      },
+      "predicted": {
+        "fire_icon": 2,
+        "nameplate": 1
+      },
+      "detections": [
+        {
+          "label": "fire_icon",
+          "confidence": 0.9696952700614929,
+          "bbox": [
+            387.07,
+            289.64,
+            415.21,
+            320.22
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.9621516466140747,
+          "bbox": [
+            331.12,
+            351.18,
+            361.85,
+            387.19
+          ]
+        },
+        {
+          "label": "nameplate",
+          "confidence": 0.8723172545433044,
+          "bbox": [
+            302.06,
+            202.1,
+            418.22,
+            252.65
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/现场纠错/20261122_174529_64ilxhg6/images/0002_174619_846810_raw.png",
+      "matched_boxes": 3,
+      "expected_boxes": 3,
+      "predicted_boxes": 4,
+      "all_labels_and_boxes_match": false,
+      "expected": {
+        "nameplate": 1,
+        "fire_icon": 2
+      },
+      "predicted": {
+        "nameplate": 1,
+        "fire_icon": 3
+      },
+      "detections": [
+        {
+          "label": "nameplate",
+          "confidence": 0.9688987731933594,
+          "bbox": [
+            305.67,
+            201.57,
+            427.54,
+            263.23
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.9597498178482056,
+          "bbox": [
+            327.63,
+            350.7,
+            360.04,
+            387.18
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.9418014883995056,
+          "bbox": [
+            386.82,
+            289.82,
+            415.17,
+            319.11
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.3048337996006012,
+          "bbox": [
+            398.26,
+            217.16,
+            424.05,
+            247.94
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/现场纠错/20261122_174529_64ilxhg6/images/0003_174634_395934_raw.png",
+      "matched_boxes": 3,
+      "expected_boxes": 3,
+      "predicted_boxes": 3,
+      "all_labels_and_boxes_match": true,
+      "expected": {
+        "nameplate": 1,
+        "fire_icon": 2
+      },
+      "predicted": {
+        "fire_icon": 2,
+        "nameplate": 1
+      },
+      "detections": [
+        {
+          "label": "fire_icon",
+          "confidence": 0.9703251123428345,
+          "bbox": [
+            378.03,
+            286.85,
+            407.62,
+            320.23
+          ]
+        },
+        {
+          "label": "nameplate",
+          "confidence": 0.9439045786857605,
+          "bbox": [
+            296.58,
+            202.93,
+            420.76,
+            257.57
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.8941143155097961,
+          "bbox": [
+            324.14,
+            350.85,
+            349.16,
+            385.22
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/现场纠错/20261122_174529_64ilxhg6/images/0004_174639_589557_raw.png",
+      "matched_boxes": 3,
+      "expected_boxes": 3,
+      "predicted_boxes": 3,
+      "all_labels_and_boxes_match": true,
+      "expected": {
+        "nameplate": 1,
+        "fire_icon": 2
+      },
+      "predicted": {
+        "fire_icon": 2,
+        "nameplate": 1
+      },
+      "detections": [
+        {
+          "label": "fire_icon",
+          "confidence": 0.9765028953552246,
+          "bbox": [
+            376.82,
+            287.24,
+            407.37,
+            320.51
+          ]
+        },
+        {
+          "label": "nameplate",
+          "confidence": 0.9720864295959473,
+          "bbox": [
+            298.09,
+            191.75,
+            412.8,
+            246.96
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.9250804781913757,
+          "bbox": [
+            323.6,
+            350.93,
+            349.26,
+            385.53
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/现场纠错/20261122_174529_64ilxhg6/images/0005_174811_185873_raw.png",
+      "matched_boxes": 1,
+      "expected_boxes": 1,
+      "predicted_boxes": 1,
+      "all_labels_and_boxes_match": true,
+      "expected": {
+        "nameplate": 1
+      },
+      "predicted": {
+        "nameplate": 1
+      },
+      "detections": [
+        {
+          "label": "nameplate",
+          "confidence": 0.9650033712387085,
+          "bbox": [
+            238.01,
+            55.18,
+            399.87,
+            119.68
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/现场纠错/20261122_174529_64ilxhg6/images/0006_174857_120525_raw.png",
+      "matched_boxes": 2,
+      "expected_boxes": 2,
+      "predicted_boxes": 2,
+      "all_labels_and_boxes_match": true,
+      "expected": {
+        "nameplate": 1,
+        "fire_icon": 1
+      },
+      "predicted": {
+        "nameplate": 1,
+        "fire_icon": 1
+      },
+      "detections": [
+        {
+          "label": "nameplate",
+          "confidence": 0.9366945028305054,
+          "bbox": [
+            246.06,
+            117.07,
+            392.93,
+            175.91
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.895456850528717,
+          "bbox": [
+            345.75,
+            251.03,
+            370.62,
+            282.27
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/现场纠错/20261122_174529_64ilxhg6/images/0007_174909_170642_raw.png",
+      "matched_boxes": 2,
+      "expected_boxes": 2,
+      "predicted_boxes": 2,
+      "all_labels_and_boxes_match": true,
+      "expected": {
+        "nameplate": 1,
+        "fire_icon": 1
+      },
+      "predicted": {
+        "fire_icon": 1,
+        "nameplate": 1
+      },
+      "detections": [
+        {
+          "label": "fire_icon",
+          "confidence": 0.8990270495414734,
+          "bbox": [
+            345.97,
+            251.27,
+            370.59,
+            283.13
+          ]
+        },
+        {
+          "label": "nameplate",
+          "confidence": 0.8743773698806763,
+          "bbox": [
+            244.79,
+            120.39,
+            392.65,
+            179.97
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/现场纠错/20261122_174529_64ilxhg6/images/0008_174924_757498_raw.png",
+      "matched_boxes": 2,
+      "expected_boxes": 2,
+      "predicted_boxes": 2,
+      "all_labels_and_boxes_match": true,
+      "expected": {
+        "nameplate": 1,
+        "fire_icon": 1
+      },
+      "predicted": {
+        "fire_icon": 1,
+        "nameplate": 1
+      },
+      "detections": [
+        {
+          "label": "fire_icon",
+          "confidence": 0.8959543704986572,
+          "bbox": [
+            345.37,
+            251.8,
+            370.43,
+            281.9
+          ]
+        },
+        {
+          "label": "nameplate",
+          "confidence": 0.6212852001190186,
+          "bbox": [
+            230.78,
+            116.42,
+            387.99,
+            187.85
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/现场纠错/20261122_174529_64ilxhg6/images/0009_174938_830009_raw.png",
+      "matched_boxes": 2,
+      "expected_boxes": 2,
+      "predicted_boxes": 2,
+      "all_labels_and_boxes_match": true,
+      "expected": {
+        "nameplate": 1,
+        "fire_icon": 1
+      },
+      "predicted": {
+        "nameplate": 1,
+        "fire_icon": 1
+      },
+      "detections": [
+        {
+          "label": "nameplate",
+          "confidence": 0.9637371301651001,
+          "bbox": [
+            227.28,
+            120.09,
+            368.06,
+            178.2
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.8264985084533691,
+          "bbox": [
+            338.59,
+            249.6,
+            365.11,
+            282.79
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/现场纠错/20261122_174529_64ilxhg6/images/0010_174953_015186_raw.png",
+      "matched_boxes": 2,
+      "expected_boxes": 2,
+      "predicted_boxes": 2,
+      "all_labels_and_boxes_match": true,
+      "expected": {
+        "nameplate": 1,
+        "fire_icon": 1
+      },
+      "predicted": {
+        "fire_icon": 1,
+        "nameplate": 1
+      },
+      "detections": [
+        {
+          "label": "fire_icon",
+          "confidence": 0.952813446521759,
+          "bbox": [
+            318.66,
+            250.19,
+            346.72,
+            285.19
+          ]
+        },
+        {
+          "label": "nameplate",
+          "confidence": 0.8979896903038025,
+          "bbox": [
+            210.02,
+            130.05,
+            363.75,
+            205.98
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/现场纠错/20261122_174529_64ilxhg6/images/0011_175009_192484_raw.png",
+      "matched_boxes": 2,
+      "expected_boxes": 2,
+      "predicted_boxes": 2,
+      "all_labels_and_boxes_match": true,
+      "expected": {
+        "nameplate": 1,
+        "fire_icon": 1
+      },
+      "predicted": {
+        "fire_icon": 1,
+        "nameplate": 1
+      },
+      "detections": [
+        {
+          "label": "fire_icon",
+          "confidence": 0.9492077231407166,
+          "bbox": [
+            334.99,
+            264.41,
+            359.43,
+            289.96
+          ]
+        },
+        {
+          "label": "nameplate",
+          "confidence": 0.7966107130050659,
+          "bbox": [
+            254.52,
+            167.56,
+            375.62,
+            222.23
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/现场纠错/20261122_174529_64ilxhg6/images/0012_175033_010376_raw.png",
+      "matched_boxes": 3,
+      "expected_boxes": 3,
+      "predicted_boxes": 3,
+      "all_labels_and_boxes_match": true,
+      "expected": {
+        "nameplate": 1,
+        "fire_icon": 2
+      },
+      "predicted": {
+        "fire_icon": 2,
+        "nameplate": 1
+      },
+      "detections": [
+        {
+          "label": "fire_icon",
+          "confidence": 0.9326807856559753,
+          "bbox": [
+            340.31,
+            266.76,
+            361.26,
+            290.19
+          ]
+        },
+        {
+          "label": "nameplate",
+          "confidence": 0.913449764251709,
+          "bbox": [
+            263.56,
+            174.69,
+            375.65,
+            222.85
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.7297966480255127,
+          "bbox": [
+            374.99,
+            320.62,
+            397.08,
+            347.44
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/现场纠错/20261122_174529_64ilxhg6/images/0013_175056_594005_raw.png",
+      "matched_boxes": 3,
+      "expected_boxes": 3,
+      "predicted_boxes": 3,
+      "all_labels_and_boxes_match": true,
+      "expected": {
+        "nameplate": 1,
+        "fire_icon": 2
+      },
+      "predicted": {
+        "fire_icon": 2,
+        "nameplate": 1
+      },
+      "detections": [
+        {
+          "label": "fire_icon",
+          "confidence": 0.9349731206893921,
+          "bbox": [
+            351.13,
+            263.05,
+            372.61,
+            288.92
+          ]
+        },
+        {
+          "label": "nameplate",
+          "confidence": 0.9221616983413696,
+          "bbox": [
+            269.93,
+            166.76,
+            378.76,
+            214.71
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.5364196300506592,
+          "bbox": [
+            385.32,
+            318.62,
+            408.99,
+            346.42
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/现场纠错/20261122_174529_64ilxhg6/images/0014_175058_228565_raw.png",
+      "matched_boxes": 3,
+      "expected_boxes": 3,
+      "predicted_boxes": 3,
+      "all_labels_and_boxes_match": true,
+      "expected": {
+        "nameplate": 1,
+        "fire_icon": 2
+      },
+      "predicted": {
+        "fire_icon": 2,
+        "nameplate": 1
+      },
+      "detections": [
+        {
+          "label": "fire_icon",
+          "confidence": 0.9343938231468201,
+          "bbox": [
+            351.2,
+            262.23,
+            373.03,
+            288.99
+          ]
+        },
+        {
+          "label": "nameplate",
+          "confidence": 0.8961678743362427,
+          "bbox": [
+            271.27,
+            167.29,
+            378.56,
+            216.26
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.6165892481803894,
+          "bbox": [
+            386.5,
+            319.22,
+            408.97,
+            345.78
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/现场纠错/20261122_174529_64ilxhg6/images/0015_175117_381373_raw.png",
+      "matched_boxes": 3,
+      "expected_boxes": 3,
+      "predicted_boxes": 3,
+      "all_labels_and_boxes_match": true,
+      "expected": {
+        "nameplate": 1,
+        "fire_icon": 2
+      },
+      "predicted": {
+        "fire_icon": 2,
+        "nameplate": 1
+      },
+      "detections": [
+        {
+          "label": "fire_icon",
+          "confidence": 0.9734014272689819,
+          "bbox": [
+            354.82,
+            263.37,
+            375.6,
+            287.76
+          ]
+        },
+        {
+          "label": "nameplate",
+          "confidence": 0.932039737701416,
+          "bbox": [
+            281.42,
+            166.0,
+            385.52,
+            210.82
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.9188767075538635,
+          "bbox": [
+            385.2,
+            316.08,
+            407.47,
+            343.48
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/现场纠错/20261122_174529_64ilxhg6/images/0016_175134_560652_raw.png",
+      "matched_boxes": 3,
+      "expected_boxes": 3,
+      "predicted_boxes": 3,
+      "all_labels_and_boxes_match": true,
+      "expected": {
+        "nameplate": 1,
+        "fire_icon": 2
+      },
+      "predicted": {
+        "fire_icon": 2,
+        "nameplate": 1
+      },
+      "detections": [
+        {
+          "label": "fire_icon",
+          "confidence": 0.9079930782318115,
+          "bbox": [
+            351.58,
+            262.73,
+            373.32,
+            287.81
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.904235303401947,
+          "bbox": [
+            388.92,
+            318.47,
+            407.81,
+            343.23
+          ]
+        },
+        {
+          "label": "nameplate",
+          "confidence": 0.9003086090087891,
+          "bbox": [
+            283.14,
+            170.68,
+            384.78,
+            220.14
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/现场纠错/20261122_174529_64ilxhg6/images/0017_175151_162389_raw.png",
+      "matched_boxes": 3,
+      "expected_boxes": 3,
+      "predicted_boxes": 3,
+      "all_labels_and_boxes_match": true,
+      "expected": {
+        "nameplate": 1,
+        "fire_icon": 2
+      },
+      "predicted": {
+        "fire_icon": 2,
+        "nameplate": 1
+      },
+      "detections": [
+        {
+          "label": "fire_icon",
+          "confidence": 0.9480934143066406,
+          "bbox": [
+            365.18,
+            261.35,
+            388.76,
+            289.01
+          ]
+        },
+        {
+          "label": "nameplate",
+          "confidence": 0.9169301390647888,
+          "bbox": [
+            281.02,
+            150.88,
+            406.07,
+            203.1
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.9164329171180725,
+          "bbox": [
+            408.12,
+            325.83,
+            433.36,
+            356.69
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/现场纠错/20261122_174529_64ilxhg6/images/0018_175206_278819_raw.png",
+      "matched_boxes": 3,
+      "expected_boxes": 3,
+      "predicted_boxes": 3,
+      "all_labels_and_boxes_match": true,
+      "expected": {
+        "nameplate": 1,
+        "fire_icon": 2
+      },
+      "predicted": {
+        "fire_icon": 2,
+        "nameplate": 1
+      },
+      "detections": [
+        {
+          "label": "fire_icon",
+          "confidence": 0.9647069573402405,
+          "bbox": [
+            364.87,
+            259.52,
+            390.7,
+            290.23
+          ]
+        },
+        {
+          "label": "nameplate",
+          "confidence": 0.9423058032989502,
+          "bbox": [
+            279.03,
+            146.57,
+            412.27,
+            201.51
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.8818991780281067,
+          "bbox": [
+            411.81,
+            326.29,
+            434.67,
+            356.87
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/现场纠错/20261122_175236_ov7n35e1/images/0001_175257_084859_raw.png",
+      "matched_boxes": 3,
+      "expected_boxes": 3,
+      "predicted_boxes": 3,
+      "all_labels_and_boxes_match": true,
+      "expected": {
+        "nameplate": 1,
+        "fire_icon": 2
+      },
+      "predicted": {
+        "fire_icon": 2,
+        "nameplate": 1
+      },
+      "detections": [
+        {
+          "label": "fire_icon",
+          "confidence": 0.9631782174110413,
+          "bbox": [
+            409.95,
+            326.22,
+            434.43,
+            356.85
+          ]
+        },
+        {
+          "label": "nameplate",
+          "confidence": 0.9410279393196106,
+          "bbox": [
+            277.83,
+            147.65,
+            415.41,
+            208.05
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.9384108781814575,
+          "bbox": [
+            366.35,
+            258.52,
+            390.1,
+            289.0
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/现场纠错/20261122_175236_ov7n35e1/images/0003_175400_763266_raw.png",
+      "matched_boxes": 3,
+      "expected_boxes": 3,
+      "predicted_boxes": 3,
+      "all_labels_and_boxes_match": true,
+      "expected": {
+        "nameplate": 1,
+        "fire_icon": 2
+      },
+      "predicted": {
+        "fire_icon": 2,
+        "nameplate": 1
+      },
+      "detections": [
+        {
+          "label": "fire_icon",
+          "confidence": 0.946014404296875,
+          "bbox": [
+            449.63,
+            268.8,
+            469.56,
+            297.84
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.9438028335571289,
+          "bbox": [
+            377.1,
+            263.99,
+            401.09,
+            296.44
+          ]
+        },
+        {
+          "label": "nameplate",
+          "confidence": 0.8999287486076355,
+          "bbox": [
+            357.58,
+            152.84,
+            472.5,
+            210.37
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/现场纠错/20261122_175236_ov7n35e1/images/0004_175435_107425_raw.png",
+      "matched_boxes": 3,
+      "expected_boxes": 3,
+      "predicted_boxes": 3,
+      "all_labels_and_boxes_match": true,
+      "expected": {
+        "nameplate": 1,
+        "fire_icon": 2
+      },
+      "predicted": {
+        "nameplate": 1,
+        "fire_icon": 2
+      },
+      "detections": [
+        {
+          "label": "nameplate",
+          "confidence": 0.9706133604049683,
+          "bbox": [
+            366.65,
+            145.82,
+            479.61,
+            209.61
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.9433143734931946,
+          "bbox": [
+            450.9,
+            266.71,
+            467.68,
+            296.34
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.8802844882011414,
+          "bbox": [
+            382.01,
+            259.62,
+            404.79,
+            295.32
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/现场纠错/20261122_175236_ov7n35e1/images/0005_175720_829166_raw.png",
+      "matched_boxes": 3,
+      "expected_boxes": 3,
+      "predicted_boxes": 3,
+      "all_labels_and_boxes_match": true,
+      "expected": {
+        "nameplate": 1,
+        "fire_icon": 2
+      },
+      "predicted": {
+        "fire_icon": 2,
+        "nameplate": 1
+      },
+      "detections": [
+        {
+          "label": "fire_icon",
+          "confidence": 0.9503677487373352,
+          "bbox": [
+            363.22,
+            308.61,
+            390.29,
+            347.05
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.9422791600227356,
+          "bbox": [
+            267.15,
+            271.41,
+            295.28,
+            306.96
+          ]
+        },
+        {
+          "label": "nameplate",
+          "confidence": 0.7835990190505981,
+          "bbox": [
+            244.42,
+            112.39,
+            397.3,
+            185.6
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/现场纠错/20261122_175236_ov7n35e1/images/0006_175734_324286_raw.png",
+      "matched_boxes": 3,
+      "expected_boxes": 3,
+      "predicted_boxes": 3,
+      "all_labels_and_boxes_match": true,
+      "expected": {
+        "nameplate": 1,
+        "fire_icon": 2
+      },
+      "predicted": {
+        "nameplate": 1,
+        "fire_icon": 2
+      },
+      "detections": [
+        {
+          "label": "nameplate",
+          "confidence": 0.9654751420021057,
+          "bbox": [
+            250.29,
+            119.54,
+            410.36,
+            188.0
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.9618989825248718,
+          "bbox": [
+            362.78,
+            308.13,
+            393.17,
+            348.01
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.8991758227348328,
+          "bbox": [
+            265.58,
+            269.26,
+            295.05,
+            305.98
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/现场纠错/20261122_175236_ov7n35e1/images/0007_175757_813447_raw.png",
+      "matched_boxes": 3,
+      "expected_boxes": 3,
+      "predicted_boxes": 3,
+      "all_labels_and_boxes_match": true,
+      "expected": {
+        "nameplate": 1,
+        "fire_icon": 2
+      },
+      "predicted": {
+        "fire_icon": 2,
+        "nameplate": 1
+      },
+      "detections": [
+        {
+          "label": "fire_icon",
+          "confidence": 0.9585973024368286,
+          "bbox": [
+            366.44,
+            311.32,
+            394.3,
+            347.11
+          ]
+        },
+        {
+          "label": "fire_icon",
+          "confidence": 0.9013980031013489,
+          "bbox": [
+            265.57,
+            270.87,
+            294.97,
+            307.26
+          ]
+        },
+        {
+          "label": "nameplate",
+          "confidence": 0.8703418970108032,
+          "bbox": [
+            247.54,
+            111.87,
+            403.26,
+            188.36
+          ]
+        }
+      ]
+    }
+  ]
+}
