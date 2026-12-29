@@ -1,0 +1,291 @@
+{
+    "tts_config": {
+      "api_key": "REPLACE_WITH_YOUR_API_KEY",
+      "api_url": "https://api.siliconflow.cn/v1/audio/speech",
+      "model_name": "fnlp/MOSS-TTSD-v0.5",
+      "voice_id": "fnlp/MOSS-TTSD-v0.5:anna",
+      "audio_file": "/tmp/ros_speech_moss.mp3"
+    },
+    
+    "tasks": {
+      "louyu": {
+        "name": "楼宇火灾隐患识别",
+        "script": "apitts_louyu.py",
+        "description": "识别社区中楼宇的火灾情况",
+        "template": "{building_name}发现火灾隐患{fire_hazards_count}个",
+        "parameters": {
+          "building_name": {
+            "type": "string",
+            "required": true,
+            "default": "艺术大厦",
+            "description": "楼宇名称"
+          },
+          "fire_hazards_count": {
+            "type": "integer",
+            "required": true,
+            "default": 5,
+            "description": "火灾隐患数量"
+          }
+        },
+        "example": "艺术大厦发现火灾隐患5个",
+        "output_format": "{building_name}发现火灾隐患{fire_hazards_count}个"
+      },
+      
+      "ren": {
+        "name": "人偶数量识别",
+        "script": "apitts_ren.py",
+        "description": "识别人偶并计算社区人群总数",
+        "template": "社区内共有{total_people}人，其中A街人数{street_a_count}人，B街人数{street_b_count}人，发现{outsiders_count}名非社区人员在{outsider_street}，{image_saved}。",
+        "parameters": {
+          "total_people": {
+            "type": "integer",
+            "required": true,
+            "default": 16,
+            "description": "社区总人数"
+          },
+          "street_a_count": {
+            "type": "integer",
+            "required": true,
+            "default": 8,
+            "description": "A街人数"
+          },
+          "street_b_count": {
+            "type": "integer",
+            "required": true,
+            "default": 8,
+            "description": "B街人数"
+          },
+          "outsiders_count": {
+            "type": "integer",
+            "required": true,
+            "default": 2,
+            "description": "外来人员数量"
+          },
+          "outsider_street": {
+            "type": "string",
+            "required": true,
+            "default": "A街",
+            "description": "外来人员所在街道",
+            "options": ["A街", "B街"]
+          },
+          "image_saved": {
+            "type": "string",
+            "required": true,
+            "default": "图片已保存",
+            "description": "图片保存状态",
+            "options": ["图片已保存", "图片未保存"]
+          }
+        },
+        "example": "社区内共有16人，其中A街人数8人，B街人数8人，发现2名非社区人员在A街，图片已保存。",
+        "output_format": "社区内共有{total_people}人，其中A街人数{street_a_count}人，B街人数{street_b_count}人，发现{outsiders_count}名非社区人员在{outsider_street}，{image_saved}。"
+      },
+      
+      "chepai": {
+        "name": "车辆车牌识别",
+        "script": "apitts_chepai.py",
+        "description": "识别停车场内的车辆车牌号",
+        "template": "{parking_lot_number}号停车场车牌号为{license_plate}",
+        "parameters": {
+          "parking_lot_number": {
+            "type": "string",
+            "required": true,
+            "default": "1",
+            "description": "停车场编号"
+          },
+          "license_plate": {
+            "type": "string",
+            "required": true,
+            "default": "XXXXX",
+            "description": "车牌号"
+          }
+        },
+        "example": "1号停车场车牌号为XXXXX",
+        "output_format": "{parking_lot_number}号停车场车牌号为{license_plate}"
+      },
+      
+      "honglvdeng": {
+        "name": "指示牌识别",
+        "script": "apitts_honglvdeng.py",
+        "description": "识别指示牌并根据情况进行播报",
+        "template": "前方是{sign_type}指示牌",
+        "parameters": {
+          "sign_type": {
+            "type": "string",
+            "required": true,
+            "default": "禁止直行",
+            "description": "指示牌类型",
+            "options": ["禁止直行", "左转", "右转", "停车让行", "注意行人", "限速标志"]
+          }
+        },
+        "example": "前方是禁止直行指示牌",
+        "output_format": "前方是{sign_type}指示牌"
+      },
+      
+      "lajitong": {
+        "name": "垃圾桶状态识别",
+        "script": "apitts_lajitong.py",
+        "description": "识别垃圾桶的开闭状态和投放情况",
+        "template": "{trash_type}垃圾桶状态为{status}，垃圾桶里的垃圾为{trash_content}，投放{correctness}。",
+        "parameters": {
+          "trash_type": {
+            "type": "string",
+            "required": true,
+            "default": "可回收",
+            "description": "垃圾桶类型",
+            "options": ["可回收", "其他", "有害", "厨余"]
+          },
+          "status": {
+            "type": "string",
+            "required": true,
+            "default": "打开",
+            "description": "垃圾桶状态",
+            "options": ["打开", "关闭"]
+          },
+          "trash_content": {
+            "type": "string",
+            "required": true,
+            "default": "空",
+            "description": "垃圾桶内的垃圾"
+          },
+          "correctness": {
+            "type": "string",
+            "required": true,
+            "default": "正确",
+            "description": "投放正确性",
+            "options": ["正确", "错误"]
+          }
+        },
+        "example": "可回收垃圾桶状态为打开，垃圾桶里的垃圾为空，投放正确。",
+        "output_format": "{trash_type}垃圾桶状态为{status}，垃圾桶里的垃圾为{trash_content}，投放{correctness}。"
+      },
+      
+      "diandongche": {
+        "name": "电动车状态识别",
+        "script": "apitts_diandongche.py",
+        "description": "识别电动车违停情况和倒伏状态",
+        "template": "A街区有{a_illegal_count}辆电动车违停，B街区{b_illegal_count}违停，停车区内电动车正常{normal_count}辆，倒伏{fallen_count}辆",
+        "parameters": {
+          "a_illegal_count": {
+            "type": "integer",
+            "required": true,
+            "default": 2,
+            "description": "A街区违停数量"
+          },
+          "b_illegal_count": {
+            "type": "string",
+            "required": true,
+            "default": "无",
+            "description": "B街区违停情况"
+          },
+          "normal_count": {
+            "type": "integer",
+            "required": true,
+            "default": 6,
+            "description": "正常车辆数量"
+          },
+          "fallen_count": {
+            "type": "integer",
+            "required": true,
+            "default": 2,
+            "description": "倒伏车辆数量"
+          }
+        },
+        "example": "A街区有2辆电动车违停，B街区无违停，停车区内电动车正常6辆，倒伏2辆",
+        "output_format": "A街区有{a_illegal_count}辆电动车违停，B街区{b_illegal_count}违停，停车区内电动车正常{normal_count}辆，倒伏{fallen_count}辆"
+      }
+    },
+    
+    "system_settings": {
+      "log_file": "tts_execution.log",
+      "max_log_size": 10485760,
+      "default_timeout": 30,
+      "audio_player": "mpg123",
+      "working_directory": "/tmp",
+      "language": "zh-CN"
+    },
+    
+    "scenarios": {
+      "full_inspection": {
+        "name": "完整社区巡检",
+        "description": "完整的社区巡检任务序列",
+        "tasks": [
+          {
+            "task": "ren",
+            "parameters": {
+              "total_people": 18,
+              "street_a_count": 10,
+              "street_b_count": 8,
+              "outsiders_count": 3,
+              "outsider_street": "B街",
+              "image_saved": "图片已保存"
+            }
+          },
+          {
+            "task": "louyu",
+            "parameters": {
+              "building_name": "月华大厦",
+              "fire_hazards_count": 3
+            }
+          },
+          {
+            "task": "lajitong",
+            "parameters": {
+              "trash_type": "可回收",
+              "status": "打开",
+              "trash_content": "塑料瓶",
+              "correctness": "正确"
+            }
+          }
+        ]
+      },
+      
+      "parking_inspection": {
+        "name": "停车场专项巡检",
+        "description": "停车场相关任务序列",
+        "tasks": [
+          {
+            "task": "chepai",
+            "parameters": {
+              "parking_lot_number": "1",
+              "license_plate": "京A12345"
+            }
+          },
+          {
+            "task": "chepai",
+            "parameters": {
+              "parking_lot_number": "2",
+              "license_plate": "沪B88888"
+            }
+          },
+          {
+            "task": "diandongche",
+            "parameters": {
+              "a_illegal_count": 2,
+              "b_illegal_count": "无",
+              "normal_count": 6,
+              "fallen_count": 2
+            }
+          }
+        ]
+      },
+      
+      "traffic_inspection": {
+        "name": "交通设施巡检",
+        "description": "交通标志和指示牌巡检",
+        "tasks": [
+          {
+            "task": "honglvdeng",
+            "parameters": {
+              "sign_type": "禁止直行"
+            }
+          },
+          {
+            "task": "honglvdeng",
+            "parameters": {
+              "sign_type": "左转"
+            }
+          }
+        ]
+      }
+    }
+  }

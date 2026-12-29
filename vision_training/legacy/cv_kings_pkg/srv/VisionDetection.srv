@@ -1,0 +1,6 @@
+sensor_msgs/Image image
+---
+bool success
+int32 num_detections
+string result_info
+string statistics_json
