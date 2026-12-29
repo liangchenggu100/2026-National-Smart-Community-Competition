@@ -1,0 +1,1 @@
+{"status": "ok", "unit": "C", "floor": 2, "floors": [2], "hotspots": [{"x": 185.95026788134876, "y": 154.4407838567968, "peak": 48.51, "box": [181, 148, 191, 159], "floor": 2, "index": 2.28, "row": 154.4}], "peak": 48.51, "background": 13.76, "building_top": 0.0, "axis_x": 185.95026788134876, "method": "building_relative", "device": "/dev/video2"}

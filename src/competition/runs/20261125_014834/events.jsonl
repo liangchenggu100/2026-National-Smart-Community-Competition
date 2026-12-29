@@ -1,0 +1,6 @@
+{"lights": ["traffic_light_1", "traffic_light_2"], "worker": true, "event": "recognizer_started", "timestamp": 1795542514.299871}
+{"tag": "traffic_light_1", "sequence": 491, "color": "red", "timestamp": 1795542543.441666, "image": "annotated/traffic_light_1_01_red.jpg", "event": "light_state"}
+{"tag": "traffic_light_1", "sequence": 563, "color": "green", "timestamp": 1795542547.530346, "image": "annotated/traffic_light_1_02_green.jpg", "event": "light_state"}
+{"event": "light_released", "tag": "traffic_light_1", "color": "green", "timestamp": 1795542547.674117, "image": "raw/traffic_light_1_decision.jpg", "consecutive_green": 3, "frame": {"received_at": 1795542547.61397, "read_started": 1795542547.545951, "sequence": 565}, "elapsed_s": 4.421}
+{"tag": "street_A_1", "job_id": "001_street_A_1", "images": ["raw/001_street_A_1_0.jpg", "raw/001_street_A_1_1.jpg", "raw/001_street_A_1_2.jpg", "raw/001_street_A_1_3.jpg", "raw/001_street_A_1_4.jpg"], "timestamp": 1795542561.159656, "blocking": false, "event": "job_queued"}
+{"job_id": "001_street_A_1", "tag": "street_A_1", "status": "ok", "elapsed_s": 2.33, "error": null, "event": "job_done", "timestamp": 1795542563.539233}

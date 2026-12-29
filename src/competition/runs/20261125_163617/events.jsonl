@@ -1,0 +1,4 @@
+{"lights": ["traffic_light_1", "traffic_light_2"], "worker": true, "event": "recognizer_started", "timestamp": 1795595778.091514}
+{"tag": "traffic_light_1", "sequence": 360, "color": "unknown", "timestamp": 1795595799.700071, "image": "annotated/traffic_light_1_01_unknown.jpg", "event": "light_state"}
+{"tag": "traffic_light_1", "sequence": 594, "color": "green", "timestamp": 1795595813.098551, "image": "annotated/traffic_light_1_02_green.jpg", "event": "light_state"}
+{"event": "light_released", "tag": "traffic_light_1", "color": "green", "timestamp": 1795595813.242453, "image": "raw/traffic_light_1_decision.jpg", "consecutive_green": 3, "frame": {"received_at": 1795595813.182622, "read_started": 1795595813.114371, "sequence": 596}, "elapsed_s": 13.707}

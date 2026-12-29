@@ -1,0 +1,54 @@
+识别耗时 [street_A_1] 2.427 秒
+001_street_A_1：A街区第1点社区1人，非社区0人；A街区有2辆非机动车违停
+识别耗时 [sign] 0.018 秒
+002_sign：前方是禁止直行指示牌
+识别耗时 [street_A_2] 2.652 秒
+003_street_A_2：A街区第2点社区3人，非社区0人；A街区有1辆非机动车违停
+识别耗时 [street_A_3] 2.456 秒
+004_street_A_3：A街区第3点社区3人，非社区0人；A街区有1辆非机动车违停
+识别耗时 [street_B_1] 2.335 秒
+005_street_B_1：B街区第1点社区1人，非社区0人；B街区无违停
+识别耗时 [building_A] 3.444 秒
+006_building_A：宏泰大厦发现火灾隐患1个
+识别耗时 [street_B_2] 2.529 秒
+007_street_B_2：B街区第2点社区1人，非社区1人；B街区无违停
+识别耗时 [building_C] 2.261 秒
+008_building_C：未识别
+识别耗时 [meter] 5.746 秒
+009_meter：温度表读数为-2℃，湿度表读数为22%RH
+任务失败 010_building_D：RuntimeError: D楼热像楼层未标定；立即失败，不等待热像采集
+[ WARN:0@195.970] global loadsave.cpp:241 findDecoder imread_('/home/mowen/newznzc_ws/src/competition/runs/20261125_163759/annotated/010_building_D_thermal.png'): can't open/read file: check file path/integrity
+[ WARN:0@195.970] global loadsave.cpp:241 findDecoder imread_('/home/mowen/newznzc_ws/src/competition/runs/20261125_163759/annotated/010_building_D_thermal.jpg'): can't open/read file: check file path/integrity
+识别耗时 [building_D] 0.395 秒
+识别耗时 [street_B_3] 2.207 秒
+011_street_B_3：B街区第3点社区1人，非社区1人；B街区无违停
+识别耗时 [plate_1] 0.537 秒
+012_plate_1：1号停车场车牌号为宁AM5931
+识别耗时 [plate_2] 0.540 秒
+013_plate_2：2号停车场车牌号为黑AP7593
+识别耗时 [trash] 1.335 秒
+014_trash：厨余垃圾桶状态为打开，垃圾桶里的垃圾为未识别，投放未识别；可回收物垃圾桶状态为关闭，垃圾桶里的垃圾为塑料瓶，投放正确；有害垃圾桶状态为打开，垃圾桶里的垃圾为茶渣，投放错误；其他垃圾桶状态为打开，垃圾桶里的垃圾为未识别，投放未识别
+识别耗时 [plate_3] 0.594 秒
+015_plate_3：3号停车场车牌号为贵AP2765
+识别耗时 [building_B] 2.214 秒
+016_building_B：恒安大厦发现火灾隐患1个
+识别耗时 [bike_area] 0.834 秒
+017_bike_area：停车区内非机动车正常0辆，倒伏1辆
+社区内共有10人，其中A街人数7人，B街人数3人，发现2名非社区人员在B街
+A街区有4辆非机动车违停，B街区无违停，停车区内非机动车正常0辆，倒伏1辆
+前方是禁止直行指示牌
+宏泰大厦发现火灾隐患1个
+恒安大厦发现火灾隐患1个
+楼宇火灾C楼：未识别
+D座大厦：未识别
+温度表读数为-2℃
+湿度表读数为22%RH
+电表读数：未识别
+1号停车场车牌号为宁AM5931
+2号停车场车牌号为黑AP7593
+3号停车场车牌号为贵AP2765
+厨余垃圾桶状态为打开，垃圾桶里的垃圾为未识别，投放未识别
+可回收物垃圾桶状态为关闭，垃圾桶里的垃圾为塑料瓶，投放正确
+有害垃圾桶状态为打开，垃圾桶里的垃圾为茶渣，投放错误
+其他垃圾桶状态为打开，垃圾桶里的垃圾为未识别，投放未识别
+用时：识别 18 项，失败 4 项

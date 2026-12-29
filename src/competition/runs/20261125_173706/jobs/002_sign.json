@@ -1,0 +1,1 @@
+{"captured_at": 1795599480.726639, "local_decision": {"found": true, "image": "annotated/002_sign_result.jpg", "votes": "5/5帧", "sentence": "前方是禁止直行指示牌"}, "pose": [3.3551, 0.5243, 1.4949], "id": "002_sign", "tag": "sign", "images": ["raw/002_sign_0.jpg", "raw/002_sign_1.jpg", "raw/002_sign_2.jpg", "raw/002_sign_3.jpg", "raw/002_sign_4.jpg"], "blocking": false}
