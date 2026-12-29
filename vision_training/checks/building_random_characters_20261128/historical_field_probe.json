@@ -1,0 +1,362 @@
+{
+  "scope": "8 historical development images; not random-name field acceptance",
+  "source_annotations": "vision_training/annotations/building_names_20261123/name_review_holdout.json",
+  "total": 8,
+  "accepted_correct": 0,
+  "wrong_accepted": 0,
+  "rejected": 8,
+  "rows": [
+    {
+      "image": "/home/mowen/newznzc_ws/vision_training/checks/building_fire/20261120_220121_0djln9qg/0001_220205_292397_raw.png",
+      "truth": "金茂大厦",
+      "bbox": [
+        271.21,
+        175.29,
+        358.91,
+        214.84
+      ],
+      "result": {
+        "candidate": null,
+        "name": null,
+        "score": 0.0,
+        "margin": 0.0,
+        "ocr_votes": 0,
+        "margin_kind": "ocr_variant_vote_margin",
+        "variants": [
+          {
+            "text": "",
+            "candidate": null,
+            "score": 0.0,
+            "psm": 7
+          },
+          {
+            "text": "医十",
+            "candidate": null,
+            "score": 0.115,
+            "psm": 13
+          },
+          {
+            "text": "医十",
+            "candidate": null,
+            "score": 0.115,
+            "psm": 8
+          }
+        ],
+        "method": "pretrained_chi_sim_unrestricted_prefix",
+        "format": "two_Han_characters_plus_observed_大厦",
+        "dictionary_name_matching": false,
+        "elapsed_s": 0.4747,
+        "pretrained_general_ocr": true
+      },
+      "exact": false
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/vision_training/checks/building_fire/20261120_220121_0djln9qg/0005_220316_510329_raw.png",
+      "truth": "云锦大厦",
+      "bbox": [
+        289.12,
+        203.28,
+        419.12,
+        263.89
+      ],
+      "result": {
+        "candidate": null,
+        "name": null,
+        "score": 0.0,
+        "margin": 0.0,
+        "ocr_votes": 0,
+        "margin_kind": "ocr_variant_vote_margin",
+        "variants": [
+          {
+            "text": "三二",
+            "candidate": null,
+            "score": 0.3,
+            "psm": 7
+          },
+          {
+            "text": "三二",
+            "candidate": null,
+            "score": 0.3,
+            "psm": 13
+          },
+          {
+            "text": "三二",
+            "candidate": null,
+            "score": 0.3,
+            "psm": 8
+          }
+        ],
+        "method": "pretrained_chi_sim_unrestricted_prefix",
+        "format": "two_Han_characters_plus_observed_大厦",
+        "dictionary_name_matching": false,
+        "elapsed_s": 0.4256,
+        "pretrained_general_ocr": true
+      },
+      "exact": false
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/vision_training/checks/building_fire/20261120_220121_0djln9qg/0008_220442_106525_raw.png",
+      "truth": "瑞丰大厦",
+      "bbox": [
+        257.95,
+        115.12,
+        400.62,
+        180.0
+      ],
+      "result": {
+        "candidate": null,
+        "name": null,
+        "score": 0.0,
+        "margin": 0.0,
+        "ocr_votes": 0,
+        "margin_kind": "ocr_variant_vote_margin",
+        "variants": [
+          {
+            "text": "",
+            "candidate": null,
+            "score": 0.0,
+            "psm": 7
+          },
+          {
+            "text": "|",
+            "candidate": null,
+            "score": 0.2,
+            "psm": 13
+          },
+          {
+            "text": "|",
+            "candidate": null,
+            "score": 0.2,
+            "psm": 8
+          }
+        ],
+        "method": "pretrained_chi_sim_unrestricted_prefix",
+        "format": "two_Han_characters_plus_observed_大厦",
+        "dictionary_name_matching": false,
+        "elapsed_s": 0.4081,
+        "pretrained_general_ocr": true
+      },
+      "exact": false
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/现场纠错/20261122_174529_64ilxhg6/images/0001_174603_417655_raw.png",
+      "truth": "锦华大厦",
+      "bbox": [
+        302,
+        203,
+        418,
+        253
+      ],
+      "result": {
+        "candidate": null,
+        "name": null,
+        "score": 0.0,
+        "margin": 0.0,
+        "ocr_votes": 0,
+        "margin_kind": "ocr_variant_vote_margin",
+        "variants": [
+          {
+            "text": "",
+            "candidate": null,
+            "score": 0.0,
+            "psm": 7
+          },
+          {
+            "text": "",
+            "candidate": null,
+            "score": 0.0,
+            "psm": 13
+          },
+          {
+            "text": "",
+            "candidate": null,
+            "score": 0.0,
+            "psm": 8
+          }
+        ],
+        "method": "pretrained_chi_sim_unrestricted_prefix",
+        "format": "two_Han_characters_plus_observed_大厦",
+        "dictionary_name_matching": false,
+        "elapsed_s": 0.4648,
+        "pretrained_general_ocr": true
+      },
+      "exact": false
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/现场纠错/20261122_174529_64ilxhg6/images/0002_174619_846810_raw.png",
+      "truth": "鸿瑞大厦",
+      "bbox": [
+        306,
+        204,
+        429,
+        264
+      ],
+      "result": {
+        "candidate": null,
+        "name": null,
+        "score": 0.0,
+        "margin": 0.0,
+        "ocr_votes": 0,
+        "margin_kind": "ocr_variant_vote_margin",
+        "variants": [
+          {
+            "text": "",
+            "candidate": null,
+            "score": 0.0,
+            "psm": 7
+          },
+          {
+            "text": "嫩症",
+            "candidate": null,
+            "score": 0.0,
+            "psm": 13
+          },
+          {
+            "text": "嫩症",
+            "candidate": null,
+            "score": 0.0,
+            "psm": 8
+          }
+        ],
+        "method": "pretrained_chi_sim_unrestricted_prefix",
+        "format": "two_Han_characters_plus_observed_大厦",
+        "dictionary_name_matching": false,
+        "elapsed_s": 0.4212,
+        "pretrained_general_ocr": true
+      },
+      "exact": false
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/现场纠错/20261122_174529_64ilxhg6/images/0003_174634_395934_raw.png",
+      "truth": "宏远大厦",
+      "bbox": [
+        295,
+        202,
+        421,
+        253
+      ],
+      "result": {
+        "candidate": null,
+        "name": null,
+        "score": 0.0,
+        "margin": 0.0,
+        "ocr_votes": 0,
+        "margin_kind": "ocr_variant_vote_margin",
+        "variants": [
+          {
+            "text": "古是",
+            "candidate": null,
+            "score": 0.0,
+            "psm": 7
+          },
+          {
+            "text": "古是",
+            "candidate": null,
+            "score": 0.0,
+            "psm": 13
+          },
+          {
+            "text": "古是",
+            "candidate": null,
+            "score": 0.0,
+            "psm": 8
+          }
+        ],
+        "method": "pretrained_chi_sim_unrestricted_prefix",
+        "format": "two_Han_characters_plus_observed_大厦",
+        "dictionary_name_matching": false,
+        "elapsed_s": 0.4301,
+        "pretrained_general_ocr": true
+      },
+      "exact": false
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/现场纠错/20261122_174529_64ilxhg6/images/0005_174811_185873_raw.png",
+      "truth": "天悦大厦",
+      "bbox": [
+        235,
+        56,
+        399,
+        122
+      ],
+      "result": {
+        "candidate": null,
+        "name": null,
+        "score": 0.0,
+        "margin": 0.0,
+        "ocr_votes": 0,
+        "margin_kind": "ocr_variant_vote_margin",
+        "variants": [
+          {
+            "text": "|天EX",
+            "candidate": null,
+            "score": 0.47,
+            "psm": 7
+          },
+          {
+            "text": "[居记证",
+            "candidate": null,
+            "score": 0.4025,
+            "psm": 13
+          },
+          {
+            "text": "[居记证",
+            "candidate": null,
+            "score": 0.4025,
+            "psm": 8
+          }
+        ],
+        "method": "pretrained_chi_sim_unrestricted_prefix",
+        "format": "two_Han_characters_plus_observed_大厦",
+        "dictionary_name_matching": false,
+        "elapsed_s": 0.4594,
+        "pretrained_general_ocr": true
+      },
+      "exact": false
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/现场纠错/20261122_174529_64ilxhg6/images/0006_174857_120525_raw.png",
+      "truth": "华盛大厦",
+      "bbox": [
+        247,
+        119,
+        394,
+        179
+      ],
+      "result": {
+        "candidate": null,
+        "name": null,
+        "score": 0.0,
+        "margin": 0.0,
+        "ocr_votes": 0,
+        "margin_kind": "ocr_variant_vote_margin",
+        "variants": [
+          {
+            "text": "攻和到",
+            "candidate": null,
+            "score": 0.13333333333333333,
+            "psm": 7
+          },
+          {
+            "text": "攻和到",
+            "candidate": null,
+            "score": 0.13333333333333333,
+            "psm": 13
+          },
+          {
+            "text": "攻和到",
+            "candidate": null,
+            "score": 0.13333333333333333,
+            "psm": 8
+          }
+        ],
+        "method": "pretrained_chi_sim_unrestricted_prefix",
+        "format": "two_Han_characters_plus_observed_大厦",
+        "dictionary_name_matching": false,
+        "elapsed_s": 0.4312,
+        "pretrained_general_ocr": true
+      },
+      "exact": false
+    }
+  ]
+}

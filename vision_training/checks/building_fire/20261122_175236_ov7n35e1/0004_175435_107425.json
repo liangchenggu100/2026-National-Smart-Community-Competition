@@ -1,0 +1,74 @@
+{
+  "task": "building_fire",
+  "detections": [
+    {
+      "label": "fire_icon",
+      "confidence": 0.8594346642494202,
+      "bbox": [
+        381.41,
+        258.9,
+        405.75,
+        296.02
+      ]
+    },
+    {
+      "label": "fire_icon",
+      "confidence": 0.7435681819915771,
+      "bbox": [
+        451.62,
+        267.94,
+        467.98,
+        297.22
+      ]
+    },
+    {
+      "label": "nameplate",
+      "confidence": 0.8649022579193115,
+      "bbox": [
+        365.5,
+        147.75,
+        481.04,
+        209.0
+      ],
+      "paper_fraction": 0.8236929922135706
+    }
+  ],
+  "counts": {
+    "nameplate": 1,
+    "fire_icon": 2
+  },
+  "elapsed_s": 0.2979185279991725,
+  "independent_accuracy_established": false,
+  "status": "name_unavailable",
+  "name_reading": {
+    "candidate": "星河大厦",
+    "score": 0.8847246766090393,
+    "margin": 0.8245398178696632,
+    "crop_checks": [
+      {
+        "candidate": "瑞丰大厦",
+        "score": 0.8524346351623535
+      },
+      {
+        "candidate": "星河大厦",
+        "score": 0.8012017607688904
+      }
+    ],
+    "crop_agreement": false,
+    "name": null
+  },
+  "building_name": null,
+  "nameplate_bbox": [
+    365.5,
+    147.75,
+    481.04,
+    209.0
+  ],
+  "fire_count": 2,
+  "name_model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_name/20261120_221319_de10t_ee",
+  "stable_fire_count": null,
+  "temporal_holding": false,
+  "temporal_name_votes": 0,
+  "temporal_window": 5,
+  "model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_fire/20261120_134437_enr20811"
+}

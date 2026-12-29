@@ -1,0 +1,58 @@
+{
+  "task": "building_fire",
+  "detections": [
+    {
+      "label": "fire_icon",
+      "confidence": 0.8603401184082031,
+      "bbox": [
+        315.63,
+        214.37,
+        345.13,
+        248.75
+      ]
+    },
+    {
+      "label": "fire_icon",
+      "confidence": 0.7247828245162964,
+      "bbox": [
+        31.27,
+        354.99,
+        66.96,
+        392.39
+      ]
+    },
+    {
+      "label": "fire_icon",
+      "confidence": 0.5366979837417603,
+      "bbox": [
+        307.26,
+        213.36,
+        331.88,
+        243.27
+      ]
+    },
+    {
+      "label": "fire_icon",
+      "confidence": 0.44303056597709656,
+      "bbox": [
+        42.86,
+        352.85,
+        63.51,
+        382.37
+      ]
+    }
+  ],
+  "counts": {
+    "fire_icon": 4
+  },
+  "elapsed_s": 0.581784037000034,
+  "independent_accuracy_established": false,
+  "status": "nameplate_missing",
+  "name_reading": null,
+  "building_name": null,
+  "fire_count": 4,
+  "name_model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_name/20261120_135035_38ulusdd",
+  "model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_fire/20261120_134437_enr20811",
+  "source_image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_182747_p_dfptow/images/00006_20261116_183002_642106.png",
+  "source_sha256": "9e6a33ad2e38321cb70de023afb6ef4e9a276f7fc195d14c41eb9949acf24683"
+}

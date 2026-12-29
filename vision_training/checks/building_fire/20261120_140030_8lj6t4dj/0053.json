@@ -1,0 +1,44 @@
+{
+  "task": "building_fire",
+  "detections": [
+    {
+      "label": "fire_icon",
+      "confidence": 0.9690108299255371,
+      "bbox": [
+        368.08,
+        322.66,
+        391.29,
+        352.4
+      ]
+    },
+    {
+      "label": "nameplate",
+      "confidence": 0.8823515772819519,
+      "bbox": [
+        313.37,
+        123.67,
+        431.51,
+        191.2
+      ]
+    }
+  ],
+  "counts": {
+    "fire_icon": 1,
+    "nameplate": 1
+  },
+  "elapsed_s": 0.30811641099990084,
+  "independent_accuracy_established": false,
+  "status": "recognized",
+  "name_reading": {
+    "name": "嘉和大厦",
+    "candidate": "嘉和大厦",
+    "score": 0.9999984502792358,
+    "margin": 0.9999975719459258
+  },
+  "building_name": "嘉和大厦",
+  "fire_count": 1,
+  "name_model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_name/20261120_135035_38ulusdd",
+  "model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_fire/20261120_134437_enr20811",
+  "source_image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00013_20261120_124827_421831.png",
+  "source_sha256": "74c6348722cfb437f72a29e57120b5fb25629eb631fcf781c0ff5448bb59b0c7"
+}

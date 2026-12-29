@@ -1,0 +1,58 @@
+{
+  "task": "building_fire",
+  "detections": [
+    {
+      "label": "nameplate",
+      "confidence": 0.7190830707550049,
+      "bbox": [
+        277.68,
+        159.82,
+        454.82,
+        244.87
+      ]
+    },
+    {
+      "label": "nameplate",
+      "confidence": 0.7178515195846558,
+      "bbox": [
+        310.74,
+        124.7,
+        424.5,
+        177.03
+      ]
+    },
+    {
+      "label": "nameplate",
+      "confidence": 0.5415481925010681,
+      "bbox": [
+        287.47,
+        28.7,
+        421.44,
+        127.53
+      ]
+    },
+    {
+      "label": "nameplate",
+      "confidence": 0.43283331394195557,
+      "bbox": [
+        311.15,
+        196.39,
+        421.68,
+        273.77
+      ]
+    }
+  ],
+  "counts": {
+    "nameplate": 4
+  },
+  "elapsed_s": 0.37622028699979637,
+  "independent_accuracy_established": false,
+  "status": "multiple_nameplates",
+  "name_reading": null,
+  "building_name": null,
+  "fire_count": 0,
+  "name_model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_name/20261120_135035_38ulusdd",
+  "model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_fire/20261120_134437_enr20811",
+  "source_image": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/仪表全景/20261116_125949_31pctued/images/00012_20261116_130510_037044.png",
+  "source_sha256": "84f0c5f1a2c958bc2fc98891e7c10e8b4f51b41f70aee615437c61d91657efe4"
+}

@@ -1,0 +1,225 @@
+{
+  "task": "building_fire",
+  "detections": [
+    {
+      "label": "fire_icon",
+      "confidence": 0.9267774224281311,
+      "bbox": [
+        427.59,
+        180.46,
+        448.77,
+        209.31
+      ]
+    },
+    {
+      "label": "nameplate",
+      "confidence": 0.8713617622852325,
+      "bbox": [
+        371.91357421875,
+        57.04928207397461,
+        462.08642578125,
+        88.95072174072266
+      ]
+    }
+  ],
+  "counts": {
+    "fire_icon": 1,
+    "nameplate": 1
+  },
+  "elapsed_s": 1.189394588000141,
+  "independent_accuracy_established": false,
+  "status": "recognized",
+  "name_reading": {
+    "candidate": "临川大厦",
+    "score": 0.8713617622852325,
+    "margin": 0.05985003709793091,
+    "suffix_reading": "大厦",
+    "suffix_similarity": 0.8701916337013245,
+    "quad": [
+      [
+        374.08642578125,
+        57.04928207397461
+      ],
+      [
+        462.08642578125,
+        65.04927825927734
+      ],
+      [
+        459.91357421875,
+        88.95072174072266
+      ],
+      [
+        371.91357421875,
+        80.95072174072266
+      ]
+    ],
+    "characters": [
+      {
+        "candidate": "临",
+        "alternatives": [
+          {
+            "character": "临",
+            "similarity": 0.8795178532600403
+          },
+          {
+            "character": "唯",
+            "similarity": 0.7971225380897522
+          },
+          {
+            "character": "腌",
+            "similarity": 0.7920952439308167
+          }
+        ]
+      },
+      {
+        "candidate": "川",
+        "alternatives": [
+          {
+            "character": "川",
+            "similarity": 0.8632056713104248
+          },
+          {
+            "character": "用",
+            "similarity": 0.8259009122848511
+          },
+          {
+            "character": "爪",
+            "similarity": 0.8239615559577942
+          }
+        ]
+      },
+      {
+        "candidate": "大",
+        "alternatives": [
+          {
+            "character": "大",
+            "similarity": 0.8701409697532654
+          },
+          {
+            "character": "犬",
+            "similarity": 0.8325528502464294
+          },
+          {
+            "character": "太",
+            "similarity": 0.8188409209251404
+          }
+        ]
+      },
+      {
+        "candidate": "厦",
+        "alternatives": [
+          {
+            "character": "厦",
+            "similarity": 0.864744246006012
+          },
+          {
+            "character": "凰",
+            "similarity": 0.8238814473152161
+          },
+          {
+            "character": "度",
+            "similarity": 0.8226631283760071
+          }
+        ]
+      }
+    ],
+    "source": "observed_suffix_shapes",
+    "variant_votes": 4,
+    "variant_total": 8,
+    "variant_reads": [
+      {
+        "candidate": "临川大厦",
+        "score": 0.8713617622852325,
+        "suffix_reading": "大厦"
+      },
+      {
+        "candidate": "临川大厦",
+        "score": 0.8389013409614563,
+        "suffix_reading": "大厦"
+      },
+      {
+        "candidate": "临川大厦",
+        "score": 0.8713617622852325,
+        "suffix_reading": "大厦"
+      },
+      {
+        "candidate": "临川大厦",
+        "score": 0.8389013409614563,
+        "suffix_reading": "大厦"
+      },
+      {
+        "candidate": "鹰川大厦",
+        "score": 0.7856616675853729,
+        "suffix_reading": "木厦"
+      },
+      {
+        "candidate": "鹰川大厦",
+        "score": 0.7742646336555481,
+        "suffix_reading": "蓉厘"
+      },
+      {
+        "candidate": "摊廿大厦",
+        "score": 0.7149375081062317,
+        "suffix_reading": "曦耀"
+      },
+      {
+        "candidate": "摊廿大厦",
+        "score": 0.7038950026035309,
+        "suffix_reading": "滚凰"
+      }
+    ],
+    "name": "临川大厦",
+    "nameplate_bbox": [
+      371.91357421875,
+      57.04928207397461,
+      462.08642578125,
+      88.95072174072266
+    ],
+    "format": "building_name_han_glyph_v1",
+    "first_candidate_output": true,
+    "score_is_probability": false,
+    "dictionary_name_matching": false,
+    "method": "arbitrary_two_Han_glyphs_plus_大厦",
+    "candidates": [
+      {
+        "candidate": "临川大厦",
+        "score": 0.8713617622852325,
+        "variant_votes": 4,
+        "variant_total": 8
+      }
+    ],
+    "elapsed_s": 0.3319,
+    "ocr_refinement": {
+      "views": [
+        {
+          "text": "临川大厦",
+          "candidate": "临川大厦",
+          "score": 0.1875,
+          "view": "rectified_line",
+          "prefix": "临川"
+        },
+        {
+          "text": "临几大厦",
+          "candidate": "临几大厦",
+          "score": 0.26,
+          "view": "normalized_characters",
+          "prefix": "临几"
+        }
+      ],
+      "corrections": [],
+      "elapsed_s": 0.2049
+    }
+  },
+  "building_name": "临川大厦",
+  "nameplate_bbox": [
+    371.91357421875,
+    57.04928207397461,
+    462.08642578125,
+    88.95072174072266
+  ],
+  "fire_count": 1,
+  "name_model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_name_glyph/20261128_random_prefix_v3",
+  "model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_fire/20261120_134437_enr20811",
+  "source_image": "/home/mowen/桌面/dalou3.png",
+  "source_sha256": "384966a34bb0c3dcce0e58f973e5646132c6570bf52f666f2e939e4e3d55b497"
+}

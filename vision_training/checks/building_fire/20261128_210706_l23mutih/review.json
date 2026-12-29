@@ -1,0 +1,11 @@
+{
+  "scope": "offline single image, no training",
+  "truth_source": "visual review only; not supplied to inference",
+  "expected_name": "临川大厦",
+  "expected_fire_count": 1,
+  "actual_name": "临川大厦",
+  "actual_fire_count": 1,
+  "name_correct": true,
+  "fire_count_correct": true,
+  "source_sha256": "384966a34bb0c3dcce0e58f973e5646132c6570bf52f666f2e939e4e3d55b497"
+}

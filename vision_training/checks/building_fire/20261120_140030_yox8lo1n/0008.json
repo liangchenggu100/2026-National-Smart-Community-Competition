@@ -1,0 +1,15 @@
+{
+  "task": "building_fire",
+  "detections": [],
+  "counts": {},
+  "elapsed_s": 0.5068969570002082,
+  "independent_accuracy_established": false,
+  "status": "nameplate_missing",
+  "name_reading": null,
+  "building_name": null,
+  "fire_count": 0,
+  "name_model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_name/20261120_135035_38ulusdd",
+  "model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_fire/20261120_134437_enr20811",
+  "source_image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_200608_5kl5yzo0/images/00003_20261116_200645_101807.png",
+  "source_sha256": "a731f04579d582942273f19be465b5f2e70c731b912383043c4e9971e79b76f6"
+}

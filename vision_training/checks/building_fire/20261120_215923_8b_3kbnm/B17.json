@@ -1,0 +1,54 @@
+{
+  "task": "building_fire",
+  "detections": [
+    {
+      "label": "fire_icon",
+      "confidence": 0.9386249780654907,
+      "bbox": [
+        364.37,
+        267.82,
+        391.9,
+        305.17
+      ]
+    },
+    {
+      "label": "fire_icon",
+      "confidence": 0.8959473967552185,
+      "bbox": [
+        420.54,
+        277.69,
+        450.41,
+        311.88
+      ]
+    },
+    {
+      "label": "nameplate",
+      "confidence": 0.8915714621543884,
+      "bbox": [
+        311.26,
+        100.95,
+        447.49,
+        171.15
+      ]
+    }
+  ],
+  "counts": {
+    "fire_icon": 2,
+    "nameplate": 1
+  },
+  "elapsed_s": 0.2950619050000114,
+  "independent_accuracy_established": false,
+  "status": "recognized",
+  "name_reading": {
+    "name": "鸿瑞大厦",
+    "candidate": "鸿瑞大厦",
+    "score": 0.9999986886978149,
+    "margin": 0.9999981504256539
+  },
+  "building_name": "鸿瑞大厦",
+  "fire_count": 2,
+  "name_model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_name/20261120_135035_38ulusdd",
+  "model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_fire/20261120_134437_enr20811",
+  "source_image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00017_20261120_124925_095812.png",
+  "source_sha256": "7099d70a86f4d2c958820903f27ad9d52e33a9ea5a4222d2dbb10fe89d8ccc1c"
+}

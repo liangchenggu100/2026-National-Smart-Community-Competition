@@ -1,0 +1,56 @@
+[
+  {
+    "variant": "normalized",
+    "psm": 7,
+    "result": {
+      "text": "育木大厦",
+      "candidate": "育木大厦",
+      "score": 0.41000000000000003
+    }
+  },
+  {
+    "variant": "normalized",
+    "psm": 13,
+    "result": {
+      "text": "青禾大厦",
+      "candidate": "青禾大厦",
+      "score": 0.4925
+    }
+  },
+  {
+    "variant": "line",
+    "psm": 7,
+    "result": {
+      "text": "青天大厦",
+      "candidate": "青天大厦",
+      "score": 0.42500000000000004
+    }
+  },
+  {
+    "variant": "line",
+    "psm": 13,
+    "result": {
+      "text": "青禾大厦",
+      "candidate": "青禾大厦",
+      "score": 0.8400000000000001
+    }
+  },
+  {
+    "variant": "first_character",
+    "psm": 10,
+    "result": {
+      "text": "一",
+      "candidate": null,
+      "score": 0.96
+    }
+  },
+  {
+    "variant": "first_character",
+    "psm": 13,
+    "result": {
+      "text": "青",
+      "candidate": null,
+      "score": 0.91
+    }
+  }
+]

@@ -1,0 +1,225 @@
+{
+  "task": "building_fire",
+  "detections": [
+    {
+      "label": "fire_icon",
+      "confidence": 0.9361083507537842,
+      "bbox": [
+        425.81,
+        181.33,
+        448.32,
+        208.47
+      ]
+    },
+    {
+      "label": "nameplate",
+      "confidence": 0.9007461965084076,
+      "bbox": [
+        371.7641906738281,
+        55.40605926513672,
+        462.2358093261719,
+        90.59394073486328
+      ]
+    }
+  ],
+  "counts": {
+    "fire_icon": 1,
+    "nameplate": 1
+  },
+  "elapsed_s": 1.1823411659997873,
+  "independent_accuracy_established": false,
+  "status": "recognized",
+  "name_reading": {
+    "candidate": "星野大厦",
+    "score": 0.9007461965084076,
+    "margin": 0.06076371669769287,
+    "suffix_reading": "大厦",
+    "suffix_similarity": 0.8701916337013245,
+    "quad": [
+      [
+        374.2358093261719,
+        55.40605926513672
+      ],
+      [
+        462.2358093261719,
+        63.40605926513672
+      ],
+      [
+        459.7641906738281,
+        90.59394073486328
+      ],
+      [
+        371.7641906738281,
+        82.59394073486328
+      ]
+    ],
+    "characters": [
+      {
+        "candidate": "星",
+        "alternatives": [
+          {
+            "character": "星",
+            "similarity": 0.8948286771774292
+          },
+          {
+            "character": "垦",
+            "similarity": 0.8669223785400391
+          },
+          {
+            "character": "呈",
+            "similarity": 0.8627557158470154
+          }
+        ]
+      },
+      {
+        "candidate": "野",
+        "alternatives": [
+          {
+            "character": "野",
+            "similarity": 0.906663715839386
+          },
+          {
+            "character": "爵",
+            "similarity": 0.8130425810813904
+          },
+          {
+            "character": "甄",
+            "similarity": 0.8009974360466003
+          }
+        ]
+      },
+      {
+        "candidate": "大",
+        "alternatives": [
+          {
+            "character": "大",
+            "similarity": 0.8227633237838745
+          },
+          {
+            "character": "天",
+            "similarity": 0.7868313789367676
+          },
+          {
+            "character": "犬",
+            "similarity": 0.7748459577560425
+          }
+        ]
+      },
+      {
+        "candidate": "厦",
+        "alternatives": [
+          {
+            "character": "厦",
+            "similarity": 0.8285247087478638
+          },
+          {
+            "character": "康",
+            "similarity": 0.8247646689414978
+          },
+          {
+            "character": "魔",
+            "similarity": 0.8220627307891846
+          }
+        ]
+      }
+    ],
+    "source": "observed_suffix_shapes",
+    "variant_votes": 2,
+    "variant_total": 8,
+    "variant_reads": [
+      {
+        "candidate": "垦野大厦",
+        "score": 0.8731065690517426,
+        "suffix_reading": "大厦"
+      },
+      {
+        "candidate": "星野大厦",
+        "score": 0.9007461965084076,
+        "suffix_reading": "大厦"
+      },
+      {
+        "candidate": "垦野大厦",
+        "score": 0.8731065690517426,
+        "suffix_reading": "大厦"
+      },
+      {
+        "candidate": "星野大厦",
+        "score": 0.9007461965084076,
+        "suffix_reading": "大厦"
+      },
+      {
+        "candidate": "罩墅大厦",
+        "score": 0.7936817407608032,
+        "suffix_reading": "木厦"
+      },
+      {
+        "candidate": "辜墅大厦",
+        "score": 0.823163628578186,
+        "suffix_reading": "蓉厘"
+      },
+      {
+        "candidate": "幢爵大厦",
+        "score": 0.7802980840206146,
+        "suffix_reading": "大耀"
+      },
+      {
+        "candidate": "煌爵大厦",
+        "score": 0.7797825634479523,
+        "suffix_reading": "大凰"
+      }
+    ],
+    "name": "星野大厦",
+    "nameplate_bbox": [
+      371.7641906738281,
+      55.40605926513672,
+      462.2358093261719,
+      90.59394073486328
+    ],
+    "format": "building_name_han_glyph_v1",
+    "first_candidate_output": true,
+    "score_is_probability": false,
+    "dictionary_name_matching": false,
+    "method": "arbitrary_two_Han_glyphs_plus_大厦",
+    "candidates": [
+      {
+        "candidate": "星野大厦",
+        "score": 0.9007461965084076,
+        "variant_votes": 2,
+        "variant_total": 8
+      }
+    ],
+    "elapsed_s": 0.3439,
+    "ocr_refinement": {
+      "views": [
+        {
+          "text": "星野大厦",
+          "candidate": "星野大厦",
+          "score": 0.65,
+          "view": "rectified_line",
+          "prefix": "星野"
+        },
+        {
+          "text": "星野大厦",
+          "candidate": "星野大厦",
+          "score": 0.8775,
+          "view": "normalized_characters",
+          "prefix": "星野"
+        }
+      ],
+      "corrections": [],
+      "elapsed_s": 0.1922
+    }
+  },
+  "building_name": "星野大厦",
+  "nameplate_bbox": [
+    371.7641906738281,
+    55.40605926513672,
+    462.2358093261719,
+    90.59394073486328
+  ],
+  "fire_count": 1,
+  "name_model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_name_glyph/20261129_random_prefix_v5",
+  "model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_fire/20261120_134437_enr20811",
+  "source_image": "/home/mowen/桌面/0.png",
+  "source_sha256": "f118848a63b50fa1c94b56ae18d0026fbf685dbc795f490e9b5a60f590bd7bb4"
+}

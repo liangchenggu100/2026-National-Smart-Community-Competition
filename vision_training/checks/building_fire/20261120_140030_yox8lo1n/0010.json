@@ -1,0 +1,44 @@
+{
+  "task": "building_fire",
+  "detections": [
+    {
+      "label": "nameplate",
+      "confidence": 0.6947808861732483,
+      "bbox": [
+        550.8,
+        75.67,
+        640,
+        450.09
+      ]
+    },
+    {
+      "label": "fire_icon",
+      "confidence": 0.3064195513725281,
+      "bbox": [
+        454.25,
+        263.96,
+        483.82,
+        304.93
+      ]
+    }
+  ],
+  "counts": {
+    "nameplate": 1,
+    "fire_icon": 1
+  },
+  "elapsed_s": 0.7518091510000886,
+  "independent_accuracy_established": false,
+  "status": "recognized",
+  "name_reading": {
+    "name": "云锦大厦",
+    "candidate": "云锦大厦",
+    "score": 0.6752796769142151,
+    "margin": 0.44739870727062225
+  },
+  "building_name": "云锦大厦",
+  "fire_count": 1,
+  "name_model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_name/20261120_135035_38ulusdd",
+  "model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_fire/20261120_134437_enr20811",
+  "source_image": "/home/mowen/newznzc_ws/src/competition/datasets/07_车辆车牌/1号车位/20261118_134413_lg6a7o3_/images/00004_20261118_134421_363410.png",
+  "source_sha256": "964cc55338bb33b541bda2ef945b582ebc6125e7b72a80f06fabbd69fb9d2c42"
+}

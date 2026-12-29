@@ -1,0 +1,44 @@
+{
+  "task": "building_fire",
+  "detections": [
+    {
+      "label": "fire_icon",
+      "confidence": 0.9595470428466797,
+      "bbox": [
+        480.2,
+        281.06,
+        503.33,
+        310.25
+      ]
+    },
+    {
+      "label": "nameplate",
+      "confidence": 0.9291099309921265,
+      "bbox": [
+        382.09,
+        126.09,
+        502.83,
+        175.83
+      ]
+    }
+  ],
+  "counts": {
+    "fire_icon": 1,
+    "nameplate": 1
+  },
+  "elapsed_s": 0.2915271199999552,
+  "independent_accuracy_established": false,
+  "status": "recognized",
+  "name_reading": {
+    "name": "宏远大厦",
+    "candidate": "宏远大厦",
+    "score": 0.9999983310699463,
+    "margin": 0.9999971005502175
+  },
+  "building_name": "宏远大厦",
+  "fire_count": 1,
+  "name_model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_name/20261120_135035_38ulusdd",
+  "model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_fire/20261120_134437_enr20811",
+  "source_image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00004_20261120_124414_466847.png",
+  "source_sha256": "180bad13c3f62d8ef7e1cba65595f412e31ca505405ea53ef0c8d116692d86a5"
+}

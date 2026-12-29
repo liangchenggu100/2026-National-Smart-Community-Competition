@@ -1,0 +1,897 @@
+{
+  "scope": "Same 88 saved development images; OCR timeout override only; not independent field accuracy.",
+  "summary": {
+    "total": 88,
+    "correct": 87,
+    "v4_correct": 86,
+    "regressions": 0,
+    "fire_unchanged": 88,
+    "p50_elapsed_s": 1.0344872979999309,
+    "p95_elapsed_s": 1.2817920009999852,
+    "max_elapsed_s": 3.620241637000163,
+    "ocr_timeout_s": 0.3,
+    "character_inventory": 3899
+  },
+  "rows": [
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_122916_0wm29_z9/images/00001_20261120_123151_458231.png",
+      "truth": "恒安大厦",
+      "v4_name": "恒安大厦",
+      "candidate_name": "恒安大厦",
+      "correct": true,
+      "fire_count": 1,
+      "fire_unchanged": true,
+      "elapsed_s": 3.620241637000163
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_122916_0wm29_z9/images/00002_20261120_123204_926693.png",
+      "truth": "恒安大厦",
+      "v4_name": "恒安大厦",
+      "candidate_name": "恒安大厦",
+      "correct": true,
+      "fire_count": 0,
+      "fire_unchanged": true,
+      "elapsed_s": 1.0035571700000219
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_122916_0wm29_z9/images/00003_20261120_123217_113350.png",
+      "truth": "恒安大厦",
+      "v4_name": "恒安大厦",
+      "candidate_name": "恒安大厦",
+      "correct": true,
+      "fire_count": 1,
+      "fire_unchanged": true,
+      "elapsed_s": 1.0306981869998708
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_122916_0wm29_z9/images/00004_20261120_123233_662099.png",
+      "truth": "恒安大厦",
+      "v4_name": "恒安大厦",
+      "candidate_name": "恒安大厦",
+      "correct": true,
+      "fire_count": 2,
+      "fire_unchanged": true,
+      "elapsed_s": 1.0184330049999062
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_122916_0wm29_z9/images/00005_20261120_123311_965461.png",
+      "truth": "嘉禾大厦",
+      "v4_name": "摹禾大厦",
+      "candidate_name": "嘉禾大厦",
+      "correct": true,
+      "fire_count": 2,
+      "fire_unchanged": true,
+      "elapsed_s": 1.0036664530000508
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_122916_0wm29_z9/images/00006_20261120_123336_477038.png",
+      "truth": "嘉禾大厦",
+      "v4_name": "嘉禾大厦",
+      "candidate_name": "嘉禾大厦",
+      "correct": true,
+      "fire_count": 2,
+      "fire_unchanged": true,
+      "elapsed_s": 1.001329874000021
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_122916_0wm29_z9/images/00007_20261120_123352_381246.png",
+      "truth": "嘉禾大厦",
+      "v4_name": "嘉禾大厦",
+      "candidate_name": "嘉禾大厦",
+      "correct": true,
+      "fire_count": 1,
+      "fire_unchanged": true,
+      "elapsed_s": 1.0842585370000961
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_122916_0wm29_z9/images/00008_20261120_123432_994107.png",
+      "truth": "华府大厦",
+      "v4_name": "华府大厦",
+      "candidate_name": "华府大厦",
+      "correct": true,
+      "fire_count": 1,
+      "fire_unchanged": true,
+      "elapsed_s": 0.6943000789999587
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_122916_0wm29_z9/images/00009_20261120_123446_585657.png",
+      "truth": "华府大厦",
+      "v4_name": "华府大厦",
+      "candidate_name": "华府大厦",
+      "correct": true,
+      "fire_count": 1,
+      "fire_unchanged": true,
+      "elapsed_s": 1.0902276090000669
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_122916_0wm29_z9/images/00010_20261120_123456_232852.png",
+      "truth": "华府大厦",
+      "v4_name": "华府大厦",
+      "candidate_name": "华府大厦",
+      "correct": true,
+      "fire_count": 0,
+      "fire_unchanged": true,
+      "elapsed_s": 0.9152907620000406
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_122916_0wm29_z9/images/00011_20261120_123511_909159.png",
+      "truth": "盛景大厦",
+      "v4_name": "盛景大厦",
+      "candidate_name": "盛景大厦",
+      "correct": true,
+      "fire_count": 0,
+      "fire_unchanged": true,
+      "elapsed_s": 1.094483025000045
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_122916_0wm29_z9/images/00012_20261120_123520_168710.png",
+      "truth": "盛景大厦",
+      "v4_name": "盛景大厦",
+      "candidate_name": "盛景大厦",
+      "correct": true,
+      "fire_count": 1,
+      "fire_unchanged": true,
+      "elapsed_s": 0.7469849130000057
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_133529_ryr9ccce/images/00001_20261120_133707_202594.png",
+      "truth": "明辉大厦",
+      "v4_name": "明辉大厦",
+      "candidate_name": "明辉大厦",
+      "correct": true,
+      "fire_count": 1,
+      "fire_unchanged": true,
+      "elapsed_s": 0.8862465750000865
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_133529_ryr9ccce/images/00002_20261120_133719_230840.png",
+      "truth": "星河大厦",
+      "v4_name": "星河大厦",
+      "candidate_name": "星河大厦",
+      "correct": true,
+      "fire_count": 1,
+      "fire_unchanged": true,
+      "elapsed_s": 0.9465687050001179
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_133529_ryr9ccce/images/00003_20261120_133724_749501.png",
+      "truth": "星河大厦",
+      "v4_name": "星河大厦",
+      "candidate_name": "星河大厦",
+      "correct": true,
+      "fire_count": 1,
+      "fire_unchanged": true,
+      "elapsed_s": 1.1679789210002127
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_133529_ryr9ccce/images/00004_20261120_133729_805719.png",
+      "truth": "星河大厦",
+      "v4_name": "睾河大厦",
+      "candidate_name": "睾河大厦",
+      "correct": false,
+      "fire_count": 1,
+      "fire_unchanged": true,
+      "elapsed_s": 1.051535916000148
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_133529_ryr9ccce/images/00005_20261120_133744_837469.png",
+      "truth": "华盛大厦",
+      "v4_name": "华盛大厦",
+      "candidate_name": "华盛大厦",
+      "correct": true,
+      "fire_count": 2,
+      "fire_unchanged": true,
+      "elapsed_s": 0.9775944680000066
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_133529_ryr9ccce/images/00006_20261120_133751_167532.png",
+      "truth": "华盛大厦",
+      "v4_name": "华盛大厦",
+      "candidate_name": "华盛大厦",
+      "correct": true,
+      "fire_count": 2,
+      "fire_unchanged": true,
+      "elapsed_s": 0.976129495999885
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_133529_ryr9ccce/images/00007_20261120_133755_468095.png",
+      "truth": "华盛大厦",
+      "v4_name": "华盛大厦",
+      "candidate_name": "华盛大厦",
+      "correct": true,
+      "fire_count": 2,
+      "fire_unchanged": true,
+      "elapsed_s": 1.0812389389998316
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_133529_ryr9ccce/images/00008_20261120_133800_610524.png",
+      "truth": "华盛大厦",
+      "v4_name": "华盛大厦",
+      "candidate_name": "华盛大厦",
+      "correct": true,
+      "fire_count": 2,
+      "fire_unchanged": true,
+      "elapsed_s": 0.9795228369998767
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_133529_ryr9ccce/images/00009_20261120_133814_869024.png",
+      "truth": "天悦大厦",
+      "v4_name": "天悦大厦",
+      "candidate_name": "天悦大厦",
+      "correct": true,
+      "fire_count": 2,
+      "fire_unchanged": true,
+      "elapsed_s": 1.0142722279999816
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_133529_ryr9ccce/images/00010_20261120_133818_532074.png",
+      "truth": "天悦大厦",
+      "v4_name": "天悦大厦",
+      "candidate_name": "天悦大厦",
+      "correct": true,
+      "fire_count": 2,
+      "fire_unchanged": true,
+      "elapsed_s": 0.9168236099999376
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_133529_ryr9ccce/images/00011_20261120_133826_694693.png",
+      "truth": "天悦大厦",
+      "v4_name": "天悦大厦",
+      "candidate_name": "天悦大厦",
+      "correct": true,
+      "fire_count": 2,
+      "fire_unchanged": true,
+      "elapsed_s": 0.9880489199999829
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_133529_ryr9ccce/images/00012_20261120_133840_771921.png",
+      "truth": "瑞丰大厦",
+      "v4_name": "瑞丰大厦",
+      "candidate_name": "瑞丰大厦",
+      "correct": true,
+      "fire_count": 2,
+      "fire_unchanged": true,
+      "elapsed_s": 0.9907838379999703
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_133529_ryr9ccce/images/00013_20261120_133848_645792.png",
+      "truth": "瑞丰大厦",
+      "v4_name": "瑞丰大厦",
+      "candidate_name": "瑞丰大厦",
+      "correct": true,
+      "fire_count": 2,
+      "fire_unchanged": true,
+      "elapsed_s": 1.1565727729998798
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_133529_ryr9ccce/images/00014_20261120_133858_089779.png",
+      "truth": "瑞丰大厦",
+      "v4_name": "瑞丰大厦",
+      "candidate_name": "瑞丰大厦",
+      "correct": true,
+      "fire_count": 2,
+      "fire_unchanged": true,
+      "elapsed_s": 1.0400211119999767
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_133529_ryr9ccce/images/00015_20261120_133915_488987.png",
+      "truth": "金茂大厦",
+      "v4_name": "金茂大厦",
+      "candidate_name": "金茂大厦",
+      "correct": true,
+      "fire_count": 2,
+      "fire_unchanged": true,
+      "elapsed_s": 0.8113131759998851
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_133529_ryr9ccce/images/00016_20261120_133918_647030.png",
+      "truth": "金茂大厦",
+      "v4_name": "金茂大厦",
+      "candidate_name": "金茂大厦",
+      "correct": true,
+      "fire_count": 2,
+      "fire_unchanged": true,
+      "elapsed_s": 1.0337471429998004
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_133529_ryr9ccce/images/00017_20261120_133925_179674.png",
+      "truth": "金茂大厦",
+      "v4_name": "金茂大厦",
+      "candidate_name": "金茂大厦",
+      "correct": true,
+      "fire_count": 2,
+      "fire_unchanged": true,
+      "elapsed_s": 1.2817920009999852
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00001_20261120_124339_684818.png",
+      "truth": "宏远大厦",
+      "v4_name": "宏远大厦",
+      "candidate_name": "宏远大厦",
+      "correct": true,
+      "fire_count": 0,
+      "fire_unchanged": true,
+      "elapsed_s": 0.8315309829999933
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00002_20261120_124348_623455.png",
+      "truth": "宏远大厦",
+      "v4_name": "宏远大厦",
+      "candidate_name": "宏远大厦",
+      "correct": true,
+      "fire_count": 1,
+      "fire_unchanged": true,
+      "elapsed_s": 1.0141680080000697
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00003_20261120_124356_734877.png",
+      "truth": "宏远大厦",
+      "v4_name": "宏远大厦",
+      "candidate_name": "宏远大厦",
+      "correct": true,
+      "fire_count": 1,
+      "fire_unchanged": true,
+      "elapsed_s": 1.1773251130000517
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00004_20261120_124414_466847.png",
+      "truth": "宏远大厦",
+      "v4_name": "宏远大厦",
+      "candidate_name": "宏远大厦",
+      "correct": true,
+      "fire_count": 1,
+      "fire_unchanged": true,
+      "elapsed_s": 1.0878456079999523
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00005_20261120_124452_741009.png",
+      "truth": "宏远大厦",
+      "v4_name": "宏远大厦",
+      "candidate_name": "宏远大厦",
+      "correct": true,
+      "fire_count": 1,
+      "fire_unchanged": true,
+      "elapsed_s": 1.1121281410000847
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00006_20261120_124517_909328.png",
+      "truth": "锦程大厦",
+      "v4_name": "锦程大厦",
+      "candidate_name": "锦程大厦",
+      "correct": true,
+      "fire_count": 2,
+      "fire_unchanged": true,
+      "elapsed_s": 1.105234229999951
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00007_20261120_124531_038267.png",
+      "truth": "锦程大厦",
+      "v4_name": "锦程大厦",
+      "candidate_name": "锦程大厦",
+      "correct": true,
+      "fire_count": 2,
+      "fire_unchanged": true,
+      "elapsed_s": 1.023676167000076
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00008_20261120_124708_177905.png",
+      "truth": "启明大厦",
+      "v4_name": "启明大厦",
+      "candidate_name": "启明大厦",
+      "correct": true,
+      "fire_count": 2,
+      "fire_unchanged": true,
+      "elapsed_s": 1.09769973199991
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00009_20261120_124717_097907.png",
+      "truth": "启明大厦",
+      "v4_name": "启明大厦",
+      "candidate_name": "启明大厦",
+      "correct": true,
+      "fire_count": 0,
+      "fire_unchanged": true,
+      "elapsed_s": 1.2777592470001764
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00010_20261120_124732_750666.png",
+      "truth": "启明大厦",
+      "v4_name": "启明大厦",
+      "candidate_name": "启明大厦",
+      "correct": true,
+      "fire_count": 0,
+      "fire_unchanged": true,
+      "elapsed_s": 0.889161759999979
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00011_20261120_124801_136291.png",
+      "truth": "华鑫大厦",
+      "v4_name": "华鑫大厦",
+      "candidate_name": "华鑫大厦",
+      "correct": true,
+      "fire_count": 1,
+      "fire_unchanged": true,
+      "elapsed_s": 1.1008381969998027
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00012_20261120_124812_734337.png",
+      "truth": "华鑫大厦",
+      "v4_name": "华鑫大厦",
+      "candidate_name": "华鑫大厦",
+      "correct": true,
+      "fire_count": 1,
+      "fire_unchanged": true,
+      "elapsed_s": 1.044151902999829
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00013_20261120_124827_421831.png",
+      "truth": "嘉和大厦",
+      "v4_name": "嘉和大厦",
+      "candidate_name": "嘉和大厦",
+      "correct": true,
+      "fire_count": 1,
+      "fire_unchanged": true,
+      "elapsed_s": 1.3098934299998746
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00014_20261120_124845_047557.png",
+      "truth": "嘉和大厦",
+      "v4_name": "嘉和大厦",
+      "candidate_name": "嘉和大厦",
+      "correct": true,
+      "fire_count": 1,
+      "fire_unchanged": true,
+      "elapsed_s": 1.0685925359998691
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00015_20261120_124848_224432.png",
+      "truth": "嘉和大厦",
+      "v4_name": "嘉和大厦",
+      "candidate_name": "嘉和大厦",
+      "correct": true,
+      "fire_count": 1,
+      "fire_unchanged": true,
+      "elapsed_s": 1.113328896999974
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00016_20261120_124904_534009.png",
+      "truth": "鸿瑞大厦",
+      "v4_name": "鸿瑞大厦",
+      "candidate_name": "鸿瑞大厦",
+      "correct": true,
+      "fire_count": 1,
+      "fire_unchanged": true,
+      "elapsed_s": 0.8630015429998821
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00017_20261120_124925_095812.png",
+      "truth": "鸿瑞大厦",
+      "v4_name": "鸿瑞大厦",
+      "candidate_name": "鸿瑞大厦",
+      "correct": true,
+      "fire_count": 2,
+      "fire_unchanged": true,
+      "elapsed_s": 1.3288306239999201
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00018_20261120_124947_750330.png",
+      "truth": "锦华大厦",
+      "v4_name": "锦华大厦",
+      "candidate_name": "锦华大厦",
+      "correct": true,
+      "fire_count": 2,
+      "fire_unchanged": true,
+      "elapsed_s": 0.8345248219998211
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00019_20261120_124954_916713.png",
+      "truth": "锦华大厦",
+      "v4_name": "锦华大厦",
+      "candidate_name": "锦华大厦",
+      "correct": true,
+      "fire_count": 2,
+      "fire_unchanged": true,
+      "elapsed_s": 1.0042328250001447
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00020_20261120_125028_640309.png",
+      "truth": "锦华大厦",
+      "v4_name": "锦华大厦",
+      "candidate_name": "锦华大厦",
+      "correct": true,
+      "fire_count": 2,
+      "fire_unchanged": true,
+      "elapsed_s": 1.2258380050000142
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00021_20261120_125041_059035.png",
+      "truth": "锦华大厦",
+      "v4_name": "锦华大厦",
+      "candidate_name": "锦华大厦",
+      "correct": true,
+      "fire_count": 2,
+      "fire_unchanged": true,
+      "elapsed_s": 1.2666329979999773
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00022_20261120_125043_930736.png",
+      "truth": "锦华大厦",
+      "v4_name": "锦华大厦",
+      "candidate_name": "锦华大厦",
+      "correct": true,
+      "fire_count": 2,
+      "fire_unchanged": true,
+      "elapsed_s": 0.836541152999871
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_125258_aylwau2f/images/00001_20261120_125359_253972.png",
+      "truth": "云鼎大厦",
+      "v4_name": "云鼎大厦",
+      "candidate_name": "云鼎大厦",
+      "correct": true,
+      "fire_count": 2,
+      "fire_unchanged": true,
+      "elapsed_s": 1.0472445360001075
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_125258_aylwau2f/images/00002_20261120_125419_618660.png",
+      "truth": "云鼎大厦",
+      "v4_name": "云鼎大厦",
+      "candidate_name": "云鼎大厦",
+      "correct": true,
+      "fire_count": 2,
+      "fire_unchanged": true,
+      "elapsed_s": 0.9565220780000345
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_125258_aylwau2f/images/00003_20261120_125421_779781.png",
+      "truth": "云鼎大厦",
+      "v4_name": "云鼎大厦",
+      "candidate_name": "云鼎大厦",
+      "correct": true,
+      "fire_count": 2,
+      "fire_unchanged": true,
+      "elapsed_s": 0.9546601429999555
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_125258_aylwau2f/images/00004_20261120_125422_281219.png",
+      "truth": "云鼎大厦",
+      "v4_name": "云鼎大厦",
+      "candidate_name": "云鼎大厦",
+      "correct": true,
+      "fire_count": 2,
+      "fire_unchanged": true,
+      "elapsed_s": 0.9885080579999794
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00001_20261120_130240_347155.png",
+      "truth": "瑞景大厦",
+      "v4_name": "瑞景大厦",
+      "candidate_name": "瑞景大厦",
+      "correct": true,
+      "fire_count": 1,
+      "fire_unchanged": true,
+      "elapsed_s": 1.1496458110000276
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00002_20261120_130259_569450.png",
+      "truth": "宏泰大厦",
+      "v4_name": "宏泰大厦",
+      "candidate_name": "宏泰大厦",
+      "correct": true,
+      "fire_count": 1,
+      "fire_unchanged": true,
+      "elapsed_s": 1.0183379500001593
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00003_20261120_130301_476529.png",
+      "truth": "宏泰大厦",
+      "v4_name": "宏泰大厦",
+      "candidate_name": "宏泰大厦",
+      "correct": true,
+      "fire_count": 1,
+      "fire_unchanged": true,
+      "elapsed_s": 1.0576559060000363
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00004_20261120_130308_903233.png",
+      "truth": "宏泰大厦",
+      "v4_name": "宏泰大厦",
+      "candidate_name": "宏泰大厦",
+      "correct": true,
+      "fire_count": 1,
+      "fire_unchanged": true,
+      "elapsed_s": 1.0229989920001117
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00005_20261120_130345_829116.png",
+      "truth": "锦绣大厦",
+      "v4_name": "锦绣大厦",
+      "candidate_name": "锦绣大厦",
+      "correct": true,
+      "fire_count": 1,
+      "fire_unchanged": true,
+      "elapsed_s": 0.7821719910000411
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00006_20261120_130351_296123.png",
+      "truth": "锦绣大厦",
+      "v4_name": "锦绣大厦",
+      "candidate_name": "锦绣大厦",
+      "correct": true,
+      "fire_count": 1,
+      "fire_unchanged": true,
+      "elapsed_s": 1.1761755180000364
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00007_20261120_130402_167491.png",
+      "truth": "锦绣大厦",
+      "v4_name": "锦绣大厦",
+      "candidate_name": "锦绣大厦",
+      "correct": true,
+      "fire_count": 1,
+      "fire_unchanged": true,
+      "elapsed_s": 1.0985160490001817
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00008_20261120_130407_128582.png",
+      "truth": "锦绣大厦",
+      "v4_name": "锦绣大厦",
+      "candidate_name": "锦绣大厦",
+      "correct": true,
+      "fire_count": 1,
+      "fire_unchanged": true,
+      "elapsed_s": 0.8027375099998153
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00009_20261120_130436_783886.png",
+      "truth": "金辉大厦",
+      "v4_name": "金辉大厦",
+      "candidate_name": "金辉大厦",
+      "correct": true,
+      "fire_count": 1,
+      "fire_unchanged": true,
+      "elapsed_s": 1.2040237480000542
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00010_20261120_130441_155417.png",
+      "truth": "金辉大厦",
+      "v4_name": "金辉大厦",
+      "candidate_name": "金辉大厦",
+      "correct": true,
+      "fire_count": 1,
+      "fire_unchanged": true,
+      "elapsed_s": 1.0193384120000246
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00011_20261120_130447_086221.png",
+      "truth": "金辉大厦",
+      "v4_name": "金辉大厦",
+      "candidate_name": "金辉大厦",
+      "correct": true,
+      "fire_count": 1,
+      "fire_unchanged": true,
+      "elapsed_s": 0.7720590460000949
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00012_20261120_130521_064146.png",
+      "truth": "华庭大厦",
+      "v4_name": "华庭大厦",
+      "candidate_name": "华庭大厦",
+      "correct": true,
+      "fire_count": 2,
+      "fire_unchanged": true,
+      "elapsed_s": 1.0524679109998942
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00013_20261120_130526_862445.png",
+      "truth": "华庭大厦",
+      "v4_name": "华庭大厦",
+      "candidate_name": "华庭大厦",
+      "correct": true,
+      "fire_count": 2,
+      "fire_unchanged": true,
+      "elapsed_s": 1.0116695659999095
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00014_20261120_130527_757701.png",
+      "truth": "华庭大厦",
+      "v4_name": "华庭大厦",
+      "candidate_name": "华庭大厦",
+      "correct": true,
+      "fire_count": 2,
+      "fire_unchanged": true,
+      "elapsed_s": 0.9711549199998899
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00015_20261120_130550_739815.png",
+      "truth": "云锦大厦",
+      "v4_name": "云锦大厦",
+      "candidate_name": "云锦大厦",
+      "correct": true,
+      "fire_count": 2,
+      "fire_unchanged": true,
+      "elapsed_s": 1.0582755650000308
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00016_20261120_130553_874900.png",
+      "truth": "云锦大厦",
+      "v4_name": "云锦大厦",
+      "candidate_name": "云锦大厦",
+      "correct": true,
+      "fire_count": 2,
+      "fire_unchanged": true,
+      "elapsed_s": 1.0352274530000614
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00017_20261120_130609_452335.png",
+      "truth": "云锦大厦",
+      "v4_name": "云锦大厦",
+      "candidate_name": "云锦大厦",
+      "correct": true,
+      "fire_count": 0,
+      "fire_unchanged": true,
+      "elapsed_s": 0.8868672989999595
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00018_20261120_130611_717251.png",
+      "truth": "云锦大厦",
+      "v4_name": "云锦大厦",
+      "candidate_name": "云锦大厦",
+      "correct": true,
+      "fire_count": 0,
+      "fire_unchanged": true,
+      "elapsed_s": 0.8348167199999352
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00019_20261120_130615_653561.png",
+      "truth": "云锦大厦",
+      "v4_name": "云锦大厦",
+      "candidate_name": "云锦大厦",
+      "correct": true,
+      "fire_count": 0,
+      "fire_unchanged": true,
+      "elapsed_s": 1.2008121179999307
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00020_20261120_130630_149331.png",
+      "truth": "云锦大厦",
+      "v4_name": "云锦大厦",
+      "candidate_name": "云锦大厦",
+      "correct": true,
+      "fire_count": 0,
+      "fire_unchanged": true,
+      "elapsed_s": 0.7789973100000225
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00021_20261120_130636_238665.png",
+      "truth": "云锦大厦",
+      "v4_name": "云锦大厦",
+      "candidate_name": "云锦大厦",
+      "correct": true,
+      "fire_count": 0,
+      "fire_unchanged": true,
+      "elapsed_s": 0.9536556130001372
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/runs/20261127_182500/raw/006_building_A_0.jpg",
+      "truth": "诗雨大厦",
+      "v4_name": "诗雨大厦",
+      "candidate_name": "诗雨大厦",
+      "correct": true,
+      "fire_count": 2,
+      "fire_unchanged": true,
+      "elapsed_s": 1.0485297620000438
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/runs/20261127_182500/raw/006_building_A_1.jpg",
+      "truth": "诗雨大厦",
+      "v4_name": "诗雨大厦",
+      "candidate_name": "诗雨大厦",
+      "correct": true,
+      "fire_count": 2,
+      "fire_unchanged": true,
+      "elapsed_s": 1.009463672000038
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/runs/20261127_182500/raw/006_building_A_2.jpg",
+      "truth": "诗雨大厦",
+      "v4_name": "诗雨大厦",
+      "candidate_name": "诗雨大厦",
+      "correct": true,
+      "fire_count": 2,
+      "fire_unchanged": true,
+      "elapsed_s": 1.0802102390000528
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/runs/20261127_182500/raw/008_building_C_0.jpg",
+      "truth": "望舒大厦",
+      "v4_name": "望舒大厦",
+      "candidate_name": "望舒大厦",
+      "correct": true,
+      "fire_count": 2,
+      "fire_unchanged": true,
+      "elapsed_s": 1.282471353000119
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/runs/20261127_182500/raw/008_building_C_1.jpg",
+      "truth": "望舒大厦",
+      "v4_name": "望舒大厦",
+      "candidate_name": "望舒大厦",
+      "correct": true,
+      "fire_count": 2,
+      "fire_unchanged": true,
+      "elapsed_s": 0.8606783790000918
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/runs/20261127_182500/raw/008_building_C_2.jpg",
+      "truth": "望舒大厦",
+      "v4_name": "望舒大厦",
+      "candidate_name": "望舒大厦",
+      "correct": true,
+      "fire_count": 2,
+      "fire_unchanged": true,
+      "elapsed_s": 1.1259579079999185
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/runs/20261127_182500/raw/016_building_B_1.jpg",
+      "truth": "长风大厦",
+      "v4_name": "长风大厦",
+      "candidate_name": "长风大厦",
+      "correct": true,
+      "fire_count": 1,
+      "fire_unchanged": true,
+      "elapsed_s": 1.2560178610001458
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/vision_training/checks/building_fire/20261128_201431_19zqol4l/source_dalou.png",
+      "truth": "青禾大厦",
+      "v4_name": "青禾大厦",
+      "candidate_name": "青禾大厦",
+      "correct": true,
+      "fire_count": 2,
+      "fire_unchanged": true,
+      "elapsed_s": 1.1230969620000906
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/vision_training/checks/building_fire/20261128_204924_fxda6ama/source_dalou2.png",
+      "truth": "观澜大厦",
+      "v4_name": "观澜大厦",
+      "candidate_name": "观澜大厦",
+      "correct": true,
+      "fire_count": 2,
+      "fire_unchanged": true,
+      "elapsed_s": 1.3179079240001101
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/vision_training/checks/building_fire/20261128_210706_l23mutih/source_dalou3.png",
+      "truth": "临川大厦",
+      "v4_name": "临川大厦",
+      "candidate_name": "临川大厦",
+      "correct": true,
+      "fire_count": 1,
+      "fire_unchanged": true,
+      "elapsed_s": 1.0709091349999653
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/vision_training/checks/building_fire/20261128_204924_fxda6ama/source_dalou2.png",
+      "truth": "观澜大厦",
+      "v4_name": "观澜大厦",
+      "candidate_name": "观澜大厦",
+      "correct": true,
+      "fire_count": 2,
+      "fire_unchanged": true,
+      "elapsed_s": 1.067662498000118
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/vision_training/checks/building_fire/20261128_210706_l23mutih/source_dalou3.png",
+      "truth": "临川大厦",
+      "v4_name": "临川大厦",
+      "candidate_name": "临川大厦",
+      "correct": true,
+      "fire_count": 1,
+      "fire_unchanged": true,
+      "elapsed_s": 1.075850642999967
+    }
+  ]
+}

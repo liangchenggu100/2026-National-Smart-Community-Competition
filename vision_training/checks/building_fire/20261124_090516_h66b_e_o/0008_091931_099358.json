@@ -1,0 +1,53 @@
+{
+  "task": "building_fire",
+  "detections": [
+    {
+      "label": "nameplate",
+      "confidence": 0.7641295790672302,
+      "bbox": [
+        296.03,
+        189.26,
+        393.85,
+        241.01
+      ],
+      "paper_fraction": 0.8368358445678034
+    }
+  ],
+  "counts": {
+    "nameplate": 1
+  },
+  "elapsed_s": 0.7912237880000248,
+  "independent_accuracy_established": false,
+  "status": "recognized",
+  "name_reading": {
+    "candidate": "金茂大厦",
+    "score": 0.9990290403366089,
+    "margin": 0.9983182484284043,
+    "crop_checks": [
+      {
+        "candidate": "金茂大厦",
+        "score": 0.9908759593963623
+      },
+      {
+        "candidate": "金茂大厦",
+        "score": 0.9941955208778381
+      }
+    ],
+    "crop_agreement": true,
+    "name": "金茂大厦"
+  },
+  "building_name": "金茂大厦",
+  "nameplate_bbox": [
+    296.03,
+    189.26,
+    393.85,
+    241.01
+  ],
+  "fire_count": 0,
+  "name_model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_name/20261123_204308_r0thw620",
+  "stable_fire_count": 0,
+  "temporal_holding": false,
+  "temporal_name_votes": 5,
+  "temporal_window": 5,
+  "model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_fire/20261120_134437_enr20811"
+}

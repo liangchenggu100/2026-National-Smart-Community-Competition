@@ -1,0 +1,44 @@
+{
+  "task": "building_fire",
+  "detections": [
+    {
+      "label": "nameplate",
+      "confidence": 0.9634259939193726,
+      "bbox": [
+        392.82,
+        197.47,
+        502.49,
+        248.03
+      ]
+    },
+    {
+      "label": "fire_icon",
+      "confidence": 0.9011454582214355,
+      "bbox": [
+        476.69,
+        319.29,
+        497.4,
+        348.11
+      ]
+    }
+  ],
+  "counts": {
+    "nameplate": 1,
+    "fire_icon": 1
+  },
+  "elapsed_s": 0.410133950999807,
+  "independent_accuracy_established": false,
+  "status": "recognized",
+  "name_reading": {
+    "name": "宏泰大厦",
+    "candidate": "宏泰大厦",
+    "score": 0.9951679706573486,
+    "margin": 0.9904661104083061
+  },
+  "building_name": "宏泰大厦",
+  "fire_count": 1,
+  "name_model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_name/20261120_135035_38ulusdd",
+  "model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_fire/20261120_134437_enr20811",
+  "source_image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00002_20261120_130259_569450.png",
+  "source_sha256": "a3b8b57d70fa0da3b521e2eaa1d1d35e6e1454816c619ea58a7d957972cf99c5"
+}

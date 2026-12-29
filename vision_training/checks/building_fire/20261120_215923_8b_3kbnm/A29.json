@@ -1,0 +1,54 @@
+{
+  "task": "building_fire",
+  "detections": [
+    {
+      "label": "nameplate",
+      "confidence": 0.9717524647712708,
+      "bbox": [
+        271.96,
+        153.51,
+        391.68,
+        204.43
+      ]
+    },
+    {
+      "label": "fire_icon",
+      "confidence": 0.9280557632446289,
+      "bbox": [
+        296.03,
+        265.71,
+        323.01,
+        288.3
+      ]
+    },
+    {
+      "label": "fire_icon",
+      "confidence": 0.7807480096817017,
+      "bbox": [
+        361.51,
+        275.33,
+        387.22,
+        303.21
+      ]
+    }
+  ],
+  "counts": {
+    "nameplate": 1,
+    "fire_icon": 2
+  },
+  "elapsed_s": 0.29978514800006906,
+  "independent_accuracy_established": false,
+  "status": "recognized",
+  "name_reading": {
+    "name": "金茂大厦",
+    "candidate": "金茂大厦",
+    "score": 0.9999386072158813,
+    "margin": 0.9998849303519819
+  },
+  "building_name": "金茂大厦",
+  "fire_count": 2,
+  "name_model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_name/20261120_135035_38ulusdd",
+  "model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_fire/20261120_134437_enr20811",
+  "source_image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_133529_ryr9ccce/images/00017_20261120_133925_179674.png",
+  "source_sha256": "6d1574a846885b9049fa20dc3ee99f3d14b9177dcfa8b628fbe268b63be39901"
+}

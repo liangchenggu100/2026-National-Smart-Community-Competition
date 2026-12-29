@@ -1,0 +1,74 @@
+{
+  "task": "building_fire",
+  "detections": [
+    {
+      "label": "fire_icon",
+      "confidence": 0.9050220847129822,
+      "bbox": [
+        366.16,
+        312.62,
+        393.98,
+        347.12
+      ]
+    },
+    {
+      "label": "fire_icon",
+      "confidence": 0.8971501588821411,
+      "bbox": [
+        265.71,
+        271.51,
+        295.63,
+        307.53
+      ]
+    },
+    {
+      "label": "nameplate",
+      "confidence": 0.7974092364311218,
+      "bbox": [
+        250.62,
+        113.86,
+        404.16,
+        187.41
+      ],
+      "paper_fraction": 0.8565286065286065
+    }
+  ],
+  "counts": {
+    "fire_icon": 2,
+    "nameplate": 1
+  },
+  "elapsed_s": 0.31879548400047497,
+  "independent_accuracy_established": false,
+  "status": "recognized",
+  "name_reading": {
+    "candidate": "嘉和大厦",
+    "score": 0.8513380289077759,
+    "margin": 0.7126923948526382,
+    "crop_checks": [
+      {
+        "candidate": "嘉和大厦",
+        "score": 0.9589734673500061
+      },
+      {
+        "candidate": "嘉和大厦",
+        "score": 0.9750984311103821
+      }
+    ],
+    "crop_agreement": true,
+    "name": "嘉和大厦"
+  },
+  "building_name": "嘉和大厦",
+  "nameplate_bbox": [
+    250.62,
+    113.86,
+    404.16,
+    187.41
+  ],
+  "fire_count": 2,
+  "name_model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_name/20261120_221319_de10t_ee",
+  "stable_fire_count": 2,
+  "temporal_holding": false,
+  "temporal_name_votes": 3,
+  "temporal_window": 5,
+  "model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_fire/20261120_134437_enr20811"
+}

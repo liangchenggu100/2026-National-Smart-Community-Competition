@@ -1,0 +1,38 @@
+{
+  "task": "building_fire",
+  "detections": [
+    {
+      "label": "nameplate",
+      "confidence": 0.666263997554779,
+      "bbox": [
+        313.13,
+        241.86,
+        416.73,
+        291.47
+      ]
+    },
+    {
+      "label": "nameplate",
+      "confidence": 0.3330540955066681,
+      "bbox": [
+        325.14,
+        216.66,
+        415.14,
+        249.83
+      ]
+    }
+  ],
+  "counts": {
+    "nameplate": 2
+  },
+  "elapsed_s": 0.3003382879996934,
+  "independent_accuracy_established": false,
+  "status": "multiple_nameplates",
+  "name_reading": null,
+  "building_name": null,
+  "fire_count": 0,
+  "name_model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_name/20261120_135035_38ulusdd",
+  "model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_fire/20261120_134437_enr20811",
+  "source_image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00018_20261120_130611_717251.png",
+  "source_sha256": "c66afd9e5f6951bb4bfb97ebd89495f8b19d5dcd7974edd2e05f884ed1ab4bce"
+}

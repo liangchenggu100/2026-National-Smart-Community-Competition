@@ -1,0 +1,1495 @@
+{
+  "scope": "Offline recognition and one final Chinese result image per task; no speech/upload/camera/movement",
+  "model_errors": {},
+  "rows": [
+    {
+      "tag": "building_A",
+      "truth": "诗雨大厦",
+      "expected_fire_count": 2,
+      "repeated_frame_for_interface_check": false,
+      "elapsed_s": 1.9246247719997882,
+      "result": {
+        "status": "ok",
+        "sentence": "诗雨大厦发现火灾隐患2个",
+        "annotated": [
+          "annotated/building_A_ocr_refined_result.jpg"
+        ],
+        "data": {
+          "building_name": "诗雨大厦",
+          "name_votes": 2,
+          "name_mean_score": 0.9188,
+          "name_vote_scores": [
+            0.9214,
+            0.9162
+          ],
+          "crop_support_frames": 0,
+          "fire_count": 2,
+          "frame_results": [
+            {
+              "task": "building_fire",
+              "detections": [
+                {
+                  "label": "fire_icon",
+                  "confidence": 0.9135140180587769,
+                  "bbox": [
+                    395.21,
+                    127.18,
+                    421.71,
+                    159.97
+                  ]
+                },
+                {
+                  "label": "fire_icon",
+                  "confidence": 0.9084331393241882,
+                  "bbox": [
+                    267.08,
+                    172.19,
+                    289.71,
+                    204.45
+                  ]
+                },
+                {
+                  "label": "nameplate",
+                  "confidence": 0.9214043319225311,
+                  "bbox": [
+                    285.013671875,
+                    37.268707275390625,
+                    404.486328125,
+                    72.23129272460938
+                  ]
+                }
+              ],
+              "counts": {
+                "fire_icon": 2,
+                "nameplate": 1
+              },
+              "elapsed_s": 0.6738491469996006,
+              "independent_accuracy_established": false,
+              "status": "recognized",
+              "name_reading": {
+                "candidate": "诗雨大厦",
+                "score": 0.9214043319225311,
+                "margin": 0.07009977102279663,
+                "suffix_reading": "大厦",
+                "suffix_similarity": 0.9043174386024475,
+                "quad": [
+                  [
+                    285.013671875,
+                    43.268707275390625
+                  ],
+                  [
+                    403.013671875,
+                    37.268707275390625
+                  ],
+                  [
+                    404.486328125,
+                    66.23129272460938
+                  ],
+                  [
+                    286.486328125,
+                    72.23129272460938
+                  ]
+                ],
+                "characters": [
+                  {
+                    "candidate": "诗",
+                    "alternatives": [
+                      {
+                        "character": "诗",
+                        "similarity": 0.9070006012916565
+                      },
+                      {
+                        "character": "峙",
+                        "similarity": 0.8502312302589417
+                      },
+                      {
+                        "character": "持",
+                        "similarity": 0.8472992181777954
+                      }
+                    ]
+                  },
+                  {
+                    "candidate": "雨",
+                    "alternatives": [
+                      {
+                        "character": "雨",
+                        "similarity": 0.9358080625534058
+                      },
+                      {
+                        "character": "丽",
+                        "similarity": 0.8523778915405273
+                      },
+                      {
+                        "character": "两",
+                        "similarity": 0.8403613567352295
+                      }
+                    ]
+                  },
+                  {
+                    "candidate": "大",
+                    "alternatives": [
+                      {
+                        "character": "大",
+                        "similarity": 0.9185174107551575
+                      },
+                      {
+                        "character": "太",
+                        "similarity": 0.8979974389076233
+                      },
+                      {
+                        "character": "犬",
+                        "similarity": 0.8542270660400391
+                      }
+                    ]
+                  },
+                  {
+                    "candidate": "厦",
+                    "alternatives": [
+                      {
+                        "character": "厦",
+                        "similarity": 0.9493528008460999
+                      },
+                      {
+                        "character": "度",
+                        "similarity": 0.8834798336029053
+                      },
+                      {
+                        "character": "厘",
+                        "similarity": 0.8780600428581238
+                      }
+                    ]
+                  }
+                ],
+                "source": "observed_suffix_shapes",
+                "variant_votes": 6,
+                "variant_total": 8,
+                "variant_reads": [
+                  {
+                    "candidate": "诗雨大厦",
+                    "score": 0.8712545037269592,
+                    "suffix_reading": "大厦"
+                  },
+                  {
+                    "candidate": "鹰雨大厦",
+                    "score": 0.8103863596916199,
+                    "suffix_reading": "大厦"
+                  },
+                  {
+                    "candidate": "诗雨大厦",
+                    "score": 0.9037024676799774,
+                    "suffix_reading": "大厦"
+                  },
+                  {
+                    "candidate": "诗雨大厦",
+                    "score": 0.8501432240009308,
+                    "suffix_reading": "天厦"
+                  },
+                  {
+                    "candidate": "诗雨大厦",
+                    "score": 0.9214043319225311,
+                    "suffix_reading": "大厦"
+                  },
+                  {
+                    "candidate": "诗雨大厦",
+                    "score": 0.8476607203483582,
+                    "suffix_reading": "天厦"
+                  },
+                  {
+                    "candidate": "诗雨大厦",
+                    "score": 0.8940834105014801,
+                    "suffix_reading": "大厦"
+                  },
+                  {
+                    "candidate": "潼雨大厦",
+                    "score": 0.7772731482982635,
+                    "suffix_reading": "天厦"
+                  }
+                ],
+                "name": "诗雨大厦",
+                "nameplate_bbox": [
+                  285.013671875,
+                  37.268707275390625,
+                  404.486328125,
+                  72.23129272460938
+                ],
+                "format": "building_name_han_glyph_v1",
+                "first_candidate_output": true,
+                "score_is_probability": false,
+                "dictionary_name_matching": false,
+                "method": "arbitrary_two_Han_glyphs_plus_大厦",
+                "candidates": [
+                  {
+                    "candidate": "诗雨大厦",
+                    "score": 0.9214043319225311,
+                    "variant_votes": 6,
+                    "variant_total": 8
+                  }
+                ],
+                "elapsed_s": 0.1431
+              },
+              "building_name": "诗雨大厦",
+              "nameplate_bbox": [
+                285.013671875,
+                37.268707275390625,
+                404.486328125,
+                72.23129272460938
+              ],
+              "fire_count": 2,
+              "name_model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_name_glyph/20261128_random_prefix_v3",
+              "worker_name_vote": {
+                "candidate": "诗雨大厦",
+                "score": 0.9214043319225311,
+                "source": "full_frame"
+              }
+            },
+            {
+              "task": "building_fire",
+              "detections": [
+                {
+                  "label": "fire_icon",
+                  "confidence": 0.9108700752258301,
+                  "bbox": [
+                    394.94,
+                    126.82,
+                    421.53,
+                    159.9
+                  ]
+                },
+                {
+                  "label": "fire_icon",
+                  "confidence": 0.8696991205215454,
+                  "bbox": [
+                    267.7,
+                    172.26,
+                    290.08,
+                    204.07
+                  ]
+                },
+                {
+                  "label": "nameplate",
+                  "confidence": 0.9162456691265106,
+                  "bbox": [
+                    285.013671875,
+                    37.268707275390625,
+                    404.486328125,
+                    72.23129272460938
+                  ]
+                }
+              ],
+              "counts": {
+                "fire_icon": 2,
+                "nameplate": 1
+              },
+              "elapsed_s": 0.6965565460000107,
+              "independent_accuracy_established": false,
+              "status": "recognized",
+              "name_reading": {
+                "candidate": "诗雨大厦",
+                "score": 0.9162456691265106,
+                "margin": 0.0717153549194336,
+                "suffix_reading": "大厦",
+                "suffix_similarity": 0.9100468158721924,
+                "quad": [
+                  [
+                    285.013671875,
+                    43.268707275390625
+                  ],
+                  [
+                    403.013671875,
+                    37.268707275390625
+                  ],
+                  [
+                    404.486328125,
+                    66.23129272460938
+                  ],
+                  [
+                    286.486328125,
+                    72.23129272460938
+                  ]
+                ],
+                "characters": [
+                  {
+                    "candidate": "诗",
+                    "alternatives": [
+                      {
+                        "character": "诗",
+                        "similarity": 0.8940715193748474
+                      },
+                      {
+                        "character": "峙",
+                        "similarity": 0.8384239673614502
+                      },
+                      {
+                        "character": "持",
+                        "similarity": 0.8345535397529602
+                      }
+                    ]
+                  },
+                  {
+                    "candidate": "雨",
+                    "alternatives": [
+                      {
+                        "character": "雨",
+                        "similarity": 0.9384198188781738
+                      },
+                      {
+                        "character": "丽",
+                        "similarity": 0.8506366610527039
+                      },
+                      {
+                        "character": "两",
+                        "similarity": 0.8421834111213684
+                      }
+                    ]
+                  },
+                  {
+                    "candidate": "大",
+                    "alternatives": [
+                      {
+                        "character": "大",
+                        "similarity": 0.930959165096283
+                      },
+                      {
+                        "character": "太",
+                        "similarity": 0.8908559083938599
+                      },
+                      {
+                        "character": "犬",
+                        "similarity": 0.8679729104042053
+                      }
+                    ]
+                  },
+                  {
+                    "candidate": "厦",
+                    "alternatives": [
+                      {
+                        "character": "厦",
+                        "similarity": 0.9445063471794128
+                      },
+                      {
+                        "character": "厘",
+                        "similarity": 0.8816315531730652
+                      },
+                      {
+                        "character": "度",
+                        "similarity": 0.8702608346939087
+                      }
+                    ]
+                  }
+                ],
+                "source": "observed_suffix_shapes",
+                "variant_votes": 5,
+                "variant_total": 8,
+                "variant_reads": [
+                  {
+                    "candidate": "诗雨大厦",
+                    "score": 0.8701627254486084,
+                    "suffix_reading": "大厦"
+                  },
+                  {
+                    "candidate": "鹰雨大厦",
+                    "score": 0.8173506259918213,
+                    "suffix_reading": "大厦"
+                  },
+                  {
+                    "candidate": "诗雨大厦",
+                    "score": 0.8903157711029053,
+                    "suffix_reading": "大厦"
+                  },
+                  {
+                    "candidate": "诗市大厦",
+                    "score": 0.8411541283130646,
+                    "suffix_reading": "天厦"
+                  },
+                  {
+                    "candidate": "诗雨大厦",
+                    "score": 0.9162456691265106,
+                    "suffix_reading": "大厦"
+                  },
+                  {
+                    "candidate": "诗雨大厦",
+                    "score": 0.8444105982780457,
+                    "suffix_reading": "天厦"
+                  },
+                  {
+                    "candidate": "诗雨大厦",
+                    "score": 0.9152309000492096,
+                    "suffix_reading": "大厦"
+                  },
+                  {
+                    "candidate": "童雨大厦",
+                    "score": 0.7896445989608765,
+                    "suffix_reading": "天厦"
+                  }
+                ],
+                "name": "诗雨大厦",
+                "nameplate_bbox": [
+                  285.013671875,
+                  37.268707275390625,
+                  404.486328125,
+                  72.23129272460938
+                ],
+                "format": "building_name_han_glyph_v1",
+                "first_candidate_output": true,
+                "score_is_probability": false,
+                "dictionary_name_matching": false,
+                "method": "arbitrary_two_Han_glyphs_plus_大厦",
+                "candidates": [
+                  {
+                    "candidate": "诗雨大厦",
+                    "score": 0.9162456691265106,
+                    "variant_votes": 5,
+                    "variant_total": 8
+                  }
+                ],
+                "elapsed_s": 0.1419
+              },
+              "building_name": "诗雨大厦",
+              "nameplate_bbox": [
+                285.013671875,
+                37.268707275390625,
+                404.486328125,
+                72.23129272460938
+              ],
+              "fire_count": 2,
+              "name_model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_name_glyph/20261128_random_prefix_v3",
+              "worker_name_vote": {
+                "candidate": "诗雨大厦",
+                "score": 0.9162456691265106,
+                "source": "full_frame"
+              }
+            }
+          ],
+          "representative_frame": 0,
+          "model": "/home/mowen/newznzc_ws/vision_training/models/building_fire/20261120_134437_enr20811",
+          "name_model": "/home/mowen/newznzc_ws/vision_training/models/building_name_glyph/20261128_random_prefix_v3",
+          "output_first_name_candidate": true,
+          "vote_rule": "strict",
+          "consensus": "prefer multi-frame majority; without enough confidence or votes, output first candidate"
+        }
+      }
+    },
+    {
+      "tag": "building_C",
+      "truth": "望舒大厦",
+      "expected_fire_count": 2,
+      "repeated_frame_for_interface_check": false,
+      "elapsed_s": 2.1197591860000102,
+      "result": {
+        "status": "ok",
+        "sentence": "望舒大厦发现火灾隐患2个",
+        "annotated": [
+          "annotated/building_C_ocr_refined_result.jpg"
+        ],
+        "data": {
+          "building_name": "望舒大厦",
+          "name_votes": 2,
+          "name_mean_score": 0.908,
+          "name_vote_scores": [
+            0.9044,
+            0.9117
+          ],
+          "crop_support_frames": 0,
+          "fire_count": 2,
+          "frame_results": [
+            {
+              "task": "building_fire",
+              "detections": [
+                {
+                  "label": "fire_icon",
+                  "confidence": 0.8682618141174316,
+                  "bbox": [
+                    539.03,
+                    230.27,
+                    561.57,
+                    257.06
+                  ]
+                },
+                {
+                  "label": "fire_icon",
+                  "confidence": 0.8618192672729492,
+                  "bbox": [
+                    431.96,
+                    127.12,
+                    455.8,
+                    157.26
+                  ]
+                },
+                {
+                  "label": "nameplate",
+                  "confidence": 0.9043813049793243,
+                  "bbox": [
+                    422.50494384765625,
+                    64.25240325927734,
+                    524.9950561523438,
+                    91.24759674072266
+                  ]
+                }
+              ],
+              "counts": {
+                "fire_icon": 2,
+                "nameplate": 1
+              },
+              "elapsed_s": 0.8706439829998089,
+              "independent_accuracy_established": false,
+              "status": "recognized",
+              "name_reading": {
+                "candidate": "望舒大厦",
+                "score": 0.9043813049793243,
+                "margin": 0.0686546266078949,
+                "suffix_reading": "大厦",
+                "suffix_similarity": 0.9097394943237305,
+                "quad": [
+                  [
+                    422.99505615234375,
+                    64.25240325927734
+                  ],
+                  [
+                    524.9950561523438,
+                    66.25240325927734
+                  ],
+                  [
+                    524.5049438476562,
+                    91.24759674072266
+                  ],
+                  [
+                    422.50494384765625,
+                    89.24759674072266
+                  ]
+                ],
+                "characters": [
+                  {
+                    "candidate": "望",
+                    "alternatives": [
+                      {
+                        "character": "望",
+                        "similarity": 0.8827257752418518
+                      },
+                      {
+                        "character": "塑",
+                        "similarity": 0.8462681174278259
+                      },
+                      {
+                        "character": "墨",
+                        "similarity": 0.8461061716079712
+                      }
+                    ]
+                  },
+                  {
+                    "candidate": "舒",
+                    "alternatives": [
+                      {
+                        "character": "舒",
+                        "similarity": 0.9260368347167969
+                      },
+                      {
+                        "character": "野",
+                        "similarity": 0.825185239315033
+                      },
+                      {
+                        "character": "纾",
+                        "similarity": 0.8101614117622375
+                      }
+                    ]
+                  },
+                  {
+                    "candidate": "大",
+                    "alternatives": [
+                      {
+                        "character": "大",
+                        "similarity": 0.9449466466903687
+                      },
+                      {
+                        "character": "犬",
+                        "similarity": 0.8978793621063232
+                      },
+                      {
+                        "character": "太",
+                        "similarity": 0.8951628804206848
+                      }
+                    ]
+                  },
+                  {
+                    "candidate": "厦",
+                    "alternatives": [
+                      {
+                        "character": "厦",
+                        "similarity": 0.937957763671875
+                      },
+                      {
+                        "character": "厘",
+                        "similarity": 0.8730576634407043
+                      },
+                      {
+                        "character": "度",
+                        "similarity": 0.8723636865615845
+                      }
+                    ]
+                  }
+                ],
+                "source": "observed_suffix_shapes",
+                "variant_votes": 8,
+                "variant_total": 8,
+                "variant_reads": [
+                  {
+                    "candidate": "望舒大厦",
+                    "score": 0.9001610577106476,
+                    "suffix_reading": "大厦"
+                  },
+                  {
+                    "candidate": "望舒大厦",
+                    "score": 0.8545511364936829,
+                    "suffix_reading": "大厦"
+                  },
+                  {
+                    "candidate": "望舒大厦",
+                    "score": 0.9043813049793243,
+                    "suffix_reading": "大厦"
+                  },
+                  {
+                    "candidate": "望舒大厦",
+                    "score": 0.8816953599452972,
+                    "suffix_reading": "大厦"
+                  },
+                  {
+                    "candidate": "望舒大厦",
+                    "score": 0.9026898443698883,
+                    "suffix_reading": "大厦"
+                  },
+                  {
+                    "candidate": "望舒大厦",
+                    "score": 0.861905425786972,
+                    "suffix_reading": "大厦"
+                  },
+                  {
+                    "candidate": "望舒大厦",
+                    "score": 0.8899407386779785,
+                    "suffix_reading": "大厦"
+                  },
+                  {
+                    "candidate": "望舒大厦",
+                    "score": 0.8536929190158844,
+                    "suffix_reading": "大厦"
+                  }
+                ],
+                "name": "望舒大厦",
+                "nameplate_bbox": [
+                  422.50494384765625,
+                  64.25240325927734,
+                  524.9950561523438,
+                  91.24759674072266
+                ],
+                "format": "building_name_han_glyph_v1",
+                "first_candidate_output": true,
+                "score_is_probability": false,
+                "dictionary_name_matching": false,
+                "method": "arbitrary_two_Han_glyphs_plus_大厦",
+                "candidates": [
+                  {
+                    "candidate": "望舒大厦",
+                    "score": 0.9043813049793243,
+                    "variant_votes": 8,
+                    "variant_total": 8
+                  }
+                ],
+                "elapsed_s": 0.332,
+                "ocr_refinement": {
+                  "views": [
+                    {
+                      "text": "望千大厦",
+                      "candidate": "望千大厦",
+                      "score": 0.6625,
+                      "view": "rectified_line",
+                      "prefix": "望千"
+                    },
+                    {
+                      "text": "望千大厦",
+                      "candidate": "望千大厦",
+                      "score": 0.33999999999999997,
+                      "view": "normalized_characters",
+                      "prefix": "望千"
+                    }
+                  ],
+                  "corrections": [],
+                  "elapsed_s": 0.1859
+                }
+              },
+              "building_name": "望舒大厦",
+              "nameplate_bbox": [
+                422.50494384765625,
+                64.25240325927734,
+                524.9950561523438,
+                91.24759674072266
+              ],
+              "fire_count": 2,
+              "name_model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_name_glyph/20261128_random_prefix_v3",
+              "worker_name_vote": {
+                "candidate": "望舒大厦",
+                "score": 0.9043813049793243,
+                "source": "full_frame"
+              }
+            },
+            {
+              "task": "building_fire",
+              "detections": [
+                {
+                  "label": "fire_icon",
+                  "confidence": 0.8570213317871094,
+                  "bbox": [
+                    432.23,
+                    127.49,
+                    455.47,
+                    156.69
+                  ]
+                },
+                {
+                  "label": "fire_icon",
+                  "confidence": 0.8138934969902039,
+                  "bbox": [
+                    538.74,
+                    229.93,
+                    561.52,
+                    257.03
+                  ]
+                },
+                {
+                  "label": "nameplate",
+                  "confidence": 0.9116587042808533,
+                  "bbox": [
+                    420.7596740722656,
+                    64.25231170654297,
+                    525.2403564453125,
+                    91.24768829345703
+                  ]
+                }
+              ],
+              "counts": {
+                "fire_icon": 2,
+                "nameplate": 1
+              },
+              "elapsed_s": 0.6828929519997473,
+              "independent_accuracy_established": false,
+              "status": "recognized",
+              "name_reading": {
+                "candidate": "望舒大厦",
+                "score": 0.9116587042808533,
+                "margin": 0.07253718376159668,
+                "suffix_reading": "大厦",
+                "suffix_similarity": 0.9097394943237305,
+                "quad": [
+                  [
+                    421.2403259277344,
+                    64.25231170654297
+                  ],
+                  [
+                    525.2403564453125,
+                    66.25231170654297
+                  ],
+                  [
+                    524.7596435546875,
+                    91.24768829345703
+                  ],
+                  [
+                    420.7596740722656,
+                    89.24768829345703
+                  ]
+                ],
+                "characters": [
+                  {
+                    "candidate": "望",
+                    "alternatives": [
+                      {
+                        "character": "望",
+                        "similarity": 0.9025031328201294
+                      },
+                      {
+                        "character": "塑",
+                        "similarity": 0.856829047203064
+                      },
+                      {
+                        "character": "墨",
+                        "similarity": 0.8539783358573914
+                      }
+                    ]
+                  },
+                  {
+                    "candidate": "舒",
+                    "alternatives": [
+                      {
+                        "character": "舒",
+                        "similarity": 0.9208142757415771
+                      },
+                      {
+                        "character": "野",
+                        "similarity": 0.8214139938354492
+                      },
+                      {
+                        "character": "纾",
+                        "similarity": 0.8090900182723999
+                      }
+                    ]
+                  },
+                  {
+                    "candidate": "大",
+                    "alternatives": [
+                      {
+                        "character": "大",
+                        "similarity": 0.9483223557472229
+                      },
+                      {
+                        "character": "犬",
+                        "similarity": 0.9070214033126831
+                      },
+                      {
+                        "character": "太",
+                        "similarity": 0.8910180330276489
+                      }
+                    ]
+                  },
+                  {
+                    "candidate": "厦",
+                    "alternatives": [
+                      {
+                        "character": "厦",
+                        "similarity": 0.9329528212547302
+                      },
+                      {
+                        "character": "度",
+                        "similarity": 0.869790256023407
+                      },
+                      {
+                        "character": "厘",
+                        "similarity": 0.8592759370803833
+                      }
+                    ]
+                  }
+                ],
+                "source": "observed_suffix_shapes",
+                "variant_votes": 8,
+                "variant_total": 8,
+                "variant_reads": [
+                  {
+                    "candidate": "望舒大厦",
+                    "score": 0.9116587042808533,
+                    "suffix_reading": "大厦"
+                  },
+                  {
+                    "candidate": "望舒大厦",
+                    "score": 0.8839847445487976,
+                    "suffix_reading": "大厦"
+                  },
+                  {
+                    "candidate": "望舒大厦",
+                    "score": 0.9027881324291229,
+                    "suffix_reading": "大厦"
+                  },
+                  {
+                    "candidate": "望舒大厦",
+                    "score": 0.8581498265266418,
+                    "suffix_reading": "大厦"
+                  },
+                  {
+                    "candidate": "望舒大厦",
+                    "score": 0.8834037482738495,
+                    "suffix_reading": "大厦"
+                  },
+                  {
+                    "candidate": "望舒大厦",
+                    "score": 0.8524250388145447,
+                    "suffix_reading": "大厦"
+                  },
+                  {
+                    "candidate": "望舒大厦",
+                    "score": 0.8725620210170746,
+                    "suffix_reading": "大厦"
+                  },
+                  {
+                    "candidate": "望舒大厦",
+                    "score": 0.857934296131134,
+                    "suffix_reading": "大厦"
+                  }
+                ],
+                "name": "望舒大厦",
+                "nameplate_bbox": [
+                  420.7596740722656,
+                  64.25231170654297,
+                  525.2403564453125,
+                  91.24768829345703
+                ],
+                "format": "building_name_han_glyph_v1",
+                "first_candidate_output": true,
+                "score_is_probability": false,
+                "dictionary_name_matching": false,
+                "method": "arbitrary_two_Han_glyphs_plus_大厦",
+                "candidates": [
+                  {
+                    "candidate": "望舒大厦",
+                    "score": 0.9116587042808533,
+                    "variant_votes": 8,
+                    "variant_total": 8
+                  }
+                ],
+                "elapsed_s": 0.1445
+              },
+              "building_name": "望舒大厦",
+              "nameplate_bbox": [
+                420.7596740722656,
+                64.25231170654297,
+                525.2403564453125,
+                91.24768829345703
+              ],
+              "fire_count": 2,
+              "name_model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_name_glyph/20261128_random_prefix_v3",
+              "worker_name_vote": {
+                "candidate": "望舒大厦",
+                "score": 0.9116587042808533,
+                "source": "full_frame"
+              }
+            }
+          ],
+          "representative_frame": 0,
+          "model": "/home/mowen/newznzc_ws/vision_training/models/building_fire/20261120_134437_enr20811",
+          "name_model": "/home/mowen/newznzc_ws/vision_training/models/building_name_glyph/20261128_random_prefix_v3",
+          "output_first_name_candidate": true,
+          "vote_rule": "strict",
+          "consensus": "prefer multi-frame majority; without enough confidence or votes, output first candidate"
+        }
+      }
+    },
+    {
+      "tag": "building_B",
+      "truth": "青禾大厦",
+      "expected_fire_count": 2,
+      "repeated_frame_for_interface_check": true,
+      "elapsed_s": 2.010471628000232,
+      "result": {
+        "status": "ok",
+        "sentence": "青禾大厦发现火灾隐患2个",
+        "annotated": [
+          "annotated/building_B_ocr_refined_result.jpg"
+        ],
+        "data": {
+          "building_name": "青禾大厦",
+          "name_votes": 2,
+          "name_mean_score": 0.8647,
+          "name_vote_scores": [
+            0.8647,
+            0.8647
+          ],
+          "crop_support_frames": 0,
+          "fire_count": 2,
+          "frame_results": [
+            {
+              "task": "building_fire",
+              "detections": [
+                {
+                  "label": "fire_icon",
+                  "confidence": 0.9651191234588623,
+                  "bbox": [
+                    539.25,
+                    227.5,
+                    561.36,
+                    256.27
+                  ]
+                },
+                {
+                  "label": "fire_icon",
+                  "confidence": 0.8912429213523865,
+                  "bbox": [
+                    431.69,
+                    125.4,
+                    454.31,
+                    153.61
+                  ]
+                },
+                {
+                  "label": "nameplate",
+                  "confidence": 0.8646525740623474,
+                  "bbox": [
+                    422.73004150390625,
+                    62.75270080566406,
+                    523.2699584960938,
+                    91.74729919433594
+                  ]
+                }
+              ],
+              "counts": {
+                "fire_icon": 2,
+                "nameplate": 1
+              },
+              "elapsed_s": 0.8484497180002109,
+              "independent_accuracy_established": false,
+              "status": "recognized",
+              "name_reading": {
+                "candidate": "青禾大厦",
+                "score": 0.8646525740623474,
+                "margin": 0.0,
+                "suffix_reading": "大厦",
+                "suffix_similarity": 0.8384782075881958,
+                "quad": [
+                  [
+                    423.26995849609375,
+                    62.75270080566406
+                  ],
+                  [
+                    523.2699584960938,
+                    64.75270080566406
+                  ],
+                  [
+                    522.7300415039062,
+                    91.74729919433594
+                  ],
+                  [
+                    422.73004150390625,
+                    89.74729919433594
+                  ]
+                ],
+                "characters": [
+                  {
+                    "candidate": "青",
+                    "alternatives": [
+                      {
+                        "character": "育",
+                        "similarity": 0.8386934399604797
+                      },
+                      {
+                        "character": "宵",
+                        "similarity": 0.8310766220092773
+                      },
+                      {
+                        "character": "膏",
+                        "similarity": 0.8177040219306946
+                      }
+                    ],
+                    "glyph_candidate": "育",
+                    "chosen_similarity": 0.8145369291305542,
+                    "source": "two_ocr_views_and_close_glyph"
+                  },
+                  {
+                    "candidate": "禾",
+                    "alternatives": [
+                      {
+                        "character": "禾",
+                        "similarity": 0.9147682189941406
+                      },
+                      {
+                        "character": "术",
+                        "similarity": 0.8234838247299194
+                      },
+                      {
+                        "character": "未",
+                        "similarity": 0.8095458745956421
+                      }
+                    ]
+                  },
+                  {
+                    "candidate": "大",
+                    "alternatives": [
+                      {
+                        "character": "大",
+                        "similarity": 0.9417406320571899
+                      },
+                      {
+                        "character": "犬",
+                        "similarity": 0.896817147731781
+                      },
+                      {
+                        "character": "太",
+                        "similarity": 0.8880521655082703
+                      }
+                    ]
+                  },
+                  {
+                    "candidate": "厦",
+                    "alternatives": [
+                      {
+                        "character": "厦",
+                        "similarity": 0.8371521234512329
+                      },
+                      {
+                        "character": "厕",
+                        "similarity": 0.808441698551178
+                      },
+                      {
+                        "character": "凰",
+                        "similarity": 0.7990137934684753
+                      }
+                    ]
+                  }
+                ],
+                "source": "observed_suffix_shapes",
+                "variant_votes": 4,
+                "variant_total": 8,
+                "variant_reads": [
+                  {
+                    "candidate": "育禾大厦",
+                    "score": 0.8767308294773102,
+                    "suffix_reading": "大厦"
+                  },
+                  {
+                    "candidate": "宵禾大厦",
+                    "score": 0.8603430092334747,
+                    "suffix_reading": "大厦"
+                  },
+                  {
+                    "candidate": "育禾大厦",
+                    "score": 0.862762063741684,
+                    "suffix_reading": "大厦"
+                  },
+                  {
+                    "candidate": "育禾大厦",
+                    "score": 0.8229999542236328,
+                    "suffix_reading": "木凰"
+                  },
+                  {
+                    "candidate": "育禾大厦",
+                    "score": 0.8756260573863983,
+                    "suffix_reading": "大厦"
+                  },
+                  {
+                    "candidate": "宣丞大厦",
+                    "score": 0.7884407937526703,
+                    "suffix_reading": "大凰"
+                  },
+                  {
+                    "candidate": "音禾大厦",
+                    "score": 0.8313631117343903,
+                    "suffix_reading": "大腮"
+                  },
+                  {
+                    "candidate": "禽禾大厦",
+                    "score": 0.8235996961593628,
+                    "suffix_reading": "大圆"
+                  }
+                ],
+                "name": "青禾大厦",
+                "nameplate_bbox": [
+                  422.73004150390625,
+                  62.75270080566406,
+                  523.2699584960938,
+                  91.74729919433594
+                ],
+                "format": "building_name_han_glyph_v1",
+                "first_candidate_output": true,
+                "score_is_probability": false,
+                "dictionary_name_matching": false,
+                "method": "arbitrary_two_Han_glyphs_plus_大厦_with_ocr_crosscheck",
+                "candidates": [
+                  {
+                    "candidate": "育禾大厦",
+                    "score": 0.8767308294773102,
+                    "variant_votes": 4,
+                    "variant_total": 8
+                  }
+                ],
+                "elapsed_s": 0.3157,
+                "ocr_refinement": {
+                  "views": [
+                    {
+                      "text": "青禾大厦",
+                      "candidate": "青禾大厦",
+                      "score": 0.8400000000000001,
+                      "view": "rectified_line",
+                      "prefix": "青禾"
+                    },
+                    {
+                      "text": "青禾大厦",
+                      "candidate": "青禾大厦",
+                      "score": 0.4925,
+                      "view": "normalized_characters",
+                      "prefix": "青禾"
+                    }
+                  ],
+                  "corrections": [
+                    {
+                      "index": 0,
+                      "from": "育",
+                      "to": "青",
+                      "glyph_similarity": 0.8145369291305542,
+                      "glyph_gap": 0.024156510829925537
+                    }
+                  ],
+                  "elapsed_s": 0.1756
+                },
+                "glyph_candidate": "育禾大厦",
+                "glyph_score": 0.8767308294773102,
+                "glyph_margin": 0.04945060610771179
+              },
+              "building_name": "青禾大厦",
+              "nameplate_bbox": [
+                422.73004150390625,
+                62.75270080566406,
+                523.2699584960938,
+                91.74729919433594
+              ],
+              "fire_count": 2,
+              "name_model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_name_glyph/20261128_random_prefix_v3",
+              "worker_name_vote": {
+                "candidate": "青禾大厦",
+                "score": 0.8646525740623474,
+                "source": "full_frame"
+              }
+            },
+            {
+              "task": "building_fire",
+              "detections": [
+                {
+                  "label": "fire_icon",
+                  "confidence": 0.9651191234588623,
+                  "bbox": [
+                    539.25,
+                    227.5,
+                    561.36,
+                    256.27
+                  ]
+                },
+                {
+                  "label": "fire_icon",
+                  "confidence": 0.8912429213523865,
+                  "bbox": [
+                    431.69,
+                    125.4,
+                    454.31,
+                    153.61
+                  ]
+                },
+                {
+                  "label": "nameplate",
+                  "confidence": 0.8646525740623474,
+                  "bbox": [
+                    422.73004150390625,
+                    62.75270080566406,
+                    523.2699584960938,
+                    91.74729919433594
+                  ]
+                }
+              ],
+              "counts": {
+                "fire_icon": 2,
+                "nameplate": 1
+              },
+              "elapsed_s": 0.8532359560003897,
+              "independent_accuracy_established": false,
+              "status": "recognized",
+              "name_reading": {
+                "candidate": "青禾大厦",
+                "score": 0.8646525740623474,
+                "margin": 0.0,
+                "suffix_reading": "大厦",
+                "suffix_similarity": 0.8384782075881958,
+                "quad": [
+                  [
+                    423.26995849609375,
+                    62.75270080566406
+                  ],
+                  [
+                    523.2699584960938,
+                    64.75270080566406
+                  ],
+                  [
+                    522.7300415039062,
+                    91.74729919433594
+                  ],
+                  [
+                    422.73004150390625,
+                    89.74729919433594
+                  ]
+                ],
+                "characters": [
+                  {
+                    "candidate": "青",
+                    "alternatives": [
+                      {
+                        "character": "育",
+                        "similarity": 0.8386934399604797
+                      },
+                      {
+                        "character": "宵",
+                        "similarity": 0.8310766220092773
+                      },
+                      {
+                        "character": "膏",
+                        "similarity": 0.8177040219306946
+                      }
+                    ],
+                    "glyph_candidate": "育",
+                    "chosen_similarity": 0.8145369291305542,
+                    "source": "two_ocr_views_and_close_glyph"
+                  },
+                  {
+                    "candidate": "禾",
+                    "alternatives": [
+                      {
+                        "character": "禾",
+                        "similarity": 0.9147682189941406
+                      },
+                      {
+                        "character": "术",
+                        "similarity": 0.8234838247299194
+                      },
+                      {
+                        "character": "未",
+                        "similarity": 0.8095458745956421
+                      }
+                    ]
+                  },
+                  {
+                    "candidate": "大",
+                    "alternatives": [
+                      {
+                        "character": "大",
+                        "similarity": 0.9417406320571899
+                      },
+                      {
+                        "character": "犬",
+                        "similarity": 0.896817147731781
+                      },
+                      {
+                        "character": "太",
+                        "similarity": 0.8880521655082703
+                      }
+                    ]
+                  },
+                  {
+                    "candidate": "厦",
+                    "alternatives": [
+                      {
+                        "character": "厦",
+                        "similarity": 0.8371521234512329
+                      },
+                      {
+                        "character": "厕",
+                        "similarity": 0.808441698551178
+                      },
+                      {
+                        "character": "凰",
+                        "similarity": 0.7990137934684753
+                      }
+                    ]
+                  }
+                ],
+                "source": "observed_suffix_shapes",
+                "variant_votes": 4,
+                "variant_total": 8,
+                "variant_reads": [
+                  {
+                    "candidate": "育禾大厦",
+                    "score": 0.8767308294773102,
+                    "suffix_reading": "大厦"
+                  },
+                  {
+                    "candidate": "宵禾大厦",
+                    "score": 0.8603430092334747,
+                    "suffix_reading": "大厦"
+                  },
+                  {
+                    "candidate": "育禾大厦",
+                    "score": 0.862762063741684,
+                    "suffix_reading": "大厦"
+                  },
+                  {
+                    "candidate": "育禾大厦",
+                    "score": 0.8229999542236328,
+                    "suffix_reading": "木凰"
+                  },
+                  {
+                    "candidate": "育禾大厦",
+                    "score": 0.8756260573863983,
+                    "suffix_reading": "大厦"
+                  },
+                  {
+                    "candidate": "宣丞大厦",
+                    "score": 0.7884407937526703,
+                    "suffix_reading": "大凰"
+                  },
+                  {
+                    "candidate": "音禾大厦",
+                    "score": 0.8313631117343903,
+                    "suffix_reading": "大腮"
+                  },
+                  {
+                    "candidate": "禽禾大厦",
+                    "score": 0.8235996961593628,
+                    "suffix_reading": "大圆"
+                  }
+                ],
+                "name": "青禾大厦",
+                "nameplate_bbox": [
+                  422.73004150390625,
+                  62.75270080566406,
+                  523.2699584960938,
+                  91.74729919433594
+                ],
+                "format": "building_name_han_glyph_v1",
+                "first_candidate_output": true,
+                "score_is_probability": false,
+                "dictionary_name_matching": false,
+                "method": "arbitrary_two_Han_glyphs_plus_大厦_with_ocr_crosscheck",
+                "candidates": [
+                  {
+                    "candidate": "育禾大厦",
+                    "score": 0.8767308294773102,
+                    "variant_votes": 4,
+                    "variant_total": 8
+                  }
+                ],
+                "elapsed_s": 0.3132,
+                "ocr_refinement": {
+                  "views": [
+                    {
+                      "text": "青禾大厦",
+                      "candidate": "青禾大厦",
+                      "score": 0.8400000000000001,
+                      "view": "rectified_line",
+                      "prefix": "青禾"
+                    },
+                    {
+                      "text": "青禾大厦",
+                      "candidate": "青禾大厦",
+                      "score": 0.4925,
+                      "view": "normalized_characters",
+                      "prefix": "青禾"
+                    }
+                  ],
+                  "corrections": [
+                    {
+                      "index": 0,
+                      "from": "育",
+                      "to": "青",
+                      "glyph_similarity": 0.8145369291305542,
+                      "glyph_gap": 0.024156510829925537
+                    }
+                  ],
+                  "elapsed_s": 0.1718
+                },
+                "glyph_candidate": "育禾大厦",
+                "glyph_score": 0.8767308294773102,
+                "glyph_margin": 0.04945060610771179
+              },
+              "building_name": "青禾大厦",
+              "nameplate_bbox": [
+                422.73004150390625,
+                62.75270080566406,
+                523.2699584960938,
+                91.74729919433594
+              ],
+              "fire_count": 2,
+              "name_model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_name_glyph/20261128_random_prefix_v3",
+              "worker_name_vote": {
+                "candidate": "青禾大厦",
+                "score": 0.8646525740623474,
+                "source": "full_frame"
+              }
+            }
+          ],
+          "representative_frame": 0,
+          "model": "/home/mowen/newznzc_ws/vision_training/models/building_fire/20261120_134437_enr20811",
+          "name_model": "/home/mowen/newznzc_ws/vision_training/models/building_name_glyph/20261128_random_prefix_v3",
+          "output_first_name_candidate": true,
+          "vote_rule": "strict",
+          "consensus": "prefer multi-frame majority; without enough confidence or votes, output first candidate"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "task": "building_fire",
+  "detections": [
+    {
+      "label": "nameplate",
+      "confidence": 0.8739725351333618,
+      "bbox": [
+        257.95,
+        115.12,
+        400.62,
+        180.0
+      ]
+    }
+  ],
+  "counts": {
+    "nameplate": 1
+  },
+  "elapsed_s": 0.30793483799993737,
+  "independent_accuracy_established": false,
+  "status": "recognized",
+  "name_reading": {
+    "candidate": "瑞丰大厦",
+    "score": 0.9999955892562866,
+    "margin": 0.9999922225526916,
+    "crop_checks": [
+      {
+        "candidate": "瑞丰大厦",
+        "score": 0.9999897480010986
+      },
+      {
+        "candidate": "瑞丰大厦",
+        "score": 0.9999842643737793
+      }
+    ],
+    "crop_agreement": true,
+    "name": "瑞丰大厦"
+  },
+  "building_name": "瑞丰大厦",
+  "fire_count": 0,
+  "name_model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_name/20261120_221319_de10t_ee",
+  "model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_fire/20261120_134437_enr20811",
+  "source_image": "/home/mowen/newznzc_ws/vision_training/checks/building_fire/20261120_220121_0djln9qg/0008_220442_106525_raw.png",
+  "source_sha256": "e6cc4fdf407df77ee988791756213e9ccd93d575b0e7c7432481ce3fd5ae8fa0"
+}

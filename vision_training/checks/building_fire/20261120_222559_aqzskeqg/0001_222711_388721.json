@@ -1,0 +1,47 @@
+{
+  "task": "building_fire",
+  "detections": [
+    {
+      "label": "fire_icon",
+      "confidence": 0.9622545838356018,
+      "bbox": [
+        0,
+        252.17,
+        26.2,
+        288.38
+      ]
+    },
+    {
+      "label": "nameplate",
+      "confidence": 0.8004584908485413,
+      "bbox": [
+        337.58,
+        199.16,
+        456.73,
+        263.04
+      ]
+    },
+    {
+      "label": "nameplate",
+      "confidence": 0.6014685034751892,
+      "bbox": [
+        332.14,
+        169.98,
+        451.37,
+        213.58
+      ]
+    }
+  ],
+  "counts": {
+    "fire_icon": 1,
+    "nameplate": 2
+  },
+  "elapsed_s": 0.3186486720001085,
+  "independent_accuracy_established": false,
+  "status": "multiple_nameplates",
+  "name_reading": null,
+  "building_name": null,
+  "fire_count": 1,
+  "name_model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_name/20261120_135035_38ulusdd",
+  "model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_fire/20261120_134437_enr20811"
+}

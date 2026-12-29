@@ -1,0 +1,53 @@
+{
+  "task": "building_fire",
+  "detections": [
+    {
+      "label": "nameplate",
+      "confidence": 0.8452502489089966,
+      "bbox": [
+        288.54,
+        190.38,
+        396.78,
+        245.21
+      ],
+      "paper_fraction": 0.8237373737373738
+    }
+  ],
+  "counts": {
+    "nameplate": 1
+  },
+  "elapsed_s": 0.8719226639996123,
+  "independent_accuracy_established": false,
+  "status": "recognized",
+  "name_reading": {
+    "candidate": "嘉禾大厦",
+    "score": 0.9676387310028076,
+    "margin": 0.9406928271055222,
+    "crop_checks": [
+      {
+        "candidate": "嘉禾大厦",
+        "score": 0.9982142448425293
+      },
+      {
+        "candidate": "嘉禾大厦",
+        "score": 0.7476783394813538
+      }
+    ],
+    "crop_agreement": true,
+    "name": "嘉禾大厦"
+  },
+  "building_name": "嘉禾大厦",
+  "nameplate_bbox": [
+    288.54,
+    190.38,
+    396.78,
+    245.21
+  ],
+  "fire_count": 0,
+  "name_model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_name/20261123_204308_r0thw620",
+  "stable_fire_count": 0,
+  "temporal_holding": false,
+  "temporal_name_votes": 1,
+  "temporal_window": 5,
+  "model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_fire/20261120_134437_enr20811"
+}

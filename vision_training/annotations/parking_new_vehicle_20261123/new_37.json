@@ -1,0 +1,1174 @@
+{
+  "format": "independent_detection_boxes_v1",
+  "task": "bike_state",
+  "labels": [
+    "normal",
+    "fallen"
+  ],
+  "dataset_revision": "20261123_parking_new_yellow_vehicle",
+  "label_basis": "Codex visual review of all 37 images; one vehicle one visible body box, separate normal/fallen; partial vehicles retained.",
+  "limitations": [
+    "Development training images only, no independent test.",
+    "Several severely truncated boundary vehicles, stance reviewed using neighboring views of the same arrangement."
+  ],
+  "images": [
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_202154_6znehwlk/images/00001_20261123_202748_363765.png",
+      "sha256": "27d4a21a5b028e8a75092648d21d41982d834e08cf797497b3724f23c27c7fb7",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_202154_6znehwlk",
+      "objects": [],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection, not user-confirmed boxes",
+      "review_basis": "Actual visible stance and full visible vehicle body; boundary fragments checked against neighboring views, not scene labels or fixed counts."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_204823_r72tr83n/images/00001_20261123_204925_324281.png",
+      "sha256": "2bf63cdeeede52f49956a349f64a5379d61a8fd5d53a79256eb00d4213c19782",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_204823_r72tr83n",
+      "objects": [],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection, not user-confirmed boxes",
+      "review_basis": "Actual visible stance and full visible vehicle body; boundary fragments checked against neighboring views, not scene labels or fixed counts."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_204823_r72tr83n/images/00002_20261123_204928_245697.png",
+      "sha256": "c9c654cf512f85fb104458531cb9f5313b5f4dd7cfad17675033eece6da7c501",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_204823_r72tr83n",
+      "objects": [],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection, not user-confirmed boxes",
+      "review_basis": "Actual visible stance and full visible vehicle body; boundary fragments checked against neighboring views, not scene labels or fixed counts."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_204823_r72tr83n/images/00003_20261123_204933_022295.png",
+      "sha256": "cb0990f2938e8de161f2b58bcc818e838bd4e53dd0460aa51e941b0aa6399359",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_204823_r72tr83n",
+      "objects": [],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection, not user-confirmed boxes",
+      "review_basis": "Actual visible stance and full visible vehicle body; boundary fragments checked against neighboring views, not scene labels or fixed counts."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_204823_r72tr83n/images/00004_20261123_204935_381368.png",
+      "sha256": "438350685b3666c14a8606eb7b9b380ec20b2337bdd27cde596eee336b8cca55",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_204823_r72tr83n",
+      "objects": [],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection, not user-confirmed boxes",
+      "review_basis": "Actual visible stance and full visible vehicle body; boundary fragments checked against neighboring views, not scene labels or fixed counts."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_204823_r72tr83n/images/00005_20261123_204938_385197.png",
+      "sha256": "b1fecb029a63168b506c09cd23f9bd0c9731a887f88b10080e51edeb39b19777",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_204823_r72tr83n",
+      "objects": [],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection, not user-confirmed boxes",
+      "review_basis": "Actual visible stance and full visible vehicle body; boundary fragments checked against neighboring views, not scene labels or fixed counts."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_204823_r72tr83n/images/00006_20261123_204940_160111.png",
+      "sha256": "4ae4d20e21d7d6efe0618c89aae43223ad48f00f2a35a97e93f0fcba8bb55fe6",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_204823_r72tr83n",
+      "objects": [],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection, not user-confirmed boxes",
+      "review_basis": "Actual visible stance and full visible vehicle body; boundary fragments checked against neighboring views, not scene labels or fixed counts."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_205026_q2l086kp/images/00001_20261123_205030_878984.png",
+      "sha256": "a7079dcb6ebcb643011e4e2568ac435abeebeadd113325c774ef45cd2f330307",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_205026_q2l086kp",
+      "objects": [
+        {
+          "label": "normal",
+          "bbox": [
+            239,
+            294,
+            319,
+            474
+          ],
+          "truncated": false
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection, not user-confirmed boxes",
+      "review_basis": "Actual visible stance and full visible vehicle body; boundary fragments checked against neighboring views, not scene labels or fixed counts."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_205026_q2l086kp/images/00002_20261123_205036_648343.png",
+      "sha256": "434b620860be48e997150748e1d974b8b1f2ac408865ceb068fa0a3884c8e0dd",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_205026_q2l086kp",
+      "objects": [
+        {
+          "label": "normal",
+          "bbox": [
+            33,
+            304,
+            119,
+            462
+          ],
+          "truncated": false
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection, not user-confirmed boxes",
+      "review_basis": "Actual visible stance and full visible vehicle body; boundary fragments checked against neighboring views, not scene labels or fixed counts."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_205026_q2l086kp/images/00003_20261123_205041_112165.png",
+      "sha256": "2fc07d38ea2dd8e3036f77de0df88365e4b281a871fe9ddc3f4fa41479c9d31b",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_205026_q2l086kp",
+      "objects": [
+        {
+          "label": "normal",
+          "bbox": [
+            209,
+            307,
+            290,
+            461
+          ],
+          "truncated": false
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection, not user-confirmed boxes",
+      "review_basis": "Actual visible stance and full visible vehicle body; boundary fragments checked against neighboring views, not scene labels or fixed counts."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_205026_q2l086kp/images/00004_20261123_205045_588597.png",
+      "sha256": "3dd12fc69e365ab77685b5a4fe5978194e2d0c9dbb3d4f72daa9d25ff4487265",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_205026_q2l086kp",
+      "objects": [
+        {
+          "label": "normal",
+          "bbox": [
+            507,
+            301,
+            602,
+            462
+          ],
+          "truncated": false
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection, not user-confirmed boxes",
+      "review_basis": "Actual visible stance and full visible vehicle body; boundary fragments checked against neighboring views, not scene labels or fixed counts."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_205026_q2l086kp/images/00005_20261123_205050_604699.png",
+      "sha256": "49746689c7d1bdc8bf981ffd927c3e4a8def4f656824946086dc41237ac5ff1b",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_205026_q2l086kp",
+      "objects": [
+        {
+          "label": "normal",
+          "bbox": [
+            365,
+            304,
+            445,
+            453
+          ],
+          "truncated": false
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection, not user-confirmed boxes",
+      "review_basis": "Actual visible stance and full visible vehicle body; boundary fragments checked against neighboring views, not scene labels or fixed counts."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_205026_q2l086kp/images/00006_20261123_205055_484461.png",
+      "sha256": "6359ed90177efcb6579fb8262ed102d95a9cca412e688eb68cd917828d0d0d8a",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_205026_q2l086kp",
+      "objects": [
+        {
+          "label": "normal",
+          "bbox": [
+            206,
+            302,
+            291,
+            478
+          ],
+          "truncated": false
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection, not user-confirmed boxes",
+      "review_basis": "Actual visible stance and full visible vehicle body; boundary fragments checked against neighboring views, not scene labels or fixed counts."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_205111_84nchf48/images/00001_20261123_205118_946679.png",
+      "sha256": "e6a30f115c839708e5d92dd47e3dc613da3c73a8e1abd24ff1be92f8cb66584f",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_205111_84nchf48",
+      "objects": [
+        {
+          "label": "fallen",
+          "bbox": [
+            147,
+            363,
+            308,
+            466
+          ],
+          "truncated": false
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection, not user-confirmed boxes",
+      "review_basis": "Actual visible stance and full visible vehicle body; boundary fragments checked against neighboring views, not scene labels or fixed counts."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_205111_84nchf48/images/00002_20261123_205122_146947.png",
+      "sha256": "afa8e4f8d729b8eeff33b7dc1ffffcbeb5e1384e15e299a8a687439f58ee14a3",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_205111_84nchf48",
+      "objects": [
+        {
+          "label": "fallen",
+          "bbox": [
+            41,
+            365,
+            199,
+            463
+          ],
+          "truncated": false
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection, not user-confirmed boxes",
+      "review_basis": "Actual visible stance and full visible vehicle body; boundary fragments checked against neighboring views, not scene labels or fixed counts."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_205111_84nchf48/images/00003_20261123_205125_548179.png",
+      "sha256": "bd3170590fb2f91194a7e8d547b3d90becba78c247e3a3b3d58d820de71df521",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_205111_84nchf48",
+      "objects": [
+        {
+          "label": "fallen",
+          "bbox": [
+            394,
+            354,
+            566,
+            458
+          ],
+          "truncated": false
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection, not user-confirmed boxes",
+      "review_basis": "Actual visible stance and full visible vehicle body; boundary fragments checked against neighboring views, not scene labels or fixed counts."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_205111_84nchf48/images/00004_20261123_205134_331768.png",
+      "sha256": "8fd9b9bc4cbff424ff1977502161685cde2271086deb3f949756c9479d968311",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_205111_84nchf48",
+      "objects": [
+        {
+          "label": "fallen",
+          "bbox": [
+            324,
+            364,
+            485,
+            454
+          ],
+          "truncated": false
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection, not user-confirmed boxes",
+      "review_basis": "Actual visible stance and full visible vehicle body; boundary fragments checked against neighboring views, not scene labels or fixed counts."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_205111_84nchf48/images/00005_20261123_205138_672077.png",
+      "sha256": "46eec0b08317a3470cd717b94dd1339dfe38183d0ed2b474c1b647851bafaca6",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_205111_84nchf48",
+      "objects": [
+        {
+          "label": "fallen",
+          "bbox": [
+            434,
+            354,
+            605,
+            457
+          ],
+          "truncated": false
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection, not user-confirmed boxes",
+      "review_basis": "Actual visible stance and full visible vehicle body; boundary fragments checked against neighboring views, not scene labels or fixed counts."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_205111_84nchf48/images/00006_20261123_205140_729041.png",
+      "sha256": "08cf776928ba66e1141405ae6f8087b89485e72c5418a1068e7b0b147758d69b",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_205111_84nchf48",
+      "objects": [
+        {
+          "label": "fallen",
+          "bbox": [
+            282,
+            363,
+            432,
+            451
+          ],
+          "truncated": false
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection, not user-confirmed boxes",
+      "review_basis": "Actual visible stance and full visible vehicle body; boundary fragments checked against neighboring views, not scene labels or fixed counts."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_205157_zr32bztg/images/00001_20261123_205204_745212.png",
+      "sha256": "a2e802eeae7d59b23b40eac0ad897a34a4257c6259dfcae3b57107ecc8c0bad2",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_205157_zr32bztg",
+      "objects": [
+        {
+          "label": "fallen",
+          "bbox": [
+            369,
+            356,
+            537,
+            454
+          ],
+          "truncated": false
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection, not user-confirmed boxes",
+      "review_basis": "Actual visible stance and full visible vehicle body; boundary fragments checked against neighboring views, not scene labels or fixed counts."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_205157_zr32bztg/images/00002_20261123_205206_597537.png",
+      "sha256": "5c9df523ba6737b0aa6cf02ce714519613c0073b9a4f422db7dae37281365ced",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_205157_zr32bztg",
+      "objects": [
+        {
+          "label": "fallen",
+          "bbox": [
+            115,
+            372,
+            306,
+            480
+          ],
+          "truncated": true,
+          "review_note": "Visible vehicle body at image boundary; stance checked visually including neighboring views of the same placement."
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection, not user-confirmed boxes",
+      "review_basis": "Actual visible stance and full visible vehicle body; boundary fragments checked against neighboring views, not scene labels or fixed counts."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_205157_zr32bztg/images/00003_20261123_205207_741444.png",
+      "sha256": "034c8131cd52dff8f70550589f58523453ab9c1c981f1d8ff1059e2ea27dfbed",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_205157_zr32bztg",
+      "objects": [
+        {
+          "label": "fallen",
+          "bbox": [
+            69,
+            377,
+            276,
+            480
+          ],
+          "truncated": true,
+          "review_note": "Visible vehicle body at image boundary; stance checked visually including neighboring views of the same placement."
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection, not user-confirmed boxes",
+      "review_basis": "Actual visible stance and full visible vehicle body; boundary fragments checked against neighboring views, not scene labels or fixed counts."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_205157_zr32bztg/images/00004_20261123_205209_458249.png",
+      "sha256": "36a6ae8809a088edf40ad54cd0f849e1758b7f77a5abcac36d0b5fc248e8bab5",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_205157_zr32bztg",
+      "objects": [
+        {
+          "label": "fallen",
+          "bbox": [
+            358,
+            376,
+            565,
+            480
+          ],
+          "truncated": true,
+          "review_note": "Visible vehicle body at image boundary; stance checked visually including neighboring views of the same placement."
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection, not user-confirmed boxes",
+      "review_basis": "Actual visible stance and full visible vehicle body; boundary fragments checked against neighboring views, not scene labels or fixed counts."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_205157_zr32bztg/images/00005_20261123_205210_267225.png",
+      "sha256": "479ea4676bfd327f858f7ba61b8ac1923f28dbcacb3cf9ef9c3e5de1d361bb9c",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_205157_zr32bztg",
+      "objects": [
+        {
+          "label": "fallen",
+          "bbox": [
+            487,
+            370,
+            640,
+            480
+          ],
+          "truncated": true,
+          "review_note": "Visible vehicle body at image boundary; stance checked visually including neighboring views of the same placement."
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection, not user-confirmed boxes",
+      "review_basis": "Actual visible stance and full visible vehicle body; boundary fragments checked against neighboring views, not scene labels or fixed counts."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_205157_zr32bztg/images/00006_20261123_205211_646960.png",
+      "sha256": "26d6a720f979a9c1676a351227a889cc49a0625c6bf4c74101b756dc6db86dad",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_205157_zr32bztg",
+      "objects": [
+        {
+          "label": "fallen",
+          "bbox": [
+            360,
+            383,
+            573,
+            480
+          ],
+          "truncated": true,
+          "review_note": "Visible vehicle body at image boundary; stance checked visually including neighboring views of the same placement."
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection, not user-confirmed boxes",
+      "review_basis": "Actual visible stance and full visible vehicle body; boundary fragments checked against neighboring views, not scene labels or fixed counts."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_205256_mp981jn9/images/00001_20261123_205300_075522.png",
+      "sha256": "5ea618a6bef9d1ab2681235215788be302807dbbef65acbb13ea7435d1f25053",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_205256_mp981jn9",
+      "objects": [
+        {
+          "label": "normal",
+          "bbox": [
+            17,
+            308,
+            122,
+            453
+          ],
+          "truncated": false
+        },
+        {
+          "label": "normal",
+          "bbox": [
+            250,
+            286,
+            323,
+            442
+          ],
+          "truncated": false
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            426,
+            357,
+            594,
+            453
+          ],
+          "truncated": false
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection, not user-confirmed boxes",
+      "review_basis": "Actual visible stance and full visible vehicle body; boundary fragments checked against neighboring views, not scene labels or fixed counts."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_205256_mp981jn9/images/00002_20261123_205302_633426.png",
+      "sha256": "062fda0cf50e0e4f24b34e9180ed1961c07657fda97d45873b8589d99bc89f57",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_205256_mp981jn9",
+      "objects": [
+        {
+          "label": "fallen",
+          "bbox": [
+            0,
+            373,
+            75,
+            435
+          ],
+          "truncated": true,
+          "review_note": "Visible vehicle body at image boundary; stance checked visually including neighboring views of the same placement."
+        },
+        {
+          "label": "normal",
+          "bbox": [
+            160,
+            297,
+            242,
+            447
+          ],
+          "truncated": false
+        },
+        {
+          "label": "normal",
+          "bbox": [
+            351,
+            282,
+            445,
+            429
+          ],
+          "truncated": false
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            497,
+            344,
+            640,
+            420
+          ],
+          "truncated": true,
+          "review_note": "Visible vehicle body at image boundary; stance checked visually including neighboring views of the same placement."
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection, not user-confirmed boxes",
+      "review_basis": "Actual visible stance and full visible vehicle body; boundary fragments checked against neighboring views, not scene labels or fixed counts."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_205256_mp981jn9/images/00003_20261123_205310_170658.png",
+      "sha256": "6c7d62eed6d03d4896f04070969f75466e3555728c0343c019c1017230418807",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_205256_mp981jn9",
+      "objects": [
+        {
+          "label": "fallen",
+          "bbox": [
+            0,
+            372,
+            199,
+            454
+          ],
+          "truncated": true,
+          "review_note": "Visible vehicle body at image boundary; stance checked visually including neighboring views of the same placement."
+        },
+        {
+          "label": "normal",
+          "bbox": [
+            263,
+            299,
+            359,
+            429
+          ],
+          "truncated": false
+        },
+        {
+          "label": "normal",
+          "bbox": [
+            408,
+            280,
+            522,
+            405
+          ],
+          "truncated": false
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            537,
+            333,
+            640,
+            393
+          ],
+          "truncated": true,
+          "review_note": "Visible vehicle body at image boundary; stance checked visually including neighboring views of the same placement."
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection, not user-confirmed boxes",
+      "review_basis": "Actual visible stance and full visible vehicle body; boundary fragments checked against neighboring views, not scene labels or fixed counts."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_205256_mp981jn9/images/00004_20261123_205335_856017.png",
+      "sha256": "eface07728bcf6a380dab8d2fa6ced819105329e38aee08200e8efb8bd6957fd",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_205256_mp981jn9",
+      "objects": [
+        {
+          "label": "fallen",
+          "bbox": [
+            0,
+            352,
+            156,
+            410
+          ],
+          "truncated": true,
+          "review_note": "Visible vehicle body at image boundary; stance checked visually including neighboring views of the same placement."
+        },
+        {
+          "label": "normal",
+          "bbox": [
+            141,
+            309,
+            231,
+            421
+          ],
+          "truncated": false
+        },
+        {
+          "label": "normal",
+          "bbox": [
+            290,
+            294,
+            368,
+            430
+          ],
+          "truncated": false
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            430,
+            374,
+            625,
+            473
+          ],
+          "truncated": false
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection, not user-confirmed boxes",
+      "review_basis": "Actual visible stance and full visible vehicle body; boundary fragments checked against neighboring views, not scene labels or fixed counts."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_205256_mp981jn9/images/00005_20261123_205409_044586.png",
+      "sha256": "e1872b3b1b9ff85f5581c0dc63956c063d8562321bc67994da442ad4f780001e",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_205256_mp981jn9",
+      "objects": [
+        {
+          "label": "fallen",
+          "bbox": [
+            0,
+            365,
+            169,
+            455
+          ],
+          "truncated": true,
+          "review_note": "Visible vehicle body at image boundary; stance checked visually including neighboring views of the same placement."
+        },
+        {
+          "label": "normal",
+          "bbox": [
+            154,
+            311,
+            256,
+            458
+          ],
+          "truncated": false
+        },
+        {
+          "label": "normal",
+          "bbox": [
+            270,
+            305,
+            363,
+            474
+          ],
+          "truncated": false
+        },
+        {
+          "label": "normal",
+          "bbox": [
+            375,
+            281,
+            455,
+            475
+          ],
+          "truncated": false
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            605,
+            380,
+            640,
+            480
+          ],
+          "truncated": true,
+          "review_note": "Visible vehicle body at image boundary; stance checked visually including neighboring views of the same placement."
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection, not user-confirmed boxes",
+      "review_basis": "Actual visible stance and full visible vehicle body; boundary fragments checked against neighboring views, not scene labels or fixed counts."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_205256_mp981jn9/images/00006_20261123_205412_849574.png",
+      "sha256": "01d415529836074c581757b864c005b63c0450f6d62af4095da82fc4479e852a",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_205256_mp981jn9",
+      "objects": [
+        {
+          "label": "fallen",
+          "bbox": [
+            0,
+            388,
+            169,
+            480
+          ],
+          "truncated": true,
+          "review_note": "Visible vehicle body at image boundary; stance checked visually including neighboring views of the same placement."
+        },
+        {
+          "label": "normal",
+          "bbox": [
+            206,
+            311,
+            293,
+            464
+          ],
+          "truncated": false
+        },
+        {
+          "label": "normal",
+          "bbox": [
+            323,
+            307,
+            417,
+            463
+          ],
+          "truncated": false
+        },
+        {
+          "label": "normal",
+          "bbox": [
+            400,
+            285,
+            519,
+            449
+          ],
+          "truncated": false
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            542,
+            365,
+            640,
+            415
+          ],
+          "truncated": true,
+          "review_note": "Visible vehicle body at image boundary; stance checked visually including neighboring views of the same placement."
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection, not user-confirmed boxes",
+      "review_basis": "Actual visible stance and full visible vehicle body; boundary fragments checked against neighboring views, not scene labels or fixed counts."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_205427_jas7qf16/images/00001_20261123_205428_538143.png",
+      "sha256": "c6a98ddcbbec13dac9c258024032d4575ed5e262d8a7a1f47374d5d6ee6f8bca",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_205427_jas7qf16",
+      "objects": [
+        {
+          "label": "fallen",
+          "bbox": [
+            0,
+            383,
+            143,
+            480
+          ],
+          "truncated": true,
+          "review_note": "Visible vehicle body at image boundary; stance checked visually including neighboring views of the same placement."
+        },
+        {
+          "label": "normal",
+          "bbox": [
+            203,
+            309,
+            285,
+            465
+          ],
+          "truncated": false
+        },
+        {
+          "label": "normal",
+          "bbox": [
+            324,
+            304,
+            421,
+            465
+          ],
+          "truncated": false
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            435,
+            359,
+            625,
+            442
+          ],
+          "truncated": false
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            550,
+            353,
+            640,
+            410
+          ],
+          "truncated": true,
+          "review_note": "Visible vehicle body at image boundary; stance checked visually including neighboring views of the same placement."
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection, not user-confirmed boxes",
+      "review_basis": "Actual visible stance and full visible vehicle body; boundary fragments checked against neighboring views, not scene labels or fixed counts."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_205427_jas7qf16/images/00002_20261123_205430_421588.png",
+      "sha256": "22e060707c31c7e5b74c51a8cea75d1a71c9a836e52aa7d2bfdc2be5fb90f70c",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_205427_jas7qf16",
+      "objects": [
+        {
+          "label": "normal",
+          "bbox": [
+            57,
+            309,
+            151,
+            465
+          ],
+          "truncated": false
+        },
+        {
+          "label": "normal",
+          "bbox": [
+            205,
+            306,
+            301,
+            473
+          ],
+          "truncated": false
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            329,
+            362,
+            547,
+            445
+          ],
+          "truncated": false
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            459,
+            344,
+            625,
+            400
+          ],
+          "truncated": false
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection, not user-confirmed boxes",
+      "review_basis": "Actual visible stance and full visible vehicle body; boundary fragments checked against neighboring views, not scene labels or fixed counts."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_205427_jas7qf16/images/00003_20261123_205439_509390.png",
+      "sha256": "68218c4eee1e02f6bf9fa893bfb2d639ab8f247af0c17d49e52ac3ef24470460",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_205427_jas7qf16",
+      "objects": [
+        {
+          "label": "fallen",
+          "bbox": [
+            0,
+            380,
+            69,
+            413
+          ],
+          "truncated": true,
+          "review_note": "Visible vehicle body at image boundary; stance checked visually including neighboring views of the same placement."
+        },
+        {
+          "label": "normal",
+          "bbox": [
+            66,
+            310,
+            154,
+            441
+          ],
+          "truncated": false
+        },
+        {
+          "label": "normal",
+          "bbox": [
+            174,
+            307,
+            243,
+            440
+          ],
+          "truncated": false
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            278,
+            356,
+            423,
+            441
+          ],
+          "truncated": false
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            447,
+            355,
+            614,
+            430
+          ],
+          "truncated": false
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection, not user-confirmed boxes",
+      "review_basis": "Actual visible stance and full visible vehicle body; boundary fragments checked against neighboring views, not scene labels or fixed counts."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_205427_jas7qf16/images/00004_20261123_205451_998351.png",
+      "sha256": "752bc6fb45054e4af3c59bc2127a8de31f9fc7a7be943d5fd29b2ac02872f2bf",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_205427_jas7qf16",
+      "objects": [
+        {
+          "label": "fallen",
+          "bbox": [
+            62,
+            365,
+            239,
+            452
+          ],
+          "truncated": false
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            220,
+            373,
+            331,
+            445
+          ],
+          "truncated": false
+        },
+        {
+          "label": "normal",
+          "bbox": [
+            354,
+            305,
+            427,
+            453
+          ],
+          "truncated": false
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            458,
+            357,
+            640,
+            461
+          ],
+          "truncated": true,
+          "review_note": "Visible vehicle body at image boundary; stance checked visually including neighboring views of the same placement."
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection, not user-confirmed boxes",
+      "review_basis": "Actual visible stance and full visible vehicle body; boundary fragments checked against neighboring views, not scene labels or fixed counts."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_205427_jas7qf16/images/00005_20261123_205516_752039.png",
+      "sha256": "d7442f656aff447bab5c9d66b75def71ea5b95f372f7a5a44e8b291c2b9e3fc8",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_205427_jas7qf16",
+      "objects": [
+        {
+          "label": "fallen",
+          "bbox": [
+            0,
+            394,
+            138,
+            470
+          ],
+          "truncated": true,
+          "review_note": "Visible vehicle body at image boundary; stance checked visually including neighboring views of the same placement."
+        },
+        {
+          "label": "normal",
+          "bbox": [
+            175,
+            313,
+            250,
+            461
+          ],
+          "truncated": false
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            272,
+            362,
+            440,
+            441
+          ],
+          "truncated": false
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            443,
+            353,
+            592,
+            411
+          ],
+          "truncated": false
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection, not user-confirmed boxes",
+      "review_basis": "Actual visible stance and full visible vehicle body; boundary fragments checked against neighboring views, not scene labels or fixed counts."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261123_205427_jas7qf16/images/00006_20261123_205523_304221.png",
+      "sha256": "cdfc1c8c60337a77d4fdc81a3e913b3a904f942f2d03602bf515e7fd359b3e63",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_205427_jas7qf16",
+      "objects": [
+        {
+          "label": "fallen",
+          "bbox": [
+            0,
+            369,
+            152,
+            444
+          ],
+          "truncated": true,
+          "review_note": "Visible vehicle body at image boundary; stance checked visually including neighboring views of the same placement."
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            137,
+            380,
+            247,
+            445
+          ],
+          "truncated": false
+        },
+        {
+          "label": "normal",
+          "bbox": [
+            239,
+            311,
+            323,
+            454
+          ],
+          "truncated": false
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            359,
+            364,
+            540,
+            471
+          ],
+          "truncated": false
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            592,
+            384,
+            640,
+            447
+          ],
+          "truncated": true,
+          "review_note": "Visible vehicle body at image boundary; stance checked visually including neighboring views of the same placement."
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection, not user-confirmed boxes",
+      "review_basis": "Actual visible stance and full visible vehicle body; boundary fragments checked against neighboring views, not scene labels or fixed counts."
+    }
+  ]
+}

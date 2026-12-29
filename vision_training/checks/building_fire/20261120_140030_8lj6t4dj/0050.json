@@ -1,0 +1,44 @@
+{
+  "task": "building_fire",
+  "detections": [
+    {
+      "label": "nameplate",
+      "confidence": 0.9665713310241699,
+      "bbox": [
+        301.39,
+        139.28,
+        422.89,
+        194.61
+      ]
+    },
+    {
+      "label": "fire_icon",
+      "confidence": 0.928391695022583,
+      "bbox": [
+        364.15,
+        321.94,
+        389.35,
+        354.04
+      ]
+    }
+  ],
+  "counts": {
+    "nameplate": 1,
+    "fire_icon": 1
+  },
+  "elapsed_s": 0.30624079800008985,
+  "independent_accuracy_established": false,
+  "status": "recognized",
+  "name_reading": {
+    "name": "华鑫大厦",
+    "candidate": "华鑫大厦",
+    "score": 0.999998927116394,
+    "margin": 0.9999982655824624
+  },
+  "building_name": "华鑫大厦",
+  "fire_count": 1,
+  "name_model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_name/20261120_135035_38ulusdd",
+  "model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_fire/20261120_134437_enr20811",
+  "source_image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00012_20261120_124812_734337.png",
+  "source_sha256": "3dfee6225e230a4ed285b92898a122a529cedbb127bdf729f3406aaa3ec54f2f"
+}

@@ -1,0 +1,362 @@
+[
+ {
+  "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261123_195258_i2k_9tb4/images/00004_20261123_195444_790342.png",
+  "sha256": "68b1901fb8b60b5ef32620b446a129386acab71594d144c10f16ca1c356acc92",
+  "nameplate_bbox": [
+   295,
+   178,
+   434,
+   239
+  ],
+  "building_name": "天悦大厦",
+  "fire_count": 1,
+  "reviewed": true,
+  "use": "correction",
+  "review_id": "N03"
+ },
+ {
+  "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261123_195507_1egfl1xj/images/00004_20261123_195701_316886.png",
+  "sha256": "1aa02e509f6448e110d8274e928738859925ed9a84204b057a4f953bf8b1fd67",
+  "nameplate_bbox": [
+   242,
+   228,
+   344,
+   272
+  ],
+  "building_name": "明辉大厦",
+  "fire_count": 1,
+  "reviewed": true,
+  "use": "correction",
+  "review_id": "N07"
+ },
+ {
+  "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261123_195715_clofv714/images/00004_20261123_195751_481140.png",
+  "sha256": "85c7b9ba1177fc815eb2689ee8e0764a4903e267d6ce1722715e54874c3c4366",
+  "nameplate_bbox": [
+   234,
+   214,
+   351,
+   264
+  ],
+  "building_name": "星河大厦",
+  "fire_count": 2,
+  "reviewed": true,
+  "use": "correction",
+  "review_id": "N11"
+ },
+ {
+  "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261123_195757_rir_86p5/images/00004_20261123_195827_612439.png",
+  "sha256": "9c7db60f7d1608ce4fc82c994b2d343cbade96b89974e88c82747536c19e474e",
+  "nameplate_bbox": [
+   263,
+   217,
+   364,
+   268
+  ],
+  "building_name": "金茂大厦",
+  "fire_count": 2,
+  "reviewed": true,
+  "use": "correction",
+  "review_id": "N15"
+ },
+ {
+  "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261123_195837_tkkvoo5i/images/00004_20261123_195912_273914.png",
+  "sha256": "1136362f6e74b73df6a8cb4695c0bdf848ed7271109aac6aea1ec6d8f8a1c535",
+  "nameplate_bbox": [
+   277,
+   206,
+   401,
+   264
+  ],
+  "building_name": "华盛大厦",
+  "fire_count": 2,
+  "reviewed": true,
+  "use": "correction",
+  "review_id": "N19"
+ },
+ {
+  "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261123_195918_89m17w5f/images/00004_20261123_195951_286347.png",
+  "sha256": "0e7cbec88543d4004910a44962d0d4f73cbd0fb81cf4c49a92afa7a6fffe83be",
+  "nameplate_bbox": [
+   124,
+   178,
+   253,
+   238
+  ],
+  "building_name": "瑞丰大厦",
+  "fire_count": 2,
+  "reviewed": true,
+  "use": "correction",
+  "review_id": "N23"
+ },
+ {
+  "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261123_195956_bwkdtlzg/images/00004_20261123_200027_756135.png",
+  "sha256": "1893c91c897aa1cfcd97df81318bc739a3080dfce289f60a3e629ab35d37d737",
+  "nameplate_bbox": [
+   237,
+   157,
+   390,
+   227
+  ],
+  "building_name": "嘉禾大厦",
+  "fire_count": 2,
+  "reviewed": true,
+  "use": "correction",
+  "review_id": "N27"
+ },
+ {
+  "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261123_200036__o103s2y/images/00004_20261123_200113_994062.png",
+  "sha256": "dd8ced85015842b2c23d003418d351d02dfd85b608dc6f28a57eec09409d8fd5",
+  "nameplate_bbox": [
+   288,
+   131,
+   436,
+   206
+  ],
+  "building_name": "恒安大厦",
+  "fire_count": 0,
+  "reviewed": true,
+  "use": "correction",
+  "review_id": "N31"
+ },
+ {
+  "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261123_200135__arknmdl/images/00004_20261123_200223_164470.png",
+  "sha256": "bae6f3695b3478a27cc98be668018800adbf81639515c51407eb023176d7a7d5",
+  "nameplate_bbox": [
+   188,
+   103,
+   368,
+   194
+  ],
+  "building_name": "宏远大厦",
+  "fire_count": 1,
+  "reviewed": true,
+  "use": "correction",
+  "review_id": "N35"
+ },
+ {
+  "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261123_200231_j_99jc_5/images/00004_20261123_200302_434683.png",
+  "sha256": "360641c412f4cc032a6ea8007c161a5976815e557765d48a3765e8741ca1e883",
+  "nameplate_bbox": [
+   334,
+   153,
+   457,
+   209
+  ],
+  "building_name": "华庭大厦",
+  "fire_count": 1,
+  "reviewed": true,
+  "use": "correction",
+  "review_id": "N39"
+ },
+ {
+  "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261123_200312_yvcxszl_/images/00004_20261123_200338_212936.png",
+  "sha256": "93ca4cbf241c6a42df59af00ff51343b2305f2ab224913048a130999d3ce3716",
+  "nameplate_bbox": [
+   254,
+   90,
+   418,
+   177
+  ],
+  "building_name": "云鼎大厦",
+  "fire_count": 1,
+  "reviewed": true,
+  "use": "correction",
+  "review_id": "N43"
+ },
+ {
+  "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261123_200345_abvxu_uz/images/00004_20261123_200409_115195.png",
+  "sha256": "b7fe7ebb929ac708655dd00a5854734c43092bda2f4724ac1ec761ac97ef7b15",
+  "nameplate_bbox": [
+   369,
+   168,
+   484,
+   218
+  ],
+  "building_name": "盛景大厦",
+  "fire_count": 1,
+  "reviewed": true,
+  "use": "correction",
+  "review_id": "N47"
+ },
+ {
+  "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261123_200416_293m_8qd/images/00004_20261123_200452_807211.png",
+  "sha256": "7be2e21d398db7ccfffd6c3ee4f774edfe047fb8169cb933fa12e7a4d03cb41c",
+  "nameplate_bbox": [
+   145,
+   157,
+   285,
+   212
+  ],
+  "building_name": "锦程大厦",
+  "fire_count": 1,
+  "reviewed": true,
+  "use": "correction",
+  "review_id": "N51"
+ },
+ {
+  "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261123_200500_g84h7pcg/images/00004_20261123_200926_878248.png",
+  "sha256": "cf209fe8760adc35cce13bf3958dadc30d81d24abecb206689b24e0a88c02430",
+  "nameplate_bbox": [
+   354,
+   112,
+   504,
+   186
+  ],
+  "building_name": "启明大厦",
+  "fire_count": 1,
+  "reviewed": true,
+  "use": "correction",
+  "review_id": "N55"
+ },
+ {
+  "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261123_200949_ugnedjkn/images/00004_20261123_201011_593005.png",
+  "sha256": "d9dcace8eb1646bda3eddb0bf60d65a2ee7bc258d6d57ffdf230897be7a18006",
+  "nameplate_bbox": [
+   218,
+   88,
+   350,
+   156
+  ],
+  "building_name": "鸿瑞大厦",
+  "fire_count": 1,
+  "reviewed": true,
+  "use": "correction",
+  "review_id": "N59"
+ },
+ {
+  "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261123_201029_o4298krq/images/00004_20261123_201109_201442.png",
+  "sha256": "5bd3f8b329e839de298fac61b0fcf8b0b2a1b944edb88d374787e7705cc25e85",
+  "nameplate_bbox": [
+   260,
+   114,
+   415,
+   193
+  ],
+  "building_name": "嘉和大厦",
+  "fire_count": 1,
+  "reviewed": true,
+  "use": "correction",
+  "review_id": "N63"
+ },
+ {
+  "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261123_201118_ewzjgw8e/images/00004_20261123_201227_133514.png",
+  "sha256": "66ebf89e57900ba85050759eef601039dc033f68b9149297e0cf9d599270bcff",
+  "nameplate_bbox": [
+   228,
+   80,
+   299,
+   125
+  ],
+  "building_name": "华鑫大厦",
+  "fire_count": 1,
+  "reviewed": true,
+  "use": "correction",
+  "review_id": "N67"
+ },
+ {
+  "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261123_201235_mslnvxwr/images/00004_20261123_201258_152855.png",
+  "sha256": "d6adf26c1efd2bb5fb1b5c7cccd99cf7afdf117d7b82ff20b7ea90b2a5f5ae40",
+  "nameplate_bbox": [
+   219,
+   115,
+   393,
+   199
+  ],
+  "building_name": "锦华大厦",
+  "fire_count": 1,
+  "reviewed": true,
+  "use": "correction",
+  "review_id": "N71"
+ },
+ {
+  "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261123_201305_p46ockvl/images/00004_20261123_201335_206033.png",
+  "sha256": "c4ceee43c71b8c925fecffa89d623bcce89bdcd9cfdcf3a2f62ed18387545325",
+  "nameplate_bbox": [
+   193,
+   120,
+   350,
+   188
+  ],
+  "building_name": "锦绣大厦",
+  "fire_count": 1,
+  "reviewed": true,
+  "use": "correction",
+  "review_id": "N75"
+ },
+ {
+  "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261123_201341_dbbs4615/images/00004_20261123_201447_224349.png",
+  "sha256": "d6d39f1f4bba2064b676a9a2431f3e81c7cc8550f34f367a14e29e6884bdc07b",
+  "nameplate_bbox": [
+   290,
+   147,
+   434,
+   212
+  ],
+  "building_name": "华庭大厦",
+  "fire_count": 1,
+  "reviewed": true,
+  "use": "correction",
+  "review_id": "N79"
+ },
+ {
+  "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261123_201453_03gi5zq9/images/00004_20261123_201510_602422.png",
+  "sha256": "9f9f2f5b6ec2aced8b7b92312d4805a288f0caa4c307a52af3c4735c18fc9d79",
+  "nameplate_bbox": [
+   339,
+   119,
+   480,
+   181
+  ],
+  "building_name": "瑞景大厦",
+  "fire_count": 1,
+  "reviewed": true,
+  "use": "correction",
+  "review_id": "N83"
+ },
+ {
+  "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261123_201516_u3j8esi2/images/00004_20261123_201625_904957.png",
+  "sha256": "f4a11834b9d72eadabfe50834634c88f79afeee1fd6b92ee7ad5dc7afabc730e",
+  "nameplate_bbox": [
+   281,
+   166,
+   404,
+   221
+  ],
+  "building_name": "金辉大厦",
+  "fire_count": 1,
+  "reviewed": true,
+  "use": "correction",
+  "review_id": "N87"
+ },
+ {
+  "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261123_201714_o8xcimlp/images/00004_20261123_201731_044954.png",
+  "sha256": "6e576b10a906f7dcf6c66f268029c35b9ec70ff2f0bb7e03c273d83a23ab1d39",
+  "nameplate_bbox": [
+   279,
+   127,
+   419,
+   183
+  ],
+  "building_name": "宏泰大厦",
+  "fire_count": 1,
+  "reviewed": true,
+  "use": "correction",
+  "review_id": "N91"
+ },
+ {
+  "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261123_201737__azs0g6y/images/00004_20261123_201802_019867.png",
+  "sha256": "7956b1594957106beba90583db0685a89b1050fe76132a1eb6b2ffc0bf849c3e",
+  "nameplate_bbox": [
+   235,
+   137,
+   364,
+   196
+  ],
+  "building_name": "云锦大厦",
+  "fire_count": 1,
+  "reviewed": true,
+  "use": "correction",
+  "review_id": "N95"
+ }
+]

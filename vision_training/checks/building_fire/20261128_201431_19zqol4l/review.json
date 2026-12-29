@@ -1,0 +1,11 @@
+{
+  "scope": "single user image offline test; truth added only after inference for evaluation, not training or answer replacement",
+  "truth_from_visual_review": "青禾大厦",
+  "prediction": "育禾大厦",
+  "name_correct": false,
+  "fire_truth": 2,
+  "fire_prediction": 2,
+  "fire_correct": true,
+  "source_snapshot": "vision_training/checks/building_fire/20261128_201431_19zqol4l/source_dalou.png",
+  "source_sha256": "aef5a9f3180bc8234512eb69d3c5b5acfd533fe56c1929b4db20d747482f4074"
+}

@@ -1,0 +1,44 @@
+{
+  "task": "building_fire",
+  "detections": [
+    {
+      "label": "nameplate",
+      "confidence": 0.8963552713394165,
+      "bbox": [
+        334.29,
+        159.29,
+        456.56,
+        201.2
+      ]
+    },
+    {
+      "label": "fire_icon",
+      "confidence": 0.8484727144241333,
+      "bbox": [
+        350.12,
+        279.51,
+        372.95,
+        304.99
+      ]
+    }
+  ],
+  "counts": {
+    "nameplate": 1,
+    "fire_icon": 1
+  },
+  "elapsed_s": 0.30213567700002386,
+  "independent_accuracy_established": false,
+  "status": "recognized",
+  "name_reading": {
+    "name": "盛景大厦",
+    "candidate": "盛景大厦",
+    "score": 0.9999998807907104,
+    "margin": 0.9999997814223178
+  },
+  "building_name": "盛景大厦",
+  "fire_count": 1,
+  "name_model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_name/20261120_135035_38ulusdd",
+  "model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_fire/20261120_134437_enr20811",
+  "source_image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_122916_0wm29_z9/images/00012_20261120_123520_168710.png",
+  "source_sha256": "0fd487634273f963ccbf4ea1307ac4b835328c7b1b34c55b177fb8110194bc59"
+}

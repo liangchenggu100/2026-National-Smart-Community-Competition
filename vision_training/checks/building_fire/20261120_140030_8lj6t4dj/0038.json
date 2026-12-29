@@ -1,0 +1,33 @@
+{
+  "task": "building_fire",
+  "detections": [
+    {
+      "label": "nameplate",
+      "confidence": 0.8959468007087708,
+      "bbox": [
+        284.37,
+        142.63,
+        401.43,
+        199.78
+      ]
+    }
+  ],
+  "counts": {
+    "nameplate": 1
+  },
+  "elapsed_s": 0.29870548700000654,
+  "independent_accuracy_established": false,
+  "status": "recognized",
+  "name_reading": {
+    "name": "启明大厦",
+    "candidate": "启明大厦",
+    "score": 0.9999686479568481,
+    "margin": 0.9999517106407438
+  },
+  "building_name": "启明大厦",
+  "fire_count": 0,
+  "name_model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_name/20261120_135035_38ulusdd",
+  "model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_fire/20261120_134437_enr20811",
+  "source_image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00009_20261120_124717_097907.png",
+  "source_sha256": "9ce256d0f4e4102368fb9b9576e43e44779d39cf9d729ef483983d441335ac4e"
+}

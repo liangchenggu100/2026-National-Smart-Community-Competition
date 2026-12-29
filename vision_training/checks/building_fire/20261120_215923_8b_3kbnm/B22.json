@@ -1,0 +1,54 @@
+{
+  "task": "building_fire",
+  "detections": [
+    {
+      "label": "fire_icon",
+      "confidence": 0.9381992220878601,
+      "bbox": [
+        435.63,
+        197.63,
+        460.9,
+        229.55
+      ]
+    },
+    {
+      "label": "fire_icon",
+      "confidence": 0.9353269934654236,
+      "bbox": [
+        474.95,
+        181.74,
+        496.85,
+        213.83
+      ]
+    },
+    {
+      "label": "nameplate",
+      "confidence": 0.8311662077903748,
+      "bbox": [
+        347.81,
+        136.38,
+        473.64,
+        188.61
+      ]
+    }
+  ],
+  "counts": {
+    "fire_icon": 2,
+    "nameplate": 1
+  },
+  "elapsed_s": 0.29529896000008193,
+  "independent_accuracy_established": false,
+  "status": "recognized",
+  "name_reading": {
+    "name": "锦华大厦",
+    "candidate": "锦华大厦",
+    "score": 0.9998428821563721,
+    "margin": 0.9997481910468196
+  },
+  "building_name": "锦华大厦",
+  "fire_count": 2,
+  "name_model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_name/20261120_135035_38ulusdd",
+  "model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_fire/20261120_134437_enr20811",
+  "source_image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00022_20261120_125043_930736.png",
+  "source_sha256": "e5637b44d430a840a898d13bb61ea37e1fb02ec64ffe4f2cef866df7b2617701"
+}

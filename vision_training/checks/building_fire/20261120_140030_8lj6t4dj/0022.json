@@ -1,0 +1,54 @@
+{
+  "task": "building_fire",
+  "detections": [
+    {
+      "label": "fire_icon",
+      "confidence": 0.9512508511543274,
+      "bbox": [
+        496.63,
+        281.37,
+        521.77,
+        313.02
+      ]
+    },
+    {
+      "label": "nameplate",
+      "confidence": 0.8084741830825806,
+      "bbox": [
+        395.27,
+        118.0,
+        520.89,
+        175.02
+      ]
+    },
+    {
+      "label": "fire_icon",
+      "confidence": 0.326012521982193,
+      "bbox": [
+        503.57,
+        175.09,
+        522.33,
+        198.89
+      ]
+    }
+  ],
+  "counts": {
+    "fire_icon": 2,
+    "nameplate": 1
+  },
+  "elapsed_s": 0.4114229410001826,
+  "independent_accuracy_established": false,
+  "status": "recognized",
+  "name_reading": {
+    "name": "宏远大厦",
+    "candidate": "宏远大厦",
+    "score": 0.9999957084655762,
+    "margin": 0.9999930483513708
+  },
+  "building_name": "宏远大厦",
+  "fire_count": 2,
+  "name_model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_name/20261120_135035_38ulusdd",
+  "model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_fire/20261120_134437_enr20811",
+  "source_image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00005_20261120_124452_741009.png",
+  "source_sha256": "1081370c00122cf45e4697f875b3d689e48f9433c41db3529edc6e360948b66d"
+}

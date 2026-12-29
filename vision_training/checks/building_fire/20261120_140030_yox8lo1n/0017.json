@@ -1,0 +1,79 @@
+{
+  "task": "building_fire",
+  "detections": [
+    {
+      "label": "fire_icon",
+      "confidence": 0.6777258515357971,
+      "bbox": [
+        364.99,
+        362.8,
+        393.48,
+        397.11
+      ]
+    },
+    {
+      "label": "fire_icon",
+      "confidence": 0.5724708437919617,
+      "bbox": [
+        491.82,
+        363.49,
+        515.56,
+        392.17
+      ]
+    },
+    {
+      "label": "fire_icon",
+      "confidence": 0.5707356333732605,
+      "bbox": [
+        482.88,
+        369.56,
+        532.95,
+        400.59
+      ]
+    },
+    {
+      "label": "nameplate",
+      "confidence": 0.5453433990478516,
+      "bbox": [
+        60.27,
+        296.3,
+        196.27,
+        347.45
+      ]
+    },
+    {
+      "label": "nameplate",
+      "confidence": 0.5149989128112793,
+      "bbox": [
+        163.84,
+        274.67,
+        209.04,
+        309.83
+      ]
+    },
+    {
+      "label": "nameplate",
+      "confidence": 0.3971412777900696,
+      "bbox": [
+        66.85,
+        259.44,
+        152.63,
+        308.17
+      ]
+    }
+  ],
+  "counts": {
+    "fire_icon": 3,
+    "nameplate": 3
+  },
+  "elapsed_s": 0.4808706750000056,
+  "independent_accuracy_established": false,
+  "status": "multiple_nameplates",
+  "name_reading": null,
+  "building_name": null,
+  "fire_count": 3,
+  "name_model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_name/20261120_135035_38ulusdd",
+  "model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_fire/20261120_134437_enr20811",
+  "source_image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_201116_sfpaywh1/images/00011_20261116_201240_011733.png",
+  "source_sha256": "baad440e825529cab686f459d7b457a8adbb9a3b60d2e8b4026127afc4c609ba"
+}

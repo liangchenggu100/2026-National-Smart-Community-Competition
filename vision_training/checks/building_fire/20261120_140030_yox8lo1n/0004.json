@@ -1,0 +1,44 @@
+{
+  "task": "building_fire",
+  "detections": [
+    {
+      "label": "nameplate",
+      "confidence": 0.829519510269165,
+      "bbox": [
+        536.72,
+        101.28,
+        638.63,
+        432.05
+      ]
+    },
+    {
+      "label": "fire_icon",
+      "confidence": 0.6062692403793335,
+      "bbox": [
+        444.89,
+        222.46,
+        497.92,
+        332.54
+      ]
+    }
+  ],
+  "counts": {
+    "nameplate": 1,
+    "fire_icon": 1
+  },
+  "elapsed_s": 0.5294291250002061,
+  "independent_accuracy_established": false,
+  "status": "name_uncertain",
+  "name_reading": {
+    "name": null,
+    "candidate": "宏泰大厦",
+    "score": 0.3233555257320404,
+    "margin": 0.1184205561876297
+  },
+  "building_name": null,
+  "fire_count": 1,
+  "name_model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_name/20261120_135035_38ulusdd",
+  "model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_fire/20261120_134437_enr20811",
+  "source_image": "/home/mowen/newznzc_ws/src/competition/datasets/07_车辆车牌/1号车位/20261118_134413_lg6a7o3_/images/00001_20261118_134415_911059.png",
+  "source_sha256": "1ca9d05b846c46bf095743cab3d6d3f316a14e4b9c80ba522d401407da54c38b"
+}

@@ -1,0 +1,38 @@
+{
+  "task": "building_fire",
+  "detections": [
+    {
+      "label": "nameplate",
+      "confidence": 0.6241217255592346,
+      "bbox": [
+        381.09,
+        138.95,
+        562.54,
+        257.26
+      ]
+    },
+    {
+      "label": "nameplate",
+      "confidence": 0.41340625286102295,
+      "bbox": [
+        413.28,
+        143.56,
+        529.72,
+        192.79
+      ]
+    }
+  ],
+  "counts": {
+    "nameplate": 2
+  },
+  "elapsed_s": 0.4154074319999381,
+  "independent_accuracy_established": false,
+  "status": "multiple_nameplates",
+  "name_reading": null,
+  "building_name": null,
+  "fire_count": 0,
+  "name_model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_name/20261120_135035_38ulusdd",
+  "model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_fire/20261120_134437_enr20811",
+  "source_image": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/电表/20261119_162714_r3hjjt13/images/00020_20261119_163854_966860.png",
+  "source_sha256": "07a64dec3d3ebcd8ed6b878e2e62a826ecc8b7d930ff59c682fe815d531419fd"
+}

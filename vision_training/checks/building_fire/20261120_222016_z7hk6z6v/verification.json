@@ -1,0 +1,3664 @@
+{
+  "scope": "5 correction images and 7 same-session frames; not independent new-layout validation",
+  "summary": {
+    "correction": {
+      "total": 5,
+      "old_reject": 3,
+      "new_correct": 5,
+      "fire_ok": 5,
+      "fire_unchanged": 5,
+      "old_correct": 1,
+      "old_wrong": 1
+    },
+    "same_session_replay": {
+      "total": 7,
+      "old_correct": 3,
+      "new_correct": 7,
+      "fire_ok": 7,
+      "fire_unchanged": 7,
+      "old_reject": 1,
+      "old_wrong": 3
+    },
+    "training": {
+      "total": 76,
+      "old_correct": 76,
+      "new_correct": 76,
+      "fire_ok": 76,
+      "fire_unchanged": 76
+    },
+    "background": {
+      "total": 24,
+      "old_reject": 22,
+      "new_reject": 22,
+      "fire_ok": 0,
+      "fire_unchanged": 24,
+      "old_wrong": 2,
+      "new_wrong": 2
+    }
+  },
+  "candidate": {
+    "detector": "/home/mowen/newznzc_ws/vision_training/models/building_fire/20261120_134437_enr20811",
+    "name_reader": "/home/mowen/newznzc_ws/vision_training/models/building_name/20261120_221319_de10t_ee",
+    "detection_confidence": 0.25,
+    "thresholds": {
+      "nameplate": 0.6,
+      "fire_icon": 0.6
+    },
+    "minimum_name_score": 0.8,
+    "crop_agreement_minimum": 0.55
+  },
+  "results": [
+    {
+      "group": "correction",
+      "id": "0001",
+      "image": "/home/mowen/newznzc_ws/vision_training/checks/building_fire/20261120_220121_0djln9qg/0001_220205_292397_raw.png",
+      "sha256": "344eb37ff806b3dab276f100556143b8a3a749d557bc5abb7c495da2dbf27bd5",
+      "truth": "金茂大厦",
+      "fire_truth": 1,
+      "old": {
+        "name": null,
+        "candidate": "天悦大厦",
+        "score": 0.526364266872406,
+        "margin": 0.05289003252983093
+      },
+      "new": {
+        "candidate": "金茂大厦",
+        "score": 0.9999978542327881,
+        "margin": 0.9999957561267365,
+        "crop_checks": [
+          {
+            "candidate": "金茂大厦",
+            "score": 0.9999998807907104
+          },
+          {
+            "candidate": "金茂大厦",
+            "score": 0.9999991655349731
+          }
+        ],
+        "crop_agreement": true,
+        "name": "金茂大厦"
+      },
+      "old_output": null,
+      "new_output": "金茂大厦",
+      "fire_count": 1,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 1.9592140930001278
+    },
+    {
+      "group": "same_session_replay",
+      "id": "0002",
+      "image": "/home/mowen/newznzc_ws/vision_training/checks/building_fire/20261120_220121_0djln9qg/0002_220217_257190_raw.png",
+      "sha256": "66b9586e0013ab7bce6322e40ca26298a5a49892f168d7457aa86c396fc2116e",
+      "truth": "金茂大厦",
+      "fire_truth": 1,
+      "old": {
+        "name": "金茂大厦",
+        "candidate": "金茂大厦",
+        "score": 0.9629462361335754,
+        "margin": 0.9262631237506866
+      },
+      "new": {
+        "candidate": "金茂大厦",
+        "score": 0.9999985694885254,
+        "margin": 0.9999971105185068,
+        "crop_checks": [
+          {
+            "candidate": "金茂大厦",
+            "score": 0.9999990463256836
+          },
+          {
+            "candidate": "金茂大厦",
+            "score": 0.9998531341552734
+          }
+        ],
+        "crop_agreement": true,
+        "name": "金茂大厦"
+      },
+      "old_output": "金茂大厦",
+      "new_output": "金茂大厦",
+      "fire_count": 1,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.31263182199995754
+    },
+    {
+      "group": "correction",
+      "id": "0003",
+      "image": "/home/mowen/newznzc_ws/vision_training/checks/building_fire/20261120_220121_0djln9qg/0003_220242_810684_raw.png",
+      "sha256": "6766afa6dd3f69392552e361e9ca0f3224fb68f3cf635f28c7dfd0646e5d0607",
+      "truth": "金茂大厦",
+      "fire_truth": 1,
+      "old": {
+        "name": "金茂大厦",
+        "candidate": "金茂大厦",
+        "score": 0.9956504702568054,
+        "margin": 0.9914776533842087
+      },
+      "new": {
+        "candidate": "金茂大厦",
+        "score": 0.9999918937683105,
+        "margin": 0.9999870544311307,
+        "crop_checks": [
+          {
+            "candidate": "金茂大厦",
+            "score": 0.9999785423278809
+          },
+          {
+            "candidate": "金茂大厦",
+            "score": 0.9999988079071045
+          }
+        ],
+        "crop_agreement": true,
+        "name": "金茂大厦"
+      },
+      "old_output": "金茂大厦",
+      "new_output": "金茂大厦",
+      "fire_count": 1,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.3080799859999388
+    },
+    {
+      "group": "same_session_replay",
+      "id": "0004",
+      "image": "/home/mowen/newznzc_ws/vision_training/checks/building_fire/20261120_220121_0djln9qg/0004_220259_944897_raw.png",
+      "sha256": "3493bc02f410e50fd61dce3ef8fb185193f0f0a882817c420af16a80e7798e3b",
+      "truth": "金茂大厦",
+      "fire_truth": 2,
+      "old": {
+        "name": "金茂大厦",
+        "candidate": "金茂大厦",
+        "score": 0.9963008165359497,
+        "margin": 0.9926185652147979
+      },
+      "new": {
+        "candidate": "金茂大厦",
+        "score": 0.9999995231628418,
+        "margin": 0.9999990898427598,
+        "crop_checks": [
+          {
+            "candidate": "金茂大厦",
+            "score": 0.9999512434005737
+          },
+          {
+            "candidate": "金茂大厦",
+            "score": 0.9999984502792358
+          }
+        ],
+        "crop_agreement": true,
+        "name": "金茂大厦"
+      },
+      "old_output": "金茂大厦",
+      "new_output": "金茂大厦",
+      "fire_count": 2,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.2955496619999849
+    },
+    {
+      "group": "correction",
+      "id": "0005",
+      "image": "/home/mowen/newznzc_ws/vision_training/checks/building_fire/20261120_220121_0djln9qg/0005_220316_510329_raw.png",
+      "sha256": "39df2bbe961a4b13488effeb8de3f9e0fa33821985ae2793f6bad5fd3dc9f2c0",
+      "truth": "云锦大厦",
+      "fire_truth": 0,
+      "old": {
+        "name": null,
+        "candidate": "云锦大厦",
+        "score": 0.82557213306427,
+        "margin": 0.6608128845691681
+      },
+      "new": {
+        "candidate": "云锦大厦",
+        "score": 0.9999865293502808,
+        "margin": 0.9999762845773148,
+        "crop_checks": [
+          {
+            "candidate": "云锦大厦",
+            "score": 0.9991989731788635
+          },
+          {
+            "candidate": "云锦大厦",
+            "score": 0.9999037981033325
+          }
+        ],
+        "crop_agreement": true,
+        "name": "云锦大厦"
+      },
+      "old_output": null,
+      "new_output": "云锦大厦",
+      "fire_count": 0,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.2892939439998372
+    },
+    {
+      "group": "same_session_replay",
+      "id": "0006",
+      "image": "/home/mowen/newznzc_ws/vision_training/checks/building_fire/20261120_220121_0djln9qg/0006_220322_288550_raw.png",
+      "sha256": "e2e38d4f615c3c58cd5c7c66b44675b155e58c4e7640f9a037ec2a0bfc985e90",
+      "truth": "云锦大厦",
+      "fire_truth": 0,
+      "old": {
+        "name": null,
+        "candidate": "云锦大厦",
+        "score": 0.8534553050994873,
+        "margin": 0.7210854589939117
+      },
+      "new": {
+        "candidate": "云锦大厦",
+        "score": 0.9998915195465088,
+        "margin": 0.99984040545678,
+        "crop_checks": [
+          {
+            "candidate": "云锦大厦",
+            "score": 0.9998615980148315
+          },
+          {
+            "candidate": "云锦大厦",
+            "score": 0.9999699592590332
+          }
+        ],
+        "crop_agreement": true,
+        "name": "云锦大厦"
+      },
+      "old_output": null,
+      "new_output": "云锦大厦",
+      "fire_count": 0,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.29069501399999353
+    },
+    {
+      "group": "same_session_replay",
+      "id": "0007",
+      "image": "/home/mowen/newznzc_ws/vision_training/checks/building_fire/20261120_220121_0djln9qg/0007_220324_507019_raw.png",
+      "sha256": "af92eaeb35b9d978749d8dd062d18150a28ad7ddff27b4f6b0f3e22d4e04450a",
+      "truth": "云锦大厦",
+      "fire_truth": 0,
+      "old": {
+        "name": "云锦大厦",
+        "candidate": "云锦大厦",
+        "score": 0.9387474656105042,
+        "margin": 0.8961260356009007
+      },
+      "new": {
+        "candidate": "云锦大厦",
+        "score": 0.9998944997787476,
+        "margin": 0.9998047341578058,
+        "crop_checks": [
+          {
+            "candidate": "云锦大厦",
+            "score": 0.9986252784729004
+          },
+          {
+            "candidate": "云锦大厦",
+            "score": 0.9999773502349854
+          }
+        ],
+        "crop_agreement": true,
+        "name": "云锦大厦"
+      },
+      "old_output": "云锦大厦",
+      "new_output": "云锦大厦",
+      "fire_count": 0,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.28420023300009234
+    },
+    {
+      "group": "correction",
+      "id": "0008",
+      "image": "/home/mowen/newznzc_ws/vision_training/checks/building_fire/20261120_220121_0djln9qg/0008_220442_106525_raw.png",
+      "sha256": "e6cc4fdf407df77ee988791756213e9ccd93d575b0e7c7432481ce3fd5ae8fa0",
+      "truth": "瑞丰大厦",
+      "fire_truth": 0,
+      "old": {
+        "name": "鸿瑞大厦",
+        "candidate": "鸿瑞大厦",
+        "score": 0.9589774012565613,
+        "margin": 0.937964977696538
+      },
+      "new": {
+        "candidate": "瑞丰大厦",
+        "score": 0.9999955892562866,
+        "margin": 0.9999922225526916,
+        "crop_checks": [
+          {
+            "candidate": "瑞丰大厦",
+            "score": 0.9999897480010986
+          },
+          {
+            "candidate": "瑞丰大厦",
+            "score": 0.9999842643737793
+          }
+        ],
+        "crop_agreement": true,
+        "name": "瑞丰大厦"
+      },
+      "old_output": "鸿瑞大厦",
+      "new_output": "瑞丰大厦",
+      "fire_count": 0,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.30793483799993737
+    },
+    {
+      "group": "correction",
+      "id": "0009",
+      "image": "/home/mowen/newznzc_ws/vision_training/checks/building_fire/20261120_220121_0djln9qg/0009_220513_493790_raw.png",
+      "sha256": "d9b68b97c7ad454453b58beee2a862f247928894ab32e791ced9b819680c9eac",
+      "truth": "瑞丰大厦",
+      "fire_truth": 1,
+      "old": {
+        "name": null,
+        "candidate": "嘉禾大厦",
+        "score": 0.8035643100738525,
+        "margin": 0.7004442736506462
+      },
+      "new": {
+        "candidate": "瑞丰大厦",
+        "score": 0.9999979734420776,
+        "margin": 0.9999961960514838,
+        "crop_checks": [
+          {
+            "candidate": "瑞丰大厦",
+            "score": 0.9999924898147583
+          },
+          {
+            "candidate": "瑞丰大厦",
+            "score": 0.9999949932098389
+          }
+        ],
+        "crop_agreement": true,
+        "name": "瑞丰大厦"
+      },
+      "old_output": null,
+      "new_output": "瑞丰大厦",
+      "fire_count": 1,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.30357387399999425
+    },
+    {
+      "group": "same_session_replay",
+      "id": "0010",
+      "image": "/home/mowen/newznzc_ws/vision_training/checks/building_fire/20261120_220121_0djln9qg/0010_220514_800501_raw.png",
+      "sha256": "1fba3f09be489ed52d0e7ff1487efe2bf118fe245bd8134a5877f5b20b754f77",
+      "truth": "瑞丰大厦",
+      "fire_truth": 1,
+      "old": {
+        "name": "嘉禾大厦",
+        "candidate": "嘉禾大厦",
+        "score": 0.926434338092804,
+        "margin": 0.902525408193469
+      },
+      "new": {
+        "candidate": "瑞丰大厦",
+        "score": 0.9999984502792358,
+        "margin": 0.99999713233683,
+        "crop_checks": [
+          {
+            "candidate": "瑞丰大厦",
+            "score": 0.9999970197677612
+          },
+          {
+            "candidate": "瑞丰大厦",
+            "score": 0.9999986886978149
+          }
+        ],
+        "crop_agreement": true,
+        "name": "瑞丰大厦"
+      },
+      "old_output": "嘉禾大厦",
+      "new_output": "瑞丰大厦",
+      "fire_count": 1,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.301437506999946
+    },
+    {
+      "group": "same_session_replay",
+      "id": "0011",
+      "image": "/home/mowen/newznzc_ws/vision_training/checks/building_fire/20261120_220121_0djln9qg/0011_220521_903078_raw.png",
+      "sha256": "57537601b98b6e60a8bfa0f2c66eefc1cd62702cdda4c4189544ef2961abf42c",
+      "truth": "瑞丰大厦",
+      "fire_truth": 1,
+      "old": {
+        "name": "嘉禾大厦",
+        "candidate": "嘉禾大厦",
+        "score": 0.9572462439537048,
+        "margin": 0.9401844888925552
+      },
+      "new": {
+        "candidate": "瑞丰大厦",
+        "score": 0.9999873638153076,
+        "margin": 0.999975105761223,
+        "crop_checks": [
+          {
+            "candidate": "瑞丰大厦",
+            "score": 0.9999957084655762
+          },
+          {
+            "candidate": "瑞丰大厦",
+            "score": 0.9999988079071045
+          }
+        ],
+        "crop_agreement": true,
+        "name": "瑞丰大厦"
+      },
+      "old_output": "嘉禾大厦",
+      "new_output": "瑞丰大厦",
+      "fire_count": 1,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.2976354719999108
+    },
+    {
+      "group": "same_session_replay",
+      "id": "0012",
+      "image": "/home/mowen/newznzc_ws/vision_training/checks/building_fire/20261120_220121_0djln9qg/0012_220523_206018_raw.png",
+      "sha256": "8b94084872b35b247d2ed41474a8f42b46184cbf44506f76861671d7e2a9f482",
+      "truth": "瑞丰大厦",
+      "fire_truth": 1,
+      "old": {
+        "name": "嘉禾大厦",
+        "candidate": "嘉禾大厦",
+        "score": 0.9763922691345215,
+        "margin": 0.9666366120800376
+      },
+      "new": {
+        "candidate": "瑞丰大厦",
+        "score": 0.9999953508377075,
+        "margin": 0.999990912863268,
+        "crop_checks": [
+          {
+            "candidate": "瑞丰大厦",
+            "score": 0.9999946355819702
+          },
+          {
+            "candidate": "瑞丰大厦",
+            "score": 0.9999978542327881
+          }
+        ],
+        "crop_agreement": true,
+        "name": "瑞丰大厦"
+      },
+      "old_output": "嘉禾大厦",
+      "new_output": "瑞丰大厦",
+      "fire_count": 1,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.29058227399991665
+    },
+    {
+      "group": "training",
+      "id": "A01",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_122916_0wm29_z9/images/00001_20261120_123151_458231.png",
+      "sha256": "5b65bdafdf821a5708a94e47d501cec7bfc154bf5af71cf3b25e540c2d84a963",
+      "truth": "恒安大厦",
+      "fire_truth": 1,
+      "old": {
+        "name": "恒安大厦",
+        "candidate": "恒安大厦",
+        "score": 0.9999996423721313,
+        "margin": 0.9999994823311766
+      },
+      "new": {
+        "candidate": "恒安大厦",
+        "score": 1.0,
+        "margin": 0.9999999875273788,
+        "crop_checks": [
+          {
+            "candidate": "恒安大厦",
+            "score": 1.0
+          },
+          {
+            "candidate": "恒安大厦",
+            "score": 0.9999997615814209
+          }
+        ],
+        "crop_agreement": true,
+        "name": "恒安大厦"
+      },
+      "old_output": "恒安大厦",
+      "new_output": "恒安大厦",
+      "fire_count": 1,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.29552668599990284
+    },
+    {
+      "group": "training",
+      "id": "A02",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_122916_0wm29_z9/images/00002_20261120_123204_926693.png",
+      "sha256": "3bf49ca5abaf7b85784f65558f49a4bf8f55299690642a126d3602f7c05d490a",
+      "truth": "恒安大厦",
+      "fire_truth": 0,
+      "old": {
+        "name": "恒安大厦",
+        "candidate": "恒安大厦",
+        "score": 0.9999997615814209,
+        "margin": 0.9999996533254318
+      },
+      "new": {
+        "candidate": "恒安大厦",
+        "score": 1.0,
+        "margin": 0.9999999920518281,
+        "crop_checks": [
+          {
+            "candidate": "恒安大厦",
+            "score": 0.9999995231628418
+          },
+          {
+            "candidate": "恒安大厦",
+            "score": 1.0
+          }
+        ],
+        "crop_agreement": true,
+        "name": "恒安大厦"
+      },
+      "old_output": "恒安大厦",
+      "new_output": "恒安大厦",
+      "fire_count": 0,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.2923245360000237
+    },
+    {
+      "group": "training",
+      "id": "A03",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_122916_0wm29_z9/images/00003_20261120_123217_113350.png",
+      "sha256": "06dfd901d196b6dc2d8ad21e9d5b8f850af44e14309a586c3e1c5cc53e902c3a",
+      "truth": "恒安大厦",
+      "fire_truth": 1,
+      "old": {
+        "name": "恒安大厦",
+        "candidate": "恒安大厦",
+        "score": 0.9999998807907104,
+        "margin": 0.9999998137385973
+      },
+      "new": {
+        "candidate": "恒安大厦",
+        "score": 1.0,
+        "margin": 0.999999994143911,
+        "crop_checks": [
+          {
+            "candidate": "恒安大厦",
+            "score": 1.0
+          },
+          {
+            "candidate": "恒安大厦",
+            "score": 0.9999998807907104
+          }
+        ],
+        "crop_agreement": true,
+        "name": "恒安大厦"
+      },
+      "old_output": "恒安大厦",
+      "new_output": "恒安大厦",
+      "fire_count": 1,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.29087800499996774
+    },
+    {
+      "group": "training",
+      "id": "A04",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_122916_0wm29_z9/images/00004_20261120_123233_662099.png",
+      "sha256": "add06af88175d0fb5950c48c70c82958aeae5457f9d68f90e1a89983b8308cb8",
+      "truth": "恒安大厦",
+      "fire_truth": 2,
+      "old": {
+        "name": "恒安大厦",
+        "candidate": "恒安大厦",
+        "score": 0.9999997615814209,
+        "margin": 0.9999996400456013
+      },
+      "new": {
+        "candidate": "恒安大厦",
+        "score": 1.0,
+        "margin": 0.9999999894830687,
+        "crop_checks": [
+          {
+            "candidate": "恒安大厦",
+            "score": 0.9999997615814209
+          },
+          {
+            "candidate": "恒安大厦",
+            "score": 0.9999998807907104
+          }
+        ],
+        "crop_agreement": true,
+        "name": "恒安大厦"
+      },
+      "old_output": "恒安大厦",
+      "new_output": "恒安大厦",
+      "fire_count": 2,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.297520324000061
+    },
+    {
+      "group": "training",
+      "id": "A05",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_122916_0wm29_z9/images/00005_20261120_123311_965461.png",
+      "sha256": "71cd4353fe872ef4f2d366a23984c390fd43926068c7009578fe589075b3e187",
+      "truth": "嘉禾大厦",
+      "fire_truth": 2,
+      "old": {
+        "name": "嘉禾大厦",
+        "candidate": "嘉禾大厦",
+        "score": 0.9999997615814209,
+        "margin": 0.9999995287775789
+      },
+      "new": {
+        "candidate": "嘉禾大厦",
+        "score": 0.9999986886978149,
+        "margin": 0.999997470755261,
+        "crop_checks": [
+          {
+            "candidate": "嘉禾大厦",
+            "score": 0.9999991655349731
+          },
+          {
+            "candidate": "嘉禾大厦",
+            "score": 0.9999983310699463
+          }
+        ],
+        "crop_agreement": true,
+        "name": "嘉禾大厦"
+      },
+      "old_output": "嘉禾大厦",
+      "new_output": "嘉禾大厦",
+      "fire_count": 2,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.2881065750000289
+    },
+    {
+      "group": "training",
+      "id": "A06",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_122916_0wm29_z9/images/00006_20261120_123336_477038.png",
+      "sha256": "66cd84c36f17616cabf5a2b59be009759802c1d58239cd106f304a6e3e036e14",
+      "truth": "嘉禾大厦",
+      "fire_truth": 2,
+      "old": {
+        "name": "嘉禾大厦",
+        "candidate": "嘉禾大厦",
+        "score": 0.9999984502792358,
+        "margin": 0.9999976603802452
+      },
+      "new": {
+        "candidate": "嘉禾大厦",
+        "score": 0.9999463558197021,
+        "margin": 0.9998928312270436,
+        "crop_checks": [
+          {
+            "candidate": "嘉禾大厦",
+            "score": 0.9999951124191284
+          },
+          {
+            "candidate": "嘉禾大厦",
+            "score": 0.9300498366355896
+          }
+        ],
+        "crop_agreement": true,
+        "name": "嘉禾大厦"
+      },
+      "old_output": "嘉禾大厦",
+      "new_output": "嘉禾大厦",
+      "fire_count": 2,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.28486240400002316
+    },
+    {
+      "group": "training",
+      "id": "A07",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_122916_0wm29_z9/images/00007_20261120_123352_381246.png",
+      "sha256": "aa2187716dcc6bacbad9e4f4422900b115dae611c86f0bd4d6ecfb6444bdd168",
+      "truth": "嘉禾大厦",
+      "fire_truth": 1,
+      "old": {
+        "name": "嘉禾大厦",
+        "candidate": "嘉禾大厦",
+        "score": 0.9999995231628418,
+        "margin": 0.9999991973887745
+      },
+      "new": {
+        "candidate": "嘉禾大厦",
+        "score": 0.9999927282333374,
+        "margin": 0.9999855151254451,
+        "crop_checks": [
+          {
+            "candidate": "嘉禾大厦",
+            "score": 0.9999985694885254
+          },
+          {
+            "candidate": "嘉禾大厦",
+            "score": 0.9999586343765259
+          }
+        ],
+        "crop_agreement": true,
+        "name": "嘉禾大厦"
+      },
+      "old_output": "嘉禾大厦",
+      "new_output": "嘉禾大厦",
+      "fire_count": 1,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.288599498999929
+    },
+    {
+      "group": "training",
+      "id": "A08",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_122916_0wm29_z9/images/00008_20261120_123432_994107.png",
+      "sha256": "d24dae6ea0401ce1db737e2f80d9e45ae722ca2e12a538595a9f9b6ede39309c",
+      "truth": "华府大厦",
+      "fire_truth": 1,
+      "old": {
+        "name": "华府大厦",
+        "candidate": "华府大厦",
+        "score": 0.9979191422462463,
+        "margin": 0.995845551835373
+      },
+      "new": {
+        "candidate": "华府大厦",
+        "score": 0.9978511333465576,
+        "margin": 0.995722450548783,
+        "crop_checks": [
+          {
+            "candidate": "华府大厦",
+            "score": 0.9999710321426392
+          },
+          {
+            "candidate": "华府大厦",
+            "score": 0.9998782873153687
+          }
+        ],
+        "crop_agreement": true,
+        "name": "华府大厦"
+      },
+      "old_output": "华府大厦",
+      "new_output": "华府大厦",
+      "fire_count": 1,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.29594777399984196
+    },
+    {
+      "group": "training",
+      "id": "A09",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_122916_0wm29_z9/images/00009_20261120_123446_585657.png",
+      "sha256": "3cde0b57bf077134239067a2f9e59a20dac2d5261421cd8aad4f308232d01654",
+      "truth": "华府大厦",
+      "fire_truth": 1,
+      "old": {
+        "name": "华府大厦",
+        "candidate": "华府大厦",
+        "score": 0.9999861717224121,
+        "margin": 0.9999745665299997
+      },
+      "new": {
+        "candidate": "华府大厦",
+        "score": 0.999975323677063,
+        "margin": 0.999952017202304,
+        "crop_checks": [
+          {
+            "candidate": "华府大厦",
+            "score": 0.9998902082443237
+          },
+          {
+            "candidate": "华府大厦",
+            "score": 0.9999738931655884
+          }
+        ],
+        "crop_agreement": true,
+        "name": "华府大厦"
+      },
+      "old_output": "华府大厦",
+      "new_output": "华府大厦",
+      "fire_count": 1,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.31261573300002965
+    },
+    {
+      "group": "training",
+      "id": "A10",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_122916_0wm29_z9/images/00010_20261120_123456_232852.png",
+      "sha256": "bb88dd4c6491f3f31c355fd3af4be53652e0dd055508250356da428940e989f5",
+      "truth": "华府大厦",
+      "fire_truth": 0,
+      "old": {
+        "name": "华府大厦",
+        "candidate": "华府大厦",
+        "score": 0.9999901056289673,
+        "margin": 0.9999817013358552
+      },
+      "new": {
+        "candidate": "华府大厦",
+        "score": 0.9999938011169434,
+        "margin": 0.9999904850910752,
+        "crop_checks": [
+          {
+            "candidate": "华府大厦",
+            "score": 0.9999167919158936
+          },
+          {
+            "candidate": "华府大厦",
+            "score": 0.9999910593032837
+          }
+        ],
+        "crop_agreement": true,
+        "name": "华府大厦"
+      },
+      "old_output": "华府大厦",
+      "new_output": "华府大厦",
+      "fire_count": 0,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.31428802799996447
+    },
+    {
+      "group": "training",
+      "id": "A11",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_122916_0wm29_z9/images/00011_20261120_123511_909159.png",
+      "sha256": "6ad095ca6f1261ee88c657c2f71da3d70f5a8014a276af30ff29eae85669eca7",
+      "truth": "盛景大厦",
+      "fire_truth": 0,
+      "old": {
+        "name": "盛景大厦",
+        "candidate": "盛景大厦",
+        "score": 0.9999985694885254,
+        "margin": 0.9999974933422209
+      },
+      "new": {
+        "candidate": "盛景大厦",
+        "score": 0.9999995231628418,
+        "margin": 0.9999991330801379,
+        "crop_checks": [
+          {
+            "candidate": "盛景大厦",
+            "score": 0.9999911785125732
+          },
+          {
+            "candidate": "盛景大厦",
+            "score": 0.9999936819076538
+          }
+        ],
+        "crop_agreement": true,
+        "name": "盛景大厦"
+      },
+      "old_output": "盛景大厦",
+      "new_output": "盛景大厦",
+      "fire_count": 0,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.30510872099989683
+    },
+    {
+      "group": "training",
+      "id": "A12",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_122916_0wm29_z9/images/00012_20261120_123520_168710.png",
+      "sha256": "0fd487634273f963ccbf4ea1307ac4b835328c7b1b34c55b177fb8110194bc59",
+      "truth": "盛景大厦",
+      "fire_truth": 1,
+      "old": {
+        "name": "盛景大厦",
+        "candidate": "盛景大厦",
+        "score": 0.9999998807907104,
+        "margin": 0.9999997814223178
+      },
+      "new": {
+        "candidate": "盛景大厦",
+        "score": 0.9999997615814209,
+        "margin": 0.9999995511230395,
+        "crop_checks": [
+          {
+            "candidate": "盛景大厦",
+            "score": 0.9999980926513672
+          },
+          {
+            "candidate": "盛景大厦",
+            "score": 0.9999997615814209
+          }
+        ],
+        "crop_agreement": true,
+        "name": "盛景大厦"
+      },
+      "old_output": "盛景大厦",
+      "new_output": "盛景大厦",
+      "fire_count": 1,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.29301348400008465
+    },
+    {
+      "group": "training",
+      "id": "A13",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_133529_ryr9ccce/images/00001_20261120_133707_202594.png",
+      "sha256": "fb7469c0e3d54496b6de9613819a4d8772ef360a3d15c6e63181c5fa481d9601",
+      "truth": "明辉大厦",
+      "fire_truth": 1,
+      "old": {
+        "name": "明辉大厦",
+        "candidate": "明辉大厦",
+        "score": 1.0,
+        "margin": 0.9999999902811609
+      },
+      "new": {
+        "candidate": "明辉大厦",
+        "score": 1.0,
+        "margin": 0.9999999954355223,
+        "crop_checks": [
+          {
+            "candidate": "明辉大厦",
+            "score": 1.0
+          },
+          {
+            "candidate": "明辉大厦",
+            "score": 1.0
+          }
+        ],
+        "crop_agreement": true,
+        "name": "明辉大厦"
+      },
+      "old_output": "明辉大厦",
+      "new_output": "明辉大厦",
+      "fire_count": 1,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.2912720740000623
+    },
+    {
+      "group": "training",
+      "id": "A14",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_133529_ryr9ccce/images/00002_20261120_133719_230840.png",
+      "sha256": "7f7ca301306e743b617e5daa2358a88de65ad47ade0d4f5f75c07e3bf5384487",
+      "truth": "星河大厦",
+      "fire_truth": 1,
+      "old": {
+        "name": "星河大厦",
+        "candidate": "星河大厦",
+        "score": 0.9999450445175171,
+        "margin": 0.9999067200405989
+      },
+      "new": {
+        "candidate": "星河大厦",
+        "score": 0.9999657869338989,
+        "margin": 0.9999399288444693,
+        "crop_checks": [
+          {
+            "candidate": "星河大厦",
+            "score": 0.9999932050704956
+          },
+          {
+            "candidate": "星河大厦",
+            "score": 0.999936580657959
+          }
+        ],
+        "crop_agreement": true,
+        "name": "星河大厦"
+      },
+      "old_output": "星河大厦",
+      "new_output": "星河大厦",
+      "fire_count": 1,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.29275642099992183
+    },
+    {
+      "group": "training",
+      "id": "A15",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_133529_ryr9ccce/images/00003_20261120_133724_749501.png",
+      "sha256": "ec3f8f9bf404b752265ace5004e132db28ab93f6e39ab77a83261be4a129ee06",
+      "truth": "星河大厦",
+      "fire_truth": 1,
+      "old": {
+        "name": "星河大厦",
+        "candidate": "星河大厦",
+        "score": 0.9999988079071045,
+        "margin": 0.9999975885849608
+      },
+      "new": {
+        "candidate": "星河大厦",
+        "score": 0.9999992847442627,
+        "margin": 0.9999985373592608,
+        "crop_checks": [
+          {
+            "candidate": "星河大厦",
+            "score": 0.9999998807907104
+          },
+          {
+            "candidate": "星河大厦",
+            "score": 1.0
+          }
+        ],
+        "crop_agreement": true,
+        "name": "星河大厦"
+      },
+      "old_output": "星河大厦",
+      "new_output": "星河大厦",
+      "fire_count": 1,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.29091114299990295
+    },
+    {
+      "group": "training",
+      "id": "A16",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_133529_ryr9ccce/images/00004_20261120_133729_805719.png",
+      "sha256": "410d66dd14a7184ab563541d854ab9287dadd4ddedf33280584524064d3dc36c",
+      "truth": "星河大厦",
+      "fire_truth": 1,
+      "old": {
+        "name": "星河大厦",
+        "candidate": "星河大厦",
+        "score": 0.9999957084655762,
+        "margin": 0.9999923228488115
+      },
+      "new": {
+        "candidate": "星河大厦",
+        "score": 0.9999986886978149,
+        "margin": 0.9999976065771534,
+        "crop_checks": [
+          {
+            "candidate": "星河大厦",
+            "score": 0.9999986886978149
+          },
+          {
+            "candidate": "星河大厦",
+            "score": 0.9999810457229614
+          }
+        ],
+        "crop_agreement": true,
+        "name": "星河大厦"
+      },
+      "old_output": "星河大厦",
+      "new_output": "星河大厦",
+      "fire_count": 1,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.2982540049999898
+    },
+    {
+      "group": "training",
+      "id": "A17",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_133529_ryr9ccce/images/00005_20261120_133744_837469.png",
+      "sha256": "e0032ea8aa9371df8cd18039782cdb53679feec446fd269e6ea75e5f455716ac",
+      "truth": "华盛大厦",
+      "fire_truth": 2,
+      "old": {
+        "name": "华盛大厦",
+        "candidate": "华盛大厦",
+        "score": 0.998782217502594,
+        "margin": 0.9976092834258452
+      },
+      "new": {
+        "candidate": "华盛大厦",
+        "score": 0.9999043941497803,
+        "margin": 0.9998100716256886,
+        "crop_checks": [
+          {
+            "candidate": "华盛大厦",
+            "score": 0.9987322688102722
+          },
+          {
+            "candidate": "华盛大厦",
+            "score": 0.9999978542327881
+          }
+        ],
+        "crop_agreement": true,
+        "name": "华盛大厦"
+      },
+      "old_output": "华盛大厦",
+      "new_output": "华盛大厦",
+      "fire_count": 2,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.30191684500005067
+    },
+    {
+      "group": "training",
+      "id": "A18",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_133529_ryr9ccce/images/00006_20261120_133751_167532.png",
+      "sha256": "6a222cc1c6ac0bff8a5be504c5c22d97db2c59655293a0a8e64b0fea5be4fa10",
+      "truth": "华盛大厦",
+      "fire_truth": 2,
+      "old": {
+        "name": "华盛大厦",
+        "candidate": "华盛大厦",
+        "score": 0.9993209838867188,
+        "margin": 0.9987318209605291
+      },
+      "new": {
+        "candidate": "华盛大厦",
+        "score": 0.9999340772628784,
+        "margin": 0.9998729881335748,
+        "crop_checks": [
+          {
+            "candidate": "华盛大厦",
+            "score": 0.9994264841079712
+          },
+          {
+            "candidate": "华盛大厦",
+            "score": 0.9999946355819702
+          }
+        ],
+        "crop_agreement": true,
+        "name": "华盛大厦"
+      },
+      "old_output": "华盛大厦",
+      "new_output": "华盛大厦",
+      "fire_count": 2,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.29647494100004224
+    },
+    {
+      "group": "training",
+      "id": "A19",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_133529_ryr9ccce/images/00007_20261120_133755_468095.png",
+      "sha256": "10e872eade471de78650b5caf9a3c6baa4bfe567fd7052ad5997aac9dc0bfcc5",
+      "truth": "华盛大厦",
+      "fire_truth": 2,
+      "old": {
+        "name": "华盛大厦",
+        "candidate": "华盛大厦",
+        "score": 0.9999511241912842,
+        "margin": 0.9999081926471263
+      },
+      "new": {
+        "candidate": "华盛大厦",
+        "score": 0.9999582767486572,
+        "margin": 0.9999166844572756,
+        "crop_checks": [
+          {
+            "candidate": "华盛大厦",
+            "score": 0.9999707937240601
+          },
+          {
+            "candidate": "华盛大厦",
+            "score": 0.9999977350234985
+          }
+        ],
+        "crop_agreement": true,
+        "name": "华盛大厦"
+      },
+      "old_output": "华盛大厦",
+      "new_output": "华盛大厦",
+      "fire_count": 2,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.2928817950000848
+    },
+    {
+      "group": "training",
+      "id": "A20",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_133529_ryr9ccce/images/00008_20261120_133800_610524.png",
+      "sha256": "143405c3ab569566db6e367b7e26e3c9d0f2b4ebde815a96afe7ec4d26d16c2a",
+      "truth": "华盛大厦",
+      "fire_truth": 2,
+      "old": {
+        "name": "华盛大厦",
+        "candidate": "华盛大厦",
+        "score": 0.9997811913490295,
+        "margin": 0.9996192407998024
+      },
+      "new": {
+        "candidate": "华盛大厦",
+        "score": 0.9999908208847046,
+        "margin": 0.9999869846578804,
+        "crop_checks": [
+          {
+            "candidate": "华盛大厦",
+            "score": 0.9999796152114868
+          },
+          {
+            "candidate": "华盛大厦",
+            "score": 0.9999943971633911
+          }
+        ],
+        "crop_agreement": true,
+        "name": "华盛大厦"
+      },
+      "old_output": "华盛大厦",
+      "new_output": "华盛大厦",
+      "fire_count": 2,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.2938682950000384
+    },
+    {
+      "group": "training",
+      "id": "A21",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_133529_ryr9ccce/images/00009_20261120_133814_869024.png",
+      "sha256": "3eda0a6621c60f7d660b3991df63123fd13e6f6c90d2a8a7543e7cdc0ec8da67",
+      "truth": "天悦大厦",
+      "fire_truth": 2,
+      "old": {
+        "name": "天悦大厦",
+        "candidate": "天悦大厦",
+        "score": 0.9999973773956299,
+        "margin": 0.9999952564912746
+      },
+      "new": {
+        "candidate": "天悦大厦",
+        "score": 0.9999985694885254,
+        "margin": 0.9999973404509319,
+        "crop_checks": [
+          {
+            "candidate": "天悦大厦",
+            "score": 0.9999905824661255
+          },
+          {
+            "candidate": "天悦大厦",
+            "score": 0.9999938011169434
+          }
+        ],
+        "crop_agreement": true,
+        "name": "天悦大厦"
+      },
+      "old_output": "天悦大厦",
+      "new_output": "天悦大厦",
+      "fire_count": 2,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.29808776699996997
+    },
+    {
+      "group": "training",
+      "id": "A22",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_133529_ryr9ccce/images/00010_20261120_133818_532074.png",
+      "sha256": "7072ecf95d6a053c37904625ba87f24faca5809002d8d414d1a9de627431d4da",
+      "truth": "天悦大厦",
+      "fire_truth": 2,
+      "old": {
+        "name": "天悦大厦",
+        "candidate": "天悦大厦",
+        "score": 0.9999983310699463,
+        "margin": 0.9999972367263581
+      },
+      "new": {
+        "candidate": "天悦大厦",
+        "score": 0.9999991655349731,
+        "margin": 0.9999987096904874,
+        "crop_checks": [
+          {
+            "candidate": "天悦大厦",
+            "score": 0.9964399933815002
+          },
+          {
+            "candidate": "天悦大厦",
+            "score": 0.9996739625930786
+          }
+        ],
+        "crop_agreement": true,
+        "name": "天悦大厦"
+      },
+      "old_output": "天悦大厦",
+      "new_output": "天悦大厦",
+      "fire_count": 2,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.3024127649998718
+    },
+    {
+      "group": "training",
+      "id": "A23",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_133529_ryr9ccce/images/00011_20261120_133826_694693.png",
+      "sha256": "29a8ada6650be22141e2820afab613c0dad90adb7324b2aaf78464636fd81f5e",
+      "truth": "天悦大厦",
+      "fire_truth": 2,
+      "old": {
+        "name": "天悦大厦",
+        "candidate": "天悦大厦",
+        "score": 0.999954104423523,
+        "margin": 0.9999201641730906
+      },
+      "new": {
+        "candidate": "天悦大厦",
+        "score": 0.9999871253967285,
+        "margin": 0.9999746536313978,
+        "crop_checks": [
+          {
+            "candidate": "天悦大厦",
+            "score": 0.9999464750289917
+          },
+          {
+            "candidate": "天悦大厦",
+            "score": 0.9999982118606567
+          }
+        ],
+        "crop_agreement": true,
+        "name": "天悦大厦"
+      },
+      "old_output": "天悦大厦",
+      "new_output": "天悦大厦",
+      "fire_count": 2,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.30317008300016823
+    },
+    {
+      "group": "training",
+      "id": "A24",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_133529_ryr9ccce/images/00012_20261120_133840_771921.png",
+      "sha256": "65f93a89c708fc973e2b9ba16d0e5cf5aed25251a57b655df11694e683887379",
+      "truth": "瑞丰大厦",
+      "fire_truth": 2,
+      "old": {
+        "name": "瑞丰大厦",
+        "candidate": "瑞丰大厦",
+        "score": 0.999991774559021,
+        "margin": 0.9999858456249058
+      },
+      "new": {
+        "candidate": "瑞丰大厦",
+        "score": 0.9999997615814209,
+        "margin": 0.9999996409735843,
+        "crop_checks": [
+          {
+            "candidate": "瑞丰大厦",
+            "score": 0.9999980926513672
+          },
+          {
+            "candidate": "瑞丰大厦",
+            "score": 0.9999996423721313
+          }
+        ],
+        "crop_agreement": true,
+        "name": "瑞丰大厦"
+      },
+      "old_output": "瑞丰大厦",
+      "new_output": "瑞丰大厦",
+      "fire_count": 2,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.29965337799990266
+    },
+    {
+      "group": "training",
+      "id": "A25",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_133529_ryr9ccce/images/00013_20261120_133848_645792.png",
+      "sha256": "e3f2987878eaafa097cf354621462b3400ef4809beb78d9577b22f2747f893cd",
+      "truth": "瑞丰大厦",
+      "fire_truth": 2,
+      "old": {
+        "name": "瑞丰大厦",
+        "candidate": "瑞丰大厦",
+        "score": 0.9999986886978149,
+        "margin": 0.9999975995752948
+      },
+      "new": {
+        "candidate": "瑞丰大厦",
+        "score": 0.9999997615814209,
+        "margin": 0.9999995131804837,
+        "crop_checks": [
+          {
+            "candidate": "瑞丰大厦",
+            "score": 0.9999977350234985
+          },
+          {
+            "candidate": "瑞丰大厦",
+            "score": 0.9999997615814209
+          }
+        ],
+        "crop_agreement": true,
+        "name": "瑞丰大厦"
+      },
+      "old_output": "瑞丰大厦",
+      "new_output": "瑞丰大厦",
+      "fire_count": 2,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.2956328750001376
+    },
+    {
+      "group": "training",
+      "id": "A26",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_133529_ryr9ccce/images/00014_20261120_133858_089779.png",
+      "sha256": "64d0b170809820624f9747d74b2e130530e28885e10cfdee0ed19085b3d61875",
+      "truth": "瑞丰大厦",
+      "fire_truth": 2,
+      "old": {
+        "name": "瑞丰大厦",
+        "candidate": "瑞丰大厦",
+        "score": 0.9999182224273682,
+        "margin": 0.9998373515481944
+      },
+      "new": {
+        "candidate": "瑞丰大厦",
+        "score": 0.9999936819076538,
+        "margin": 0.9999894774991844,
+        "crop_checks": [
+          {
+            "candidate": "瑞丰大厦",
+            "score": 0.9999682903289795
+          },
+          {
+            "candidate": "瑞丰大厦",
+            "score": 0.9999992847442627
+          }
+        ],
+        "crop_agreement": true,
+        "name": "瑞丰大厦"
+      },
+      "old_output": "瑞丰大厦",
+      "new_output": "瑞丰大厦",
+      "fire_count": 2,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.29062457999998514
+    },
+    {
+      "group": "training",
+      "id": "A27",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_133529_ryr9ccce/images/00015_20261120_133915_488987.png",
+      "sha256": "29e95e96d985476e5c2353ac36258fc1b8585b167e6249f03ca1ddce82eae84b",
+      "truth": "金茂大厦",
+      "fire_truth": 2,
+      "old": {
+        "name": "金茂大厦",
+        "candidate": "金茂大厦",
+        "score": 0.9999995231628418,
+        "margin": 0.9999992943501042
+      },
+      "new": {
+        "candidate": "金茂大厦",
+        "score": 1.0,
+        "margin": 0.9999999563686011,
+        "crop_checks": [
+          {
+            "candidate": "金茂大厦",
+            "score": 0.9999998807907104
+          },
+          {
+            "candidate": "金茂大厦",
+            "score": 1.0
+          }
+        ],
+        "crop_agreement": true,
+        "name": "金茂大厦"
+      },
+      "old_output": "金茂大厦",
+      "new_output": "金茂大厦",
+      "fire_count": 2,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.29191543199999614
+    },
+    {
+      "group": "training",
+      "id": "A28",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_133529_ryr9ccce/images/00016_20261120_133918_647030.png",
+      "sha256": "b389ae3b70017af467b16408fafa335d65d7e48605cad4d243ae49c1a41e023e",
+      "truth": "金茂大厦",
+      "fire_truth": 2,
+      "old": {
+        "name": "金茂大厦",
+        "candidate": "金茂大厦",
+        "score": 0.9999998807907104,
+        "margin": 0.9999997509087706
+      },
+      "new": {
+        "candidate": "金茂大厦",
+        "score": 0.9999998807907104,
+        "margin": 0.999999817894242,
+        "crop_checks": [
+          {
+            "candidate": "金茂大厦",
+            "score": 0.9999998807907104
+          },
+          {
+            "candidate": "金茂大厦",
+            "score": 0.9999985694885254
+          }
+        ],
+        "crop_agreement": true,
+        "name": "金茂大厦"
+      },
+      "old_output": "金茂大厦",
+      "new_output": "金茂大厦",
+      "fire_count": 2,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.2995105610000337
+    },
+    {
+      "group": "training",
+      "id": "A29",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_133529_ryr9ccce/images/00017_20261120_133925_179674.png",
+      "sha256": "6d1574a846885b9049fa20dc3ee99f3d14b9177dcfa8b628fbe268b63be39901",
+      "truth": "金茂大厦",
+      "fire_truth": 2,
+      "old": {
+        "name": "金茂大厦",
+        "candidate": "金茂大厦",
+        "score": 0.9999386072158813,
+        "margin": 0.9998849303519819
+      },
+      "new": {
+        "candidate": "金茂大厦",
+        "score": 0.9999669790267944,
+        "margin": 0.9999360059882747,
+        "crop_checks": [
+          {
+            "candidate": "金茂大厦",
+            "score": 0.9999997615814209
+          },
+          {
+            "candidate": "金茂大厦",
+            "score": 0.9999991655349731
+          }
+        ],
+        "crop_agreement": true,
+        "name": "金茂大厦"
+      },
+      "old_output": "金茂大厦",
+      "new_output": "金茂大厦",
+      "fire_count": 2,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.3009182549999423
+    },
+    {
+      "group": "training",
+      "id": "B01",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00001_20261120_124339_684818.png",
+      "sha256": "06f3ddb7d135a12a4090d99402d102448e08bcfb1b6d58bbaf9a11b375d099da",
+      "truth": "宏远大厦",
+      "fire_truth": 0,
+      "old": {
+        "name": "宏远大厦",
+        "candidate": "宏远大厦",
+        "score": 0.9999889135360718,
+        "margin": 0.999979498196808
+      },
+      "new": {
+        "candidate": "宏远大厦",
+        "score": 0.9999984502792358,
+        "margin": 0.9999974072375153,
+        "crop_checks": [
+          {
+            "candidate": "宏远大厦",
+            "score": 0.9999994039535522
+          },
+          {
+            "candidate": "宏远大厦",
+            "score": 0.9999945163726807
+          }
+        ],
+        "crop_agreement": true,
+        "name": "宏远大厦"
+      },
+      "old_output": "宏远大厦",
+      "new_output": "宏远大厦",
+      "fire_count": 0,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.30165741800010437
+    },
+    {
+      "group": "training",
+      "id": "B02",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00002_20261120_124348_623455.png",
+      "sha256": "c22bf87f3dc10890a4cba4d0c632789c363a84154f465c4e28664c89e918eb88",
+      "truth": "宏远大厦",
+      "fire_truth": 1,
+      "old": {
+        "name": "宏远大厦",
+        "candidate": "宏远大厦",
+        "score": 0.9999775886535645,
+        "margin": 0.999956774079692
+      },
+      "new": {
+        "candidate": "宏远大厦",
+        "score": 0.9999971389770508,
+        "margin": 0.9999947072747091,
+        "crop_checks": [
+          {
+            "candidate": "宏远大厦",
+            "score": 0.9999055862426758
+          },
+          {
+            "candidate": "宏远大厦",
+            "score": 0.9999994039535522
+          }
+        ],
+        "crop_agreement": true,
+        "name": "宏远大厦"
+      },
+      "old_output": "宏远大厦",
+      "new_output": "宏远大厦",
+      "fire_count": 1,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.2932441650000328
+    },
+    {
+      "group": "training",
+      "id": "B03",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00003_20261120_124356_734877.png",
+      "sha256": "6df6d2ad5b43ad91768952919845fbbfc9b8405ab0552ba348597113cefb69bd",
+      "truth": "宏远大厦",
+      "fire_truth": 1,
+      "old": {
+        "name": "宏远大厦",
+        "candidate": "宏远大厦",
+        "score": 0.9999943971633911,
+        "margin": 0.9999899389035818
+      },
+      "new": {
+        "candidate": "宏远大厦",
+        "score": 0.9999992847442627,
+        "margin": 0.9999986753365988,
+        "crop_checks": [
+          {
+            "candidate": "宏远大厦",
+            "score": 0.9999994039535522
+          },
+          {
+            "candidate": "宏远大厦",
+            "score": 0.9999995231628418
+          }
+        ],
+        "crop_agreement": true,
+        "name": "宏远大厦"
+      },
+      "old_output": "宏远大厦",
+      "new_output": "宏远大厦",
+      "fire_count": 1,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.29257157299980463
+    },
+    {
+      "group": "training",
+      "id": "B04",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00004_20261120_124414_466847.png",
+      "sha256": "180bad13c3f62d8ef7e1cba65595f412e31ca505405ea53ef0c8d116692d86a5",
+      "truth": "宏远大厦",
+      "fire_truth": 1,
+      "old": {
+        "name": "宏远大厦",
+        "candidate": "宏远大厦",
+        "score": 0.9999983310699463,
+        "margin": 0.9999971005502175
+      },
+      "new": {
+        "candidate": "宏远大厦",
+        "score": 0.9999998807907104,
+        "margin": 0.9999998018201666,
+        "crop_checks": [
+          {
+            "candidate": "宏远大厦",
+            "score": 0.9999978542327881
+          },
+          {
+            "candidate": "宏远大厦",
+            "score": 0.9999760389328003
+          }
+        ],
+        "crop_agreement": true,
+        "name": "宏远大厦"
+      },
+      "old_output": "宏远大厦",
+      "new_output": "宏远大厦",
+      "fire_count": 1,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.29646832399998857
+    },
+    {
+      "group": "training",
+      "id": "B05",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00005_20261120_124452_741009.png",
+      "sha256": "1081370c00122cf45e4697f875b3d689e48f9433c41db3529edc6e360948b66d",
+      "truth": "宏远大厦",
+      "fire_truth": 1,
+      "old": {
+        "name": "宏远大厦",
+        "candidate": "宏远大厦",
+        "score": 0.9999957084655762,
+        "margin": 0.9999930483513708
+      },
+      "new": {
+        "candidate": "宏远大厦",
+        "score": 0.9999985694885254,
+        "margin": 0.9999978514580334,
+        "crop_checks": [
+          {
+            "candidate": "宏远大厦",
+            "score": 0.9999984502792358
+          },
+          {
+            "candidate": "宏远大厦",
+            "score": 1.0
+          }
+        ],
+        "crop_agreement": true,
+        "name": "宏远大厦"
+      },
+      "old_output": "宏远大厦",
+      "new_output": "宏远大厦",
+      "fire_count": 1,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.29467264499999146
+    },
+    {
+      "group": "training",
+      "id": "B06",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00006_20261120_124517_909328.png",
+      "sha256": "e85028732650d30aa274e68a3fd8413f01516c3bdd793e9d25c410980486a738",
+      "truth": "锦程大厦",
+      "fire_truth": 2,
+      "old": {
+        "name": "锦程大厦",
+        "candidate": "锦程大厦",
+        "score": 0.999998927116394,
+        "margin": 0.9999981113839453
+      },
+      "new": {
+        "candidate": "锦程大厦",
+        "score": 0.9999998807907104,
+        "margin": 0.9999998331594995,
+        "crop_checks": [
+          {
+            "candidate": "锦程大厦",
+            "score": 0.9999994039535522
+          },
+          {
+            "candidate": "锦程大厦",
+            "score": 0.9999997615814209
+          }
+        ],
+        "crop_agreement": true,
+        "name": "锦程大厦"
+      },
+      "old_output": "锦程大厦",
+      "new_output": "锦程大厦",
+      "fire_count": 2,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.30368854399989686
+    },
+    {
+      "group": "training",
+      "id": "B07",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00007_20261120_124531_038267.png",
+      "sha256": "dc470c4dbcd92ded311af01d99b9c789f984a6de8047ed367434eabbdeba6b14",
+      "truth": "锦程大厦",
+      "fire_truth": 2,
+      "old": {
+        "name": "锦程大厦",
+        "candidate": "锦程大厦",
+        "score": 0.9999916553497314,
+        "margin": 0.99998393930764
+      },
+      "new": {
+        "candidate": "锦程大厦",
+        "score": 0.9999977350234985,
+        "margin": 0.9999958728069487,
+        "crop_checks": [
+          {
+            "candidate": "锦程大厦",
+            "score": 0.9999872446060181
+          },
+          {
+            "candidate": "锦程大厦",
+            "score": 0.9999364614486694
+          }
+        ],
+        "crop_agreement": true,
+        "name": "锦程大厦"
+      },
+      "old_output": "锦程大厦",
+      "new_output": "锦程大厦",
+      "fire_count": 2,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.3122287820001475
+    },
+    {
+      "group": "training",
+      "id": "B08",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00008_20261120_124708_177905.png",
+      "sha256": "9dbd1b043a68a12fd2f610629070968bd26c6a04d8cee6bf5a07512538acc6b9",
+      "truth": "启明大厦",
+      "fire_truth": 2,
+      "old": {
+        "name": "启明大厦",
+        "candidate": "启明大厦",
+        "score": 0.9999998807907104,
+        "margin": 0.9999997895849688
+      },
+      "new": {
+        "candidate": "启明大厦",
+        "score": 1.0,
+        "margin": 0.9999999922835734,
+        "crop_checks": [
+          {
+            "candidate": "启明大厦",
+            "score": 1.0
+          },
+          {
+            "candidate": "启明大厦",
+            "score": 1.0
+          }
+        ],
+        "crop_agreement": true,
+        "name": "启明大厦"
+      },
+      "old_output": "启明大厦",
+      "new_output": "启明大厦",
+      "fire_count": 2,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.30121688200006247
+    },
+    {
+      "group": "training",
+      "id": "B09",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00009_20261120_124717_097907.png",
+      "sha256": "9ce256d0f4e4102368fb9b9576e43e44779d39cf9d729ef483983d441335ac4e",
+      "truth": "启明大厦",
+      "fire_truth": 0,
+      "old": {
+        "name": "启明大厦",
+        "candidate": "启明大厦",
+        "score": 0.9999686479568481,
+        "margin": 0.9999517106407438
+      },
+      "new": {
+        "candidate": "启明大厦",
+        "score": 0.9999967813491821,
+        "margin": 0.9999951063616663,
+        "crop_checks": [
+          {
+            "candidate": "启明大厦",
+            "score": 0.9998511075973511
+          },
+          {
+            "candidate": "启明大厦",
+            "score": 0.999692440032959
+          }
+        ],
+        "crop_agreement": true,
+        "name": "启明大厦"
+      },
+      "old_output": "启明大厦",
+      "new_output": "启明大厦",
+      "fire_count": 0,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.2855796379999447
+    },
+    {
+      "group": "training",
+      "id": "B10",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00010_20261120_124732_750666.png",
+      "sha256": "9643413fe6613cbf55fbfba07fe47b2037b7fd5dfb3fbdb55696b10b66f6c08d",
+      "truth": "启明大厦",
+      "fire_truth": 0,
+      "old": {
+        "name": "启明大厦",
+        "candidate": "启明大厦",
+        "score": 0.999982476234436,
+        "margin": 0.999965128603435
+      },
+      "new": {
+        "candidate": "启明大厦",
+        "score": 0.9999988079071045,
+        "margin": 0.9999976636903511,
+        "crop_checks": [
+          {
+            "candidate": "启明大厦",
+            "score": 0.9999903440475464
+          },
+          {
+            "candidate": "启明大厦",
+            "score": 1.0
+          }
+        ],
+        "crop_agreement": true,
+        "name": "启明大厦"
+      },
+      "old_output": "启明大厦",
+      "new_output": "启明大厦",
+      "fire_count": 0,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.2898545880000256
+    },
+    {
+      "group": "training",
+      "id": "B11",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00011_20261120_124801_136291.png",
+      "sha256": "f8a6744cb1e9f5ed0bce175556f317ea45b8fba6b66b0f6ff4eb8905a3969c8f",
+      "truth": "华鑫大厦",
+      "fire_truth": 1,
+      "old": {
+        "name": "华鑫大厦",
+        "candidate": "华鑫大厦",
+        "score": 0.9999998807907104,
+        "margin": 0.9999997984412659
+      },
+      "new": {
+        "candidate": "华鑫大厦",
+        "score": 1.0,
+        "margin": 0.9999999742896879,
+        "crop_checks": [
+          {
+            "candidate": "华鑫大厦",
+            "score": 0.9999996423721313
+          },
+          {
+            "candidate": "华鑫大厦",
+            "score": 0.9999998807907104
+          }
+        ],
+        "crop_agreement": true,
+        "name": "华鑫大厦"
+      },
+      "old_output": "华鑫大厦",
+      "new_output": "华鑫大厦",
+      "fire_count": 1,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.29547367599980134
+    },
+    {
+      "group": "training",
+      "id": "B12",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00012_20261120_124812_734337.png",
+      "sha256": "3dfee6225e230a4ed285b92898a122a529cedbb127bdf729f3406aaa3ec54f2f",
+      "truth": "华鑫大厦",
+      "fire_truth": 1,
+      "old": {
+        "name": "华鑫大厦",
+        "candidate": "华鑫大厦",
+        "score": 0.999998927116394,
+        "margin": 0.9999982655824624
+      },
+      "new": {
+        "candidate": "华鑫大厦",
+        "score": 0.9999995231628418,
+        "margin": 0.9999991622362927,
+        "crop_checks": [
+          {
+            "candidate": "华鑫大厦",
+            "score": 0.9999991655349731
+          },
+          {
+            "candidate": "华鑫大厦",
+            "score": 0.9999641180038452
+          }
+        ],
+        "crop_agreement": true,
+        "name": "华鑫大厦"
+      },
+      "old_output": "华鑫大厦",
+      "new_output": "华鑫大厦",
+      "fire_count": 1,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.2987615290001031
+    },
+    {
+      "group": "training",
+      "id": "B13",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00013_20261120_124827_421831.png",
+      "sha256": "74c6348722cfb437f72a29e57120b5fb25629eb631fcf781c0ff5448bb59b0c7",
+      "truth": "嘉和大厦",
+      "fire_truth": 1,
+      "old": {
+        "name": "嘉和大厦",
+        "candidate": "嘉和大厦",
+        "score": 0.9999984502792358,
+        "margin": 0.9999975719459258
+      },
+      "new": {
+        "candidate": "嘉和大厦",
+        "score": 0.9999991655349731,
+        "margin": 0.9999985985210742,
+        "crop_checks": [
+          {
+            "candidate": "嘉和大厦",
+            "score": 0.9999998807907104
+          },
+          {
+            "candidate": "嘉和大厦",
+            "score": 0.9999963045120239
+          }
+        ],
+        "crop_agreement": true,
+        "name": "嘉和大厦"
+      },
+      "old_output": "嘉和大厦",
+      "new_output": "嘉和大厦",
+      "fire_count": 1,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.2933179500000733
+    },
+    {
+      "group": "training",
+      "id": "B14",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00014_20261120_124845_047557.png",
+      "sha256": "aca821dd4d749bba6051c746c0376921dc19ce46d74610f35f6a265d76de9c70",
+      "truth": "嘉和大厦",
+      "fire_truth": 1,
+      "old": {
+        "name": "嘉和大厦",
+        "candidate": "嘉和大厦",
+        "score": 0.9999953508377075,
+        "margin": 0.9999914007294137
+      },
+      "new": {
+        "candidate": "嘉和大厦",
+        "score": 0.9999887943267822,
+        "margin": 0.999980663767019,
+        "crop_checks": [
+          {
+            "candidate": "嘉和大厦",
+            "score": 0.9998981952667236
+          },
+          {
+            "candidate": "嘉和大厦",
+            "score": 0.999993085861206
+          }
+        ],
+        "crop_agreement": true,
+        "name": "嘉和大厦"
+      },
+      "old_output": "嘉和大厦",
+      "new_output": "嘉和大厦",
+      "fire_count": 1,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.29680640199990194
+    },
+    {
+      "group": "training",
+      "id": "B15",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00015_20261120_124848_224432.png",
+      "sha256": "6e289b244f3b01c4543073d8bac71d252cc48ea7096c8b91c72c1615fbb5a8e2",
+      "truth": "嘉和大厦",
+      "fire_truth": 1,
+      "old": {
+        "name": "嘉和大厦",
+        "candidate": "嘉和大厦",
+        "score": 0.999996542930603,
+        "margin": 0.9999932156281375
+      },
+      "new": {
+        "candidate": "嘉和大厦",
+        "score": 0.9999971389770508,
+        "margin": 0.9999943823829653,
+        "crop_checks": [
+          {
+            "candidate": "嘉和大厦",
+            "score": 0.9999969005584717
+          },
+          {
+            "candidate": "嘉和大厦",
+            "score": 0.9999954700469971
+          }
+        ],
+        "crop_agreement": true,
+        "name": "嘉和大厦"
+      },
+      "old_output": "嘉和大厦",
+      "new_output": "嘉和大厦",
+      "fire_count": 1,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.2956198990000303
+    },
+    {
+      "group": "training",
+      "id": "B16",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00016_20261120_124904_534009.png",
+      "sha256": "14a9f9edc651406c470e41062ce15c8e14169fc435524a9687462e01aace9d3b",
+      "truth": "鸿瑞大厦",
+      "fire_truth": 1,
+      "old": {
+        "name": "鸿瑞大厦",
+        "candidate": "鸿瑞大厦",
+        "score": 0.9999979734420776,
+        "margin": 0.9999964826523637
+      },
+      "new": {
+        "candidate": "鸿瑞大厦",
+        "score": 0.9999995231628418,
+        "margin": 0.9999992106716888,
+        "crop_checks": [
+          {
+            "candidate": "鸿瑞大厦",
+            "score": 0.9999988079071045
+          },
+          {
+            "candidate": "鸿瑞大厦",
+            "score": 0.9999985694885254
+          }
+        ],
+        "crop_agreement": true,
+        "name": "鸿瑞大厦"
+      },
+      "old_output": "鸿瑞大厦",
+      "new_output": "鸿瑞大厦",
+      "fire_count": 1,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.2873945700000604
+    },
+    {
+      "group": "training",
+      "id": "B17",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00017_20261120_124925_095812.png",
+      "sha256": "7099d70a86f4d2c958820903f27ad9d52e33a9ea5a4222d2dbb10fe89d8ccc1c",
+      "truth": "鸿瑞大厦",
+      "fire_truth": 2,
+      "old": {
+        "name": "鸿瑞大厦",
+        "candidate": "鸿瑞大厦",
+        "score": 0.9999986886978149,
+        "margin": 0.9999981504256539
+      },
+      "new": {
+        "candidate": "鸿瑞大厦",
+        "score": 0.9999995231628418,
+        "margin": 0.9999993230307638,
+        "crop_checks": [
+          {
+            "candidate": "鸿瑞大厦",
+            "score": 0.9999963045120239
+          },
+          {
+            "candidate": "鸿瑞大厦",
+            "score": 0.9999986886978149
+          }
+        ],
+        "crop_agreement": true,
+        "name": "鸿瑞大厦"
+      },
+      "old_output": "鸿瑞大厦",
+      "new_output": "鸿瑞大厦",
+      "fire_count": 2,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.29397769100000914
+    },
+    {
+      "group": "training",
+      "id": "B18",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00018_20261120_124947_750330.png",
+      "sha256": "d83a414c10cb7d8ef92394a94fe4916f2d3f4000cdba63663487b64ca5b09a87",
+      "truth": "锦华大厦",
+      "fire_truth": 2,
+      "old": {
+        "name": "锦华大厦",
+        "candidate": "锦华大厦",
+        "score": 0.9994305968284607,
+        "margin": 0.9990800739033148
+      },
+      "new": {
+        "candidate": "锦华大厦",
+        "score": 0.9995858073234558,
+        "margin": 0.9992891745932866,
+        "crop_checks": [
+          {
+            "candidate": "锦华大厦",
+            "score": 0.9984147548675537
+          },
+          {
+            "candidate": "锦华大厦",
+            "score": 0.9998505115509033
+          }
+        ],
+        "crop_agreement": true,
+        "name": "锦华大厦"
+      },
+      "old_output": "锦华大厦",
+      "new_output": "锦华大厦",
+      "fire_count": 2,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.29196921700008716
+    },
+    {
+      "group": "training",
+      "id": "B19",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00019_20261120_124954_916713.png",
+      "sha256": "24a37d67726623c4b2e40f0e3e74ed8cb412cb75b9f4e53151f1470a7f9b9693",
+      "truth": "锦华大厦",
+      "fire_truth": 2,
+      "old": {
+        "name": "锦华大厦",
+        "candidate": "锦华大厦",
+        "score": 0.9997493624687195,
+        "margin": 0.9995247160113649
+      },
+      "new": {
+        "candidate": "锦华大厦",
+        "score": 0.9999572038650513,
+        "margin": 0.9999235362083709,
+        "crop_checks": [
+          {
+            "candidate": "锦华大厦",
+            "score": 0.9999980926513672
+          },
+          {
+            "candidate": "锦华大厦",
+            "score": 0.9999895095825195
+          }
+        ],
+        "crop_agreement": true,
+        "name": "锦华大厦"
+      },
+      "old_output": "锦华大厦",
+      "new_output": "锦华大厦",
+      "fire_count": 2,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.2997721700000966
+    },
+    {
+      "group": "training",
+      "id": "B20",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00020_20261120_125028_640309.png",
+      "sha256": "fde0bf0290dd55b2bba10b98b21dc2a646ed67cfe38d6a2d33367bcaab55631f",
+      "truth": "锦华大厦",
+      "fire_truth": 2,
+      "old": {
+        "name": "锦华大厦",
+        "candidate": "锦华大厦",
+        "score": 0.9999929666519165,
+        "margin": 0.9999866215484872
+      },
+      "new": {
+        "candidate": "锦华大厦",
+        "score": 0.9999984502792358,
+        "margin": 0.9999969818438785,
+        "crop_checks": [
+          {
+            "candidate": "锦华大厦",
+            "score": 0.9999914169311523
+          },
+          {
+            "candidate": "锦华大厦",
+            "score": 0.9999819993972778
+          }
+        ],
+        "crop_agreement": true,
+        "name": "锦华大厦"
+      },
+      "old_output": "锦华大厦",
+      "new_output": "锦华大厦",
+      "fire_count": 2,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.2994014139999308
+    },
+    {
+      "group": "training",
+      "id": "B21",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00021_20261120_125041_059035.png",
+      "sha256": "2d63a2d2e430b51498b93c601327a274667587cf82f7fa4fb267ece9ccee767f",
+      "truth": "锦华大厦",
+      "fire_truth": 2,
+      "old": {
+        "name": "锦华大厦",
+        "candidate": "锦华大厦",
+        "score": 0.999968409538269,
+        "margin": 0.9999426669255627
+      },
+      "new": {
+        "candidate": "锦华大厦",
+        "score": 0.9999885559082031,
+        "margin": 0.999979964420163,
+        "crop_checks": [
+          {
+            "candidate": "锦华大厦",
+            "score": 0.9999042749404907
+          },
+          {
+            "candidate": "锦华大厦",
+            "score": 0.9999840259552002
+          }
+        ],
+        "crop_agreement": true,
+        "name": "锦华大厦"
+      },
+      "old_output": "锦华大厦",
+      "new_output": "锦华大厦",
+      "fire_count": 2,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.3063746819998414
+    },
+    {
+      "group": "training",
+      "id": "B22",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00022_20261120_125043_930736.png",
+      "sha256": "e5637b44d430a840a898d13bb61ea37e1fb02ec64ffe4f2cef866df7b2617701",
+      "truth": "锦华大厦",
+      "fire_truth": 2,
+      "old": {
+        "name": "锦华大厦",
+        "candidate": "锦华大厦",
+        "score": 0.9998428821563721,
+        "margin": 0.9997481910468196
+      },
+      "new": {
+        "candidate": "锦华大厦",
+        "score": 0.999879002571106,
+        "margin": 0.9998222538415575,
+        "crop_checks": [
+          {
+            "candidate": "锦华大厦",
+            "score": 0.9979822635650635
+          },
+          {
+            "candidate": "锦华大厦",
+            "score": 0.9989811778068542
+          }
+        ],
+        "crop_agreement": true,
+        "name": "锦华大厦"
+      },
+      "old_output": "锦华大厦",
+      "new_output": "锦华大厦",
+      "fire_count": 2,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.2910059270000147
+    },
+    {
+      "group": "training",
+      "id": "C01",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_125258_aylwau2f/images/00001_20261120_125359_253972.png",
+      "sha256": "c168d21afe954f85b51582503882817df91867b983140d7b11d3a30caedfb61d",
+      "truth": "云鼎大厦",
+      "fire_truth": 2,
+      "old": {
+        "name": "云鼎大厦",
+        "candidate": "云鼎大厦",
+        "score": 0.9996362924575806,
+        "margin": 0.9992958101793192
+      },
+      "new": {
+        "candidate": "云鼎大厦",
+        "score": 0.9993743300437927,
+        "margin": 0.9987585715134628,
+        "crop_checks": [
+          {
+            "candidate": "云鼎大厦",
+            "score": 0.9999936819076538
+          },
+          {
+            "candidate": "云鼎大厦",
+            "score": 0.9997599720954895
+          }
+        ],
+        "crop_agreement": true,
+        "name": "云鼎大厦"
+      },
+      "old_output": "云鼎大厦",
+      "new_output": "云鼎大厦",
+      "fire_count": 2,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.28307907499993235
+    },
+    {
+      "group": "training",
+      "id": "C02",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_125258_aylwau2f/images/00002_20261120_125419_618660.png",
+      "sha256": "068322b0a089faeef3a5ee30005928f0a7649d502f512c68c9c7ae6dd804702a",
+      "truth": "云鼎大厦",
+      "fire_truth": 2,
+      "old": {
+        "name": "云鼎大厦",
+        "candidate": "云鼎大厦",
+        "score": 0.999994158744812,
+        "margin": 0.9999893093759056
+      },
+      "new": {
+        "candidate": "云鼎大厦",
+        "score": 0.9999855756759644,
+        "margin": 0.9999751702762296,
+        "crop_checks": [
+          {
+            "candidate": "云鼎大厦",
+            "score": 0.9979131817817688
+          },
+          {
+            "candidate": "云鼎大厦",
+            "score": 0.9999865293502808
+          }
+        ],
+        "crop_agreement": true,
+        "name": "云鼎大厦"
+      },
+      "old_output": "云鼎大厦",
+      "new_output": "云鼎大厦",
+      "fire_count": 2,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.29244220900000073
+    },
+    {
+      "group": "training",
+      "id": "C03",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_125258_aylwau2f/images/00003_20261120_125421_779781.png",
+      "sha256": "8bed6a543346cd5d148ef7e8bbdc95702840576c7fc399e3fc09e81c7af5071f",
+      "truth": "云鼎大厦",
+      "fire_truth": 2,
+      "old": {
+        "name": "云鼎大厦",
+        "candidate": "云鼎大厦",
+        "score": 0.9999974966049194,
+        "margin": 0.9999954729260025
+      },
+      "new": {
+        "candidate": "云鼎大厦",
+        "score": 0.9999920129776001,
+        "margin": 0.9999853732838346,
+        "crop_checks": [
+          {
+            "candidate": "云鼎大厦",
+            "score": 0.9979370832443237
+          },
+          {
+            "candidate": "云鼎大厦",
+            "score": 0.9998637437820435
+          }
+        ],
+        "crop_agreement": true,
+        "name": "云鼎大厦"
+      },
+      "old_output": "云鼎大厦",
+      "new_output": "云鼎大厦",
+      "fire_count": 2,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.2969738000001598
+    },
+    {
+      "group": "training",
+      "id": "C04",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_125258_aylwau2f/images/00004_20261120_125422_281219.png",
+      "sha256": "7515086473e8cceae5bf8d92516da85ba1be97c79f0ee29823392bb54f5b788b",
+      "truth": "云鼎大厦",
+      "fire_truth": 2,
+      "old": {
+        "name": "云鼎大厦",
+        "candidate": "云鼎大厦",
+        "score": 0.9999969005584717,
+        "margin": 0.9999950276554728
+      },
+      "new": {
+        "candidate": "云鼎大厦",
+        "score": 0.9999799728393555,
+        "margin": 0.9999613425225107,
+        "crop_checks": [
+          {
+            "candidate": "云鼎大厦",
+            "score": 0.9999622106552124
+          },
+          {
+            "candidate": "云鼎大厦",
+            "score": 0.9999996423721313
+          }
+        ],
+        "crop_agreement": true,
+        "name": "云鼎大厦"
+      },
+      "old_output": "云鼎大厦",
+      "new_output": "云鼎大厦",
+      "fire_count": 2,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.298786808000159
+    },
+    {
+      "group": "training",
+      "id": "C05",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00001_20261120_130240_347155.png",
+      "sha256": "62ef04403de520823bf097e6a33a10ce8af2dd5ba6083e092a83cdb0d3a4caf5",
+      "truth": "瑞景大厦",
+      "fire_truth": 1,
+      "old": {
+        "name": "瑞景大厦",
+        "candidate": "瑞景大厦",
+        "score": 0.9634257555007935,
+        "margin": 0.947963573038578
+      },
+      "new": {
+        "candidate": "瑞景大厦",
+        "score": 0.9809888005256653,
+        "margin": 0.9726314535364509,
+        "crop_checks": [
+          {
+            "candidate": "瑞景大厦",
+            "score": 0.8082497119903564
+          },
+          {
+            "candidate": "瑞景大厦",
+            "score": 0.9988077878952026
+          }
+        ],
+        "crop_agreement": true,
+        "name": "瑞景大厦"
+      },
+      "old_output": "瑞景大厦",
+      "new_output": "瑞景大厦",
+      "fire_count": 1,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.30434190500000113
+    },
+    {
+      "group": "training",
+      "id": "C06",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00002_20261120_130259_569450.png",
+      "sha256": "a3b8b57d70fa0da3b521e2eaa1d1d35e6e1454816c619ea58a7d957972cf99c5",
+      "truth": "宏泰大厦",
+      "fire_truth": 1,
+      "old": {
+        "name": "宏泰大厦",
+        "candidate": "宏泰大厦",
+        "score": 0.9951679706573486,
+        "margin": 0.9904661104083061
+      },
+      "new": {
+        "candidate": "宏泰大厦",
+        "score": 0.9995906949043274,
+        "margin": 0.9991922674234957,
+        "crop_checks": [
+          {
+            "candidate": "宏泰大厦",
+            "score": 0.9979019165039062
+          },
+          {
+            "candidate": "宏泰大厦",
+            "score": 0.9999998807907104
+          }
+        ],
+        "crop_agreement": true,
+        "name": "宏泰大厦"
+      },
+      "old_output": "宏泰大厦",
+      "new_output": "宏泰大厦",
+      "fire_count": 1,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.2918173929999739
+    },
+    {
+      "group": "training",
+      "id": "C07",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00003_20261120_130301_476529.png",
+      "sha256": "c7c3f06ac7c4396ddaba85e4ea2f364c3a37f36bee7c46a75bf8ca3ca7a91be2",
+      "truth": "宏泰大厦",
+      "fire_truth": 1,
+      "old": {
+        "name": "宏泰大厦",
+        "candidate": "宏泰大厦",
+        "score": 0.9999886751174927,
+        "margin": 0.9999866177074637
+      },
+      "new": {
+        "candidate": "宏泰大厦",
+        "score": 0.999998927116394,
+        "margin": 0.9999983342801215,
+        "crop_checks": [
+          {
+            "candidate": "宏泰大厦",
+            "score": 0.9999731779098511
+          },
+          {
+            "candidate": "宏泰大厦",
+            "score": 0.9999998807907104
+          }
+        ],
+        "crop_agreement": true,
+        "name": "宏泰大厦"
+      },
+      "old_output": "宏泰大厦",
+      "new_output": "宏泰大厦",
+      "fire_count": 1,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.2874425039999551
+    },
+    {
+      "group": "training",
+      "id": "C08",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00004_20261120_130308_903233.png",
+      "sha256": "a40b0cb2fa21e3f973f58a073f3d4f84404a376003602ad947a7ca6f2e68588e",
+      "truth": "宏泰大厦",
+      "fire_truth": 1,
+      "old": {
+        "name": "宏泰大厦",
+        "candidate": "宏泰大厦",
+        "score": 0.999498724937439,
+        "margin": 0.9990139915316831
+      },
+      "new": {
+        "candidate": "宏泰大厦",
+        "score": 0.9999942779541016,
+        "margin": 0.9999904321789472,
+        "crop_checks": [
+          {
+            "candidate": "宏泰大厦",
+            "score": 0.9999288320541382
+          },
+          {
+            "candidate": "宏泰大厦",
+            "score": 0.9999994039535522
+          }
+        ],
+        "crop_agreement": true,
+        "name": "宏泰大厦"
+      },
+      "old_output": "宏泰大厦",
+      "new_output": "宏泰大厦",
+      "fire_count": 1,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.28426887499995246
+    },
+    {
+      "group": "training",
+      "id": "C09",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00005_20261120_130345_829116.png",
+      "sha256": "690677b7db027f2d28306a4a7715291f79a1ebb22bc6c0d7dd9a8b39db85bf88",
+      "truth": "锦绣大厦",
+      "fire_truth": 1,
+      "old": {
+        "name": "锦绣大厦",
+        "candidate": "锦绣大厦",
+        "score": 0.9998775720596313,
+        "margin": 0.9997563931174227
+      },
+      "new": {
+        "candidate": "锦绣大厦",
+        "score": 0.9999878406524658,
+        "margin": 0.9999760652699479,
+        "crop_checks": [
+          {
+            "candidate": "锦绣大厦",
+            "score": 0.9999759197235107
+          },
+          {
+            "candidate": "锦绣大厦",
+            "score": 0.99982088804245
+          }
+        ],
+        "crop_agreement": true,
+        "name": "锦绣大厦"
+      },
+      "old_output": "锦绣大厦",
+      "new_output": "锦绣大厦",
+      "fire_count": 1,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.2827981160000945
+    },
+    {
+      "group": "training",
+      "id": "C10",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00006_20261120_130351_296123.png",
+      "sha256": "4bbfb56e9d67273fbb4096e867570ebf6674f526b005409bccd02e1a718c3c7c",
+      "truth": "锦绣大厦",
+      "fire_truth": 1,
+      "old": {
+        "name": "锦绣大厦",
+        "candidate": "锦绣大厦",
+        "score": 0.9970293045043945,
+        "margin": 0.9944029645994306
+      },
+      "new": {
+        "candidate": "锦绣大厦",
+        "score": 0.9993071556091309,
+        "margin": 0.9987116220872849,
+        "crop_checks": [
+          {
+            "candidate": "锦绣大厦",
+            "score": 0.9993292093276978
+          },
+          {
+            "candidate": "锦绣大厦",
+            "score": 0.9999583959579468
+          }
+        ],
+        "crop_agreement": true,
+        "name": "锦绣大厦"
+      },
+      "old_output": "锦绣大厦",
+      "new_output": "锦绣大厦",
+      "fire_count": 1,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.3036806140000863
+    },
+    {
+      "group": "training",
+      "id": "C11",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00007_20261120_130402_167491.png",
+      "sha256": "414693d8e9593c1389a3cb3dc030987a15340acffd33c0b1d90c748c0293ab9f",
+      "truth": "锦绣大厦",
+      "fire_truth": 1,
+      "old": {
+        "name": "锦绣大厦",
+        "candidate": "锦绣大厦",
+        "score": 0.9994418025016785,
+        "margin": 0.9988935748697259
+      },
+      "new": {
+        "candidate": "锦绣大厦",
+        "score": 0.9997625946998596,
+        "margin": 0.9995385029033059,
+        "crop_checks": [
+          {
+            "candidate": "锦绣大厦",
+            "score": 0.9999359846115112
+          },
+          {
+            "candidate": "锦绣大厦",
+            "score": 0.9999934434890747
+          }
+        ],
+        "crop_agreement": true,
+        "name": "锦绣大厦"
+      },
+      "old_output": "锦绣大厦",
+      "new_output": "锦绣大厦",
+      "fire_count": 1,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.312277727000037
+    },
+    {
+      "group": "training",
+      "id": "C12",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00008_20261120_130407_128582.png",
+      "sha256": "70e8a29449f3e0c2de20ebef10f142f0f4adc9153ee90a461260e4c66fd23143",
+      "truth": "锦绣大厦",
+      "fire_truth": 1,
+      "old": {
+        "name": "锦绣大厦",
+        "candidate": "锦绣大厦",
+        "score": 0.9999173879623413,
+        "margin": 0.9998362719852594
+      },
+      "new": {
+        "candidate": "锦绣大厦",
+        "score": 0.9999862909317017,
+        "margin": 0.9999739096929261,
+        "crop_checks": [
+          {
+            "candidate": "锦绣大厦",
+            "score": 0.9999967813491821
+          },
+          {
+            "candidate": "锦绣大厦",
+            "score": 0.9999945163726807
+          }
+        ],
+        "crop_agreement": true,
+        "name": "锦绣大厦"
+      },
+      "old_output": "锦绣大厦",
+      "new_output": "锦绣大厦",
+      "fire_count": 1,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.3001353239999389
+    },
+    {
+      "group": "training",
+      "id": "C13",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00009_20261120_130436_783886.png",
+      "sha256": "df5b5a6fbf4eecb4c67e04361201f248f1ed622af6c070ba87d773cbb64b3a51",
+      "truth": "金辉大厦",
+      "fire_truth": 1,
+      "old": {
+        "name": "金辉大厦",
+        "candidate": "金辉大厦",
+        "score": 0.9988365769386292,
+        "margin": 0.9976836106507108
+      },
+      "new": {
+        "candidate": "金辉大厦",
+        "score": 0.9998905658721924,
+        "margin": 0.999790032292367,
+        "crop_checks": [
+          {
+            "candidate": "金辉大厦",
+            "score": 0.9989280104637146
+          },
+          {
+            "candidate": "金辉大厦",
+            "score": 0.9999642372131348
+          }
+        ],
+        "crop_agreement": true,
+        "name": "金辉大厦"
+      },
+      "old_output": "金辉大厦",
+      "new_output": "金辉大厦",
+      "fire_count": 1,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.2868465389999528
+    },
+    {
+      "group": "training",
+      "id": "C14",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00010_20261120_130441_155417.png",
+      "sha256": "bdf81d2b8448e2bb3aca53dc6c71a1d4860fa21e99e219379098027382e501ab",
+      "truth": "金辉大厦",
+      "fire_truth": 1,
+      "old": {
+        "name": "金辉大厦",
+        "candidate": "金辉大厦",
+        "score": 0.999993085861206,
+        "margin": 0.9999903250134139
+      },
+      "new": {
+        "candidate": "金辉大厦",
+        "score": 0.9999983310699463,
+        "margin": 0.9999976491532152,
+        "crop_checks": [
+          {
+            "candidate": "金辉大厦",
+            "score": 0.9999996423721313
+          },
+          {
+            "candidate": "金辉大厦",
+            "score": 0.9999977350234985
+          }
+        ],
+        "crop_agreement": true,
+        "name": "金辉大厦"
+      },
+      "old_output": "金辉大厦",
+      "new_output": "金辉大厦",
+      "fire_count": 1,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.2833206529999188
+    },
+    {
+      "group": "training",
+      "id": "C15",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00011_20261120_130447_086221.png",
+      "sha256": "9bbe874f95779deb35f397a959b1258f83f66355c6febb3fbddb75f503e42a68",
+      "truth": "金辉大厦",
+      "fire_truth": 1,
+      "old": {
+        "name": "金辉大厦",
+        "candidate": "金辉大厦",
+        "score": 0.9994556307792664,
+        "margin": 0.9989271643571556
+      },
+      "new": {
+        "candidate": "金辉大厦",
+        "score": 0.999953031539917,
+        "margin": 0.9999104316921148,
+        "crop_checks": [
+          {
+            "candidate": "金辉大厦",
+            "score": 0.9999983310699463
+          },
+          {
+            "candidate": "金辉大厦",
+            "score": 0.9999940395355225
+          }
+        ],
+        "crop_agreement": true,
+        "name": "金辉大厦"
+      },
+      "old_output": "金辉大厦",
+      "new_output": "金辉大厦",
+      "fire_count": 1,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.289138161999972
+    },
+    {
+      "group": "training",
+      "id": "C16",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00012_20261120_130521_064146.png",
+      "sha256": "20d37bd9aa5af660ec60873865300ff536fbcca7496aacb8d95fda961c624789",
+      "truth": "华庭大厦",
+      "fire_truth": 2,
+      "old": {
+        "name": "华庭大厦",
+        "candidate": "华庭大厦",
+        "score": 0.9998574256896973,
+        "margin": 0.9997555493682739
+      },
+      "new": {
+        "candidate": "华庭大厦",
+        "score": 0.9989468455314636,
+        "margin": 0.997930335230194,
+        "crop_checks": [
+          {
+            "candidate": "华庭大厦",
+            "score": 0.9066419005393982
+          },
+          {
+            "candidate": "华庭大厦",
+            "score": 0.9848666787147522
+          }
+        ],
+        "crop_agreement": true,
+        "name": "华庭大厦"
+      },
+      "old_output": "华庭大厦",
+      "new_output": "华庭大厦",
+      "fire_count": 2,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.28698685199992724
+    },
+    {
+      "group": "training",
+      "id": "C17",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00013_20261120_130526_862445.png",
+      "sha256": "f8b4605bee802189ad1ef488b813117874418c2388939c0f89454a1dd9eba751",
+      "truth": "华庭大厦",
+      "fire_truth": 2,
+      "old": {
+        "name": "华庭大厦",
+        "candidate": "华庭大厦",
+        "score": 0.9999933242797852,
+        "margin": 0.99999169225066
+      },
+      "new": {
+        "candidate": "华庭大厦",
+        "score": 0.9999958276748657,
+        "margin": 0.9999940003305028,
+        "crop_checks": [
+          {
+            "candidate": "华庭大厦",
+            "score": 0.9999997615814209
+          },
+          {
+            "candidate": "华庭大厦",
+            "score": 0.9999943971633911
+          }
+        ],
+        "crop_agreement": true,
+        "name": "华庭大厦"
+      },
+      "old_output": "华庭大厦",
+      "new_output": "华庭大厦",
+      "fire_count": 2,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.2930505469998934
+    },
+    {
+      "group": "training",
+      "id": "C18",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00014_20261120_130527_757701.png",
+      "sha256": "5623735b7fce11321b4d490f67d0b9e3f54fdcb3e298bbd151007bedf31ce07e",
+      "truth": "华庭大厦",
+      "fire_truth": 2,
+      "old": {
+        "name": "华庭大厦",
+        "candidate": "华庭大厦",
+        "score": 0.9999951124191284,
+        "margin": 0.9999933927022084
+      },
+      "new": {
+        "candidate": "华庭大厦",
+        "score": 0.9999980926513672,
+        "margin": 0.9999973484891029,
+        "crop_checks": [
+          {
+            "candidate": "华庭大厦",
+            "score": 0.9999881982803345
+          },
+          {
+            "candidate": "华庭大厦",
+            "score": 0.9999555349349976
+          }
+        ],
+        "crop_agreement": true,
+        "name": "华庭大厦"
+      },
+      "old_output": "华庭大厦",
+      "new_output": "华庭大厦",
+      "fire_count": 2,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.29689542500000243
+    },
+    {
+      "group": "training",
+      "id": "C19",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00015_20261120_130550_739815.png",
+      "sha256": "8b306fb09de28e110a41fd24be3a3cb05863c53ea3130cece694d7172b00e4ca",
+      "truth": "云锦大厦",
+      "fire_truth": 2,
+      "old": {
+        "name": "云锦大厦",
+        "candidate": "云锦大厦",
+        "score": 0.9992877840995789,
+        "margin": 0.9986459463252686
+      },
+      "new": {
+        "candidate": "云锦大厦",
+        "score": 0.9998190999031067,
+        "margin": 0.99965381117363,
+        "crop_checks": [
+          {
+            "candidate": "云锦大厦",
+            "score": 0.9999556541442871
+          },
+          {
+            "candidate": "云锦大厦",
+            "score": 0.9998552799224854
+          }
+        ],
+        "crop_agreement": true,
+        "name": "云锦大厦"
+      },
+      "old_output": "云锦大厦",
+      "new_output": "云锦大厦",
+      "fire_count": 2,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.2960711959999571
+    },
+    {
+      "group": "training",
+      "id": "C20",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00016_20261120_130553_874900.png",
+      "sha256": "a13f9dd8d1ebd6186b5e1c32dcafa58ce1d8eb937508becc96c1189481dbcc38",
+      "truth": "云锦大厦",
+      "fire_truth": 2,
+      "old": {
+        "name": "云锦大厦",
+        "candidate": "云锦大厦",
+        "score": 0.9995771050453186,
+        "margin": 0.999174962984398
+      },
+      "new": {
+        "candidate": "云锦大厦",
+        "score": 0.9999203681945801,
+        "margin": 0.9998455263194046,
+        "crop_checks": [
+          {
+            "candidate": "云锦大厦",
+            "score": 0.9997677206993103
+          },
+          {
+            "candidate": "云锦大厦",
+            "score": 0.9972997307777405
+          }
+        ],
+        "crop_agreement": true,
+        "name": "云锦大厦"
+      },
+      "old_output": "云锦大厦",
+      "new_output": "云锦大厦",
+      "fire_count": 2,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.29007825099984075
+    },
+    {
+      "group": "training",
+      "id": "C21",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00017_20261120_130609_452335.png",
+      "sha256": "871a47d08d576284d5e8274dc0b96d2c870f3af89c754bfee988537a89a52edc",
+      "truth": "云锦大厦",
+      "fire_truth": 0,
+      "old": {
+        "name": "云锦大厦",
+        "candidate": "云锦大厦",
+        "score": 0.9551246762275696,
+        "margin": 0.9109256938099861
+      },
+      "new": {
+        "candidate": "云锦大厦",
+        "score": 0.9975544810295105,
+        "margin": 0.9953103035222739,
+        "crop_checks": [
+          {
+            "candidate": "云锦大厦",
+            "score": 0.9915944933891296
+          },
+          {
+            "candidate": "云锦大厦",
+            "score": 0.999639630317688
+          }
+        ],
+        "crop_agreement": true,
+        "name": "云锦大厦"
+      },
+      "old_output": "云锦大厦",
+      "new_output": "云锦大厦",
+      "fire_count": 0,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.2917861250000442
+    },
+    {
+      "group": "training",
+      "id": "C22",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00018_20261120_130611_717251.png",
+      "sha256": "c66afd9e5f6951bb4bfb97ebd89495f8b19d5dcd7974edd2e05f884ed1ab4bce",
+      "truth": "云锦大厦",
+      "fire_truth": 0,
+      "old": {
+        "name": "云锦大厦",
+        "candidate": "云锦大厦",
+        "score": 0.9998258948326111,
+        "margin": 0.9996682755008806
+      },
+      "new": {
+        "candidate": "云锦大厦",
+        "score": 0.9999167919158936,
+        "margin": 0.999840543307073,
+        "crop_checks": [
+          {
+            "candidate": "云锦大厦",
+            "score": 0.999659538269043
+          },
+          {
+            "candidate": "云锦大厦",
+            "score": 0.999738872051239
+          }
+        ],
+        "crop_agreement": true,
+        "name": "云锦大厦"
+      },
+      "old_output": "云锦大厦",
+      "new_output": "云锦大厦",
+      "fire_count": 0,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.29403262999994695
+    },
+    {
+      "group": "training",
+      "id": "C23",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00019_20261120_130615_653561.png",
+      "sha256": "6b044254dd4aa3ec96302c9e02b7e662473f7f0e59eac7a4a53bf1943cfca959",
+      "truth": "云锦大厦",
+      "fire_truth": 0,
+      "old": {
+        "name": "云锦大厦",
+        "candidate": "云锦大厦",
+        "score": 0.9996553659439087,
+        "margin": 0.9993443477724213
+      },
+      "new": {
+        "candidate": "云锦大厦",
+        "score": 0.9998792409896851,
+        "margin": 0.9997725082139368,
+        "crop_checks": [
+          {
+            "candidate": "云锦大厦",
+            "score": 0.9998087286949158
+          },
+          {
+            "candidate": "云锦大厦",
+            "score": 0.9998257756233215
+          }
+        ],
+        "crop_agreement": true,
+        "name": "云锦大厦"
+      },
+      "old_output": "云锦大厦",
+      "new_output": "云锦大厦",
+      "fire_count": 0,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.2996950429999288
+    },
+    {
+      "group": "training",
+      "id": "C24",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00020_20261120_130630_149331.png",
+      "sha256": "d33ccdb811d9027f47f3c74627bf35482d907999e5c67bc17dbb596c0f5aa94d",
+      "truth": "云锦大厦",
+      "fire_truth": 0,
+      "old": {
+        "name": "云锦大厦",
+        "candidate": "云锦大厦",
+        "score": 0.9999680519104004,
+        "margin": 0.999948264710838
+      },
+      "new": {
+        "candidate": "云锦大厦",
+        "score": 0.9999817609786987,
+        "margin": 0.999967992328493,
+        "crop_checks": [
+          {
+            "candidate": "云锦大厦",
+            "score": 0.9998177886009216
+          },
+          {
+            "candidate": "云锦大厦",
+            "score": 0.9866676330566406
+          }
+        ],
+        "crop_agreement": true,
+        "name": "云锦大厦"
+      },
+      "old_output": "云锦大厦",
+      "new_output": "云锦大厦",
+      "fire_count": 0,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.30408117399997536
+    },
+    {
+      "group": "training",
+      "id": "C25",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00021_20261120_130636_238665.png",
+      "sha256": "00b94cb9fcf14d94f609eed7d53a980a90eb237d3cf2d42af268aabc85e63ef0",
+      "truth": "云锦大厦",
+      "fire_truth": 0,
+      "old": {
+        "name": "云锦大厦",
+        "candidate": "云锦大厦",
+        "score": 0.9986975193023682,
+        "margin": 0.997799372416921
+      },
+      "new": {
+        "candidate": "云锦大厦",
+        "score": 0.9999839067459106,
+        "margin": 0.9999743113639852,
+        "crop_checks": [
+          {
+            "candidate": "云锦大厦",
+            "score": 0.9999374151229858
+          },
+          {
+            "candidate": "云锦大厦",
+            "score": 0.999992847442627
+          }
+        ],
+        "crop_agreement": true,
+        "name": "云锦大厦"
+      },
+      "old_output": "云锦大厦",
+      "new_output": "云锦大厦",
+      "fire_count": 0,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.3028517860000193
+    },
+    {
+      "group": "background",
+      "id": "negative_01",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/仪表全景/20261116_125949_31pctued/images/00001_20261116_130132_171584.png",
+      "sha256": "f743d9e8b3264533ec7ccd96c39b52c5a2091245cb172297f9cf3cc6d56d75c3",
+      "truth": null,
+      "fire_truth": null,
+      "old": {
+        "name": null,
+        "candidate": "天悦大厦",
+        "score": 0.42916837334632874,
+        "margin": 0.14126071333885193
+      },
+      "new": {
+        "candidate": "天悦大厦",
+        "score": 0.3759731352329254,
+        "margin": 0.10910269618034363,
+        "crop_checks": [
+          {
+            "candidate": "金茂大厦",
+            "score": 0.5159863233566284
+          },
+          {
+            "candidate": "金茂大厦",
+            "score": 0.32970142364501953
+          }
+        ],
+        "crop_agreement": false,
+        "name": null
+      },
+      "old_output": null,
+      "new_output": null,
+      "fire_count": 0,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.2931638780000867
+    },
+    {
+      "group": "background",
+      "id": "negative_02",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261116_151640_m7xqcgb1/images/00001_20261116_151754_366337.png",
+      "sha256": "f9ca9185ea80e1230b2446f45451a738898400a30ff5d856cb148a04164bb56b",
+      "truth": null,
+      "fire_truth": null,
+      "old": null,
+      "new": null,
+      "old_output": null,
+      "new_output": null,
+      "fire_count": 0,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.29214435000017147
+    },
+    {
+      "group": "background",
+      "id": "negative_03",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_153713_4p6vye4c/images/00001_20261116_154106_111851.png",
+      "sha256": "2edc7f97112bb4f2ad5813caedc31dcdc653569b46d7d0d8478b4648196f604b",
+      "truth": null,
+      "fire_truth": null,
+      "old": null,
+      "new": null,
+      "old_output": null,
+      "new_output": null,
+      "fire_count": 3,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.29022608100012803
+    },
+    {
+      "group": "background",
+      "id": "negative_04",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/07_车辆车牌/1号车位/20261118_134413_lg6a7o3_/images/00001_20261118_134415_911059.png",
+      "sha256": "1ca9d05b846c46bf095743cab3d6d3f316a14e4b9c80ba522d401407da54c38b",
+      "truth": null,
+      "fire_truth": null,
+      "old": null,
+      "new": null,
+      "old_output": null,
+      "new_output": null,
+      "fire_count": 1,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.2893372849998741
+    },
+    {
+      "group": "background",
+      "id": "negative_05",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/07_车辆车牌/1号车位/20261118_190117_vrzsozfd/images/00001_20261118_190127_020496.png",
+      "sha256": "c1281ee8ce80530372b77f2961e9cc67e7dbd407643cbaae2d88eb22ab6079bf",
+      "truth": null,
+      "fire_truth": null,
+      "old": null,
+      "new": null,
+      "old_output": null,
+      "new_output": null,
+      "fire_count": 0,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.29434354900013204
+    },
+    {
+      "group": "background",
+      "id": "negative_06",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/07_车辆车牌/1号车位/20261118_205351__qk2bf4s/images/00001_20261118_205357_691922.png",
+      "sha256": "b9f389f5de730d0befc6c7f456e9bd3be600a01f9d2431659c9c4b539670b406",
+      "truth": null,
+      "fire_truth": null,
+      "old": null,
+      "new": null,
+      "old_output": null,
+      "new_output": null,
+      "fire_count": 0,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.29826978599999165
+    },
+    {
+      "group": "background",
+      "id": "negative_07",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_194701__s9jac6t/images/00002_20261116_194732_724542.png",
+      "sha256": "2f6dd149dc3336d50c80f109e1d205a81598289b786557df0b0aee3edd9d5c73",
+      "truth": null,
+      "fire_truth": null,
+      "old": {
+        "name": "宏泰大厦",
+        "candidate": "宏泰大厦",
+        "score": 0.9930638670921326,
+        "margin": 0.9913734371075407
+      },
+      "new": {
+        "candidate": "宏泰大厦",
+        "score": 0.9942429661750793,
+        "margin": 0.9916222095489502,
+        "crop_checks": [
+          {
+            "candidate": "宏泰大厦",
+            "score": 0.9258787631988525
+          },
+          {
+            "candidate": "宏泰大厦",
+            "score": 0.9995256662368774
+          }
+        ],
+        "crop_agreement": true,
+        "name": "宏泰大厦"
+      },
+      "old_output": "宏泰大厦",
+      "new_output": "宏泰大厦",
+      "fire_count": 0,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.29303538800013484
+    },
+    {
+      "group": "background",
+      "id": "negative_08",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_200608_5kl5yzo0/images/00003_20261116_200645_101807.png",
+      "sha256": "a731f04579d582942273f19be465b5f2e70c731b912383043c4e9971e79b76f6",
+      "truth": null,
+      "fire_truth": null,
+      "old": null,
+      "new": null,
+      "old_output": null,
+      "new_output": null,
+      "fire_count": 0,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.29129040299994813
+    },
+    {
+      "group": "background",
+      "id": "negative_09",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/湿度表/20261116_131312_nr1r23xe/images/00004_20261116_131807_295348.png",
+      "sha256": "c1b29d8071c96686950a5dfb0b398e22f09fe72b8ea6f646f32adccb8b5e6fd4",
+      "truth": null,
+      "fire_truth": null,
+      "old": null,
+      "new": null,
+      "old_output": null,
+      "new_output": null,
+      "fire_count": 1,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.293558664000102
+    },
+    {
+      "group": "background",
+      "id": "negative_10",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/07_车辆车牌/1号车位/20261118_134413_lg6a7o3_/images/00004_20261118_134421_363410.png",
+      "sha256": "964cc55338bb33b541bda2ef945b582ebc6125e7b72a80f06fabbd69fb9d2c42",
+      "truth": null,
+      "fire_truth": null,
+      "old": null,
+      "new": null,
+      "old_output": null,
+      "new_output": null,
+      "fire_count": 0,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.29188779700007217
+    },
+    {
+      "group": "background",
+      "id": "negative_11",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/07_车辆车牌/1号车位/20261118_190117_vrzsozfd/images/00004_20261118_190141_084584.png",
+      "sha256": "d12cafe1a3e0150474423facf87f9b3b816b058089d151510af146a5f894c850",
+      "truth": null,
+      "fire_truth": null,
+      "old": null,
+      "new": null,
+      "old_output": null,
+      "new_output": null,
+      "fire_count": 0,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.29294525999989673
+    },
+    {
+      "group": "background",
+      "id": "negative_12",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261116_151640_m7xqcgb1/images/00006_20261116_151936_169958.png",
+      "sha256": "543a91f9a570d8599e4612d33a86f6de45dc0cc58915157ddba842da76d80a52",
+      "truth": null,
+      "fire_truth": null,
+      "old": {
+        "name": null,
+        "candidate": "云锦大厦",
+        "score": 0.6953603029251099,
+        "margin": 0.41616031527519226
+      },
+      "new": {
+        "candidate": "云锦大厦",
+        "score": 0.9960660338401794,
+        "margin": 0.9933109064586461,
+        "crop_checks": [
+          {
+            "candidate": "云锦大厦",
+            "score": 0.9908193945884705
+          },
+          {
+            "candidate": "云锦大厦",
+            "score": 0.9942165613174438
+          }
+        ],
+        "crop_agreement": true,
+        "name": "云锦大厦"
+      },
+      "old_output": null,
+      "new_output": "云锦大厦",
+      "fire_count": 0,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.30293350100009775
+    },
+    {
+      "group": "background",
+      "id": "negative_13",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_182747_p_dfptow/images/00006_20261116_183002_642106.png",
+      "sha256": "9e6a33ad2e38321cb70de023afb6ef4e9a276f7fc195d14c41eb9949acf24683",
+      "truth": null,
+      "fire_truth": null,
+      "old": null,
+      "new": null,
+      "old_output": null,
+      "new_output": null,
+      "fire_count": 2,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.3015546679998806
+    },
+    {
+      "group": "background",
+      "id": "negative_14",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_195705_2ifc8mt0/images/00006_20261116_195813_326288.png",
+      "sha256": "08c70df1afa6208b70fd00cc541fca965d5f758d0de04cb0d19abfdeaba28aaa",
+      "truth": null,
+      "fire_truth": null,
+      "old": null,
+      "new": null,
+      "old_output": null,
+      "new_output": null,
+      "fire_count": 1,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.2946925960000044
+    },
+    {
+      "group": "background",
+      "id": "negative_15",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/07_车辆车牌/1号车位/20261118_190117_vrzsozfd/images/00008_20261118_190156_148574.png",
+      "sha256": "1917c41ff6563241fc5d00160a18d42e592f8e4f20653359413ffd016c432236",
+      "truth": null,
+      "fire_truth": null,
+      "old": null,
+      "new": null,
+      "old_output": null,
+      "new_output": null,
+      "fire_count": 0,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.2842903010000555
+    },
+    {
+      "group": "background",
+      "id": "negative_16",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/电表/20261119_162714_r3hjjt13/images/00009_20261119_163200_061354.png",
+      "sha256": "8630cd33d8558d79bfd664ef211301f4a6712768c01ef486cc99249d1cf42e74",
+      "truth": null,
+      "fire_truth": null,
+      "old": null,
+      "new": null,
+      "old_output": null,
+      "new_output": null,
+      "fire_count": 0,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.29265018899991446
+    },
+    {
+      "group": "background",
+      "id": "negative_17",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_201116_sfpaywh1/images/00011_20261116_201240_011733.png",
+      "sha256": "baad440e825529cab686f459d7b457a8adbb9a3b60d2e8b4026127afc4c609ba",
+      "truth": null,
+      "fire_truth": null,
+      "old": null,
+      "new": null,
+      "old_output": null,
+      "new_output": null,
+      "fire_count": 1,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.2835761179999281
+    },
+    {
+      "group": "background",
+      "id": "negative_18",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/仪表全景/20261116_125949_31pctued/images/00012_20261116_130510_037044.png",
+      "sha256": "84f0c5f1a2c958bc2fc98891e7c10e8b4f51b41f70aee615437c61d91657efe4",
+      "truth": null,
+      "fire_truth": null,
+      "old": null,
+      "new": null,
+      "old_output": null,
+      "new_output": null,
+      "fire_count": 0,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.2907830990000093
+    },
+    {
+      "group": "background",
+      "id": "negative_19",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261116_151640_m7xqcgb1/images/00012_20261116_152018_156913.png",
+      "sha256": "45c4b1837e32a3a5bca6e69200258ff290f78a6600942ecaf17bf31aae711dbb",
+      "truth": null,
+      "fire_truth": null,
+      "old": null,
+      "new": null,
+      "old_output": null,
+      "new_output": null,
+      "fire_count": 0,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.2956373810000059
+    },
+    {
+      "group": "background",
+      "id": "negative_20",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/湿度表/20261116_131312_nr1r23xe/images/00015_20261116_132042_676106.png",
+      "sha256": "92e527acccae827e1e1c3a62c440339f81b56cd16be9fe51427c8433840bc4b1",
+      "truth": null,
+      "fire_truth": null,
+      "old": null,
+      "new": null,
+      "old_output": null,
+      "new_output": null,
+      "fire_count": 0,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.2965176799998517
+    },
+    {
+      "group": "background",
+      "id": "negative_21",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261116_151640_m7xqcgb1/images/00017_20261116_152102_787357.png",
+      "sha256": "1fec9d6f1e0a86040ebb5354e778e23dc87496576afe9bea81b1641104ef59fe",
+      "truth": null,
+      "fire_truth": null,
+      "old": null,
+      "new": null,
+      "old_output": null,
+      "new_output": null,
+      "fire_count": 0,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.2867076980001002
+    },
+    {
+      "group": "background",
+      "id": "negative_22",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/电表/20261119_162714_r3hjjt13/images/00020_20261119_163854_966860.png",
+      "sha256": "07a64dec3d3ebcd8ed6b878e2e62a826ecc8b7d930ff59c682fe815d531419fd",
+      "truth": null,
+      "fire_truth": null,
+      "old": {
+        "name": "嘉和大厦",
+        "candidate": "嘉和大厦",
+        "score": 0.9451159238815308,
+        "margin": 0.8988662399351597
+      },
+      "new": {
+        "candidate": "金茂大厦",
+        "score": 0.8586098551750183,
+        "margin": 0.7250827997922897,
+        "crop_checks": [
+          {
+            "candidate": "金茂大厦",
+            "score": 0.9669317007064819
+          },
+          {
+            "candidate": "嘉和大厦",
+            "score": 0.7254717350006104
+          }
+        ],
+        "crop_agreement": false,
+        "name": null
+      },
+      "old_output": "嘉和大厦",
+      "new_output": null,
+      "fire_count": 0,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.2885443420000229
+    },
+    {
+      "group": "background",
+      "id": "negative_23",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261116_151640_m7xqcgb1/images/00023_20261116_152136_228937.png",
+      "sha256": "bab036df5084d8fb597245a30f6f1b83ac8596aeaf83a5fbf4f9a5dae3e62cd5",
+      "truth": null,
+      "fire_truth": null,
+      "old": null,
+      "new": null,
+      "old_output": null,
+      "new_output": null,
+      "fire_count": 0,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.28822755700002745
+    },
+    {
+      "group": "background",
+      "id": "negative_24",
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/停车区/20261116_151640_m7xqcgb1/images/00028_20261116_152215_762438.png",
+      "sha256": "c3f444a4692aa5f0573cdf0b8b0ce2c0b983ddbb78b8434659878827581dbbab",
+      "truth": null,
+      "fire_truth": null,
+      "old": null,
+      "new": null,
+      "old_output": null,
+      "new_output": null,
+      "fire_count": 0,
+      "fire_detections_unchanged": true,
+      "elapsed_s": 0.2793628140000237
+    }
+  ]
+}

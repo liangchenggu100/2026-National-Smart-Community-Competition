@@ -1,0 +1,411 @@
+{
+  "scope": "synthetic_common_character_probe_only_not_field_accuracy",
+  "total": 12,
+  "accepted_correct": 9,
+  "wrong_accepted": 0,
+  "rejected": 3,
+  "rows": [
+    {
+      "image": "vision_training/checks/building_random_characters_20261128/basic_00.png",
+      "truth": "和平大厦",
+      "result": {
+        "candidate": "和平大厦",
+        "name": "和平大厦",
+        "score": 0.8287500000000001,
+        "margin": 1.0,
+        "ocr_votes": 2,
+        "margin_kind": "ocr_variant_vote_margin",
+        "variants": [
+          {
+            "text": "和平大厦",
+            "candidate": "和平大厦",
+            "score": 0.8825000000000001,
+            "psm": 7
+          },
+          {
+            "text": "和平大厦",
+            "candidate": "和平大厦",
+            "score": 0.775,
+            "psm": 13
+          }
+        ],
+        "method": "pretrained_chi_sim_unrestricted_prefix",
+        "format": "two_Han_characters_plus_observed_大厦",
+        "dictionary_name_matching": false,
+        "elapsed_s": 0.2905,
+        "pretrained_general_ocr": true
+      },
+      "exact": true
+    },
+    {
+      "image": "vision_training/checks/building_random_characters_20261128/basic_01.png",
+      "truth": "山水大厦",
+      "result": {
+        "candidate": "山水大厦",
+        "name": null,
+        "score": 0.7141666666666667,
+        "margin": 1.0,
+        "ocr_votes": 3,
+        "margin_kind": "ocr_variant_vote_margin",
+        "variants": [
+          {
+            "text": "山水大厦",
+            "candidate": "山水大厦",
+            "score": 0.9275,
+            "psm": 7
+          },
+          {
+            "text": "山水大厦",
+            "candidate": "山水大厦",
+            "score": 0.6075,
+            "psm": 13
+          },
+          {
+            "text": "山水大厦",
+            "candidate": "山水大厦",
+            "score": 0.6075,
+            "psm": 8
+          }
+        ],
+        "method": "pretrained_chi_sim_unrestricted_prefix",
+        "format": "two_Han_characters_plus_observed_大厦",
+        "dictionary_name_matching": false,
+        "elapsed_s": 0.4413,
+        "pretrained_general_ocr": true
+      },
+      "exact": false
+    },
+    {
+      "image": "vision_training/checks/building_random_characters_20261128/basic_02.png",
+      "truth": "春风大厦",
+      "result": {
+        "candidate": "春风大厦",
+        "name": "春风大厦",
+        "score": 0.86625,
+        "margin": 1.0,
+        "ocr_votes": 2,
+        "margin_kind": "ocr_variant_vote_margin",
+        "variants": [
+          {
+            "text": "春风大厦",
+            "candidate": "春风大厦",
+            "score": 0.9325,
+            "psm": 7
+          },
+          {
+            "text": "春风大厦",
+            "candidate": "春风大厦",
+            "score": 0.8,
+            "psm": 13
+          }
+        ],
+        "method": "pretrained_chi_sim_unrestricted_prefix",
+        "format": "two_Han_characters_plus_observed_大厦",
+        "dictionary_name_matching": false,
+        "elapsed_s": 0.2924,
+        "pretrained_general_ocr": true
+      },
+      "exact": true
+    },
+    {
+      "image": "vision_training/checks/building_random_characters_20261128/basic_03.png",
+      "truth": "阳光大厦",
+      "result": {
+        "candidate": "阳光大厦",
+        "name": "阳光大厦",
+        "score": 0.8775,
+        "margin": 1.0,
+        "ocr_votes": 2,
+        "margin_kind": "ocr_variant_vote_margin",
+        "variants": [
+          {
+            "text": "阳光大厦",
+            "candidate": "阳光大厦",
+            "score": 0.92,
+            "psm": 7
+          },
+          {
+            "text": "阳光大厦",
+            "candidate": "阳光大厦",
+            "score": 0.835,
+            "psm": 13
+          }
+        ],
+        "method": "pretrained_chi_sim_unrestricted_prefix",
+        "format": "two_Han_characters_plus_observed_大厦",
+        "dictionary_name_matching": false,
+        "elapsed_s": 0.2914,
+        "pretrained_general_ocr": true
+      },
+      "exact": true
+    },
+    {
+      "image": "vision_training/checks/building_random_characters_20261128/basic_04.png",
+      "truth": "海天大厦",
+      "result": {
+        "candidate": "海天大厦",
+        "name": "海天大厦",
+        "score": 0.86875,
+        "margin": 1.0,
+        "ocr_votes": 2,
+        "margin_kind": "ocr_variant_vote_margin",
+        "variants": [
+          {
+            "text": "海天大厦",
+            "candidate": "海天大厦",
+            "score": 0.9325,
+            "psm": 7
+          },
+          {
+            "text": "海天大厦",
+            "candidate": "海天大厦",
+            "score": 0.805,
+            "psm": 13
+          }
+        ],
+        "method": "pretrained_chi_sim_unrestricted_prefix",
+        "format": "two_Han_characters_plus_observed_大厦",
+        "dictionary_name_matching": false,
+        "elapsed_s": 0.2763,
+        "pretrained_general_ocr": true
+      },
+      "exact": true
+    },
+    {
+      "image": "vision_training/checks/building_random_characters_20261128/basic_05.png",
+      "truth": "树木大厦",
+      "result": {
+        "candidate": "树木大厦",
+        "name": "树木大厦",
+        "score": 0.8812500000000001,
+        "margin": 1.0,
+        "ocr_votes": 2,
+        "margin_kind": "ocr_variant_vote_margin",
+        "variants": [
+          {
+            "text": "树木大厦",
+            "candidate": "树木大厦",
+            "score": 0.935,
+            "psm": 7
+          },
+          {
+            "text": "树木大厦",
+            "candidate": "树木大厦",
+            "score": 0.8275000000000001,
+            "psm": 13
+          }
+        ],
+        "method": "pretrained_chi_sim_unrestricted_prefix",
+        "format": "two_Han_characters_plus_observed_大厦",
+        "dictionary_name_matching": false,
+        "elapsed_s": 0.3064,
+        "pretrained_general_ocr": true
+      },
+      "exact": true
+    },
+    {
+      "image": "vision_training/checks/building_random_characters_20261128/basic_06.png",
+      "truth": "学校大厦",
+      "result": {
+        "candidate": "学校大厦",
+        "name": "学校大厦",
+        "score": 0.8462500000000001,
+        "margin": 1.0,
+        "ocr_votes": 2,
+        "margin_kind": "ocr_variant_vote_margin",
+        "variants": [
+          {
+            "text": "学校大厦",
+            "candidate": "学校大厦",
+            "score": 0.9125000000000001,
+            "psm": 7
+          },
+          {
+            "text": "学校大厦",
+            "candidate": "学校大厦",
+            "score": 0.78,
+            "psm": 13
+          }
+        ],
+        "method": "pretrained_chi_sim_unrestricted_prefix",
+        "format": "two_Han_characters_plus_observed_大厦",
+        "dictionary_name_matching": false,
+        "elapsed_s": 0.2942,
+        "pretrained_general_ocr": true
+      },
+      "exact": true
+    },
+    {
+      "image": "vision_training/checks/building_random_characters_20261128/basic_07.png",
+      "truth": "文明大厦",
+      "result": {
+        "candidate": "文明大厦",
+        "name": "文明大厦",
+        "score": 0.8700000000000001,
+        "margin": 1.0,
+        "ocr_votes": 2,
+        "margin_kind": "ocr_variant_vote_margin",
+        "variants": [
+          {
+            "text": "文明大厦",
+            "candidate": "文明大厦",
+            "score": 0.9225,
+            "psm": 7
+          },
+          {
+            "text": "文明大厦",
+            "candidate": "文明大厦",
+            "score": 0.8175000000000001,
+            "psm": 13
+          }
+        ],
+        "method": "pretrained_chi_sim_unrestricted_prefix",
+        "format": "two_Han_characters_plus_observed_大厦",
+        "dictionary_name_matching": false,
+        "elapsed_s": 0.2874,
+        "pretrained_general_ocr": true
+      },
+      "exact": true
+    },
+    {
+      "image": "vision_training/checks/building_random_characters_20261128/basic_08.png",
+      "truth": "正义大厦",
+      "result": {
+        "candidate": "正义大厦",
+        "name": "正义大厦",
+        "score": 0.8075,
+        "margin": 1.0,
+        "ocr_votes": 2,
+        "margin_kind": "ocr_variant_vote_margin",
+        "variants": [
+          {
+            "text": "正义大厦",
+            "candidate": "正义大厦",
+            "score": 0.93,
+            "psm": 7
+          },
+          {
+            "text": "正义大厦",
+            "candidate": "正义大厦",
+            "score": 0.6849999999999999,
+            "psm": 13
+          }
+        ],
+        "method": "pretrained_chi_sim_unrestricted_prefix",
+        "format": "two_Han_characters_plus_observed_大厦",
+        "dictionary_name_matching": false,
+        "elapsed_s": 0.3081,
+        "pretrained_general_ocr": true
+      },
+      "exact": true
+    },
+    {
+      "image": "vision_training/checks/building_random_characters_20261128/basic_09.png",
+      "truth": "北京大厦",
+      "result": {
+        "candidate": "北京大厦",
+        "name": null,
+        "score": 0.94,
+        "margin": 0.3333333333333333,
+        "ocr_votes": 1,
+        "margin_kind": "ocr_variant_vote_margin",
+        "variants": [
+          {
+            "text": "北京大厦",
+            "candidate": "北京大厦",
+            "score": 0.94,
+            "psm": 7
+          },
+          {
+            "text": "北京大大",
+            "candidate": null,
+            "score": 0.6575,
+            "psm": 13
+          },
+          {
+            "text": "北京大大",
+            "candidate": null,
+            "score": 0.6575,
+            "psm": 8
+          }
+        ],
+        "method": "pretrained_chi_sim_unrestricted_prefix",
+        "format": "two_Han_characters_plus_observed_大厦",
+        "dictionary_name_matching": false,
+        "elapsed_s": 0.4078,
+        "pretrained_general_ocr": true
+      },
+      "exact": false
+    },
+    {
+      "image": "vision_training/checks/building_random_characters_20261128/basic_10.png",
+      "truth": "明天大厦",
+      "result": {
+        "candidate": "明天大厦",
+        "name": "明天大厦",
+        "score": 0.8725,
+        "margin": 1.0,
+        "ocr_votes": 2,
+        "margin_kind": "ocr_variant_vote_margin",
+        "variants": [
+          {
+            "text": "明天大厦",
+            "candidate": "明天大厦",
+            "score": 0.9225,
+            "psm": 7
+          },
+          {
+            "text": "明天大厦",
+            "candidate": "明天大厦",
+            "score": 0.8225,
+            "psm": 13
+          }
+        ],
+        "method": "pretrained_chi_sim_unrestricted_prefix",
+        "format": "two_Han_characters_plus_observed_大厦",
+        "dictionary_name_matching": false,
+        "elapsed_s": 0.2865,
+        "pretrained_general_ocr": true
+      },
+      "exact": true
+    },
+    {
+      "image": "vision_training/checks/building_random_characters_20261128/basic_11.png",
+      "truth": "小雨大厦",
+      "result": {
+        "candidate": "少雨大厦",
+        "name": null,
+        "score": 0.61,
+        "margin": 0.3333333333333333,
+        "ocr_votes": 2,
+        "margin_kind": "ocr_variant_vote_margin",
+        "variants": [
+          {
+            "text": "小雨大厦",
+            "candidate": "小雨大厦",
+            "score": 0.9175000000000001,
+            "psm": 7
+          },
+          {
+            "text": "少雨大厦",
+            "candidate": "少雨大厦",
+            "score": 0.61,
+            "psm": 13
+          },
+          {
+            "text": "少雨大厦",
+            "candidate": "少雨大厦",
+            "score": 0.61,
+            "psm": 8
+          }
+        ],
+        "method": "pretrained_chi_sim_unrestricted_prefix",
+        "format": "two_Han_characters_plus_observed_大厦",
+        "dictionary_name_matching": false,
+        "elapsed_s": 0.4486,
+        "pretrained_general_ocr": true
+      },
+      "exact": false
+    }
+  ]
+}

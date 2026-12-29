@@ -1,0 +1,1137 @@
+{
+  "format": "independent_detection_boxes_v1",
+  "task": "bike_presence",
+  "labels": [
+    "non_motor_vehicle"
+  ],
+  "dataset_revision": "street_new_yellow_vehicle_20261123_v1",
+  "label_basis": "Single street-counted non_motor_vehicle class; upright and fallen share a class. Keep all 78 previous street annotations and append 60 individually visually reviewed new frames; background parking vehicles excluded as in prior counting-region labels.",
+  "excluded_groups": [],
+  "images": [
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/A街区/20261123_163204_zu4mpj3p/images/00001_20261123_163308_957620.png",
+      "sha256": "0482b8dddced46856ef45a5f241cc5da728ec1ff80c938cefe75595eb1d5164b",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_163204_zu4mpj3p",
+      "point": "A1",
+      "objects": [],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection of every frame, not user-confirmed boxes",
+      "review_basis": "Count-region vehicle only; visible parking/background vehicles behind or outside mannequin row are excluded consistently with previous street labels. Sequence plan is not used instead of visual review."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/A街区/20261123_163204_zu4mpj3p/images/00002_20261123_163326_627743.png",
+      "sha256": "3cd4b7ab42c62c665c05cc032303580469d5a0e6392b54273655b9aae36d08f6",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_163204_zu4mpj3p",
+      "point": "A1",
+      "objects": [],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection of every frame, not user-confirmed boxes",
+      "review_basis": "Count-region vehicle only; visible parking/background vehicles behind or outside mannequin row are excluded consistently with previous street labels. Sequence plan is not used instead of visual review."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/A街区/20261123_163204_zu4mpj3p/images/00003_20261123_163336_510935.png",
+      "sha256": "8a3a67bdff25588888405764c0951206ef5e196639be7d681b120fa986b68b67",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_163204_zu4mpj3p",
+      "point": "A1",
+      "objects": [],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection of every frame, not user-confirmed boxes",
+      "review_basis": "Count-region vehicle only; visible parking/background vehicles behind or outside mannequin row are excluded consistently with previous street labels. Sequence plan is not used instead of visual review."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/A街区/20261123_163204_zu4mpj3p/images/00004_20261123_163347_786499.png",
+      "sha256": "cc89002fbcfca3fa7148dccd36975274dded42e028fb39eebbf6a699c37ed773",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_163204_zu4mpj3p",
+      "point": "A1",
+      "objects": [],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection of every frame, not user-confirmed boxes",
+      "review_basis": "Count-region vehicle only; visible parking/background vehicles behind or outside mannequin row are excluded consistently with previous street labels. Sequence plan is not used instead of visual review."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/A街区/20261123_163204_zu4mpj3p/images/00005_20261123_163412_098289.png",
+      "sha256": "fb5e36be8821ef52cb54380842c72d9e92fa737fbf5678735c394389498bde5a",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_163204_zu4mpj3p",
+      "point": "A1",
+      "objects": [
+        {
+          "label": "non_motor_vehicle",
+          "bbox": [
+            0,
+            315,
+            356,
+            480
+          ],
+          "truncated": true
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection of every frame, not user-confirmed boxes",
+      "review_basis": "Count-region vehicle only; visible parking/background vehicles behind or outside mannequin row are excluded consistently with previous street labels. Sequence plan is not used instead of visual review."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/A街区/20261123_163204_zu4mpj3p/images/00006_20261123_163421_457687.png",
+      "sha256": "a7c5dc907b80b43714e89a470b9eba9eba9cde55f85feda33ac14202dc1f4520",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_163204_zu4mpj3p",
+      "point": "A1",
+      "objects": [
+        {
+          "label": "non_motor_vehicle",
+          "bbox": [
+            408,
+            304,
+            640,
+            480
+          ],
+          "truncated": true
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection of every frame, not user-confirmed boxes",
+      "review_basis": "Count-region vehicle only; visible parking/background vehicles behind or outside mannequin row are excluded consistently with previous street labels. Sequence plan is not used instead of visual review."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/A街区/20261123_163204_zu4mpj3p/images/00007_20261123_163426_070187.png",
+      "sha256": "1912e20d1ec92a33940a0b39e42a28a7754c6af7e6a4c5e543912d29a3e56cd2",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_163204_zu4mpj3p",
+      "point": "A1",
+      "objects": [
+        {
+          "label": "non_motor_vehicle",
+          "bbox": [
+            379,
+            402,
+            640,
+            480
+          ],
+          "truncated": true
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection of every frame, not user-confirmed boxes",
+      "review_basis": "Count-region vehicle only; visible parking/background vehicles behind or outside mannequin row are excluded consistently with previous street labels. Sequence plan is not used instead of visual review."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/A街区/20261123_163204_zu4mpj3p/images/00008_20261123_163429_297412.png",
+      "sha256": "36be80410a69a3a9f709f12de6276ff6e2bf99941f58c1dac086e60fd3b46dde",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_163204_zu4mpj3p",
+      "point": "A1",
+      "objects": [
+        {
+          "label": "non_motor_vehicle",
+          "bbox": [
+            142,
+            391,
+            471,
+            480
+          ],
+          "truncated": true
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection of every frame, not user-confirmed boxes",
+      "review_basis": "Count-region vehicle only; visible parking/background vehicles behind or outside mannequin row are excluded consistently with previous street labels. Sequence plan is not used instead of visual review."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/A街区/20261123_163204_zu4mpj3p/images/00009_20261123_163433_437411.png",
+      "sha256": "b6c6af8abbdd419686201cf43b44410874a1007a3b93efaa16ebc93d4c364f1e",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_163204_zu4mpj3p",
+      "point": "A1",
+      "objects": [
+        {
+          "label": "non_motor_vehicle",
+          "bbox": [
+            248,
+            411,
+            538,
+            480
+          ],
+          "truncated": true
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection of every frame, not user-confirmed boxes",
+      "review_basis": "Count-region vehicle only; visible parking/background vehicles behind or outside mannequin row are excluded consistently with previous street labels. Sequence plan is not used instead of visual review."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/A街区/20261123_163204_zu4mpj3p/images/00010_20261123_163440_574049.png",
+      "sha256": "c3d65c157c3eb41e1046efeb12e87f9aed0a4266be64c56189cc4ca1ed598574",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_163204_zu4mpj3p",
+      "point": "A1",
+      "objects": [
+        {
+          "label": "non_motor_vehicle",
+          "bbox": [
+            399,
+            404,
+            640,
+            480
+          ],
+          "truncated": true
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection of every frame, not user-confirmed boxes",
+      "review_basis": "Count-region vehicle only; visible parking/background vehicles behind or outside mannequin row are excluded consistently with previous street labels. Sequence plan is not used instead of visual review."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/A街区/20261123_163448_0xc2rthn/images/00001_20261123_163552_424999.png",
+      "sha256": "afb058084f817c72fd739945e71d565fe483ece78f3b20d52ba16a49551d8c47",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_163448_0xc2rthn",
+      "point": "A2",
+      "objects": [],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection of every frame, not user-confirmed boxes",
+      "review_basis": "Count-region vehicle only; visible parking/background vehicles behind or outside mannequin row are excluded consistently with previous street labels. Sequence plan is not used instead of visual review."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/A街区/20261123_163448_0xc2rthn/images/00002_20261123_163557_437622.png",
+      "sha256": "cb8bd499095b43c1ac698132282e180d61784f098f231a3b667ca79a2d6f0f07",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_163448_0xc2rthn",
+      "point": "A2",
+      "objects": [],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection of every frame, not user-confirmed boxes",
+      "review_basis": "Count-region vehicle only; visible parking/background vehicles behind or outside mannequin row are excluded consistently with previous street labels. Sequence plan is not used instead of visual review."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/A街区/20261123_163448_0xc2rthn/images/00003_20261123_163559_966137.png",
+      "sha256": "7b564dff8fe75cceabac09aa5bda5c4aa55d4b8688201494f665f91452002954",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_163448_0xc2rthn",
+      "point": "A2",
+      "objects": [],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection of every frame, not user-confirmed boxes",
+      "review_basis": "Count-region vehicle only; visible parking/background vehicles behind or outside mannequin row are excluded consistently with previous street labels. Sequence plan is not used instead of visual review."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/A街区/20261123_163448_0xc2rthn/images/00004_20261123_163603_634011.png",
+      "sha256": "bb705bc8e04d358e7140444a491d15193585a3838b24b8d0c9ad05b72609bc51",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_163448_0xc2rthn",
+      "point": "A2",
+      "objects": [],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection of every frame, not user-confirmed boxes",
+      "review_basis": "Count-region vehicle only; visible parking/background vehicles behind or outside mannequin row are excluded consistently with previous street labels. Sequence plan is not used instead of visual review."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/A街区/20261123_163448_0xc2rthn/images/00005_20261123_163611_746115.png",
+      "sha256": "f02fa816f1fbd71b0ebe1bc1a7ed7553211f9fe12695699f17455fea12f15da5",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_163448_0xc2rthn",
+      "point": "A2",
+      "objects": [
+        {
+          "label": "non_motor_vehicle",
+          "bbox": [
+            365,
+            310,
+            640,
+            480
+          ],
+          "truncated": true
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection of every frame, not user-confirmed boxes",
+      "review_basis": "Count-region vehicle only; visible parking/background vehicles behind or outside mannequin row are excluded consistently with previous street labels. Sequence plan is not used instead of visual review."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/A街区/20261123_163448_0xc2rthn/images/00006_20261123_163618_309637.png",
+      "sha256": "57b07c70ab90dc2fd80c1c99ef8d250aa6ce9432d265dcc33e92b4ea3972aa9f",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_163448_0xc2rthn",
+      "point": "A2",
+      "objects": [
+        {
+          "label": "non_motor_vehicle",
+          "bbox": [
+            197,
+            317,
+            459,
+            480
+          ],
+          "truncated": true
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection of every frame, not user-confirmed boxes",
+      "review_basis": "Count-region vehicle only; visible parking/background vehicles behind or outside mannequin row are excluded consistently with previous street labels. Sequence plan is not used instead of visual review."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/A街区/20261123_163448_0xc2rthn/images/00007_20261123_163621_485736.png",
+      "sha256": "8a699bd8e4ea31256999e1e8fdf4ca09083c3c956c50ce1f3cd8d2e662596465",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_163448_0xc2rthn",
+      "point": "A2",
+      "objects": [
+        {
+          "label": "non_motor_vehicle",
+          "bbox": [
+            256,
+            387,
+            492,
+            480
+          ],
+          "truncated": true
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection of every frame, not user-confirmed boxes",
+      "review_basis": "Count-region vehicle only; visible parking/background vehicles behind or outside mannequin row are excluded consistently with previous street labels. Sequence plan is not used instead of visual review."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/A街区/20261123_163448_0xc2rthn/images/00008_20261123_163629_753848.png",
+      "sha256": "dc3eb8b05a17521c754d9d9c21c5f24a482a5c12758ba8691a17918c8d17765f",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_163448_0xc2rthn",
+      "point": "A2",
+      "objects": [
+        {
+          "label": "non_motor_vehicle",
+          "bbox": [
+            434,
+            363,
+            640,
+            480
+          ],
+          "truncated": true
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection of every frame, not user-confirmed boxes",
+      "review_basis": "Count-region vehicle only; visible parking/background vehicles behind or outside mannequin row are excluded consistently with previous street labels. Sequence plan is not used instead of visual review."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/A街区/20261123_163448_0xc2rthn/images/00009_20261123_163636_486740.png",
+      "sha256": "1bedd9a1e0db91c1762623e146739c52c578ea59fefd7648dcf27e41e9cdd7dd",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_163448_0xc2rthn",
+      "point": "A2",
+      "objects": [
+        {
+          "label": "non_motor_vehicle",
+          "bbox": [
+            328,
+            377,
+            565,
+            480
+          ],
+          "truncated": true
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection of every frame, not user-confirmed boxes",
+      "review_basis": "Count-region vehicle only; visible parking/background vehicles behind or outside mannequin row are excluded consistently with previous street labels. Sequence plan is not used instead of visual review."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/A街区/20261123_163448_0xc2rthn/images/00010_20261123_163642_746783.png",
+      "sha256": "2c24fb35ce004851555d456ce3b3b80bf962fbc138aea38298d83d0878f1f4f4",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_163448_0xc2rthn",
+      "point": "A2",
+      "objects": [
+        {
+          "label": "non_motor_vehicle",
+          "bbox": [
+            207,
+            366,
+            450,
+            480
+          ],
+          "truncated": true
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection of every frame, not user-confirmed boxes",
+      "review_basis": "Count-region vehicle only; visible parking/background vehicles behind or outside mannequin row are excluded consistently with previous street labels. Sequence plan is not used instead of visual review."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/A街区/20261123_163754_kze5bpiz/images/00001_20261123_163806_150290.png",
+      "sha256": "cc53c1aa1767d3de974ee91ef03b00c937b84c3f2e1dd9390e2d6dcb6b243a51",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_163754_kze5bpiz",
+      "point": "A3",
+      "objects": [],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection of every frame, not user-confirmed boxes",
+      "review_basis": "Count-region vehicle only; visible parking/background vehicles behind or outside mannequin row are excluded consistently with previous street labels. Sequence plan is not used instead of visual review."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/A街区/20261123_163754_kze5bpiz/images/00002_20261123_163810_590204.png",
+      "sha256": "f2958af998b494a74a439423bd09d40d0bfeb30c45e71bd53581a63ef4101b7d",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_163754_kze5bpiz",
+      "point": "A3",
+      "objects": [],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection of every frame, not user-confirmed boxes",
+      "review_basis": "Count-region vehicle only; visible parking/background vehicles behind or outside mannequin row are excluded consistently with previous street labels. Sequence plan is not used instead of visual review."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/A街区/20261123_163754_kze5bpiz/images/00003_20261123_163844_991116.png",
+      "sha256": "6ecae73615fffa309142c197b36335206b19313d89a07623a8ce41df986d4253",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_163754_kze5bpiz",
+      "point": "A3",
+      "objects": [],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection of every frame, not user-confirmed boxes",
+      "review_basis": "Count-region vehicle only; visible parking/background vehicles behind or outside mannequin row are excluded consistently with previous street labels. Sequence plan is not used instead of visual review."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/A街区/20261123_163754_kze5bpiz/images/00004_20261123_163849_738837.png",
+      "sha256": "8521512718ccd071e0e40de36af5e93fbcb68d9ad423cf9de09860e1eaebbd2a",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_163754_kze5bpiz",
+      "point": "A3",
+      "objects": [],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection of every frame, not user-confirmed boxes",
+      "review_basis": "Count-region vehicle only; visible parking/background vehicles behind or outside mannequin row are excluded consistently with previous street labels. Sequence plan is not used instead of visual review."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/A街区/20261123_163754_kze5bpiz/images/00005_20261123_163857_279358.png",
+      "sha256": "44eca956d7f465b533bd4db1dd51cc5815463eddecc1341c56189523971819ec",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_163754_kze5bpiz",
+      "point": "A3",
+      "objects": [
+        {
+          "label": "non_motor_vehicle",
+          "bbox": [
+            238,
+            360,
+            518,
+            480
+          ],
+          "truncated": true
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection of every frame, not user-confirmed boxes",
+      "review_basis": "Count-region vehicle only; visible parking/background vehicles behind or outside mannequin row are excluded consistently with previous street labels. Sequence plan is not used instead of visual review."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/A街区/20261123_163754_kze5bpiz/images/00006_20261123_163858_623200.png",
+      "sha256": "f7703fa6a9ad4fa52bd04be485c82351edd939ab61301132477f33725b1c5b31",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_163754_kze5bpiz",
+      "point": "A3",
+      "objects": [
+        {
+          "label": "non_motor_vehicle",
+          "bbox": [
+            418,
+            336,
+            640,
+            480
+          ],
+          "truncated": true
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection of every frame, not user-confirmed boxes",
+      "review_basis": "Count-region vehicle only; visible parking/background vehicles behind or outside mannequin row are excluded consistently with previous street labels. Sequence plan is not used instead of visual review."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/A街区/20261123_163754_kze5bpiz/images/00007_20261123_163905_795285.png",
+      "sha256": "01b28eef3a627b82ab0668318317e218e7c455dbcb0f91c042aedb8a48c54880",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_163754_kze5bpiz",
+      "point": "A3",
+      "objects": [
+        {
+          "label": "non_motor_vehicle",
+          "bbox": [
+            58,
+            407,
+            280,
+            480
+          ],
+          "truncated": true
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection of every frame, not user-confirmed boxes",
+      "review_basis": "Count-region vehicle only; visible parking/background vehicles behind or outside mannequin row are excluded consistently with previous street labels. Sequence plan is not used instead of visual review."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/A街区/20261123_163754_kze5bpiz/images/00008_20261123_163911_616034.png",
+      "sha256": "93b8a8104c2726ae60ce79318bb69002e2da897794b31c39c6185a3f5e85f1ce",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_163754_kze5bpiz",
+      "point": "A3",
+      "objects": [
+        {
+          "label": "non_motor_vehicle",
+          "bbox": [
+            228,
+            294,
+            475,
+            480
+          ],
+          "truncated": true
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection of every frame, not user-confirmed boxes",
+      "review_basis": "Count-region vehicle only; visible parking/background vehicles behind or outside mannequin row are excluded consistently with previous street labels. Sequence plan is not used instead of visual review."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/A街区/20261123_163754_kze5bpiz/images/00009_20261123_163914_715954.png",
+      "sha256": "a2dadb3fd70bc5c037811c26f10be573c8003fb4a28d6d678a60cdaf9cebe8d9",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_163754_kze5bpiz",
+      "point": "A3",
+      "objects": [
+        {
+          "label": "non_motor_vehicle",
+          "bbox": [
+            198,
+            401,
+            491,
+            480
+          ],
+          "truncated": true
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection of every frame, not user-confirmed boxes",
+      "review_basis": "Count-region vehicle only; visible parking/background vehicles behind or outside mannequin row are excluded consistently with previous street labels. Sequence plan is not used instead of visual review."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/A街区/20261123_163754_kze5bpiz/images/00010_20261123_163918_383881.png",
+      "sha256": "ccfab281f4041ef76aa680e9e1788cbd6d18be1c9349128e89d88e2b9d8a643c",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_163754_kze5bpiz",
+      "point": "A3",
+      "objects": [
+        {
+          "label": "non_motor_vehicle",
+          "bbox": [
+            269,
+            407,
+            547,
+            480
+          ],
+          "truncated": true
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection of every frame, not user-confirmed boxes",
+      "review_basis": "Count-region vehicle only; visible parking/background vehicles behind or outside mannequin row are excluded consistently with previous street labels. Sequence plan is not used instead of visual review."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/B街区/20261123_164023_28psjmpf/images/00001_20261123_164036_666809.png",
+      "sha256": "cee91e8d394c5345e4a4a75cecb18ea3d09e3a4ddbca3c84b354e8eb8ff21917",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_164023_28psjmpf",
+      "point": "B1",
+      "objects": [],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection of every frame, not user-confirmed boxes",
+      "review_basis": "Count-region vehicle only; visible parking/background vehicles behind or outside mannequin row are excluded consistently with previous street labels. Sequence plan is not used instead of visual review."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/B街区/20261123_164023_28psjmpf/images/00002_20261123_164040_091100.png",
+      "sha256": "9c58af4ed7773ff8ed79b7843d4379d40e7f7b971a7c7d6e56e26e9d24785d0a",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_164023_28psjmpf",
+      "point": "B1",
+      "objects": [],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection of every frame, not user-confirmed boxes",
+      "review_basis": "Count-region vehicle only; visible parking/background vehicles behind or outside mannequin row are excluded consistently with previous street labels. Sequence plan is not used instead of visual review."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/B街区/20261123_164023_28psjmpf/images/00003_20261123_164044_027515.png",
+      "sha256": "0f0bb0da82c2e7872aed2df6d698aec0bb63d9f401fa59047f4d9eee7d53bda6",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_164023_28psjmpf",
+      "point": "B1",
+      "objects": [],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection of every frame, not user-confirmed boxes",
+      "review_basis": "Count-region vehicle only; visible parking/background vehicles behind or outside mannequin row are excluded consistently with previous street labels. Sequence plan is not used instead of visual review."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/B街区/20261123_164023_28psjmpf/images/00004_20261123_164052_073512.png",
+      "sha256": "ffcb676247701f0017d0d2bcd56ea313e71b89d0e78a1e4df4abee28ddb5051f",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_164023_28psjmpf",
+      "point": "B1",
+      "objects": [],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection of every frame, not user-confirmed boxes",
+      "review_basis": "Count-region vehicle only; visible parking/background vehicles behind or outside mannequin row are excluded consistently with previous street labels. Sequence plan is not used instead of visual review."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/B街区/20261123_164023_28psjmpf/images/00005_20261123_164058_435916.png",
+      "sha256": "d279cb743dc50abed5e2583fa37a0ba59871d794c0c69dd892559fb244f792ec",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_164023_28psjmpf",
+      "point": "B1",
+      "objects": [
+        {
+          "label": "non_motor_vehicle",
+          "bbox": [
+            94,
+            299,
+            351,
+            480
+          ],
+          "truncated": true
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection of every frame, not user-confirmed boxes",
+      "review_basis": "Count-region vehicle only; visible parking/background vehicles behind or outside mannequin row are excluded consistently with previous street labels. Sequence plan is not used instead of visual review."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/B街区/20261123_164023_28psjmpf/images/00006_20261123_164102_644462.png",
+      "sha256": "f82b2c237541ca0e9b1cf256a89bff6ed548cb5cf0506976a6b855001f59b296",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_164023_28psjmpf",
+      "point": "B1",
+      "objects": [
+        {
+          "label": "non_motor_vehicle",
+          "bbox": [
+            110,
+            389,
+            345,
+            480
+          ],
+          "truncated": true
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection of every frame, not user-confirmed boxes",
+      "review_basis": "Count-region vehicle only; visible parking/background vehicles behind or outside mannequin row are excluded consistently with previous street labels. Sequence plan is not used instead of visual review."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/B街区/20261123_164023_28psjmpf/images/00007_20261123_164106_796771.png",
+      "sha256": "473da56f58a17ee38c047d1b1d42f7befeaae3f148699e31ea550b6d11adea00",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_164023_28psjmpf",
+      "point": "B1",
+      "objects": [
+        {
+          "label": "non_motor_vehicle",
+          "bbox": [
+            75,
+            376,
+            348,
+            480
+          ],
+          "truncated": true
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection of every frame, not user-confirmed boxes",
+      "review_basis": "Count-region vehicle only; visible parking/background vehicles behind or outside mannequin row are excluded consistently with previous street labels. Sequence plan is not used instead of visual review."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/B街区/20261123_164023_28psjmpf/images/00008_20261123_164111_576129.png",
+      "sha256": "4ad2a0ac287d09209aabe89cf69bd0cdbf863a68d6105ef70f920a7295a8a598",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_164023_28psjmpf",
+      "point": "B1",
+      "objects": [
+        {
+          "label": "non_motor_vehicle",
+          "bbox": [
+            52,
+            396,
+            316,
+            480
+          ],
+          "truncated": true
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection of every frame, not user-confirmed boxes",
+      "review_basis": "Count-region vehicle only; visible parking/background vehicles behind or outside mannequin row are excluded consistently with previous street labels. Sequence plan is not used instead of visual review."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/B街区/20261123_164023_28psjmpf/images/00009_20261123_164115_480299.png",
+      "sha256": "876690513ffe99454a71eff6c97b8ca95f90a5ab30cff4e6895a085b82be9fc2",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_164023_28psjmpf",
+      "point": "B1",
+      "objects": [
+        {
+          "label": "non_motor_vehicle",
+          "bbox": [
+            223,
+            400,
+            453,
+            480
+          ],
+          "truncated": true
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection of every frame, not user-confirmed boxes",
+      "review_basis": "Count-region vehicle only; visible parking/background vehicles behind or outside mannequin row are excluded consistently with previous street labels. Sequence plan is not used instead of visual review."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/B街区/20261123_164023_28psjmpf/images/00010_20261123_164120_380287.png",
+      "sha256": "5df4c8ffd97a05b9ef8af6840d1e24eb797a35a0b8703445128e11e2eb405964",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_164023_28psjmpf",
+      "point": "B1",
+      "objects": [
+        {
+          "label": "non_motor_vehicle",
+          "bbox": [
+            165,
+            400,
+            428,
+            480
+          ],
+          "truncated": true
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection of every frame, not user-confirmed boxes",
+      "review_basis": "Count-region vehicle only; visible parking/background vehicles behind or outside mannequin row are excluded consistently with previous street labels. Sequence plan is not used instead of visual review."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/B街区/20261123_164308_k0dhcug3/images/00001_20261123_164327_057044.png",
+      "sha256": "f66571c886e8cc046f9a1e9cab5bb70edc979b6bbba4b415dbb8fdb610fd28d0",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_164308_k0dhcug3",
+      "point": "B2",
+      "objects": [],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection of every frame, not user-confirmed boxes",
+      "review_basis": "Count-region vehicle only; visible parking/background vehicles behind or outside mannequin row are excluded consistently with previous street labels. Sequence plan is not used instead of visual review."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/B街区/20261123_164308_k0dhcug3/images/00002_20261123_164332_277514.png",
+      "sha256": "e3fe7c762c7cf660a2e89ab8ab3f25e905e477ded6b6cc9639f76707b06c27dc",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_164308_k0dhcug3",
+      "point": "B2",
+      "objects": [],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection of every frame, not user-confirmed boxes",
+      "review_basis": "Count-region vehicle only; visible parking/background vehicles behind or outside mannequin row are excluded consistently with previous street labels. Sequence plan is not used instead of visual review."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/B街区/20261123_164308_k0dhcug3/images/00003_20261123_164336_382207.png",
+      "sha256": "f8f8ceb46008fa27b43cbd56c90a37a3a43a12a32beb362a36bd7511dbded5cf",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_164308_k0dhcug3",
+      "point": "B2",
+      "objects": [],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection of every frame, not user-confirmed boxes",
+      "review_basis": "Count-region vehicle only; visible parking/background vehicles behind or outside mannequin row are excluded consistently with previous street labels. Sequence plan is not used instead of visual review."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/B街区/20261123_164308_k0dhcug3/images/00004_20261123_164345_270477.png",
+      "sha256": "43f4efc6d7c8654b408de51cac587a5c7bc2f447ac55cfa0d595cb0eec895fe4",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_164308_k0dhcug3",
+      "point": "B2",
+      "objects": [],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection of every frame, not user-confirmed boxes",
+      "review_basis": "Count-region vehicle only; visible parking/background vehicles behind or outside mannequin row are excluded consistently with previous street labels. Sequence plan is not used instead of visual review."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/B街区/20261123_164308_k0dhcug3/images/00005_20261123_164353_178230.png",
+      "sha256": "d72073dc97f1c6cb79d483e79c2c1a58ffd7786d880991771517d958576c64f3",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_164308_k0dhcug3",
+      "point": "B2",
+      "objects": [
+        {
+          "label": "non_motor_vehicle",
+          "bbox": [
+            288,
+            373,
+            528,
+            480
+          ],
+          "truncated": true
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection of every frame, not user-confirmed boxes",
+      "review_basis": "Count-region vehicle only; visible parking/background vehicles behind or outside mannequin row are excluded consistently with previous street labels. Sequence plan is not used instead of visual review."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/B街区/20261123_164308_k0dhcug3/images/00006_20261123_164403_595318.png",
+      "sha256": "49ab988ac21683cade876cd7ac5e3d7c8ee3c35bd79534fe4e182fdaebd49d45",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_164308_k0dhcug3",
+      "point": "B2",
+      "objects": [
+        {
+          "label": "non_motor_vehicle",
+          "bbox": [
+            331,
+            285,
+            553,
+            480
+          ],
+          "truncated": true
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection of every frame, not user-confirmed boxes",
+      "review_basis": "Count-region vehicle only; visible parking/background vehicles behind or outside mannequin row are excluded consistently with previous street labels. Sequence plan is not used instead of visual review."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/B街区/20261123_164308_k0dhcug3/images/00007_20261123_164410_583119.png",
+      "sha256": "05a23f52bb48f8b0a61c8c4f8b67cd1ff35f5de23fbf5f505f9fac4e4db95a8d",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_164308_k0dhcug3",
+      "point": "B2",
+      "objects": [
+        {
+          "label": "non_motor_vehicle",
+          "bbox": [
+            205,
+            303,
+            471,
+            480
+          ],
+          "truncated": true
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection of every frame, not user-confirmed boxes",
+      "review_basis": "Count-region vehicle only; visible parking/background vehicles behind or outside mannequin row are excluded consistently with previous street labels. Sequence plan is not used instead of visual review."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/B街区/20261123_164308_k0dhcug3/images/00008_20261123_164415_363462.png",
+      "sha256": "de622b77e003e0b59fd6fedbaa8c82fae6b7bc9ac083a596c7ecc3c88dcb7546",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_164308_k0dhcug3",
+      "point": "B2",
+      "objects": [
+        {
+          "label": "non_motor_vehicle",
+          "bbox": [
+            374,
+            387,
+            640,
+            480
+          ],
+          "truncated": true
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection of every frame, not user-confirmed boxes",
+      "review_basis": "Count-region vehicle only; visible parking/background vehicles behind or outside mannequin row are excluded consistently with previous street labels. Sequence plan is not used instead of visual review."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/B街区/20261123_164308_k0dhcug3/images/00009_20261123_164421_050975.png",
+      "sha256": "a6931b737361d97e7a4d9a316048fc87ef74f314e1079a592c56c6f630ce2e88",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_164308_k0dhcug3",
+      "point": "B2",
+      "objects": [
+        {
+          "label": "non_motor_vehicle",
+          "bbox": [
+            268,
+            396,
+            485,
+            480
+          ],
+          "truncated": true
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection of every frame, not user-confirmed boxes",
+      "review_basis": "Count-region vehicle only; visible parking/background vehicles behind or outside mannequin row are excluded consistently with previous street labels. Sequence plan is not used instead of visual review."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/B街区/20261123_164308_k0dhcug3/images/00010_20261123_164427_615578.png",
+      "sha256": "3d5e2c6ff3aba729c8d4005131d7bac12761d3c322dcfe00206983c9f498f76c",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_164308_k0dhcug3",
+      "point": "B2",
+      "objects": [
+        {
+          "label": "non_motor_vehicle",
+          "bbox": [
+            253,
+            378,
+            468,
+            480
+          ],
+          "truncated": true
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection of every frame, not user-confirmed boxes",
+      "review_basis": "Count-region vehicle only; visible parking/background vehicles behind or outside mannequin row are excluded consistently with previous street labels. Sequence plan is not used instead of visual review."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/B街区/20261123_164428_ox1jsu14/images/00001_20261123_164622_855433.png",
+      "sha256": "bce704678a97511fac8e86aa60d7806226795564afb6cc2dc914049d314269c4",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_164428_ox1jsu14",
+      "point": "B3",
+      "objects": [],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection of every frame, not user-confirmed boxes",
+      "review_basis": "Count-region vehicle only; visible parking/background vehicles behind or outside mannequin row are excluded consistently with previous street labels. Sequence plan is not used instead of visual review."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/B街区/20261123_164428_ox1jsu14/images/00002_20261123_164627_704484.png",
+      "sha256": "9db622a1087282c4149e31425e7c680c1457f4d8c0b1c977e069d05fe50787c2",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_164428_ox1jsu14",
+      "point": "B3",
+      "objects": [],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection of every frame, not user-confirmed boxes",
+      "review_basis": "Count-region vehicle only; visible parking/background vehicles behind or outside mannequin row are excluded consistently with previous street labels. Sequence plan is not used instead of visual review."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/B街区/20261123_164428_ox1jsu14/images/00003_20261123_164635_916661.png",
+      "sha256": "13cbc80665a1d3934fb2b5e7a48ddfdcc8ac46917ce406f3447ee606982cf40a",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_164428_ox1jsu14",
+      "point": "B3",
+      "objects": [],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection of every frame, not user-confirmed boxes",
+      "review_basis": "Count-region vehicle only; visible parking/background vehicles behind or outside mannequin row are excluded consistently with previous street labels. Sequence plan is not used instead of visual review."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/B街区/20261123_164428_ox1jsu14/images/00004_20261123_164642_628423.png",
+      "sha256": "72f4f4b497080b5acc350c5a6ef7af723f8b57aebe5d872ab9f30a05ce944150",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_164428_ox1jsu14",
+      "point": "B3",
+      "objects": [],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection of every frame, not user-confirmed boxes",
+      "review_basis": "Count-region vehicle only; visible parking/background vehicles behind or outside mannequin row are excluded consistently with previous street labels. Sequence plan is not used instead of visual review."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/B街区/20261123_164428_ox1jsu14/images/00005_20261123_164702_218353.png",
+      "sha256": "fffb0f64bbbea1e97d256341d6548cb2863945203d774fd7b4c45c715bfcdd26",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_164428_ox1jsu14",
+      "point": "B3",
+      "objects": [
+        {
+          "label": "non_motor_vehicle",
+          "bbox": [
+            165,
+            287,
+            444,
+            480
+          ],
+          "truncated": true
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection of every frame, not user-confirmed boxes",
+      "review_basis": "Count-region vehicle only; visible parking/background vehicles behind or outside mannequin row are excluded consistently with previous street labels. Sequence plan is not used instead of visual review."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/B街区/20261123_164428_ox1jsu14/images/00006_20261123_164709_878156.png",
+      "sha256": "729f86884b2ffcef4222fae513dad6069df0c60599d8e58aa3999172a84d9043",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_164428_ox1jsu14",
+      "point": "B3",
+      "objects": [
+        {
+          "label": "non_motor_vehicle",
+          "bbox": [
+            148,
+            300,
+            410,
+            480
+          ],
+          "truncated": true
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection of every frame, not user-confirmed boxes",
+      "review_basis": "Count-region vehicle only; visible parking/background vehicles behind or outside mannequin row are excluded consistently with previous street labels. Sequence plan is not used instead of visual review."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/B街区/20261123_164428_ox1jsu14/images/00007_20261123_164714_053683.png",
+      "sha256": "97d367df637ed64ba4adf1af2c7d136651176ff23a7c7cefedfce29583789975",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_164428_ox1jsu14",
+      "point": "B3",
+      "objects": [
+        {
+          "label": "non_motor_vehicle",
+          "bbox": [
+            147,
+            406,
+            439,
+            480
+          ],
+          "truncated": true
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection of every frame, not user-confirmed boxes",
+      "review_basis": "Count-region vehicle only; visible parking/background vehicles behind or outside mannequin row are excluded consistently with previous street labels. Sequence plan is not used instead of visual review."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/B街区/20261123_164428_ox1jsu14/images/00008_20261123_164716_205447.png",
+      "sha256": "17974d87a0811226a54b2b7d556e5a24319575e88129bdf997a63e713b536ca1",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_164428_ox1jsu14",
+      "point": "B3",
+      "objects": [
+        {
+          "label": "non_motor_vehicle",
+          "bbox": [
+            73,
+            360,
+            327,
+            480
+          ],
+          "truncated": true
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection of every frame, not user-confirmed boxes",
+      "review_basis": "Count-region vehicle only; visible parking/background vehicles behind or outside mannequin row are excluded consistently with previous street labels. Sequence plan is not used instead of visual review."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/B街区/20261123_164428_ox1jsu14/images/00009_20261123_164719_822655.png",
+      "sha256": "7a0c7cf1e17b3f61686971d134198fd96fe9036312bf5f05b37f0343f9a639ed",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_164428_ox1jsu14",
+      "point": "B3",
+      "objects": [
+        {
+          "label": "non_motor_vehicle",
+          "bbox": [
+            247,
+            401,
+            499,
+            480
+          ],
+          "truncated": true
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection of every frame, not user-confirmed boxes",
+      "review_basis": "Count-region vehicle only; visible parking/background vehicles behind or outside mannequin row are excluded consistently with previous street labels. Sequence plan is not used instead of visual review."
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/08_非机动车/B街区/20261123_164428_ox1jsu14/images/00010_20261123_164722_738516.png",
+      "sha256": "b417b5c54ee7e9514407993fcb8ee10fdbffa87184615f8a3510a6f7241f1e91",
+      "width": 640,
+      "height": 480,
+      "source_group": "20261123_164428_ox1jsu14",
+      "point": "B3",
+      "objects": [
+        {
+          "label": "non_motor_vehicle",
+          "bbox": [
+            155,
+            403,
+            448,
+            480
+          ],
+          "truncated": true
+        }
+      ],
+      "reviewed": true,
+      "reviewed_by": "Codex visual inspection of every frame, not user-confirmed boxes",
+      "review_basis": "Count-region vehicle only; visible parking/background vehicles behind or outside mannequin row are excluded consistently with previous street labels. Sequence plan is not used instead of visual review."
+    }
+  ],
+  "source_annotations": [
+    "/home/mowen/newznzc_ws/vision_training/annotations/street_vehicle_20261122/annotations.json"
+  ],
+  "limitations": [
+    "Development/training replay only; no nonempty independent-test session has been collected.",
+    "Many new bikes touch the lower image edge; rectangles cover visible extent only.",
+    "Labels refer to the street counting region, not every vehicle in the entire image.",
+    "New boxes visually reviewed by Codex, not manually confirmed by user."
+  ]
+}

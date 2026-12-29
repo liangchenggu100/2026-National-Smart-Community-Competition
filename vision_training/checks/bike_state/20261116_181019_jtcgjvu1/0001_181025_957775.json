@@ -1,0 +1,56 @@
+{
+  "task": "bike_state",
+  "detections": [
+    {
+      "label": "normal",
+      "confidence": 0.8873625993728638,
+      "bbox": [
+        114.8,
+        313.44,
+        176.95,
+        386.02
+      ]
+    },
+    {
+      "label": "normal",
+      "confidence": 0.8861843943595886,
+      "bbox": [
+        387.53,
+        282.71,
+        473.97,
+        433.83
+      ]
+    },
+    {
+      "label": "normal",
+      "confidence": 0.7603449821472168,
+      "bbox": [
+        210.91,
+        294.65,
+        307.91,
+        404.68
+      ]
+    },
+    {
+      "label": "fallen",
+      "confidence": 0.709722101688385,
+      "bbox": [
+        96.69,
+        296.25,
+        199.43,
+        403.3
+      ]
+    }
+  ],
+  "counts": {
+    "normal": 3,
+    "fallen": 1
+  },
+  "elapsed_s": 0.12481822799963993,
+  "independent_accuracy_established": false,
+  "status_counts": {
+    "normal": 3,
+    "fallen": 1
+  },
+  "model_directory": "/home/mowen/newznzc_ws/vision_training/models/bike_state/20261116_165106_suub_voa"
+}

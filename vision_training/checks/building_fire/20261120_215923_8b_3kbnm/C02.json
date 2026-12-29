@@ -1,0 +1,54 @@
+{
+  "task": "building_fire",
+  "detections": [
+    {
+      "label": "fire_icon",
+      "confidence": 0.9797233939170837,
+      "bbox": [
+        439.73,
+        288.66,
+        466.68,
+        323.93
+      ]
+    },
+    {
+      "label": "fire_icon",
+      "confidence": 0.9522605538368225,
+      "bbox": [
+        399.77,
+        285.94,
+        425.72,
+        316.84
+      ]
+    },
+    {
+      "label": "nameplate",
+      "confidence": 0.9465034008026123,
+      "bbox": [
+        383.96,
+        186.49,
+        491.39,
+        236.96
+      ]
+    }
+  ],
+  "counts": {
+    "fire_icon": 2,
+    "nameplate": 1
+  },
+  "elapsed_s": 0.2981553720001102,
+  "independent_accuracy_established": false,
+  "status": "recognized",
+  "name_reading": {
+    "name": "云鼎大厦",
+    "candidate": "云鼎大厦",
+    "score": 0.999994158744812,
+    "margin": 0.9999893093759056
+  },
+  "building_name": "云鼎大厦",
+  "fire_count": 2,
+  "name_model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_name/20261120_135035_38ulusdd",
+  "model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_fire/20261120_134437_enr20811",
+  "source_image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_125258_aylwau2f/images/00002_20261120_125419_618660.png",
+  "source_sha256": "068322b0a089faeef3a5ee30005928f0a7649d502f512c68c9c7ae6dd804702a"
+}

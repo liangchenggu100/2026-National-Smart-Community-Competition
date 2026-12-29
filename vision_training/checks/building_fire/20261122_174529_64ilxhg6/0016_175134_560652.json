@@ -1,0 +1,74 @@
+{
+  "task": "building_fire",
+  "detections": [
+    {
+      "label": "fire_icon",
+      "confidence": 0.8979195952415466,
+      "bbox": [
+        351.69,
+        262.66,
+        373.71,
+        288.2
+      ]
+    },
+    {
+      "label": "fire_icon",
+      "confidence": 0.8815379738807678,
+      "bbox": [
+        389.78,
+        319.32,
+        408.39,
+        343.34
+      ]
+    },
+    {
+      "label": "nameplate",
+      "confidence": 0.9107653498649597,
+      "bbox": [
+        284.4,
+        170.75,
+        386.37,
+        219.01
+      ],
+      "paper_fraction": 0.6672669067627051
+    }
+  ],
+  "counts": {
+    "nameplate": 1,
+    "fire_icon": 2
+  },
+  "elapsed_s": 0.299206005999622,
+  "independent_accuracy_established": false,
+  "status": "recognized",
+  "name_reading": {
+    "candidate": "鸿瑞大厦",
+    "score": 0.9938538074493408,
+    "margin": 0.9879738502204418,
+    "crop_checks": [
+      {
+        "candidate": "鸿瑞大厦",
+        "score": 0.9978000521659851
+      },
+      {
+        "candidate": "鸿瑞大厦",
+        "score": 0.9823107719421387
+      }
+    ],
+    "crop_agreement": true,
+    "name": "鸿瑞大厦"
+  },
+  "building_name": "鸿瑞大厦",
+  "nameplate_bbox": [
+    284.4,
+    170.75,
+    386.37,
+    219.01
+  ],
+  "fire_count": 2,
+  "name_model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_name/20261120_221319_de10t_ee",
+  "stable_fire_count": 2,
+  "temporal_holding": false,
+  "temporal_name_votes": 2,
+  "temporal_window": 5,
+  "model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_fire/20261120_134437_enr20811"
+}

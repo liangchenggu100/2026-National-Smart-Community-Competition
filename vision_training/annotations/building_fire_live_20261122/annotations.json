@@ -1,0 +1,3668 @@
+{
+ "format": "independent_detection_boxes_v1",
+ "task": "building_fire",
+ "labels": [
+  "nameplate",
+  "fire_icon"
+ ],
+ "images": [
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_122916_0wm29_z9/images/00001_20261120_123151_458231.png",
+   "sha256": "5b65bdafdf821a5708a94e47d501cec7bfc154bf5af71cf3b25e540c2d84a963",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Codex_visual_review",
+   "collection_point": "A",
+   "session": "20261120_122916_0wm29_z9",
+   "review_id": "A01",
+   "building_name": "恒安大厦",
+   "fire_count": 1,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      222,
+      120,
+      355,
+      166
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      238,
+      209,
+      263,
+      241
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_122916_0wm29_z9/images/00002_20261120_123204_926693.png",
+   "sha256": "3bf49ca5abaf7b85784f65558f49a4bf8f55299690642a126d3602f7c05d490a",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Codex_visual_review",
+   "collection_point": "A",
+   "session": "20261120_122916_0wm29_z9",
+   "review_id": "A02",
+   "building_name": "恒安大厦",
+   "fire_count": 0,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      222,
+      120,
+      356,
+      165
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_122916_0wm29_z9/images/00003_20261120_123217_113350.png",
+   "sha256": "06dfd901d196b6dc2d8ad21e9d5b8f850af44e14309a586c3e1c5cc53e902c3a",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Codex_visual_review",
+   "collection_point": "A",
+   "session": "20261120_122916_0wm29_z9",
+   "review_id": "A03",
+   "building_name": "恒安大厦",
+   "fire_count": 1,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      221,
+      121,
+      356,
+      164
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      329,
+      291,
+      354,
+      323
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_122916_0wm29_z9/images/00004_20261120_123233_662099.png",
+   "sha256": "add06af88175d0fb5950c48c70c82958aeae5457f9d68f90e1a89983b8308cb8",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Codex_visual_review",
+   "collection_point": "A",
+   "session": "20261120_122916_0wm29_z9",
+   "review_id": "A04",
+   "building_name": "恒安大厦",
+   "fire_count": 2,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      219,
+      122,
+      355,
+      164
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      227,
+      222,
+      254,
+      254
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      327,
+      291,
+      352,
+      324
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_122916_0wm29_z9/images/00005_20261120_123311_965461.png",
+   "sha256": "71cd4353fe872ef4f2d366a23984c390fd43926068c7009578fe589075b3e187",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Codex_visual_review",
+   "collection_point": "A",
+   "session": "20261120_122916_0wm29_z9",
+   "review_id": "A05",
+   "building_name": "嘉禾大厦",
+   "fire_count": 2,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      218,
+      120,
+      354,
+      165
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      228,
+      222,
+      254,
+      255
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      328,
+      290,
+      353,
+      325
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_122916_0wm29_z9/images/00006_20261120_123336_477038.png",
+   "sha256": "66cd84c36f17616cabf5a2b59be009759802c1d58239cd106f304a6e3e036e14",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Codex_visual_review",
+   "collection_point": "A",
+   "session": "20261120_122916_0wm29_z9",
+   "review_id": "A06",
+   "building_name": "嘉禾大厦",
+   "fire_count": 2,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      222,
+      111,
+      362,
+      158
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      231,
+      213,
+      257,
+      247
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      330,
+      285,
+      356,
+      317
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_122916_0wm29_z9/images/00007_20261120_123352_381246.png",
+   "sha256": "aa2187716dcc6bacbad9e4f4422900b115dae611c86f0bd4d6ecfb6444bdd168",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Codex_visual_review",
+   "collection_point": "A",
+   "session": "20261120_122916_0wm29_z9",
+   "review_id": "A07",
+   "building_name": "嘉禾大厦",
+   "fire_count": 1,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      220,
+      121,
+      360,
+      167
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      330,
+      294,
+      353,
+      322
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_122916_0wm29_z9/images/00008_20261120_123432_994107.png",
+   "sha256": "d24dae6ea0401ce1db737e2f80d9e45ae722ca2e12a538595a9f9b6ede39309c",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Codex_visual_review",
+   "collection_point": "A",
+   "session": "20261120_122916_0wm29_z9",
+   "review_id": "A08",
+   "building_name": "华府大厦",
+   "fire_count": 1,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      284,
+      152,
+      405,
+      202
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      386,
+      296,
+      405,
+      319
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_122916_0wm29_z9/images/00009_20261120_123446_585657.png",
+   "sha256": "3cde0b57bf077134239067a2f9e59a20dac2d5261421cd8aad4f308232d01654",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Codex_visual_review",
+   "collection_point": "A",
+   "session": "20261120_122916_0wm29_z9",
+   "review_id": "A09",
+   "building_name": "华府大厦",
+   "fire_count": 1,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      298,
+      121,
+      440,
+      174
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      414,
+      290,
+      440,
+      324
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_122916_0wm29_z9/images/00010_20261120_123456_232852.png",
+   "sha256": "bb88dd4c6491f3f31c355fd3af4be53652e0dd055508250356da428940e989f5",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Codex_visual_review",
+   "collection_point": "A",
+   "session": "20261120_122916_0wm29_z9",
+   "review_id": "A10",
+   "building_name": "华府大厦",
+   "fire_count": 0,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      331,
+      145,
+      451,
+      207
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_122916_0wm29_z9/images/00011_20261120_123511_909159.png",
+   "sha256": "6ad095ca6f1261ee88c657c2f71da3d70f5a8014a276af30ff29eae85669eca7",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Codex_visual_review",
+   "collection_point": "A",
+   "session": "20261120_122916_0wm29_z9",
+   "review_id": "A11",
+   "building_name": "盛景大厦",
+   "fire_count": 0,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      336,
+      161,
+      456,
+      203
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_122916_0wm29_z9/images/00012_20261120_123520_168710.png",
+   "sha256": "0fd487634273f963ccbf4ea1307ac4b835328c7b1b34c55b177fb8110194bc59",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Codex_visual_review",
+   "collection_point": "A",
+   "session": "20261120_122916_0wm29_z9",
+   "review_id": "A12",
+   "building_name": "盛景大厦",
+   "fire_count": 1,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      336,
+      162,
+      456,
+      203
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      351,
+      279,
+      373,
+      305
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_133529_ryr9ccce/images/00001_20261120_133707_202594.png",
+   "sha256": "fb7469c0e3d54496b6de9613819a4d8772ef360a3d15c6e63181c5fa481d9601",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Codex_visual_review",
+   "collection_point": "A",
+   "session": "20261120_133529_ryr9ccce",
+   "review_id": "A13",
+   "building_name": "明辉大厦",
+   "fire_count": 1,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      315,
+      198,
+      427,
+      247
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      408,
+      269,
+      430,
+      296
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_133529_ryr9ccce/images/00002_20261120_133719_230840.png",
+   "sha256": "7f7ca301306e743b617e5daa2358a88de65ad47ade0d4f5f75c07e3bf5384487",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Codex_visual_review",
+   "collection_point": "A",
+   "session": "20261120_133529_ryr9ccce",
+   "review_id": "A14",
+   "building_name": "星河大厦",
+   "fire_count": 1,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      321,
+      200,
+      434,
+      249
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      414,
+      269,
+      435,
+      296
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_133529_ryr9ccce/images/00003_20261120_133724_749501.png",
+   "sha256": "ec3f8f9bf404b752265ace5004e132db28ab93f6e39ab77a83261be4a129ee06",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Codex_visual_review",
+   "collection_point": "A",
+   "session": "20261120_133529_ryr9ccce",
+   "review_id": "A15",
+   "building_name": "星河大厦",
+   "fire_count": 1,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      303,
+      208,
+      402,
+      251
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      389,
+      272,
+      408,
+      296
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_133529_ryr9ccce/images/00004_20261120_133729_805719.png",
+   "sha256": "410d66dd14a7184ab563541d854ab9287dadd4ddedf33280584524064d3dc36c",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Codex_visual_review",
+   "collection_point": "A",
+   "session": "20261120_133529_ryr9ccce",
+   "review_id": "A16",
+   "building_name": "星河大厦",
+   "fire_count": 1,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      295,
+      122,
+      451,
+      218
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      428,
+      241,
+      458,
+      282
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_133529_ryr9ccce/images/00005_20261120_133744_837469.png",
+   "sha256": "e0032ea8aa9371df8cd18039782cdb53679feec446fd269e6ea75e5f455716ac",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Codex_visual_review",
+   "collection_point": "A",
+   "session": "20261120_133529_ryr9ccce",
+   "review_id": "A17",
+   "building_name": "华盛大厦",
+   "fire_count": 2,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      290,
+      127,
+      440,
+      214
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      385,
+      254,
+      411,
+      285
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      429,
+      244,
+      460,
+      282
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_133529_ryr9ccce/images/00006_20261120_133751_167532.png",
+   "sha256": "6a222cc1c6ac0bff8a5be504c5c22d97db2c59655293a0a8e64b0fea5be4fa10",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Codex_visual_review",
+   "collection_point": "A",
+   "session": "20261120_133529_ryr9ccce",
+   "review_id": "A18",
+   "building_name": "华盛大厦",
+   "fire_count": 2,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      289,
+      129,
+      439,
+      212
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      430,
+      245,
+      460,
+      282
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      298,
+      440,
+      330,
+      480
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_133529_ryr9ccce/images/00007_20261120_133755_468095.png",
+   "sha256": "10e872eade471de78650b5caf9a3c6baa4bfe567fd7052ad5997aac9dc0bfcc5",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Codex_visual_review",
+   "collection_point": "A",
+   "session": "20261120_133529_ryr9ccce",
+   "review_id": "A19",
+   "building_name": "华盛大厦",
+   "fire_count": 2,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      305,
+      159,
+      440,
+      220
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      425,
+      257,
+      453,
+      289
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      319,
+      419,
+      344,
+      456
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_133529_ryr9ccce/images/00008_20261120_133800_610524.png",
+   "sha256": "143405c3ab569566db6e367b7e26e3c9d0f2b4ebde815a96afe7ec4d26d16c2a",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Codex_visual_review",
+   "collection_point": "A",
+   "session": "20261120_133529_ryr9ccce",
+   "review_id": "A20",
+   "building_name": "华盛大厦",
+   "fire_count": 2,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      305,
+      160,
+      440,
+      220
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      426,
+      257,
+      452,
+      289
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      408,
+      413,
+      434,
+      447
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_133529_ryr9ccce/images/00009_20261120_133814_869024.png",
+   "sha256": "3eda0a6621c60f7d660b3991df63123fd13e6f6c90d2a8a7543e7cdc0ec8da67",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Codex_visual_review",
+   "collection_point": "A",
+   "session": "20261120_133529_ryr9ccce",
+   "review_id": "A21",
+   "building_name": "天悦大厦",
+   "fire_count": 2,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      309,
+      209,
+      422,
+      254
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      335,
+      404,
+      360,
+      428
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      387,
+      395,
+      410,
+      424
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_133529_ryr9ccce/images/00010_20261120_133818_532074.png",
+   "sha256": "7072ecf95d6a053c37904625ba87f24faca5809002d8d414d1a9de627431d4da",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Codex_visual_review",
+   "collection_point": "A",
+   "session": "20261120_133529_ryr9ccce",
+   "review_id": "A22",
+   "building_name": "天悦大厦",
+   "fire_count": 2,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      212,
+      195,
+      333,
+      245
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      235,
+      413,
+      261,
+      441
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      292,
+      404,
+      316,
+      436
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_133529_ryr9ccce/images/00011_20261120_133826_694693.png",
+   "sha256": "29a8ada6650be22141e2820afab613c0dad90adb7324b2aaf78464636fd81f5e",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Codex_visual_review",
+   "collection_point": "A",
+   "session": "20261120_133529_ryr9ccce",
+   "review_id": "A23",
+   "building_name": "天悦大厦",
+   "fire_count": 2,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      173,
+      200,
+      277,
+      239
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      193,
+      383,
+      215,
+      402
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      241,
+      371,
+      261,
+      398
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_133529_ryr9ccce/images/00012_20261120_133840_771921.png",
+   "sha256": "65f93a89c708fc973e2b9ba16d0e5cf5aed25251a57b655df11694e683887379",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Codex_visual_review",
+   "collection_point": "A",
+   "session": "20261120_133529_ryr9ccce",
+   "review_id": "A24",
+   "building_name": "瑞丰大厦",
+   "fire_count": 2,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      174,
+      204,
+      274,
+      241
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      190,
+      382,
+      214,
+      404
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      242,
+      372,
+      260,
+      397
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_133529_ryr9ccce/images/00013_20261120_133848_645792.png",
+   "sha256": "e3f2987878eaafa097cf354621462b3400ef4809beb78d9577b22f2747f893cd",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Codex_visual_review",
+   "collection_point": "A",
+   "session": "20261120_133529_ryr9ccce",
+   "review_id": "A25",
+   "building_name": "瑞丰大厦",
+   "fire_count": 2,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      173,
+      198,
+      273,
+      237
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      190,
+      287,
+      211,
+      311
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      241,
+      373,
+      260,
+      397
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_133529_ryr9ccce/images/00014_20261120_133858_089779.png",
+   "sha256": "64d0b170809820624f9747d74b2e130530e28885e10cfdee0ed19085b3d61875",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Codex_visual_review",
+   "collection_point": "A",
+   "session": "20261120_133529_ryr9ccce",
+   "review_id": "A26",
+   "building_name": "瑞丰大厦",
+   "fire_count": 2,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      173,
+      198,
+      273,
+      238
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      190,
+      287,
+      211,
+      312
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      248,
+      300,
+      269,
+      322
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_133529_ryr9ccce/images/00015_20261120_133915_488987.png",
+   "sha256": "29e95e96d985476e5c2353ac36258fc1b8585b167e6249f03ca1ddce82eae84b",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Codex_visual_review",
+   "collection_point": "A",
+   "session": "20261120_133529_ryr9ccce",
+   "review_id": "A27",
+   "building_name": "金茂大厦",
+   "fire_count": 2,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      203,
+      168,
+      326,
+      224
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      222,
+      288,
+      255,
+      313
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      296,
+      301,
+      323,
+      330
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_133529_ryr9ccce/images/00016_20261120_133918_647030.png",
+   "sha256": "b389ae3b70017af467b16408fafa335d65d7e48605cad4d243ae49c1a41e023e",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Codex_visual_review",
+   "collection_point": "A",
+   "session": "20261120_133529_ryr9ccce",
+   "review_id": "A28",
+   "building_name": "金茂大厦",
+   "fire_count": 2,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      199,
+      120,
+      357,
+      184
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      222,
+      265,
+      263,
+      295
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      316,
+      280,
+      348,
+      317
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_133529_ryr9ccce/images/00017_20261120_133925_179674.png",
+   "sha256": "6d1574a846885b9049fa20dc3ee99f3d14b9177dcfa8b628fbe268b63be39901",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Codex_visual_review",
+   "collection_point": "A",
+   "session": "20261120_133529_ryr9ccce",
+   "review_id": "A29",
+   "building_name": "金茂大厦",
+   "fire_count": 2,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      277,
+      156,
+      390,
+      204
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      296,
+      265,
+      325,
+      288
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      362,
+      277,
+      387,
+      304
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00001_20261120_124339_684818.png",
+   "sha256": "06f3ddb7d135a12a4090d99402d102448e08bcfb1b6d58bbaf9a11b375d099da",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Codex_visual_review",
+   "collection_point": "B",
+   "session": "20261120_124222_48_3vz_m",
+   "review_id": "B01",
+   "building_name": "宏远大厦",
+   "fire_count": 0,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      352,
+      132,
+      464,
+      182
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00002_20261120_124348_623455.png",
+   "sha256": "c22bf87f3dc10890a4cba4d0c632789c363a84154f465c4e28664c89e918eb88",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Codex_visual_review",
+   "collection_point": "B",
+   "session": "20261120_124222_48_3vz_m",
+   "review_id": "B02",
+   "building_name": "宏远大厦",
+   "fire_count": 1,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      353,
+      132,
+      465,
+      182
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      352,
+      250,
+      374,
+      282
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00003_20261120_124356_734877.png",
+   "sha256": "6df6d2ad5b43ad91768952919845fbbfc9b8405ab0552ba348597113cefb69bd",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Codex_visual_review",
+   "collection_point": "B",
+   "session": "20261120_124222_48_3vz_m",
+   "review_id": "B03",
+   "building_name": "宏远大厦",
+   "fire_count": 1,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      351,
+      132,
+      464,
+      184
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      434,
+      284,
+      456,
+      313
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00004_20261120_124414_466847.png",
+   "sha256": "180bad13c3f62d8ef7e1cba65595f412e31ca505405ea53ef0c8d116692d86a5",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Codex_visual_review",
+   "collection_point": "B",
+   "session": "20261120_124222_48_3vz_m",
+   "review_id": "B04",
+   "building_name": "宏远大厦",
+   "fire_count": 1,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      386,
+      126,
+      504,
+      176
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      480,
+      279,
+      504,
+      311
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00005_20261120_124452_741009.png",
+   "sha256": "1081370c00122cf45e4697f875b3d689e48f9433c41db3529edc6e360948b66d",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Codex_visual_review",
+   "collection_point": "B",
+   "session": "20261120_124222_48_3vz_m",
+   "review_id": "B05",
+   "building_name": "宏远大厦",
+   "fire_count": 1,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      399,
+      123,
+      524,
+      175
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      496,
+      281,
+      522,
+      313
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00006_20261120_124517_909328.png",
+   "sha256": "e85028732650d30aa274e68a3fd8413f01516c3bdd793e9d25c410980486a738",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Codex_visual_review",
+   "collection_point": "B",
+   "session": "20261120_124222_48_3vz_m",
+   "review_id": "B06",
+   "building_name": "锦程大厦",
+   "fire_count": 2,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      371,
+      128,
+      507,
+      177
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      482,
+      210,
+      506,
+      242
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      488,
+      281,
+      513,
+      312
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00007_20261120_124531_038267.png",
+   "sha256": "dc470c4dbcd92ded311af01d99b9c789f984a6de8047ed367434eabbdeba6b14",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Codex_visual_review",
+   "collection_point": "B",
+   "session": "20261120_124222_48_3vz_m",
+   "review_id": "B07",
+   "building_name": "锦程大厦",
+   "fire_count": 2,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      369,
+      125,
+      504,
+      171
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      438,
+      216,
+      459,
+      247
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      484,
+      282,
+      509,
+      313
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00008_20261120_124708_177905.png",
+   "sha256": "9dbd1b043a68a12fd2f610629070968bd26c6a04d8cee6bf5a07512538acc6b9",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Codex_visual_review",
+   "collection_point": "B",
+   "session": "20261120_124222_48_3vz_m",
+   "review_id": "B08",
+   "building_name": "启明大厦",
+   "fire_count": 2,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      283,
+      139,
+      406,
+      189
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      346,
+      222,
+      368,
+      251
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      386,
+      282,
+      410,
+      312
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00009_20261120_124717_097907.png",
+   "sha256": "9ce256d0f4e4102368fb9b9576e43e44779d39cf9d729ef483983d441335ac4e",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Codex_visual_review",
+   "collection_point": "B",
+   "session": "20261120_124222_48_3vz_m",
+   "review_id": "B09",
+   "building_name": "启明大厦",
+   "fire_count": 0,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      279,
+      143,
+      402,
+      196
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00010_20261120_124732_750666.png",
+   "sha256": "9643413fe6613cbf55fbfba07fe47b2037b7fd5dfb3fbdb55696b10b66f6c08d",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Codex_visual_review",
+   "collection_point": "B",
+   "session": "20261120_124222_48_3vz_m",
+   "review_id": "B10",
+   "building_name": "启明大厦",
+   "fire_count": 0,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      317,
+      125,
+      445,
+      183
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00011_20261120_124801_136291.png",
+   "sha256": "f8a6744cb1e9f5ed0bce175556f317ea45b8fba6b66b0f6ff4eb8905a3969c8f",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Codex_visual_review",
+   "collection_point": "B",
+   "session": "20261120_124222_48_3vz_m",
+   "review_id": "B11",
+   "building_name": "华鑫大厦",
+   "fire_count": 1,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      310,
+      126,
+      440,
+      181
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      380,
+      322,
+      406,
+      357
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00012_20261120_124812_734337.png",
+   "sha256": "3dfee6225e230a4ed285b92898a122a529cedbb127bdf729f3406aaa3ec54f2f",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Codex_visual_review",
+   "collection_point": "B",
+   "session": "20261120_124222_48_3vz_m",
+   "review_id": "B12",
+   "building_name": "华鑫大厦",
+   "fire_count": 1,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      306,
+      135,
+      425,
+      188
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      364,
+      320,
+      390,
+      353
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00013_20261120_124827_421831.png",
+   "sha256": "74c6348722cfb437f72a29e57120b5fb25629eb631fcf781c0ff5448bb59b0c7",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Codex_visual_review",
+   "collection_point": "B",
+   "session": "20261120_124222_48_3vz_m",
+   "review_id": "B13",
+   "building_name": "嘉和大厦",
+   "fire_count": 1,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      309,
+      126,
+      437,
+      196
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      368,
+      321,
+      392,
+      353
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00014_20261120_124845_047557.png",
+   "sha256": "aca821dd4d749bba6051c746c0376921dc19ce46d74610f35f6a265d76de9c70",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Codex_visual_review",
+   "collection_point": "B",
+   "session": "20261120_124222_48_3vz_m",
+   "review_id": "B14",
+   "building_name": "嘉和大厦",
+   "fire_count": 1,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      282,
+      160,
+      399,
+      207
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      382,
+      244,
+      403,
+      271
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00015_20261120_124848_224432.png",
+   "sha256": "6e289b244f3b01c4543073d8bac71d252cc48ea7096c8b91c72c1615fbb5a8e2",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Codex_visual_review",
+   "collection_point": "B",
+   "session": "20261120_124222_48_3vz_m",
+   "review_id": "B15",
+   "building_name": "嘉和大厦",
+   "fire_count": 1,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      294,
+      99,
+      458,
+      178
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      444,
+      226,
+      473,
+      265
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00016_20261120_124904_534009.png",
+   "sha256": "14a9f9edc651406c470e41062ce15c8e14169fc435524a9687462e01aace9d3b",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Codex_visual_review",
+   "collection_point": "B",
+   "session": "20261120_124222_48_3vz_m",
+   "review_id": "B16",
+   "building_name": "鸿瑞大厦",
+   "fire_count": 1,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      301,
+      102,
+      446,
+      173
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      444,
+      226,
+      473,
+      265
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00017_20261120_124925_095812.png",
+   "sha256": "7099d70a86f4d2c958820903f27ad9d52e33a9ea5a4222d2dbb10fe89d8ccc1c",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Codex_visual_review",
+   "collection_point": "B",
+   "session": "20261120_124222_48_3vz_m",
+   "review_id": "B17",
+   "building_name": "鸿瑞大厦",
+   "fire_count": 2,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      306,
+      102,
+      449,
+      173
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      364,
+      266,
+      392,
+      306
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      420,
+      276,
+      450,
+      312
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00018_20261120_124947_750330.png",
+   "sha256": "d83a414c10cb7d8ef92394a94fe4916f2d3f4000cdba63663487b64ca5b09a87",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Codex_visual_review",
+   "collection_point": "B",
+   "session": "20261120_124222_48_3vz_m",
+   "review_id": "B18",
+   "building_name": "锦华大厦",
+   "fire_count": 2,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      294,
+      102,
+      449,
+      169
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      418,
+      224,
+      449,
+      259
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      418,
+      275,
+      450,
+      313
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00019_20261120_124954_916713.png",
+   "sha256": "24a37d67726623c4b2e40f0e3e74ed8cb412cb75b9f4e53151f1470a7f9b9693",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Codex_visual_review",
+   "collection_point": "B",
+   "session": "20261120_124222_48_3vz_m",
+   "review_id": "B19",
+   "building_name": "锦华大厦",
+   "fire_count": 2,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      247,
+      131,
+      362,
+      183
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      344,
+      240,
+      367,
+      266
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      344,
+      279,
+      366,
+      308
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00020_20261120_125028_640309.png",
+   "sha256": "fde0bf0290dd55b2bba10b98b21dc2a646ed67cfe38d6a2d33367bcaab55631f",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Codex_visual_review",
+   "collection_point": "B",
+   "session": "20261120_124222_48_3vz_m",
+   "review_id": "B20",
+   "building_name": "锦华大厦",
+   "fire_count": 2,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      263,
+      145,
+      380,
+      195
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      284,
+      319,
+      310,
+      352
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      322,
+      319,
+      348,
+      349
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00021_20261120_125041_059035.png",
+   "sha256": "2d63a2d2e430b51498b93c601327a274667587cf82f7fa4fb267ece9ccee767f",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Codex_visual_review",
+   "collection_point": "B",
+   "session": "20261120_124222_48_3vz_m",
+   "review_id": "B21",
+   "building_name": "锦华大厦",
+   "fire_count": 2,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      257,
+      146,
+      375,
+      196
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      352,
+      206,
+      372,
+      236
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      382,
+      197,
+      399,
+      223
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00022_20261120_125043_930736.png",
+   "sha256": "e5637b44d430a840a898d13bb61ea37e1fb02ec64ffe4f2cef866df7b2617701",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Codex_visual_review",
+   "collection_point": "B",
+   "session": "20261120_124222_48_3vz_m",
+   "review_id": "B22",
+   "building_name": "锦华大厦",
+   "fire_count": 2,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      341,
+      144,
+      468,
+      190
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      436,
+      197,
+      462,
+      231
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      474,
+      181,
+      498,
+      214
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_125258_aylwau2f/images/00001_20261120_125359_253972.png",
+   "sha256": "c168d21afe954f85b51582503882817df91867b983140d7b11d3a30caedfb61d",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Codex_visual_review",
+   "collection_point": "C",
+   "session": "20261120_125258_aylwau2f",
+   "review_id": "C01",
+   "building_name": "云鼎大厦",
+   "fire_count": 2,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      284,
+      203,
+      374,
+      249
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      304,
+      290,
+      324,
+      317
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      334,
+      293,
+      356,
+      318
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_125258_aylwau2f/images/00002_20261120_125419_618660.png",
+   "sha256": "068322b0a089faeef3a5ee30005928f0a7649d502f512c68c9c7ae6dd804702a",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Codex_visual_review",
+   "collection_point": "C",
+   "session": "20261120_125258_aylwau2f",
+   "review_id": "C02",
+   "building_name": "云鼎大厦",
+   "fire_count": 2,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      384,
+      185,
+      488,
+      235
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      400,
+      286,
+      426,
+      318
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      440,
+      290,
+      467,
+      322
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_125258_aylwau2f/images/00003_20261120_125421_779781.png",
+   "sha256": "8bed6a543346cd5d148ef7e8bbdc95702840576c7fc399e3fc09e81c7af5071f",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Codex_visual_review",
+   "collection_point": "C",
+   "session": "20261120_125258_aylwau2f",
+   "review_id": "C03",
+   "building_name": "云鼎大厦",
+   "fire_count": 2,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      383,
+      184,
+      490,
+      236
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      400,
+      286,
+      426,
+      318
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      440,
+      290,
+      467,
+      322
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_125258_aylwau2f/images/00004_20261120_125422_281219.png",
+   "sha256": "7515086473e8cceae5bf8d92516da85ba1be97c79f0ee29823392bb54f5b788b",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Codex_visual_review",
+   "collection_point": "C",
+   "session": "20261120_125258_aylwau2f",
+   "review_id": "C04",
+   "building_name": "云鼎大厦",
+   "fire_count": 2,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      383,
+      184,
+      490,
+      236
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      400,
+      286,
+      426,
+      318
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      440,
+      290,
+      467,
+      322
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00001_20261120_130240_347155.png",
+   "sha256": "62ef04403de520823bf097e6a33a10ce8af2dd5ba6083e092a83cdb0d3a4caf5",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Codex_visual_review",
+   "collection_point": "C",
+   "session": "20261120_130210_lplg8h5y",
+   "review_id": "C05",
+   "building_name": "瑞景大厦",
+   "fire_count": 1,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      392,
+      210,
+      493,
+      263
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      476,
+      318,
+      497,
+      348
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00002_20261120_130259_569450.png",
+   "sha256": "a3b8b57d70fa0da3b521e2eaa1d1d35e6e1454816c619ea58a7d957972cf99c5",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Codex_visual_review",
+   "collection_point": "C",
+   "session": "20261120_130210_lplg8h5y",
+   "review_id": "C06",
+   "building_name": "宏泰大厦",
+   "fire_count": 1,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      395,
+      213,
+      494,
+      259
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      476,
+      317,
+      497,
+      347
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00003_20261120_130301_476529.png",
+   "sha256": "c7c3f06ac7c4396ddaba85e4ea2f364c3a37f36bee7c46a75bf8ca3ca7a91be2",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Codex_visual_review",
+   "collection_point": "C",
+   "session": "20261120_130210_lplg8h5y",
+   "review_id": "C07",
+   "building_name": "宏泰大厦",
+   "fire_count": 1,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      235,
+      224,
+      324,
+      267
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      308,
+      326,
+      327,
+      353
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00004_20261120_130308_903233.png",
+   "sha256": "a40b0cb2fa21e3f973f58a073f3d4f84404a376003602ad947a7ca6f2e68588e",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Codex_visual_review",
+   "collection_point": "C",
+   "session": "20261120_130210_lplg8h5y",
+   "review_id": "C08",
+   "building_name": "宏泰大厦",
+   "fire_count": 1,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      260,
+      213,
+      351,
+      265
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      332,
+      327,
+      348,
+      352
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00005_20261120_130345_829116.png",
+   "sha256": "690677b7db027f2d28306a4a7715291f79a1ebb22bc6c0d7dd9a8b39db85bf88",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Codex_visual_review",
+   "collection_point": "C",
+   "session": "20261120_130210_lplg8h5y",
+   "review_id": "C09",
+   "building_name": "锦绣大厦",
+   "fire_count": 1,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      130,
+      222,
+      222,
+      267
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      204,
+      336,
+      222,
+      359
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00006_20261120_130351_296123.png",
+   "sha256": "4bbfb56e9d67273fbb4096e867570ebf6674f526b005409bccd02e1a718c3c7c",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Codex_visual_review",
+   "collection_point": "C",
+   "session": "20261120_130210_lplg8h5y",
+   "review_id": "C10",
+   "building_name": "锦绣大厦",
+   "fire_count": 1,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      260,
+      221,
+      338,
+      261
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      330,
+      330,
+      345,
+      352
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00007_20261120_130402_167491.png",
+   "sha256": "414693d8e9593c1389a3cb3dc030987a15340acffd33c0b1d90c748c0293ab9f",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Codex_visual_review",
+   "collection_point": "C",
+   "session": "20261120_130210_lplg8h5y",
+   "review_id": "C11",
+   "building_name": "锦绣大厦",
+   "fire_count": 1,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      338,
+      227,
+      417,
+      267
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      409,
+      327,
+      425,
+      351
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00008_20261120_130407_128582.png",
+   "sha256": "70e8a29449f3e0c2de20ebef10f142f0f4adc9153ee90a461260e4c66fd23143",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Codex_visual_review",
+   "collection_point": "C",
+   "session": "20261120_130210_lplg8h5y",
+   "review_id": "C12",
+   "building_name": "锦绣大厦",
+   "fire_count": 1,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      273,
+      219,
+      361,
+      261
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      352,
+      329,
+      368,
+      357
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00009_20261120_130436_783886.png",
+   "sha256": "df5b5a6fbf4eecb4c67e04361201f248f1ed622af6c070ba87d773cbb64b3a51",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Codex_visual_review",
+   "collection_point": "C",
+   "session": "20261120_130210_lplg8h5y",
+   "review_id": "C13",
+   "building_name": "金辉大厦",
+   "fire_count": 1,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      307,
+      230,
+      374,
+      263
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      330,
+      274,
+      346,
+      296
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00010_20261120_130441_155417.png",
+   "sha256": "bdf81d2b8448e2bb3aca53dc6c71a1d4860fa21e99e219379098027382e501ab",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Codex_visual_review",
+   "collection_point": "C",
+   "session": "20261120_130210_lplg8h5y",
+   "review_id": "C14",
+   "building_name": "金辉大厦",
+   "fire_count": 1,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      260,
+      213,
+      353,
+      258
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      294,
+      266,
+      315,
+      293
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00011_20261120_130447_086221.png",
+   "sha256": "9bbe874f95779deb35f397a959b1258f83f66355c6febb3fbddb75f503e42a68",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Codex_visual_review",
+   "collection_point": "C",
+   "session": "20261120_130210_lplg8h5y",
+   "review_id": "C15",
+   "building_name": "金辉大厦",
+   "fire_count": 1,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      320,
+      207,
+      418,
+      260
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      356,
+      262,
+      376,
+      290
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00012_20261120_130521_064146.png",
+   "sha256": "20d37bd9aa5af660ec60873865300ff536fbcca7496aacb8d95fda961c624789",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Codex_visual_review",
+   "collection_point": "C",
+   "session": "20261120_130210_lplg8h5y",
+   "review_id": "C16",
+   "building_name": "华庭大厦",
+   "fire_count": 2,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      247,
+      221,
+      335,
+      262
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      274,
+      271,
+      294,
+      296
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      294,
+      317,
+      314,
+      340
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00013_20261120_130526_862445.png",
+   "sha256": "f8b4605bee802189ad1ef488b813117874418c2388939c0f89454a1dd9eba751",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Codex_visual_review",
+   "collection_point": "C",
+   "session": "20261120_130210_lplg8h5y",
+   "review_id": "C17",
+   "building_name": "华庭大厦",
+   "fire_count": 2,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      328,
+      226,
+      407,
+      263
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      354,
+      271,
+      371,
+      293
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      372,
+      312,
+      390,
+      334
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00014_20261120_130527_757701.png",
+   "sha256": "5623735b7fce11321b4d490f67d0b9e3f54fdcb3e298bbd151007bedf31ce07e",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Codex_visual_review",
+   "collection_point": "C",
+   "session": "20261120_130210_lplg8h5y",
+   "review_id": "C18",
+   "building_name": "华庭大厦",
+   "fire_count": 2,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      341,
+      207,
+      436,
+      251
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      372,
+      260,
+      393,
+      289
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      394,
+      312,
+      416,
+      340
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00015_20261120_130550_739815.png",
+   "sha256": "8b306fb09de28e110a41fd24be3a3cb05863c53ea3130cece694d7172b00e4ca",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Codex_visual_review",
+   "collection_point": "C",
+   "session": "20261120_130210_lplg8h5y",
+   "review_id": "C19",
+   "building_name": "云锦大厦",
+   "fire_count": 2,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      315,
+      190,
+      420,
+      238
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      376,
+      317,
+      399,
+      345
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      364,
+      378,
+      387,
+      414
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00016_20261120_130553_874900.png",
+   "sha256": "a13f9dd8d1ebd6186b5e1c32dcafa58ce1d8eb937508becc96c1189481dbcc38",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Codex_visual_review",
+   "collection_point": "C",
+   "session": "20261120_130210_lplg8h5y",
+   "review_id": "C20",
+   "building_name": "云锦大厦",
+   "fire_count": 2,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      253,
+      195,
+      362,
+      241
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      312,
+      317,
+      337,
+      348
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      300,
+      380,
+      323,
+      416
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00017_20261120_130609_452335.png",
+   "sha256": "871a47d08d576284d5e8274dc0b96d2c870f3af89c754bfee988537a89a52edc",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Codex_visual_review",
+   "collection_point": "C",
+   "session": "20261120_130210_lplg8h5y",
+   "review_id": "C21",
+   "building_name": "云锦大厦",
+   "fire_count": 0,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      252,
+      248,
+      369,
+      292
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00018_20261120_130611_717251.png",
+   "sha256": "c66afd9e5f6951bb4bfb97ebd89495f8b19d5dcd7974edd2e05f884ed1ab4bce",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Codex_visual_review",
+   "collection_point": "C",
+   "session": "20261120_130210_lplg8h5y",
+   "review_id": "C22",
+   "building_name": "云锦大厦",
+   "fire_count": 0,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      308,
+      245,
+      424,
+      293
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00019_20261120_130615_653561.png",
+   "sha256": "6b044254dd4aa3ec96302c9e02b7e662473f7f0e59eac7a4a53bf1943cfca959",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Codex_visual_review",
+   "collection_point": "C",
+   "session": "20261120_130210_lplg8h5y",
+   "review_id": "C23",
+   "building_name": "云锦大厦",
+   "fire_count": 0,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      97,
+      239,
+      217,
+      297
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00020_20261120_130630_149331.png",
+   "sha256": "d33ccdb811d9027f47f3c74627bf35482d907999e5c67bc17dbb596c0f5aa94d",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Codex_visual_review",
+   "collection_point": "C",
+   "session": "20261120_130210_lplg8h5y",
+   "review_id": "C24",
+   "building_name": "云锦大厦",
+   "fire_count": 0,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      239,
+      232,
+      357,
+      295
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00021_20261120_130636_238665.png",
+   "sha256": "00b94cb9fcf14d94f609eed7d53a980a90eb237d3cf2d42af268aabc85e63ef0",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Codex_visual_review",
+   "collection_point": "C",
+   "session": "20261120_130210_lplg8h5y",
+   "review_id": "C25",
+   "building_name": "云锦大厦",
+   "fire_count": 0,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      228,
+      228,
+      347,
+      285
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/现场纠错/20261122_174529_64ilxhg6/images/0001_174603_417655_raw.png",
+   "sha256": "c055bbc7b74c7a7b2b64aec453cb0beb0a03682ecedb1d7e4d55f432fe772f35",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Claude_visual_review_20261122",
+   "collection_point": "live",
+   "session": "20261122_174529_64ilxhg6",
+   "review_id": "L00",
+   "building_name": "锦华大厦",
+   "fire_count": 2,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      302,
+      203,
+      418,
+      253
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      387,
+      290,
+      415,
+      320
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      330,
+      352,
+      362,
+      386
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/现场纠错/20261122_174529_64ilxhg6/images/0002_174619_846810_raw.png",
+   "sha256": "bf3aa9eaa7fb3e24e270ff5511193e3546d751b190b0dffd339abb4442a037f4",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Claude_visual_review_20261122",
+   "collection_point": "live",
+   "session": "20261122_174529_64ilxhg6",
+   "review_id": "L01",
+   "building_name": "鸿瑞大厦",
+   "fire_count": 2,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      306,
+      204,
+      429,
+      264
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      386,
+      290,
+      415,
+      319
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      327,
+      352,
+      360,
+      386
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/现场纠错/20261122_174529_64ilxhg6/images/0003_174634_395934_raw.png",
+   "sha256": "d0d35153413bcbd75e151bbfff0da7c2cf3829ced4a3f65cb271b3e30e930ef0",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Claude_visual_review_20261122",
+   "collection_point": "live",
+   "session": "20261122_174529_64ilxhg6",
+   "review_id": "L02",
+   "building_name": "宏远大厦",
+   "fire_count": 2,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      295,
+      202,
+      421,
+      253
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      377,
+      287,
+      407,
+      320
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      324,
+      351,
+      349,
+      385
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/现场纠错/20261122_174529_64ilxhg6/images/0004_174639_589557_raw.png",
+   "sha256": "42aac6b3979ac427a5cccc05a2d1f500fcea67fc76b6cb1825576e619fdd728b",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Claude_visual_review_20261122",
+   "collection_point": "live",
+   "session": "20261122_174529_64ilxhg6",
+   "review_id": "L03",
+   "building_name": "宏远大厦",
+   "fire_count": 2,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      298,
+      191,
+      412,
+      248
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      376,
+      288,
+      407,
+      320
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      323,
+      351,
+      349,
+      386
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/现场纠错/20261122_174529_64ilxhg6/images/0005_174811_185873_raw.png",
+   "sha256": "098dc64bb903bae015f825e52215ba623e1b06bef72bb0128388a9c714009b17",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Claude_visual_review_20261122",
+   "collection_point": "live",
+   "session": "20261122_174529_64ilxhg6",
+   "review_id": "L04",
+   "building_name": "天悦大厦",
+   "fire_count": 0,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      235,
+      56,
+      399,
+      122
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/现场纠错/20261122_174529_64ilxhg6/images/0006_174857_120525_raw.png",
+   "sha256": "a4cb18aef8d966e367884a559dfec9cd36c70c8f8d5b0a1cf1a5186fa0c8c99c",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Claude_visual_review_20261122",
+   "collection_point": "live",
+   "session": "20261122_174529_64ilxhg6",
+   "review_id": "L05",
+   "building_name": "华盛大厦",
+   "fire_count": 1,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      247,
+      119,
+      394,
+      179
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      344,
+      250,
+      371,
+      282
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/现场纠错/20261122_174529_64ilxhg6/images/0007_174909_170642_raw.png",
+   "sha256": "fb075d733190db293c6d65119a1ab8b30b4b363c02a429af96cbff82e2d814af",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Claude_visual_review_20261122",
+   "collection_point": "live",
+   "session": "20261122_174529_64ilxhg6",
+   "review_id": "L06",
+   "building_name": "华盛大厦",
+   "fire_count": 1,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      248,
+      120,
+      395,
+      180
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      346,
+      252,
+      371,
+      282
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/现场纠错/20261122_174529_64ilxhg6/images/0008_174924_757498_raw.png",
+   "sha256": "287a11c81a62290d763814021a3ed108507f7f44ab8c2f18d873f3ff669cd975",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Claude_visual_review_20261122",
+   "collection_point": "live",
+   "session": "20261122_174529_64ilxhg6",
+   "review_id": "L07",
+   "building_name": "恒安大厦",
+   "fire_count": 1,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      229,
+      120,
+      387,
+      195
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      345,
+      251,
+      371,
+      284
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/现场纠错/20261122_174529_64ilxhg6/images/0009_174938_830009_raw.png",
+   "sha256": "da2253b2734519a2a94e0eb101c868f26191083956e0fe9f060e60c3ed81fa7c",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Claude_visual_review_20261122",
+   "collection_point": "live",
+   "session": "20261122_174529_64ilxhg6",
+   "review_id": "L08",
+   "building_name": "星河大厦",
+   "fire_count": 1,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      225,
+      119,
+      368,
+      178
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      338,
+      250,
+      365,
+      283
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/现场纠错/20261122_174529_64ilxhg6/images/0010_174953_015186_raw.png",
+   "sha256": "e53f8dd611a1b36943473cac938ebffe0abd82d20ad3a1901b44a874c5290a0f",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Claude_visual_review_20261122",
+   "collection_point": "live",
+   "session": "20261122_174529_64ilxhg6",
+   "review_id": "L09",
+   "building_name": "华府大厦",
+   "fire_count": 1,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      210,
+      131,
+      363,
+      206
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      318,
+      249,
+      347,
+      285
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/现场纠错/20261122_174529_64ilxhg6/images/0011_175009_192484_raw.png",
+   "sha256": "e98fb1b8a1baee30af81e092f663a319d95b258ba2d5d04ad1fb1ade4fbf5081",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Claude_visual_review_20261122",
+   "collection_point": "live",
+   "session": "20261122_174529_64ilxhg6",
+   "review_id": "L10",
+   "building_name": "盛景大厦",
+   "fire_count": 1,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      255,
+      170,
+      376,
+      221
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      335,
+      265,
+      358,
+      291
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/现场纠错/20261122_174529_64ilxhg6/images/0012_175033_010376_raw.png",
+   "sha256": "ee5d61616d0d8995fc5e252d0a8866ba66913c4f862459932c2baf1950de4e8f",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Claude_visual_review_20261122",
+   "collection_point": "live",
+   "session": "20261122_174529_64ilxhg6",
+   "review_id": "L11",
+   "building_name": "明辉大厦",
+   "fire_count": 2,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      263,
+      172,
+      377,
+      221
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      339,
+      266,
+      361,
+      290
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      371,
+      318,
+      398,
+      347
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/现场纠错/20261122_174529_64ilxhg6/images/0013_175056_594005_raw.png",
+   "sha256": "7dd9898a9229b9c96b968e9ffc65a666a2c82a1ae68f7b1174897ffa0ebf45ea",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Claude_visual_review_20261122",
+   "collection_point": "live",
+   "session": "20261122_174529_64ilxhg6",
+   "review_id": "L12",
+   "building_name": "金茂大厦",
+   "fire_count": 2,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      271,
+      168,
+      379,
+      214
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      351,
+      263,
+      373,
+      289
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      386,
+      319,
+      408,
+      347
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/现场纠错/20261122_174529_64ilxhg6/images/0014_175058_228565_raw.png",
+   "sha256": "4e94dd73590603485929afb530321ec9111bb2028fb71e6f03d418b4531f375c",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Claude_visual_review_20261122",
+   "collection_point": "live",
+   "session": "20261122_174529_64ilxhg6",
+   "review_id": "L13",
+   "building_name": "金茂大厦",
+   "fire_count": 2,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      273,
+      168,
+      378,
+      214
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      351,
+      262,
+      373,
+      289
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      385,
+      318,
+      404,
+      344
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/现场纠错/20261122_174529_64ilxhg6/images/0015_175117_381373_raw.png",
+   "sha256": "fce5ccc278f18939d704d5a2c6dab46b78399cc097d8484410c7d7354629f67b",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Claude_visual_review_20261122",
+   "collection_point": "live",
+   "session": "20261122_174529_64ilxhg6",
+   "review_id": "L14",
+   "building_name": "云锦大厦",
+   "fire_count": 2,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      283,
+      167,
+      386,
+      210
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      355,
+      265,
+      375,
+      288
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      386,
+      316,
+      407,
+      343
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/现场纠错/20261122_174529_64ilxhg6/images/0016_175134_560652_raw.png",
+   "sha256": "06a4e7d3e485b9859b27145aaa51c8bc52b9ac5d17ed72d18a2662c7364eea15",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Claude_visual_review_20261122",
+   "collection_point": "live",
+   "session": "20261122_174529_64ilxhg6",
+   "review_id": "L15",
+   "building_name": "云鼎大厦",
+   "fire_count": 2,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      284,
+      170,
+      386,
+      219
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      351,
+      262,
+      373,
+      288
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      389,
+      319,
+      408,
+      343
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/现场纠错/20261122_174529_64ilxhg6/images/0017_175151_162389_raw.png",
+   "sha256": "d3a084f0e2dfc8bac5044b073571c7867ce70a632ae0dc9beb162217d4603176",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Claude_visual_review_20261122",
+   "collection_point": "live",
+   "session": "20261122_174529_64ilxhg6",
+   "review_id": "L16",
+   "building_name": "鸿瑞大厦",
+   "fire_count": 2,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      279,
+      148,
+      402,
+      199
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      365,
+      261,
+      389,
+      289
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      408,
+      326,
+      434,
+      357
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/现场纠错/20261122_174529_64ilxhg6/images/0018_175206_278819_raw.png",
+   "sha256": "a81426b92f11ae50fca8408b421ccb37b55c8f936c7f2062b05a4b6cc83f66f4",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Claude_visual_review_20261122",
+   "collection_point": "live",
+   "session": "20261122_174529_64ilxhg6",
+   "review_id": "L17",
+   "building_name": "锦华大厦",
+   "fire_count": 2,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      278,
+      146,
+      411,
+      201
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      366,
+      259,
+      391,
+      290
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      412,
+      326,
+      435,
+      357
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/现场纠错/20261122_175236_ov7n35e1/images/0001_175257_084859_raw.png",
+   "sha256": "73205d44090adcd43d03dd593abc9086268d107ae80367263902eabce61ff22f",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Claude_visual_review_20261122",
+   "collection_point": "live",
+   "session": "20261122_175236_ov7n35e1",
+   "review_id": "L18",
+   "building_name": "锦华大厦",
+   "fire_count": 2,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      279,
+      147,
+      415,
+      208
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      366,
+      258,
+      390,
+      289
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      410,
+      327,
+      434,
+      357
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/现场纠错/20261122_175236_ov7n35e1/images/0003_175400_763266_raw.png",
+   "sha256": "cbc69839ad9e2b7cbc7c28bbdd05fa05ae4e59fa30640b2418b1ffd72a3a0a7d",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Claude_visual_review_20261122",
+   "collection_point": "live",
+   "session": "20261122_175236_ov7n35e1",
+   "review_id": "L20",
+   "building_name": "嘉和大厦",
+   "fire_count": 2,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      355,
+      153,
+      472,
+      210
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      377,
+      264,
+      401,
+      296
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      449,
+      269,
+      470,
+      299
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/现场纠错/20261122_175236_ov7n35e1/images/0004_175435_107425_raw.png",
+   "sha256": "fb5a74e9e87a246b420656d64a44442baa76aef55bb0b31834993b4322485967",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Claude_visual_review_20261122",
+   "collection_point": "live",
+   "session": "20261122_175236_ov7n35e1",
+   "review_id": "L21",
+   "building_name": "鸿瑞大厦",
+   "fire_count": 2,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      365,
+      147,
+      481,
+      209
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      381,
+      258,
+      405,
+      296
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      451,
+      267,
+      467,
+      297
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/现场纠错/20261122_175236_ov7n35e1/images/0005_175720_829166_raw.png",
+   "sha256": "226060e2b2fa913338e9f419953b8248e9eaa818b1dda5a445eebbeace94afd9",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Claude_visual_review_20261122",
+   "collection_point": "live",
+   "session": "20261122_175236_ov7n35e1",
+   "review_id": "L22",
+   "building_name": "瑞丰大厦",
+   "fire_count": 2,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      254,
+      117,
+      394,
+      182
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      267,
+      271,
+      294,
+      307
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      366,
+      309,
+      393,
+      345
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/现场纠错/20261122_175236_ov7n35e1/images/0006_175734_324286_raw.png",
+   "sha256": "8fb7d9d1093d994b5880df8f4c5677cd124f09f26510187dbd712528eba89e2a",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Claude_visual_review_20261122",
+   "collection_point": "live",
+   "session": "20261122_175236_ov7n35e1",
+   "review_id": "L23",
+   "building_name": "嘉和大厦",
+   "fire_count": 2,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      251,
+      118,
+      409,
+      189
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      266,
+      271,
+      295,
+      306
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      367,
+      310,
+      396,
+      350
+     ]
+    }
+   ]
+  },
+  {
+   "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/现场纠错/20261122_175236_ov7n35e1/images/0007_175757_813447_raw.png",
+   "sha256": "81e39e5061a73ee7548819f0bf4f5a1ccdf3a4a9c22290cdd984dd6f3a9ca3a7",
+   "width": 640,
+   "height": 480,
+   "reviewed": true,
+   "reviewed_by": "Claude_visual_review_20261122",
+   "collection_point": "live",
+   "session": "20261122_175236_ov7n35e1",
+   "review_id": "L24",
+   "building_name": "嘉和大厦",
+   "fire_count": 2,
+   "objects": [
+    {
+     "label": "nameplate",
+     "bbox": [
+      250,
+      113,
+      404,
+      187
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      265,
+      271,
+      295,
+      307
+     ]
+    },
+    {
+     "label": "fire_icon",
+     "bbox": [
+      366,
+      312,
+      393,
+      347
+     ]
+    }
+   ]
+  }
+ ],
+ "label_basis": "Visually read the attached nameplate and box each visible printed flame on the inspected building. Loose nameplates and other buildings are background.",
+ "limitations": [
+  "Development images, nearby frames may share the same physical setup. No independent field test.",
+  "Some names have only one photograph. Captured flame counts cover 0 to 2.",
+  "24 live correction frames 20261122 included; not an independent test."
+ ],
+ "dataset_revision": "ABC_plus_live_20261122"
+}

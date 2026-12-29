@@ -1,0 +1,42 @@
+{
+  "task": "building_fire",
+  "detections": [
+    {
+      "label": "fire_icon",
+      "confidence": 0.9559151530265808,
+      "bbox": [
+        342.48,
+        274.42,
+        363.28,
+        301.27
+      ]
+    },
+    {
+      "label": "nameplate",
+      "confidence": 0.829284131526947,
+      "bbox": [
+        271.21,
+        175.29,
+        358.91,
+        214.84
+      ]
+    }
+  ],
+  "counts": {
+    "fire_icon": 1,
+    "nameplate": 1
+  },
+  "elapsed_s": 0.2990708459999496,
+  "independent_accuracy_established": false,
+  "status": "name_uncertain",
+  "name_reading": {
+    "name": null,
+    "candidate": "天悦大厦",
+    "score": 0.526364266872406,
+    "margin": 0.05289003252983093
+  },
+  "building_name": null,
+  "fire_count": 1,
+  "name_model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_name/20261120_135035_38ulusdd",
+  "model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_fire/20261120_134437_enr20811"
+}

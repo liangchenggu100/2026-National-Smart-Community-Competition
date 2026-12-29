@@ -1,0 +1,64 @@
+{
+  "task": "building_fire",
+  "detections": [
+    {
+      "label": "fire_icon",
+      "confidence": 0.9518043994903564,
+      "bbox": [
+        318.7,
+        249.23,
+        347.22,
+        285.59
+      ]
+    },
+    {
+      "label": "nameplate",
+      "confidence": 0.8177220821380615,
+      "bbox": [
+        210.75,
+        131.35,
+        363.43,
+        206.28
+      ],
+      "paper_fraction": 0.6247494553376907
+    }
+  ],
+  "counts": {
+    "fire_icon": 1,
+    "nameplate": 1
+  },
+  "elapsed_s": 0.3014975340001911,
+  "independent_accuracy_established": false,
+  "status": "recognized",
+  "name_reading": {
+    "candidate": "华府大厦",
+    "score": 0.9899890422821045,
+    "margin": 0.9868047228083014,
+    "crop_checks": [
+      {
+        "candidate": "华府大厦",
+        "score": 0.991028904914856
+      },
+      {
+        "candidate": "华府大厦",
+        "score": 0.9816924333572388
+      }
+    ],
+    "crop_agreement": true,
+    "name": "华府大厦"
+  },
+  "building_name": "华府大厦",
+  "nameplate_bbox": [
+    210.75,
+    131.35,
+    363.43,
+    206.28
+  ],
+  "fire_count": 1,
+  "name_model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_name/20261120_221319_de10t_ee",
+  "stable_fire_count": 1,
+  "temporal_holding": false,
+  "temporal_name_votes": 3,
+  "temporal_window": 5,
+  "model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_fire/20261120_134437_enr20811"
+}

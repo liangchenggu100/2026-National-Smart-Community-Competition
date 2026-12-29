@@ -1,0 +1,64 @@
+{
+  "task": "building_fire",
+  "detections": [
+    {
+      "label": "fire_icon",
+      "confidence": 0.7445090413093567,
+      "bbox": [
+        346.98,
+        252.79,
+        371.38,
+        282.93
+      ]
+    },
+    {
+      "label": "nameplate",
+      "confidence": 0.7157451510429382,
+      "bbox": [
+        248.21,
+        120.29,
+        395.73,
+        180.07
+      ],
+      "paper_fraction": 0.7257369614512472
+    }
+  ],
+  "counts": {
+    "fire_icon": 1,
+    "nameplate": 1
+  },
+  "elapsed_s": 0.28547378500024934,
+  "independent_accuracy_established": false,
+  "status": "recognized",
+  "name_reading": {
+    "candidate": "恒安大厦",
+    "score": 0.9940528273582458,
+    "margin": 0.9898057356476784,
+    "crop_checks": [
+      {
+        "candidate": "恒安大厦",
+        "score": 0.8966637849807739
+      },
+      {
+        "candidate": "恒安大厦",
+        "score": 0.9689104557037354
+      }
+    ],
+    "crop_agreement": true,
+    "name": "恒安大厦"
+  },
+  "building_name": "恒安大厦",
+  "nameplate_bbox": [
+    248.21,
+    120.29,
+    395.73,
+    180.07
+  ],
+  "fire_count": 1,
+  "name_model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_name/20261120_221319_de10t_ee",
+  "stable_fire_count": 1,
+  "temporal_holding": false,
+  "temporal_name_votes": 5,
+  "temporal_window": 5,
+  "model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_fire/20261120_134437_enr20811"
+}

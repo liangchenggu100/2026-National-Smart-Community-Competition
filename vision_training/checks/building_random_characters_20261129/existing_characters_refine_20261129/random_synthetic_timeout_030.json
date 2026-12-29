@@ -1,0 +1,203 @@
+{
+  "scope": "Fixed-seed synthetic random names in held-out faces of the same font families; not field accuracy.",
+  "summary": {
+    "total": 32,
+    "correct": 32,
+    "ocr_timeout_s": 0.3,
+    "character_inventory": 3899
+  },
+  "rows": [
+    {
+      "truth": "溶厂大厦",
+      "font": "NotoSansCJK-Light.ttc",
+      "prediction": "溶厂大厦",
+      "correct": true
+    },
+    {
+      "truth": "蘑弊大厦",
+      "font": "NotoSansCJK-Light.ttc",
+      "prediction": "蘑弊大厦",
+      "correct": true
+    },
+    {
+      "truth": "睫聘大厦",
+      "font": "NotoSansCJK-Light.ttc",
+      "prediction": "睫聘大厦",
+      "correct": true
+    },
+    {
+      "truth": "属陌大厦",
+      "font": "NotoSansCJK-Light.ttc",
+      "prediction": "属陌大厦",
+      "correct": true
+    },
+    {
+      "truth": "陡螃大厦",
+      "font": "NotoSansCJK-Light.ttc",
+      "prediction": "陡螃大厦",
+      "correct": true
+    },
+    {
+      "truth": "畸赫大厦",
+      "font": "NotoSansCJK-Light.ttc",
+      "prediction": "畸赫大厦",
+      "correct": true
+    },
+    {
+      "truth": "乾雷大厦",
+      "font": "NotoSansCJK-Light.ttc",
+      "prediction": "乾雷大厦",
+      "correct": true
+    },
+    {
+      "truth": "噜堰大厦",
+      "font": "NotoSansCJK-Light.ttc",
+      "prediction": "噜堰大厦",
+      "correct": true
+    },
+    {
+      "truth": "墨被大厦",
+      "font": "NotoSansCJK-Light.ttc",
+      "prediction": "墨被大厦",
+      "correct": true
+    },
+    {
+      "truth": "斐扣大厦",
+      "font": "NotoSansCJK-Light.ttc",
+      "prediction": "斐扣大厦",
+      "correct": true
+    },
+    {
+      "truth": "妞逾大厦",
+      "font": "NotoSansCJK-Light.ttc",
+      "prediction": "妞逾大厦",
+      "correct": true
+    },
+    {
+      "truth": "刺翁大厦",
+      "font": "NotoSansCJK-Light.ttc",
+      "prediction": "刺翁大厦",
+      "correct": true
+    },
+    {
+      "truth": "谦芥大厦",
+      "font": "NotoSansCJK-Light.ttc",
+      "prediction": "谦芥大厦",
+      "correct": true
+    },
+    {
+      "truth": "公虚大厦",
+      "font": "NotoSansCJK-Light.ttc",
+      "prediction": "公虚大厦",
+      "correct": true
+    },
+    {
+      "truth": "障煽大厦",
+      "font": "NotoSansCJK-Light.ttc",
+      "prediction": "障煽大厦",
+      "correct": true
+    },
+    {
+      "truth": "晾查大厦",
+      "font": "NotoSansCJK-Light.ttc",
+      "prediction": "晾查大厦",
+      "correct": true
+    },
+    {
+      "truth": "喜湘大厦",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "prediction": "喜湘大厦",
+      "correct": true
+    },
+    {
+      "truth": "辫苑大厦",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "prediction": "辫苑大厦",
+      "correct": true
+    },
+    {
+      "truth": "裳伙大厦",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "prediction": "裳伙大厦",
+      "correct": true
+    },
+    {
+      "truth": "膨潍大厦",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "prediction": "膨潍大厦",
+      "correct": true
+    },
+    {
+      "truth": "鸭芮大厦",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "prediction": "鸭芮大厦",
+      "correct": true
+    },
+    {
+      "truth": "番淼大厦",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "prediction": "番淼大厦",
+      "correct": true
+    },
+    {
+      "truth": "桢质大厦",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "prediction": "桢质大厦",
+      "correct": true
+    },
+    {
+      "truth": "窒纠大厦",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "prediction": "窒纠大厦",
+      "correct": true
+    },
+    {
+      "truth": "肌瞧大厦",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "prediction": "肌瞧大厦",
+      "correct": true
+    },
+    {
+      "truth": "枯睹大厦",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "prediction": "枯睹大厦",
+      "correct": true
+    },
+    {
+      "truth": "涓芋大厦",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "prediction": "涓芋大厦",
+      "correct": true
+    },
+    {
+      "truth": "霞您大厦",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "prediction": "霞您大厦",
+      "correct": true
+    },
+    {
+      "truth": "膀斌大厦",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "prediction": "膀斌大厦",
+      "correct": true
+    },
+    {
+      "truth": "捉心大厦",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "prediction": "捉心大厦",
+      "correct": true
+    },
+    {
+      "truth": "阜疏大厦",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "prediction": "阜疏大厦",
+      "correct": true
+    },
+    {
+      "truth": "政晃大厦",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "prediction": "政晃大厦",
+      "correct": true
+    }
+  ]
+}

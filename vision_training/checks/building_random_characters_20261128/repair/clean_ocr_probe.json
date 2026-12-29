@@ -1,0 +1,132 @@
+[
+  {
+    "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_122916_0wm29_z9/images/00005_20261120_123311_965461.png",
+    "truth": "嘉禾大厦",
+    "glyph": "摹禾大厦",
+    "score": 0.8368278741836548,
+    "margin": 0.0190240740776062,
+    "ocr": {
+      "text": "嘉不大厦",
+      "candidate": "嘉不大厦",
+      "score": 0.40750000000000003
+    },
+    "elapsed_s": 0.24703217399996902
+  },
+  {
+    "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_122916_0wm29_z9/images/00011_20261120_123511_909159.png",
+    "truth": "盛景大厦",
+    "glyph": "盛寰大厦",
+    "score": 0.8470738232135773,
+    "margin": 0.033851295709609985,
+    "ocr": {
+      "text": "盛景大厦",
+      "candidate": "盛景大厦",
+      "score": 0.8075
+    },
+    "elapsed_s": 0.16010779900000216
+  },
+  {
+    "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_133529_ryr9ccce/images/00004_20261120_133729_805719.png",
+    "truth": "星河大厦",
+    "glyph": "睾河大厦",
+    "score": 0.8116404414176941,
+    "margin": 0.03421613574028015,
+    "ocr": {
+      "text": "旺河大厦",
+      "candidate": "旺河大厦",
+      "score": 0.655
+    },
+    "elapsed_s": 0.16570463800002244
+  },
+  {
+    "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00006_20261120_130351_296123.png",
+    "truth": "锦绣大厦",
+    "glyph": "息绣大厦",
+    "score": 0.7913694977760315,
+    "margin": 0.02967551350593567,
+    "ocr": {
+      "text": "唱乡大厌",
+      "candidate": null,
+      "score": 0.02
+    },
+    "elapsed_s": 0.1716076639999642
+  },
+  {
+    "image": "src/competition/runs/20261127_182500/raw/006_building_A_0.jpg",
+    "truth": "诗雨大厦",
+    "glyph": "诗雨大厦",
+    "score": 0.9214043319225311,
+    "margin": 0.07009977102279663,
+    "ocr": {
+      "text": "诗雨大厦",
+      "candidate": "诗雨大厦",
+      "score": 0.6775
+    },
+    "elapsed_s": 0.16363513500004956
+  },
+  {
+    "image": "src/competition/runs/20261127_182500/raw/006_building_A_1.jpg",
+    "truth": "诗雨大厦",
+    "glyph": "诗雨大厦",
+    "score": 0.9162456691265106,
+    "margin": 0.0717153549194336,
+    "ocr": {
+      "text": "诗雨大厦",
+      "candidate": "诗雨大厦",
+      "score": 0.6575000000000001
+    },
+    "elapsed_s": 0.16332154799999898
+  },
+  {
+    "image": "src/competition/runs/20261127_182500/raw/006_building_A_2.jpg",
+    "truth": "诗雨大厦",
+    "glyph": "诗雨大厦",
+    "score": 0.9121503531932831,
+    "margin": 0.0722997784614563,
+    "ocr": {
+      "text": "诗胀大厦",
+      "candidate": "诗胀大厦",
+      "score": 0.6225
+    },
+    "elapsed_s": 0.1667414060000283
+  },
+  {
+    "image": "src/competition/runs/20261127_182500/raw/008_building_C_0.jpg",
+    "truth": "望舒大厦",
+    "glyph": "望舒大厦",
+    "score": 0.9043813049793243,
+    "margin": 0.0686546266078949,
+    "ocr": {
+      "text": "望舒大厦",
+      "candidate": "望舒大厦",
+      "score": 0.2225
+    },
+    "elapsed_s": 0.17919322300002705
+  },
+  {
+    "image": "src/competition/runs/20261127_182500/raw/008_building_C_1.jpg",
+    "truth": "望舒大厦",
+    "glyph": "望舒大厦",
+    "score": 0.9116587042808533,
+    "margin": 0.07253718376159668,
+    "ocr": {
+      "text": "望舒大尾",
+      "candidate": null,
+      "score": 0.505
+    },
+    "elapsed_s": 0.15709388299995908
+  },
+  {
+    "image": "src/competition/runs/20261127_182500/raw/008_building_C_2.jpg",
+    "truth": "望舒大厦",
+    "glyph": "望舒大厦",
+    "score": 0.9149150550365448,
+    "margin": 0.07520505785942078,
+    "ocr": {
+      "text": "望舒大尾",
+      "candidate": null,
+      "score": 0.5825
+    },
+    "elapsed_s": 0.15053086599999688
+  }
+]

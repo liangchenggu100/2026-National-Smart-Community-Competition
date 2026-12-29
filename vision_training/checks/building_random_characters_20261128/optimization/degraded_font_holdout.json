@@ -1,0 +1,4616 @@
+{
+  "scope": "synthetic, held-out faces of same two font families; not independent family or field accuracy",
+  "total": 512,
+  "old_correct": 510,
+  "new_correct": 511,
+  "rows": [
+    {
+      "truth": "蟹",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 36,
+      "old": "蟹",
+      "new": "蟹",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "僻",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 64,
+      "old": "僻",
+      "new": "僻",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "洛",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 96,
+      "old": "洛",
+      "new": "洛",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "阪",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 96,
+      "old": "阪",
+      "new": "阪",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "丨",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 96,
+      "old": "丨",
+      "new": "丨",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "青",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 36,
+      "old": "青",
+      "new": "青",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "捉",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 64,
+      "old": "捉",
+      "new": "捉",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "滔",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 96,
+      "old": "滔",
+      "new": "滔",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "扮",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 64,
+      "old": "扮",
+      "new": "扮",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "赛",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 48,
+      "old": "赛",
+      "new": "赛",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "放",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 48,
+      "old": "放",
+      "new": "放",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "菠",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 48,
+      "old": "菠",
+      "new": "菠",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "霆",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 48,
+      "old": "霆",
+      "new": "霆",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "诠",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 28,
+      "old": "诠",
+      "new": "诠",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "哇",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 48,
+      "old": "哇",
+      "new": "哇",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "奔",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 36,
+      "old": "奔",
+      "new": "奔",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "引",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 48,
+      "old": "引",
+      "new": "引",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "烤",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 48,
+      "old": "烤",
+      "new": "烤",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "近",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 64,
+      "old": "近",
+      "new": "近",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "奚",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 28,
+      "old": "奚",
+      "new": "奚",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "骏",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 28,
+      "old": "骏",
+      "new": "骏",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "奕",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 36,
+      "old": "奕",
+      "new": "奕",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "索",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 48,
+      "old": "索",
+      "new": "索",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "显",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 64,
+      "old": "显",
+      "new": "显",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "栗",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 96,
+      "old": "栗",
+      "new": "栗",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "辜",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 96,
+      "old": "辜",
+      "new": "辜",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "乖",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 36,
+      "old": "乖",
+      "new": "乖",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "苟",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 48,
+      "old": "苟",
+      "new": "苟",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "厅",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 48,
+      "old": "厅",
+      "new": "厅",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "龚",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 28,
+      "old": "龚",
+      "new": "龚",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "熏",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 28,
+      "old": "熏",
+      "new": "熏",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "瑙",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 28,
+      "old": "瞄",
+      "new": "瑙",
+      "old_correct": false,
+      "new_correct": true
+    },
+    {
+      "truth": "草",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 28,
+      "old": "草",
+      "new": "草",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "缁",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 64,
+      "old": "缁",
+      "new": "缁",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "昏",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 96,
+      "old": "昏",
+      "new": "昏",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "狙",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 96,
+      "old": "狙",
+      "new": "狙",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "肋",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 28,
+      "old": "肋",
+      "new": "肋",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "娱",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 36,
+      "old": "娱",
+      "new": "娱",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "鬼",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 28,
+      "old": "鬼",
+      "new": "鬼",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "哲",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 28,
+      "old": "哲",
+      "new": "哲",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "存",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 28,
+      "old": "存",
+      "new": "存",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "描",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 48,
+      "old": "描",
+      "new": "描",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "促",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 96,
+      "old": "促",
+      "new": "促",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "画",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 28,
+      "old": "画",
+      "new": "画",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "辉",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 36,
+      "old": "辉",
+      "new": "辉",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "涕",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 96,
+      "old": "涕",
+      "new": "涕",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "元",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 96,
+      "old": "元",
+      "new": "元",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "眸",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 28,
+      "old": "眸",
+      "new": "眸",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "允",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 64,
+      "old": "允",
+      "new": "允",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "饿",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 28,
+      "old": "饿",
+      "new": "饿",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "绷",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 36,
+      "old": "绷",
+      "new": "绷",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "毛",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 96,
+      "old": "毛",
+      "new": "毛",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "味",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 96,
+      "old": "味",
+      "new": "味",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "告",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 96,
+      "old": "告",
+      "new": "告",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "伟",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 36,
+      "old": "伟",
+      "new": "伟",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "滑",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 36,
+      "old": "滑",
+      "new": "滑",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "喧",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 48,
+      "old": "喧",
+      "new": "喧",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "疤",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 36,
+      "old": "疤",
+      "new": "疤",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "抢",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 64,
+      "old": "抢",
+      "new": "抢",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "置",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 96,
+      "old": "置",
+      "new": "置",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "乎",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 36,
+      "old": "乎",
+      "new": "乎",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "埠",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 64,
+      "old": "埠",
+      "new": "埠",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "崭",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 64,
+      "old": "崭",
+      "new": "崭",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "样",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 48,
+      "old": "样",
+      "new": "样",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "憩",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 48,
+      "old": "憩",
+      "new": "憩",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "葵",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 28,
+      "old": "葵",
+      "new": "葵",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "课",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 64,
+      "old": "课",
+      "new": "课",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "与",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 96,
+      "old": "与",
+      "new": "与",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "碧",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 48,
+      "old": "碧",
+      "new": "碧",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "教",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 64,
+      "old": "教",
+      "new": "教",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "煜",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 64,
+      "old": "煜",
+      "new": "煜",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "饥",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 48,
+      "old": "饥",
+      "new": "饥",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "绝",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 28,
+      "old": "绝",
+      "new": "绝",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "侨",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 28,
+      "old": "侨",
+      "new": "侨",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "搂",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 64,
+      "old": "搂",
+      "new": "搂",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "蚊",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 64,
+      "old": "蚊",
+      "new": "蚊",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "浩",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 28,
+      "old": "浩",
+      "new": "浩",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "卒",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 48,
+      "old": "卒",
+      "new": "卒",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "塞",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 48,
+      "old": "塞",
+      "new": "塞",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "澜",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 28,
+      "old": "澜",
+      "new": "澜",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "簿",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 36,
+      "old": "簿",
+      "new": "簿",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "叮",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 96,
+      "old": "叮",
+      "new": "叮",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "弩",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 48,
+      "old": "弩",
+      "new": "弩",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "给",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 96,
+      "old": "给",
+      "new": "给",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "虱",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 64,
+      "old": "虱",
+      "new": "虱",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "胚",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 36,
+      "old": "胚",
+      "new": "胚",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "妥",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 48,
+      "old": "妥",
+      "new": "妥",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "医",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 36,
+      "old": "医",
+      "new": "医",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "摘",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 48,
+      "old": "摘",
+      "new": "摘",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "陵",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 28,
+      "old": "陵",
+      "new": "陵",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "私",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 48,
+      "old": "私",
+      "new": "私",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "凝",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 28,
+      "old": "凝",
+      "new": "凝",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "砚",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 48,
+      "old": "砚",
+      "new": "砚",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "骼",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 64,
+      "old": "骼",
+      "new": "骼",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "咨",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 96,
+      "old": "咨",
+      "new": "咨",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "获",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 64,
+      "old": "获",
+      "new": "获",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "峰",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 64,
+      "old": "峰",
+      "new": "峰",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "篷",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 48,
+      "old": "篷",
+      "new": "篷",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "兖",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 28,
+      "old": "兖",
+      "new": "兖",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "铁",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 28,
+      "old": "铁",
+      "new": "铁",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "思",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 64,
+      "old": "思",
+      "new": "思",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "娃",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 48,
+      "old": "娃",
+      "new": "娃",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "骤",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 96,
+      "old": "骤",
+      "new": "骤",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "聆",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 96,
+      "old": "聆",
+      "new": "聆",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "壳",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 64,
+      "old": "壳",
+      "new": "壳",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "毗",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 48,
+      "old": "毗",
+      "new": "毗",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "找",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 48,
+      "old": "找",
+      "new": "找",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "夜",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 28,
+      "old": "夜",
+      "new": "夜",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "搬",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 96,
+      "old": "搬",
+      "new": "搬",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "从",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 36,
+      "old": "从",
+      "new": "从",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "赎",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 96,
+      "old": "赎",
+      "new": "赎",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "升",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 28,
+      "old": "升",
+      "new": "升",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "巨",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 96,
+      "old": "巨",
+      "new": "巨",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "骄",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 48,
+      "old": "骄",
+      "new": "骄",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "绿",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 64,
+      "old": "绿",
+      "new": "绿",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "芬",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 36,
+      "old": "芬",
+      "new": "芬",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "站",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 96,
+      "old": "站",
+      "new": "站",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "曾",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 36,
+      "old": "曾",
+      "new": "曾",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "硬",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 96,
+      "old": "硬",
+      "new": "硬",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "蝉",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 64,
+      "old": "蝉",
+      "new": "蝉",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "娘",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 36,
+      "old": "娘",
+      "new": "娘",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "截",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 64,
+      "old": "截",
+      "new": "截",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "州",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 28,
+      "old": "州",
+      "new": "州",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "茫",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 36,
+      "old": "茫",
+      "new": "茫",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "兄",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 36,
+      "old": "兄",
+      "new": "兄",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "粕",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 96,
+      "old": "粕",
+      "new": "粕",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "液",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 64,
+      "old": "液",
+      "new": "液",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "恒",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 96,
+      "old": "恒",
+      "new": "恒",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "敦",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 96,
+      "old": "敦",
+      "new": "敦",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "秆",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 48,
+      "old": "秆",
+      "new": "秆",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "吻",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 28,
+      "old": "吻",
+      "new": "吻",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "统",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 36,
+      "old": "统",
+      "new": "统",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "焉",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 64,
+      "old": "焉",
+      "new": "焉",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "皓",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 36,
+      "old": "皓",
+      "new": "皓",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "障",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 28,
+      "old": "障",
+      "new": "障",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "坎",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 36,
+      "old": "坎",
+      "new": "坎",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "成",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 96,
+      "old": "成",
+      "new": "成",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "剔",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 96,
+      "old": "剔",
+      "new": "剔",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "艳",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 96,
+      "old": "艳",
+      "new": "艳",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "枕",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 36,
+      "old": "枕",
+      "new": "枕",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "珑",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 36,
+      "old": "珑",
+      "new": "珑",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "叭",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 64,
+      "old": "叭",
+      "new": "叭",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "剖",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 64,
+      "old": "剖",
+      "new": "剖",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "馆",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 96,
+      "old": "馆",
+      "new": "馆",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "桨",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 96,
+      "old": "桨",
+      "new": "桨",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "株",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 96,
+      "old": "株",
+      "new": "株",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "瘘",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 28,
+      "old": "瘘",
+      "new": "瘘",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "谏",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 96,
+      "old": "谏",
+      "new": "谏",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "痊",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 96,
+      "old": "痊",
+      "new": "痊",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "紫",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 48,
+      "old": "紫",
+      "new": "紫",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "牙",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 48,
+      "old": "牙",
+      "new": "牙",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "踏",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 48,
+      "old": "踏",
+      "new": "踏",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "送",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 28,
+      "old": "送",
+      "new": "送",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "旱",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 64,
+      "old": "旱",
+      "new": "旱",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "劣",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 48,
+      "old": "劣",
+      "new": "劣",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "禾",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 36,
+      "old": "禾",
+      "new": "禾",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "恬",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 96,
+      "old": "恬",
+      "new": "恬",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "侩",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 36,
+      "old": "侩",
+      "new": "侩",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "俐",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 96,
+      "old": "俐",
+      "new": "俐",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "限",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 96,
+      "old": "限",
+      "new": "限",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "么",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 64,
+      "old": "么",
+      "new": "么",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "拭",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 96,
+      "old": "拭",
+      "new": "拭",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "端",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 36,
+      "old": "端",
+      "new": "端",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "家",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 96,
+      "old": "家",
+      "new": "家",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "娆",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 36,
+      "old": "娆",
+      "new": "娆",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "为",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 48,
+      "old": "为",
+      "new": "为",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "屠",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 48,
+      "old": "屠",
+      "new": "屠",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "锥",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 36,
+      "old": "锥",
+      "new": "锥",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "跌",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 36,
+      "old": "跌",
+      "new": "跌",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "算",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 96,
+      "old": "算",
+      "new": "算",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "勋",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 36,
+      "old": "勋",
+      "new": "勋",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "习",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 48,
+      "old": "习",
+      "new": "习",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "你",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 36,
+      "old": "你",
+      "new": "你",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "梁",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 96,
+      "old": "梁",
+      "new": "梁",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "越",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 28,
+      "old": "越",
+      "new": "越",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "屯",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 96,
+      "old": "屯",
+      "new": "屯",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "痉",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 28,
+      "old": "痉",
+      "new": "痉",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "芒",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 36,
+      "old": "芒",
+      "new": "芒",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "审",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 64,
+      "old": "审",
+      "new": "审",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "漾",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 48,
+      "old": "漾",
+      "new": "漾",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "蒙",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 64,
+      "old": "蒙",
+      "new": "蒙",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "姑",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 36,
+      "old": "姑",
+      "new": "姑",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "幸",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 28,
+      "old": "幸",
+      "new": "幸",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "外",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 36,
+      "old": "外",
+      "new": "外",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "销",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 28,
+      "old": "销",
+      "new": "销",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "驳",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 64,
+      "old": "驳",
+      "new": "驳",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "酌",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 28,
+      "old": "酌",
+      "new": "酌",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "缮",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 28,
+      "old": "缮",
+      "new": "缮",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "妃",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 96,
+      "old": "妃",
+      "new": "妃",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "谷",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 64,
+      "old": "谷",
+      "new": "谷",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "酥",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 64,
+      "old": "酥",
+      "new": "酥",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "氧",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 96,
+      "old": "氧",
+      "new": "氧",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "泳",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 28,
+      "old": "泳",
+      "new": "泳",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "泉",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 36,
+      "old": "泉",
+      "new": "泉",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "涨",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 64,
+      "old": "涨",
+      "new": "涨",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "顽",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 48,
+      "old": "顽",
+      "new": "顽",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "裹",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 96,
+      "old": "裹",
+      "new": "裹",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "传",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 28,
+      "old": "传",
+      "new": "传",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "肠",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 28,
+      "old": "肠",
+      "new": "肠",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "菇",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 96,
+      "old": "菇",
+      "new": "菇",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "舰",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 36,
+      "old": "舰",
+      "new": "舰",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "诗",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 28,
+      "old": "诗",
+      "new": "诗",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "抗",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 28,
+      "old": "抗",
+      "new": "抗",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "彻",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 48,
+      "old": "彻",
+      "new": "彻",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "剪",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 48,
+      "old": "剪",
+      "new": "剪",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "期",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 36,
+      "old": "期",
+      "new": "期",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "知",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 48,
+      "old": "知",
+      "new": "知",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "劫",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 48,
+      "old": "劫",
+      "new": "劫",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "琐",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 96,
+      "old": "琐",
+      "new": "琐",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "梗",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 64,
+      "old": "梗",
+      "new": "梗",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "涯",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 96,
+      "old": "涯",
+      "new": "涯",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "符",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 48,
+      "old": "符",
+      "new": "符",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "飞",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 96,
+      "old": "飞",
+      "new": "飞",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "尉",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 28,
+      "old": "尉",
+      "new": "尉",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "卿",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 28,
+      "old": "卿",
+      "new": "卿",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "蜘",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 36,
+      "old": "蜘",
+      "new": "蜘",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "酪",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 96,
+      "old": "酪",
+      "new": "酪",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "软",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 96,
+      "old": "软",
+      "new": "软",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "肘",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 48,
+      "old": "肘",
+      "new": "肘",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "涪",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 96,
+      "old": "涪",
+      "new": "涪",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "厕",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 64,
+      "old": "厕",
+      "new": "厕",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "庆",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 36,
+      "old": "庆",
+      "new": "庆",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "待",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 48,
+      "old": "待",
+      "new": "待",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "喀",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 48,
+      "old": "喀",
+      "new": "喀",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "惜",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 28,
+      "old": "惜",
+      "new": "惜",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "梨",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 28,
+      "old": "梨",
+      "new": "梨",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "其",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 28,
+      "old": "其",
+      "new": "其",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "性",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 36,
+      "old": "性",
+      "new": "性",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "渺",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 36,
+      "old": "渺",
+      "new": "渺",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "潘",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 96,
+      "old": "潘",
+      "new": "潘",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "赴",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 36,
+      "old": "赴",
+      "new": "赴",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "鸿",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 96,
+      "old": "鸿",
+      "new": "鸿",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "铀",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 64,
+      "old": "铀",
+      "new": "铀",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "患",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 36,
+      "old": "患",
+      "new": "患",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "雀",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 64,
+      "old": "雀",
+      "new": "雀",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "妈",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 48,
+      "old": "妈",
+      "new": "妈",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "丢",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 36,
+      "old": "丢",
+      "new": "丢",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "炼",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 48,
+      "old": "炼",
+      "new": "炼",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "荐",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 64,
+      "old": "荐",
+      "new": "荐",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "倘",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 48,
+      "old": "倘",
+      "new": "倘",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "澡",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 48,
+      "old": "澡",
+      "new": "澡",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "矛",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 48,
+      "old": "矛",
+      "new": "矛",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "射",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 96,
+      "old": "射",
+      "new": "射",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "蹈",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 96,
+      "old": "蹈",
+      "new": "蹈",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "椰",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 36,
+      "old": "椰",
+      "new": "椰",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "人",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 48,
+      "old": "人",
+      "new": "人",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "著",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 48,
+      "old": "著",
+      "new": "著",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "聘",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 96,
+      "old": "聘",
+      "new": "聘",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "壬",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 28,
+      "old": "壬",
+      "new": "壬",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "代",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 48,
+      "old": "代",
+      "new": "代",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "勿",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 96,
+      "old": "勿",
+      "new": "勿",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "板",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 96,
+      "old": "板",
+      "new": "板",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "洞",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 36,
+      "old": "洞",
+      "new": "洞",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "未",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 96,
+      "old": "未",
+      "new": "未",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "熟",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 36,
+      "old": "熟",
+      "new": "熟",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "负",
+      "font": "NotoSansCJK-Light.ttc",
+      "canvas_size": 28,
+      "old": "负",
+      "new": "负",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "蟹",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 36,
+      "old": "蟹",
+      "new": "蟹",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "僻",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 96,
+      "old": "僻",
+      "new": "僻",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "洛",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 96,
+      "old": "洛",
+      "new": "洛",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "阪",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 48,
+      "old": "阪",
+      "new": "阪",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "丨",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 64,
+      "old": "丨",
+      "new": "丨",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "青",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 48,
+      "old": "青",
+      "new": "青",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "捉",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 36,
+      "old": "捉",
+      "new": "捉",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "滔",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 64,
+      "old": "滔",
+      "new": "滔",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "扮",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 48,
+      "old": "扮",
+      "new": "扮",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "赛",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 64,
+      "old": "赛",
+      "new": "赛",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "放",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 64,
+      "old": "放",
+      "new": "放",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "菠",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 28,
+      "old": "菠",
+      "new": "菠",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "霆",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 96,
+      "old": "霆",
+      "new": "霆",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "诠",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 28,
+      "old": "诠",
+      "new": "诠",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "哇",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 64,
+      "old": "哇",
+      "new": "哇",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "奔",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 48,
+      "old": "奔",
+      "new": "奔",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "引",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 96,
+      "old": "引",
+      "new": "引",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "烤",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 28,
+      "old": "烤",
+      "new": "烤",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "近",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 28,
+      "old": "近",
+      "new": "近",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "奚",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 48,
+      "old": "奚",
+      "new": "奚",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "骏",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 48,
+      "old": "骏",
+      "new": "骏",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "奕",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 96,
+      "old": "奕",
+      "new": "奕",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "索",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 96,
+      "old": "索",
+      "new": "索",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "显",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 28,
+      "old": "显",
+      "new": "显",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "栗",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 36,
+      "old": "栗",
+      "new": "栗",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "辜",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 28,
+      "old": "辜",
+      "new": "辜",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "乖",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 36,
+      "old": "乖",
+      "new": "乖",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "苟",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 48,
+      "old": "苟",
+      "new": "苟",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "厅",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 36,
+      "old": "厅",
+      "new": "厅",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "龚",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 48,
+      "old": "龚",
+      "new": "龚",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "熏",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 28,
+      "old": "熏",
+      "new": "熏",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "瑙",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 64,
+      "old": "瑙",
+      "new": "瑙",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "草",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 64,
+      "old": "草",
+      "new": "草",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "缁",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 36,
+      "old": "缁",
+      "new": "缁",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "昏",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 64,
+      "old": "昏",
+      "new": "昏",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "狙",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 96,
+      "old": "狙",
+      "new": "狙",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "肋",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 36,
+      "old": "肋",
+      "new": "肋",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "娱",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 48,
+      "old": "娱",
+      "new": "娱",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "鬼",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 64,
+      "old": "鬼",
+      "new": "鬼",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "哲",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 48,
+      "old": "哲",
+      "new": "哲",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "存",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 28,
+      "old": "存",
+      "new": "存",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "描",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 64,
+      "old": "描",
+      "new": "描",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "促",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 28,
+      "old": "促",
+      "new": "促",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "画",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 28,
+      "old": "画",
+      "new": "画",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "辉",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 64,
+      "old": "辉",
+      "new": "辉",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "涕",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 64,
+      "old": "涕",
+      "new": "涕",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "元",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 36,
+      "old": "元",
+      "new": "元",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "眸",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 96,
+      "old": "眸",
+      "new": "眸",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "允",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 96,
+      "old": "允",
+      "new": "允",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "饿",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 48,
+      "old": "饿",
+      "new": "饿",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "绷",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 36,
+      "old": "绷",
+      "new": "绷",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "毛",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 48,
+      "old": "毛",
+      "new": "毛",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "味",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 28,
+      "old": "味",
+      "new": "咪",
+      "old_correct": true,
+      "new_correct": false
+    },
+    {
+      "truth": "告",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 36,
+      "old": "告",
+      "new": "告",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "伟",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 28,
+      "old": "伟",
+      "new": "伟",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "滑",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 28,
+      "old": "滑",
+      "new": "滑",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "喧",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 48,
+      "old": "喧",
+      "new": "喧",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "疤",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 48,
+      "old": "疤",
+      "new": "疤",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "抢",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 64,
+      "old": "抢",
+      "new": "抢",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "置",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 28,
+      "old": "置",
+      "new": "置",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "乎",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 96,
+      "old": "乎",
+      "new": "乎",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "埠",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 64,
+      "old": "埠",
+      "new": "埠",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "崭",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 36,
+      "old": "崭",
+      "new": "崭",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "样",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 96,
+      "old": "样",
+      "new": "样",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "憩",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 36,
+      "old": "憩",
+      "new": "憩",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "葵",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 64,
+      "old": "葵",
+      "new": "葵",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "课",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 64,
+      "old": "课",
+      "new": "课",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "与",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 96,
+      "old": "与",
+      "new": "与",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "碧",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 36,
+      "old": "碧",
+      "new": "碧",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "教",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 36,
+      "old": "教",
+      "new": "教",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "煜",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 36,
+      "old": "煜",
+      "new": "煜",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "饥",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 36,
+      "old": "饥",
+      "new": "饥",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "绝",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 28,
+      "old": "绝",
+      "new": "绝",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "侨",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 48,
+      "old": "侨",
+      "new": "侨",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "搂",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 96,
+      "old": "搂",
+      "new": "搂",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "蚊",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 96,
+      "old": "蚊",
+      "new": "蚊",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "浩",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 64,
+      "old": "浩",
+      "new": "浩",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "卒",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 28,
+      "old": "卒",
+      "new": "卒",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "塞",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 36,
+      "old": "塞",
+      "new": "塞",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "澜",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 28,
+      "old": "澜",
+      "new": "澜",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "簿",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 36,
+      "old": "簿",
+      "new": "簿",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "叮",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 36,
+      "old": "叮",
+      "new": "叮",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "弩",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 64,
+      "old": "弩",
+      "new": "弩",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "给",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 48,
+      "old": "给",
+      "new": "给",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "虱",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 36,
+      "old": "虱",
+      "new": "虱",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "胚",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 28,
+      "old": "胚",
+      "new": "胚",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "妥",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 28,
+      "old": "妥",
+      "new": "妥",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "医",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 64,
+      "old": "医",
+      "new": "医",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "摘",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 96,
+      "old": "摘",
+      "new": "摘",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "陵",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 28,
+      "old": "陵",
+      "new": "陵",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "私",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 48,
+      "old": "私",
+      "new": "私",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "凝",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 28,
+      "old": "龊",
+      "new": "凝",
+      "old_correct": false,
+      "new_correct": true
+    },
+    {
+      "truth": "砚",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 96,
+      "old": "砚",
+      "new": "砚",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "骼",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 48,
+      "old": "骼",
+      "new": "骼",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "咨",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 48,
+      "old": "咨",
+      "new": "咨",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "获",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 28,
+      "old": "获",
+      "new": "获",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "峰",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 36,
+      "old": "峰",
+      "new": "峰",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "篷",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 64,
+      "old": "篷",
+      "new": "篷",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "兖",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 64,
+      "old": "兖",
+      "new": "兖",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "铁",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 48,
+      "old": "铁",
+      "new": "铁",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "思",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 28,
+      "old": "思",
+      "new": "思",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "娃",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 48,
+      "old": "娃",
+      "new": "娃",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "骤",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 48,
+      "old": "骤",
+      "new": "骤",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "聆",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 96,
+      "old": "聆",
+      "new": "聆",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "壳",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 48,
+      "old": "壳",
+      "new": "壳",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "毗",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 64,
+      "old": "毗",
+      "new": "毗",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "找",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 96,
+      "old": "找",
+      "new": "找",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "夜",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 36,
+      "old": "夜",
+      "new": "夜",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "搬",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 28,
+      "old": "搬",
+      "new": "搬",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "从",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 96,
+      "old": "从",
+      "new": "从",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "赎",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 64,
+      "old": "赎",
+      "new": "赎",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "升",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 36,
+      "old": "升",
+      "new": "升",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "巨",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 64,
+      "old": "巨",
+      "new": "巨",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "骄",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 64,
+      "old": "骄",
+      "new": "骄",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "绿",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 28,
+      "old": "绿",
+      "new": "绿",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "芬",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 36,
+      "old": "芬",
+      "new": "芬",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "站",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 96,
+      "old": "站",
+      "new": "站",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "曾",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 28,
+      "old": "曾",
+      "new": "曾",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "硬",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 48,
+      "old": "硬",
+      "new": "硬",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "蝉",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 36,
+      "old": "蝉",
+      "new": "蝉",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "娘",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 36,
+      "old": "娘",
+      "new": "娘",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "截",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 64,
+      "old": "截",
+      "new": "截",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "州",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 48,
+      "old": "州",
+      "new": "州",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "茫",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 28,
+      "old": "茫",
+      "new": "茫",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "兄",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 96,
+      "old": "兄",
+      "new": "兄",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "粕",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 36,
+      "old": "粕",
+      "new": "粕",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "液",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 64,
+      "old": "液",
+      "new": "液",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "恒",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 36,
+      "old": "恒",
+      "new": "恒",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "敦",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 36,
+      "old": "敦",
+      "new": "敦",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "秆",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 36,
+      "old": "秆",
+      "new": "秆",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "吻",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 48,
+      "old": "吻",
+      "new": "吻",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "统",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 64,
+      "old": "统",
+      "new": "统",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "焉",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 96,
+      "old": "焉",
+      "new": "焉",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "皓",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 36,
+      "old": "皓",
+      "new": "皓",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "障",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 48,
+      "old": "障",
+      "new": "障",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "坎",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 96,
+      "old": "坎",
+      "new": "坎",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "成",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 36,
+      "old": "成",
+      "new": "成",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "剔",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 96,
+      "old": "剔",
+      "new": "剔",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "艳",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 28,
+      "old": "艳",
+      "new": "艳",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "枕",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 64,
+      "old": "枕",
+      "new": "枕",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "珑",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 96,
+      "old": "珑",
+      "new": "珑",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "叭",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 96,
+      "old": "叭",
+      "new": "叭",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "剖",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 64,
+      "old": "剖",
+      "new": "剖",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "馆",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 28,
+      "old": "馆",
+      "new": "馆",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "桨",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 36,
+      "old": "桨",
+      "new": "桨",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "株",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 64,
+      "old": "株",
+      "new": "株",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "瘘",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 36,
+      "old": "瘘",
+      "new": "瘘",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "谏",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 64,
+      "old": "谏",
+      "new": "谏",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "痊",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 96,
+      "old": "痊",
+      "new": "痊",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "紫",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 28,
+      "old": "紫",
+      "new": "紫",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "牙",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 48,
+      "old": "牙",
+      "new": "牙",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "踏",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 48,
+      "old": "踏",
+      "new": "踏",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "送",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 28,
+      "old": "送",
+      "new": "送",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "旱",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 48,
+      "old": "旱",
+      "new": "旱",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "劣",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 36,
+      "old": "劣",
+      "new": "劣",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "禾",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 28,
+      "old": "禾",
+      "new": "禾",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "恬",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 96,
+      "old": "恬",
+      "new": "恬",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "侩",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 28,
+      "old": "侩",
+      "new": "侩",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "俐",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 64,
+      "old": "俐",
+      "new": "俐",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "限",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 64,
+      "old": "限",
+      "new": "限",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "么",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 64,
+      "old": "么",
+      "new": "么",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "拭",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 28,
+      "old": "拭",
+      "new": "拭",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "端",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 96,
+      "old": "端",
+      "new": "端",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "家",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 48,
+      "old": "家",
+      "new": "家",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "娆",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 96,
+      "old": "娆",
+      "new": "娆",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "为",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 96,
+      "old": "为",
+      "new": "为",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "屠",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 96,
+      "old": "屠",
+      "new": "屠",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "锥",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 96,
+      "old": "锥",
+      "new": "锥",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "跌",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 28,
+      "old": "跌",
+      "new": "跌",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "算",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 96,
+      "old": "算",
+      "new": "算",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "勋",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 96,
+      "old": "勋",
+      "new": "勋",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "习",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 96,
+      "old": "习",
+      "new": "习",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "你",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 48,
+      "old": "你",
+      "new": "你",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "梁",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 48,
+      "old": "梁",
+      "new": "梁",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "越",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 48,
+      "old": "越",
+      "new": "越",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "屯",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 36,
+      "old": "屯",
+      "new": "屯",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "痉",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 48,
+      "old": "痉",
+      "new": "痉",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "芒",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 36,
+      "old": "芒",
+      "new": "芒",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "审",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 96,
+      "old": "审",
+      "new": "审",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "漾",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 48,
+      "old": "漾",
+      "new": "漾",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "蒙",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 48,
+      "old": "蒙",
+      "new": "蒙",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "姑",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 36,
+      "old": "姑",
+      "new": "姑",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "幸",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 28,
+      "old": "幸",
+      "new": "幸",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "外",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 96,
+      "old": "外",
+      "new": "外",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "销",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 96,
+      "old": "销",
+      "new": "销",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "驳",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 64,
+      "old": "驳",
+      "new": "驳",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "酌",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 96,
+      "old": "酌",
+      "new": "酌",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "缮",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 64,
+      "old": "缮",
+      "new": "缮",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "妃",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 48,
+      "old": "妃",
+      "new": "妃",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "谷",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 64,
+      "old": "谷",
+      "new": "谷",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "酥",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 36,
+      "old": "酥",
+      "new": "酥",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "氧",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 64,
+      "old": "氧",
+      "new": "氧",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "泳",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 28,
+      "old": "泳",
+      "new": "泳",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "泉",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 36,
+      "old": "泉",
+      "new": "泉",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "涨",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 28,
+      "old": "涨",
+      "new": "涨",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "顽",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 48,
+      "old": "顽",
+      "new": "顽",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "裹",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 36,
+      "old": "裹",
+      "new": "裹",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "传",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 96,
+      "old": "传",
+      "new": "传",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "肠",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 28,
+      "old": "肠",
+      "new": "肠",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "菇",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 96,
+      "old": "菇",
+      "new": "菇",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "舰",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 36,
+      "old": "舰",
+      "new": "舰",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "诗",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 96,
+      "old": "诗",
+      "new": "诗",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "抗",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 96,
+      "old": "抗",
+      "new": "抗",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "彻",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 36,
+      "old": "彻",
+      "new": "彻",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "剪",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 36,
+      "old": "剪",
+      "new": "剪",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "期",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 28,
+      "old": "期",
+      "new": "期",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "知",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 36,
+      "old": "知",
+      "new": "知",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "劫",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 64,
+      "old": "劫",
+      "new": "劫",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "琐",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 48,
+      "old": "琐",
+      "new": "琐",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "梗",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 36,
+      "old": "梗",
+      "new": "梗",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "涯",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 48,
+      "old": "涯",
+      "new": "涯",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "符",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 64,
+      "old": "符",
+      "new": "符",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "飞",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 28,
+      "old": "飞",
+      "new": "飞",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "尉",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 48,
+      "old": "尉",
+      "new": "尉",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "卿",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 36,
+      "old": "卿",
+      "new": "卿",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "蜘",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 64,
+      "old": "蜘",
+      "new": "蜘",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "酪",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 36,
+      "old": "酪",
+      "new": "酪",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "软",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 48,
+      "old": "软",
+      "new": "软",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "肘",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 36,
+      "old": "肘",
+      "new": "肘",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "涪",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 36,
+      "old": "涪",
+      "new": "涪",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "厕",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 28,
+      "old": "厕",
+      "new": "厕",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "庆",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 28,
+      "old": "庆",
+      "new": "庆",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "待",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 64,
+      "old": "待",
+      "new": "待",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "喀",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 64,
+      "old": "喀",
+      "new": "喀",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "惜",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 96,
+      "old": "惜",
+      "new": "惜",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "梨",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 64,
+      "old": "梨",
+      "new": "梨",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "其",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 64,
+      "old": "其",
+      "new": "其",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "性",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 64,
+      "old": "性",
+      "new": "性",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "渺",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 36,
+      "old": "渺",
+      "new": "渺",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "潘",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 48,
+      "old": "潘",
+      "new": "潘",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "赴",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 64,
+      "old": "赴",
+      "new": "赴",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "鸿",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 96,
+      "old": "鸿",
+      "new": "鸿",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "铀",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 64,
+      "old": "铀",
+      "new": "铀",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "患",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 64,
+      "old": "患",
+      "new": "患",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "雀",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 36,
+      "old": "雀",
+      "new": "雀",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "妈",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 48,
+      "old": "妈",
+      "new": "妈",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "丢",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 28,
+      "old": "丢",
+      "new": "丢",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "炼",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 36,
+      "old": "炼",
+      "new": "炼",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "荐",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 36,
+      "old": "荐",
+      "new": "荐",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "倘",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 48,
+      "old": "倘",
+      "new": "倘",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "澡",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 64,
+      "old": "澡",
+      "new": "澡",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "矛",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 64,
+      "old": "矛",
+      "new": "矛",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "射",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 64,
+      "old": "射",
+      "new": "射",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "蹈",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 36,
+      "old": "蹈",
+      "new": "蹈",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "椰",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 64,
+      "old": "椰",
+      "new": "椰",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "人",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 96,
+      "old": "人",
+      "new": "人",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "著",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 36,
+      "old": "著",
+      "new": "著",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "聘",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 28,
+      "old": "聘",
+      "new": "聘",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "壬",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 36,
+      "old": "壬",
+      "new": "壬",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "代",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 96,
+      "old": "代",
+      "new": "代",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "勿",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 28,
+      "old": "勿",
+      "new": "勿",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "板",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 36,
+      "old": "板",
+      "new": "板",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "洞",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 48,
+      "old": "洞",
+      "new": "洞",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "未",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 48,
+      "old": "未",
+      "new": "未",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "熟",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 36,
+      "old": "熟",
+      "new": "熟",
+      "old_correct": true,
+      "new_correct": true
+    },
+    {
+      "truth": "负",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "canvas_size": 64,
+      "old": "负",
+      "new": "负",
+      "old_correct": true,
+      "new_correct": true
+    }
+  ]
+}

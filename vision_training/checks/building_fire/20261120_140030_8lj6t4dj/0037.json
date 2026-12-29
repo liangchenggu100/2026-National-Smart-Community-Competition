@@ -1,0 +1,44 @@
+{
+  "task": "building_fire",
+  "detections": [
+    {
+      "label": "fire_icon",
+      "confidence": 0.9793314337730408,
+      "bbox": [
+        414.46,
+        290.92,
+        438.69,
+        324.13
+      ]
+    },
+    {
+      "label": "nameplate",
+      "confidence": 0.8286116719245911,
+      "bbox": [
+        297.09,
+        119.81,
+        436.36,
+        185.01
+      ]
+    }
+  ],
+  "counts": {
+    "fire_icon": 1,
+    "nameplate": 1
+  },
+  "elapsed_s": 0.3011411500001486,
+  "independent_accuracy_established": false,
+  "status": "recognized",
+  "name_reading": {
+    "name": "华府大厦",
+    "candidate": "华府大厦",
+    "score": 0.9999861717224121,
+    "margin": 0.9999745665299997
+  },
+  "building_name": "华府大厦",
+  "fire_count": 1,
+  "name_model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_name/20261120_135035_38ulusdd",
+  "model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_fire/20261120_134437_enr20811",
+  "source_image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_122916_0wm29_z9/images/00009_20261120_123446_585657.png",
+  "source_sha256": "3cde0b57bf077134239067a2f9e59a20dac2d5261421cd8aad4f308232d01654"
+}

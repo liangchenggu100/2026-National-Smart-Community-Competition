@@ -1,0 +1,211 @@
+{
+  "scope": "all_5_used_for_training_not_independent_test",
+  "source_annotation": "/home/mowen/newznzc_ws/vision_training/annotations/bike_state_close_corrected_20261116/annotations.json",
+  "images": [
+    {
+      "image": "/home/mowen/newznzc_ws/vision_training/checks/bike_state/20261116_194308_hsqa8wzx/0001_194416_901636_raw.png",
+      "sha256": "fe964e24d6923f774c1c77014f5d0dae1d10a7694e15983dfc125ebab8a9713b",
+      "width": 640,
+      "height": 480,
+      "reviewed": true,
+      "reviewed_by": "Codex_original_pixels_and_full_body_overlay_20261116",
+      "source_group": "20261116_194308_front_side_1n2f",
+      "objects": [
+        {
+          "label": "normal",
+          "bbox": [
+            162,
+            303,
+            248,
+            398
+          ],
+          "annotation_method": "visually_reviewed_full_visible_vehicle"
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            241,
+            343,
+            371,
+            408
+          ],
+          "annotation_method": "visually_reviewed_full_visible_vehicle"
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            386,
+            350,
+            529,
+            429
+          ],
+          "annotation_method": "visually_reviewed_full_visible_vehicle"
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/vision_training/checks/bike_state/20261116_194308_hsqa8wzx/0002_194423_351667_raw.png",
+      "sha256": "ca5489fe216564d094b121610e2eaffd34358fe6adf3ce9d3ccb7160605e67eb",
+      "width": 640,
+      "height": 480,
+      "reviewed": true,
+      "reviewed_by": "Codex_original_pixels_and_full_body_overlay_20261116",
+      "source_group": "20261116_194308_front_side_1n2f",
+      "objects": [
+        {
+          "label": "normal",
+          "bbox": [
+            162,
+            303,
+            249,
+            398
+          ],
+          "annotation_method": "visually_reviewed_full_visible_vehicle"
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            241,
+            343,
+            371,
+            408
+          ],
+          "annotation_method": "visually_reviewed_full_visible_vehicle"
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            386,
+            350,
+            532,
+            429
+          ],
+          "annotation_method": "visually_reviewed_full_visible_vehicle"
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/vision_training/checks/bike_state/20261116_194308_hsqa8wzx/0003_194436_812896_raw.png",
+      "sha256": "7920d78bb54a0cdf3b700b902628087a387c326930426964d79946e014e2705b",
+      "width": 640,
+      "height": 480,
+      "reviewed": true,
+      "reviewed_by": "Codex_original_pixels_and_full_body_overlay_20261116",
+      "source_group": "20261116_194308_side_1n2f",
+      "objects": [
+        {
+          "label": "normal",
+          "bbox": [
+            55,
+            302,
+            141,
+            442
+          ],
+          "annotation_method": "visually_reviewed_full_visible_vehicle"
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            196,
+            350,
+            342,
+            441
+          ],
+          "annotation_method": "visually_reviewed_full_visible_vehicle"
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            412,
+            350,
+            563,
+            442
+          ],
+          "annotation_method": "visually_reviewed_full_visible_vehicle"
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/vision_training/checks/bike_state/20261116_194308_hsqa8wzx/0004_194437_796379_raw.png",
+      "sha256": "e7f7b72538a3faba18048628e4edf1f6b3ff5582a7e223f6b244b1e448d539a2",
+      "width": 640,
+      "height": 480,
+      "reviewed": true,
+      "reviewed_by": "Codex_original_pixels_and_full_body_overlay_20261116",
+      "source_group": "20261116_194308_side_1n2f",
+      "objects": [
+        {
+          "label": "normal",
+          "bbox": [
+            55,
+            302,
+            141,
+            442
+          ],
+          "annotation_method": "visually_reviewed_full_visible_vehicle"
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            196,
+            350,
+            344,
+            441
+          ],
+          "annotation_method": "visually_reviewed_full_visible_vehicle"
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            412,
+            350,
+            563,
+            442
+          ],
+          "annotation_method": "visually_reviewed_full_visible_vehicle"
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/vision_training/checks/bike_state/20261116_194308_hsqa8wzx/0005_194610_690821_raw.png",
+      "sha256": "260343aeb15b5ca6e39b29abe1fd412e6e17d7dcbd3976aa8871228c03580604",
+      "width": 640,
+      "height": 480,
+      "reviewed": true,
+      "reviewed_by": "Codex_original_pixels_and_full_body_overlay_20261116",
+      "source_group": "20261116_194308_close_2n1f",
+      "objects": [
+        {
+          "label": "normal",
+          "bbox": [
+            184,
+            301,
+            278,
+            401
+          ],
+          "annotation_method": "visually_reviewed_full_visible_vehicle"
+        },
+        {
+          "label": "normal",
+          "bbox": [
+            258,
+            299,
+            338,
+            409
+          ],
+          "annotation_method": "visually_reviewed_full_visible_vehicle"
+        },
+        {
+          "label": "fallen",
+          "bbox": [
+            325,
+            350,
+            460,
+            440
+          ],
+          "annotation_method": "visually_reviewed_full_visible_vehicle"
+        }
+      ]
+    }
+  ]
+}

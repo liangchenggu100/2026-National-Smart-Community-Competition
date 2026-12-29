@@ -1,0 +1,44 @@
+{
+  "task": "building_fire",
+  "detections": [
+    {
+      "label": "nameplate",
+      "confidence": 0.9224022030830383,
+      "bbox": [
+        338.72,
+        226.3,
+        415.55,
+        264.24
+      ]
+    },
+    {
+      "label": "fire_icon",
+      "confidence": 0.8865402340888977,
+      "bbox": [
+        409.06,
+        325.32,
+        425.0,
+        350.39
+      ]
+    }
+  ],
+  "counts": {
+    "nameplate": 1,
+    "fire_icon": 1
+  },
+  "elapsed_s": 0.29806232100008856,
+  "independent_accuracy_established": false,
+  "status": "recognized",
+  "name_reading": {
+    "name": "锦绣大厦",
+    "candidate": "锦绣大厦",
+    "score": 0.9994418025016785,
+    "margin": 0.9988935748697259
+  },
+  "building_name": "锦绣大厦",
+  "fire_count": 1,
+  "name_model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_name/20261120_135035_38ulusdd",
+  "model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_fire/20261120_134437_enr20811",
+  "source_image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00007_20261120_130402_167491.png",
+  "source_sha256": "414693d8e9593c1389a3cb3dc030987a15340acffd33c0b1d90c748c0293ab9f"
+}

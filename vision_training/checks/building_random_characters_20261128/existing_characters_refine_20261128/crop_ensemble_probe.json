@@ -1,0 +1,5575 @@
+{
+  "scope": "Generic narrow crops over existing glyph inventory; exploratory development replay",
+  "margin_gate": 0.04,
+  "crop_count": 23,
+  "elapsed_s": 2.295681463000051,
+  "rows": [
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_122916_0wm29_z9/images/00004_20261120_123233_662099.png",
+      "truth": "恒安大厦",
+      "old": "恒安大厦",
+      "baseline_crop_boundaries": [
+        31,
+        96,
+        160,
+        224,
+        288
+      ],
+      "votes": {
+        "恒": 7,
+        "悟": 1,
+        "擅": 1,
+        "凰": 1
+      },
+      "selected": "恒",
+      "selected_support": 7,
+      "total_crops": 10,
+      "selected_mean_score": 0.8767955218042646,
+      "selected_margin_mean": 0.020964656557355608,
+      "crops": [
+        {
+          "left": 35,
+          "right": 88,
+          "candidate": "恒",
+          "score": 0.9160066246986389,
+          "margin": 0.022937417030334473,
+          "alternatives": [
+            {
+              "character": "恒",
+              "score": 0.9160066246986389
+            },
+            {
+              "character": "桓",
+              "score": 0.8930692076683044
+            },
+            {
+              "character": "懂",
+              "score": 0.8724290132522583
+            }
+          ]
+        },
+        {
+          "left": 35,
+          "right": 84,
+          "candidate": "恒",
+          "score": 0.912543773651123,
+          "margin": 0.0256691575050354,
+          "alternatives": [
+            {
+              "character": "恒",
+              "score": 0.912543773651123
+            },
+            {
+              "character": "桓",
+              "score": 0.8868746161460876
+            },
+            {
+              "character": "帽",
+              "score": 0.8633920550346375
+            }
+          ]
+        },
+        {
+          "left": 35,
+          "right": 80,
+          "candidate": "恒",
+          "score": 0.8301973938941956,
+          "margin": 0.008623242378234863,
+          "alternatives": [
+            {
+              "character": "恒",
+              "score": 0.8301973938941956
+            },
+            {
+              "character": "悟",
+              "score": 0.8215741515159607
+            },
+            {
+              "character": "框",
+              "score": 0.8050088286399841
+            }
+          ]
+        },
+        {
+          "left": 35,
+          "right": 76,
+          "candidate": "悟",
+          "score": 0.776715099811554,
+          "margin": 0.0011870861053466797,
+          "alternatives": [
+            {
+              "character": "悟",
+              "score": 0.776715099811554
+            },
+            {
+              "character": "腊",
+              "score": 0.7755280137062073
+            },
+            {
+              "character": "腥",
+              "score": 0.7739003300666809
+            }
+          ]
+        },
+        {
+          "left": 39,
+          "right": 88,
+          "candidate": "恒",
+          "score": 0.8773325085639954,
+          "margin": 0.01176518201828003,
+          "alternatives": [
+            {
+              "character": "恒",
+              "score": 0.8773325085639954
+            },
+            {
+              "character": "桓",
+              "score": 0.8655673265457153
+            },
+            {
+              "character": "擅",
+              "score": 0.8565789461135864
+            }
+          ]
+        },
+        {
+          "left": 39,
+          "right": 84,
+          "candidate": "恒",
+          "score": 0.8808926939964294,
+          "margin": 0.016986846923828125,
+          "alternatives": [
+            {
+              "character": "恒",
+              "score": 0.8808926939964294
+            },
+            {
+              "character": "桓",
+              "score": 0.8639058470726013
+            },
+            {
+              "character": "擅",
+              "score": 0.8405047059059143
+            }
+          ]
+        },
+        {
+          "left": 39,
+          "right": 80,
+          "candidate": "恒",
+          "score": 0.8510821461677551,
+          "margin": 0.016103684902191162,
+          "alternatives": [
+            {
+              "character": "恒",
+              "score": 0.8510821461677551
+            },
+            {
+              "character": "桓",
+              "score": 0.834978461265564
+            },
+            {
+              "character": "帽",
+              "score": 0.8293101787567139
+            }
+          ]
+        },
+        {
+          "left": 43,
+          "right": 88,
+          "candidate": "擅",
+          "score": 0.8461320996284485,
+          "margin": 0.00108414888381958,
+          "alternatives": [
+            {
+              "character": "擅",
+              "score": 0.8461320996284485
+            },
+            {
+              "character": "恒",
+              "score": 0.8450479507446289
+            },
+            {
+              "character": "僵",
+              "score": 0.8378204703330994
+            }
+          ]
+        },
+        {
+          "left": 43,
+          "right": 84,
+          "candidate": "恒",
+          "score": 0.8695135116577148,
+          "margin": 0.044667065143585205,
+          "alternatives": [
+            {
+              "character": "恒",
+              "score": 0.8695135116577148
+            },
+            {
+              "character": "但",
+              "score": 0.8248464465141296
+            },
+            {
+              "character": "桓",
+              "score": 0.8207842707633972
+            }
+          ]
+        },
+        {
+          "left": 47,
+          "right": 88,
+          "candidate": "凰",
+          "score": 0.7914952635765076,
+          "margin": 0.009184420108795166,
+          "alternatives": [
+            {
+              "character": "凰",
+              "score": 0.7914952635765076
+            },
+            {
+              "character": "且",
+              "score": 0.7823108434677124
+            },
+            {
+              "character": "耳",
+              "score": 0.773655116558075
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_122916_0wm29_z9/images/00005_20261120_123311_965461.png",
+      "truth": "嘉禾大厦",
+      "old": "摹禾大厦",
+      "baseline_crop_boundaries": [
+        23,
+        91,
+        157,
+        224,
+        288
+      ],
+      "votes": {
+        "囊": 1,
+        "嘉": 3,
+        "寨": 2,
+        "幕": 3,
+        "景": 1,
+        "窟": 2,
+        "富": 1
+      },
+      "selected": "嘉",
+      "selected_support": 3,
+      "total_crops": 13,
+      "selected_mean_score": 0.8349048495292664,
+      "selected_margin_mean": 0.005069633324940999,
+      "crops": [
+        {
+          "left": 27,
+          "right": 83,
+          "candidate": "囊",
+          "score": 0.8268970251083374,
+          "margin": 0.003808915615081787,
+          "alternatives": [
+            {
+              "character": "囊",
+              "score": 0.8268970251083374
+            },
+            {
+              "character": "熹",
+              "score": 0.8230881094932556
+            },
+            {
+              "character": "嘉",
+              "score": 0.8194515109062195
+            }
+          ]
+        },
+        {
+          "left": 27,
+          "right": 79,
+          "candidate": "嘉",
+          "score": 0.8205083608627319,
+          "margin": 0.0013002753257751465,
+          "alternatives": [
+            {
+              "character": "嘉",
+              "score": 0.8205083608627319
+            },
+            {
+              "character": "票",
+              "score": 0.8192080855369568
+            },
+            {
+              "character": "霜",
+              "score": 0.8139647841453552
+            }
+          ]
+        },
+        {
+          "left": 27,
+          "right": 75,
+          "candidate": "寨",
+          "score": 0.8187004923820496,
+          "margin": 0.0032247304916381836,
+          "alternatives": [
+            {
+              "character": "寨",
+              "score": 0.8187004923820496
+            },
+            {
+              "character": "幕",
+              "score": 0.8154757618904114
+            },
+            {
+              "character": "票",
+              "score": 0.8130815029144287
+            }
+          ]
+        },
+        {
+          "left": 27,
+          "right": 71,
+          "candidate": "寨",
+          "score": 0.8227854371070862,
+          "margin": 0.0017397403717041016,
+          "alternatives": [
+            {
+              "character": "寨",
+              "score": 0.8227854371070862
+            },
+            {
+              "character": "暴",
+              "score": 0.8210456967353821
+            },
+            {
+              "character": "幕",
+              "score": 0.8186578154563904
+            }
+          ]
+        },
+        {
+          "left": 31,
+          "right": 83,
+          "candidate": "幕",
+          "score": 0.8332333564758301,
+          "margin": 0.002105891704559326,
+          "alternatives": [
+            {
+              "character": "幕",
+              "score": 0.8332333564758301
+            },
+            {
+              "character": "霜",
+              "score": 0.8311274647712708
+            },
+            {
+              "character": "嘉",
+              "score": 0.8267045617103577
+            }
+          ]
+        },
+        {
+          "left": 31,
+          "right": 79,
+          "candidate": "嘉",
+          "score": 0.8434762954711914,
+          "margin": 0.0006881356239318848,
+          "alternatives": [
+            {
+              "character": "嘉",
+              "score": 0.8434762954711914
+            },
+            {
+              "character": "霜",
+              "score": 0.8427881598472595
+            },
+            {
+              "character": "窟",
+              "score": 0.8269671201705933
+            }
+          ]
+        },
+        {
+          "left": 31,
+          "right": 75,
+          "candidate": "嘉",
+          "score": 0.8407298922538757,
+          "margin": 0.013220489025115967,
+          "alternatives": [
+            {
+              "character": "嘉",
+              "score": 0.8407298922538757
+            },
+            {
+              "character": "幕",
+              "score": 0.8275094032287598
+            },
+            {
+              "character": "肆",
+              "score": 0.8255607485771179
+            }
+          ]
+        },
+        {
+          "left": 31,
+          "right": 71,
+          "candidate": "景",
+          "score": 0.8186138868331909,
+          "margin": 0.0026447176933288574,
+          "alternatives": [
+            {
+              "character": "景",
+              "score": 0.8186138868331909
+            },
+            {
+              "character": "幕",
+              "score": 0.8159691691398621
+            },
+            {
+              "character": "暴",
+              "score": 0.8140193819999695
+            }
+          ]
+        },
+        {
+          "left": 35,
+          "right": 83,
+          "candidate": "幕",
+          "score": 0.8357951641082764,
+          "margin": 0.01452338695526123,
+          "alternatives": [
+            {
+              "character": "幕",
+              "score": 0.8357951641082764
+            },
+            {
+              "character": "墓",
+              "score": 0.8212717771530151
+            },
+            {
+              "character": "藕",
+              "score": 0.8211069107055664
+            }
+          ]
+        },
+        {
+          "left": 35,
+          "right": 79,
+          "candidate": "窟",
+          "score": 0.8319333791732788,
+          "margin": 0.0005784034729003906,
+          "alternatives": [
+            {
+              "character": "窟",
+              "score": 0.8319333791732788
+            },
+            {
+              "character": "霜",
+              "score": 0.8313549757003784
+            },
+            {
+              "character": "幕",
+              "score": 0.8288320899009705
+            }
+          ]
+        },
+        {
+          "left": 35,
+          "right": 75,
+          "candidate": "窟",
+          "score": 0.8326100707054138,
+          "margin": 4.172325134277344e-05,
+          "alternatives": [
+            {
+              "character": "窟",
+              "score": 0.8326100707054138
+            },
+            {
+              "character": "富",
+              "score": 0.832568347454071
+            },
+            {
+              "character": "嘉",
+              "score": 0.8230210542678833
+            }
+          ]
+        },
+        {
+          "left": 39,
+          "right": 83,
+          "candidate": "幕",
+          "score": 0.8235044479370117,
+          "margin": 0.008932769298553467,
+          "alternatives": [
+            {
+              "character": "幕",
+              "score": 0.8235044479370117
+            },
+            {
+              "character": "瞎",
+              "score": 0.8145716786384583
+            },
+            {
+              "character": "富",
+              "score": 0.8133834004402161
+            }
+          ]
+        },
+        {
+          "left": 39,
+          "right": 79,
+          "candidate": "富",
+          "score": 0.8360341787338257,
+          "margin": 0.007502138614654541,
+          "alternatives": [
+            {
+              "character": "富",
+              "score": 0.8360341787338257
+            },
+            {
+              "character": "审",
+              "score": 0.8285320401191711
+            },
+            {
+              "character": "爵",
+              "score": 0.8200626373291016
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_122916_0wm29_z9/images/00006_20261120_123336_477038.png",
+      "truth": "嘉禾大厦",
+      "old": "嘉禾大厦",
+      "baseline_crop_boundaries": [
+        28,
+        94,
+        159,
+        223,
+        288
+      ],
+      "votes": {
+        "嘉": 8,
+        "慕": 1,
+        "蔓": 1
+      },
+      "selected": "嘉",
+      "selected_support": 8,
+      "total_crops": 10,
+      "selected_mean_score": 0.8729332163929939,
+      "selected_margin_mean": 0.03422880917787552,
+      "crops": [
+        {
+          "left": 32,
+          "right": 86,
+          "candidate": "嘉",
+          "score": 0.8943006992340088,
+          "margin": 0.05405837297439575,
+          "alternatives": [
+            {
+              "character": "嘉",
+              "score": 0.8943006992340088
+            },
+            {
+              "character": "熹",
+              "score": 0.840242326259613
+            },
+            {
+              "character": "囊",
+              "score": 0.8396830558776855
+            }
+          ]
+        },
+        {
+          "left": 32,
+          "right": 82,
+          "candidate": "嘉",
+          "score": 0.8953364491462708,
+          "margin": 0.05418938398361206,
+          "alternatives": [
+            {
+              "character": "嘉",
+              "score": 0.8953364491462708
+            },
+            {
+              "character": "慕",
+              "score": 0.8411470651626587
+            },
+            {
+              "character": "幕",
+              "score": 0.8397873044013977
+            }
+          ]
+        },
+        {
+          "left": 32,
+          "right": 78,
+          "candidate": "嘉",
+          "score": 0.8462754487991333,
+          "margin": 0.00928574800491333,
+          "alternatives": [
+            {
+              "character": "嘉",
+              "score": 0.8462754487991333
+            },
+            {
+              "character": "慕",
+              "score": 0.83698970079422
+            },
+            {
+              "character": "幕",
+              "score": 0.8352832198143005
+            }
+          ]
+        },
+        {
+          "left": 32,
+          "right": 74,
+          "candidate": "慕",
+          "score": 0.8196322321891785,
+          "margin": 0.0036658048629760742,
+          "alternatives": [
+            {
+              "character": "慕",
+              "score": 0.8196322321891785
+            },
+            {
+              "character": "幕",
+              "score": 0.8159664273262024
+            },
+            {
+              "character": "纂",
+              "score": 0.8137058615684509
+            }
+          ]
+        },
+        {
+          "left": 36,
+          "right": 86,
+          "candidate": "嘉",
+          "score": 0.8763445019721985,
+          "margin": 0.03560984134674072,
+          "alternatives": [
+            {
+              "character": "嘉",
+              "score": 0.8763445019721985
+            },
+            {
+              "character": "熹",
+              "score": 0.8407346606254578
+            },
+            {
+              "character": "幕",
+              "score": 0.8381142616271973
+            }
+          ]
+        },
+        {
+          "left": 36,
+          "right": 82,
+          "candidate": "嘉",
+          "score": 0.8984327912330627,
+          "margin": 0.0487065315246582,
+          "alternatives": [
+            {
+              "character": "嘉",
+              "score": 0.8984327912330627
+            },
+            {
+              "character": "熹",
+              "score": 0.8497262597084045
+            },
+            {
+              "character": "幕",
+              "score": 0.8404500484466553
+            }
+          ]
+        },
+        {
+          "left": 36,
+          "right": 78,
+          "candidate": "嘉",
+          "score": 0.8681460618972778,
+          "margin": 0.03203630447387695,
+          "alternatives": [
+            {
+              "character": "嘉",
+              "score": 0.8681460618972778
+            },
+            {
+              "character": "慕",
+              "score": 0.8361097574234009
+            },
+            {
+              "character": "幕",
+              "score": 0.8325789570808411
+            }
+          ]
+        },
+        {
+          "left": 40,
+          "right": 86,
+          "candidate": "嘉",
+          "score": 0.8515874743461609,
+          "margin": 0.01769167184829712,
+          "alternatives": [
+            {
+              "character": "嘉",
+              "score": 0.8515874743461609
+            },
+            {
+              "character": "幕",
+              "score": 0.8338958024978638
+            },
+            {
+              "character": "喜",
+              "score": 0.8321608901023865
+            }
+          ]
+        },
+        {
+          "left": 40,
+          "right": 82,
+          "candidate": "嘉",
+          "score": 0.8530423045158386,
+          "margin": 0.02225261926651001,
+          "alternatives": [
+            {
+              "character": "嘉",
+              "score": 0.8530423045158386
+            },
+            {
+              "character": "富",
+              "score": 0.8307896852493286
+            },
+            {
+              "character": "喜",
+              "score": 0.8294403553009033
+            }
+          ]
+        },
+        {
+          "left": 44,
+          "right": 86,
+          "candidate": "蔓",
+          "score": 0.8147974610328674,
+          "margin": 0.0010486245155334473,
+          "alternatives": [
+            {
+              "character": "蔓",
+              "score": 0.8147974610328674
+            },
+            {
+              "character": "幕",
+              "score": 0.813748836517334
+            },
+            {
+              "character": "富",
+              "score": 0.813004195690155
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_122916_0wm29_z9/images/00007_20261120_123352_381246.png",
+      "truth": "嘉禾大厦",
+      "old": "嘉禾大厦",
+      "baseline_crop_boundaries": [
+        32,
+        100,
+        160,
+        222,
+        284
+      ],
+      "votes": {
+        "嘉": 11,
+        "鼻": 2
+      },
+      "selected": "嘉",
+      "selected_support": 11,
+      "total_crops": 13,
+      "selected_mean_score": 0.8348352854902094,
+      "selected_margin_mean": 0.024928504770452328,
+      "crops": [
+        {
+          "left": 36,
+          "right": 92,
+          "candidate": "嘉",
+          "score": 0.8743581771850586,
+          "margin": 0.04037350416183472,
+          "alternatives": [
+            {
+              "character": "嘉",
+              "score": 0.8743581771850586
+            },
+            {
+              "character": "喜",
+              "score": 0.8339846730232239
+            },
+            {
+              "character": "幕",
+              "score": 0.8310423493385315
+            }
+          ]
+        },
+        {
+          "left": 36,
+          "right": 88,
+          "candidate": "嘉",
+          "score": 0.8372451066970825,
+          "margin": 0.022508442401885986,
+          "alternatives": [
+            {
+              "character": "嘉",
+              "score": 0.8372451066970825
+            },
+            {
+              "character": "幕",
+              "score": 0.8147366642951965
+            },
+            {
+              "character": "喜",
+              "score": 0.8088246583938599
+            }
+          ]
+        },
+        {
+          "left": 36,
+          "right": 84,
+          "candidate": "嘉",
+          "score": 0.7803412079811096,
+          "margin": 0.0059392452239990234,
+          "alternatives": [
+            {
+              "character": "嘉",
+              "score": 0.7803412079811096
+            },
+            {
+              "character": "幕",
+              "score": 0.7744019627571106
+            },
+            {
+              "character": "募",
+              "score": 0.7738922238349915
+            }
+          ]
+        },
+        {
+          "left": 36,
+          "right": 80,
+          "candidate": "鼻",
+          "score": 0.7461351752281189,
+          "margin": 0.001382589340209961,
+          "alternatives": [
+            {
+              "character": "鼻",
+              "score": 0.7461351752281189
+            },
+            {
+              "character": "富",
+              "score": 0.7447525858879089
+            },
+            {
+              "character": "鲁",
+              "score": 0.7444822192192078
+            }
+          ]
+        },
+        {
+          "left": 40,
+          "right": 92,
+          "candidate": "嘉",
+          "score": 0.8716849684715271,
+          "margin": 0.040004849433898926,
+          "alternatives": [
+            {
+              "character": "嘉",
+              "score": 0.8716849684715271
+            },
+            {
+              "character": "喜",
+              "score": 0.8316801190376282
+            },
+            {
+              "character": "幕",
+              "score": 0.828551709651947
+            }
+          ]
+        },
+        {
+          "left": 40,
+          "right": 88,
+          "candidate": "嘉",
+          "score": 0.8366437554359436,
+          "margin": 0.02243053913116455,
+          "alternatives": [
+            {
+              "character": "嘉",
+              "score": 0.8366437554359436
+            },
+            {
+              "character": "幕",
+              "score": 0.814213216304779
+            },
+            {
+              "character": "喜",
+              "score": 0.807953417301178
+            }
+          ]
+        },
+        {
+          "left": 40,
+          "right": 84,
+          "candidate": "嘉",
+          "score": 0.7803412079811096,
+          "margin": 0.0059392452239990234,
+          "alternatives": [
+            {
+              "character": "嘉",
+              "score": 0.7803412079811096
+            },
+            {
+              "character": "幕",
+              "score": 0.7744019627571106
+            },
+            {
+              "character": "募",
+              "score": 0.7738922238349915
+            }
+          ]
+        },
+        {
+          "left": 40,
+          "right": 80,
+          "candidate": "鼻",
+          "score": 0.7461351752281189,
+          "margin": 0.001382589340209961,
+          "alternatives": [
+            {
+              "character": "鼻",
+              "score": 0.7461351752281189
+            },
+            {
+              "character": "富",
+              "score": 0.7447525858879089
+            },
+            {
+              "character": "鲁",
+              "score": 0.7444822192192078
+            }
+          ]
+        },
+        {
+          "left": 44,
+          "right": 92,
+          "candidate": "嘉",
+          "score": 0.8716849684715271,
+          "margin": 0.040004849433898926,
+          "alternatives": [
+            {
+              "character": "嘉",
+              "score": 0.8716849684715271
+            },
+            {
+              "character": "喜",
+              "score": 0.8316801190376282
+            },
+            {
+              "character": "幕",
+              "score": 0.828551709651947
+            }
+          ]
+        },
+        {
+          "left": 44,
+          "right": 88,
+          "candidate": "嘉",
+          "score": 0.8366437554359436,
+          "margin": 0.02243053913116455,
+          "alternatives": [
+            {
+              "character": "嘉",
+              "score": 0.8366437554359436
+            },
+            {
+              "character": "幕",
+              "score": 0.814213216304779
+            },
+            {
+              "character": "喜",
+              "score": 0.807953417301178
+            }
+          ]
+        },
+        {
+          "left": 44,
+          "right": 84,
+          "candidate": "嘉",
+          "score": 0.7803412079811096,
+          "margin": 0.0059392452239990234,
+          "alternatives": [
+            {
+              "character": "嘉",
+              "score": 0.7803412079811096
+            },
+            {
+              "character": "幕",
+              "score": 0.7744019627571106
+            },
+            {
+              "character": "募",
+              "score": 0.7738922238349915
+            }
+          ]
+        },
+        {
+          "left": 48,
+          "right": 92,
+          "candidate": "嘉",
+          "score": 0.8806249499320984,
+          "margin": 0.04230684041976929,
+          "alternatives": [
+            {
+              "character": "嘉",
+              "score": 0.8806249499320984
+            },
+            {
+              "character": "喜",
+              "score": 0.8383181095123291
+            },
+            {
+              "character": "幕",
+              "score": 0.8291277885437012
+            }
+          ]
+        },
+        {
+          "left": 48,
+          "right": 88,
+          "candidate": "嘉",
+          "score": 0.8332788348197937,
+          "margin": 0.026336252689361572,
+          "alternatives": [
+            {
+              "character": "嘉",
+              "score": 0.8332788348197937
+            },
+            {
+              "character": "喜",
+              "score": 0.8069425821304321
+            },
+            {
+              "character": "幕",
+              "score": 0.8035735487937927
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_133529_ryr9ccce/images/00003_20261120_133724_749501.png",
+      "truth": "星河大厦",
+      "old": "星河大厦",
+      "baseline_crop_boundaries": [
+        32,
+        97,
+        160,
+        224,
+        288
+      ],
+      "votes": {
+        "星": 9,
+        "基": 1
+      },
+      "selected": "星",
+      "selected_support": 9,
+      "total_crops": 10,
+      "selected_mean_score": 0.8643096486727396,
+      "selected_margin_mean": 0.04709453052944607,
+      "crops": [
+        {
+          "left": 36,
+          "right": 89,
+          "candidate": "星",
+          "score": 0.8887453675270081,
+          "margin": 0.0655667781829834,
+          "alternatives": [
+            {
+              "character": "星",
+              "score": 0.8887453675270081
+            },
+            {
+              "character": "昱",
+              "score": 0.8231785893440247
+            },
+            {
+              "character": "墨",
+              "score": 0.8203543424606323
+            }
+          ]
+        },
+        {
+          "left": 36,
+          "right": 85,
+          "candidate": "星",
+          "score": 0.8762383460998535,
+          "margin": 0.06259596347808838,
+          "alternatives": [
+            {
+              "character": "星",
+              "score": 0.8762383460998535
+            },
+            {
+              "character": "墨",
+              "score": 0.8136423826217651
+            },
+            {
+              "character": "屋",
+              "score": 0.8104932308197021
+            }
+          ]
+        },
+        {
+          "left": 36,
+          "right": 81,
+          "candidate": "星",
+          "score": 0.7910535931587219,
+          "margin": 0.02248317003250122,
+          "alternatives": [
+            {
+              "character": "星",
+              "score": 0.7910535931587219
+            },
+            {
+              "character": "墓",
+              "score": 0.7685704231262207
+            },
+            {
+              "character": "基",
+              "score": 0.7683677673339844
+            }
+          ]
+        },
+        {
+          "left": 36,
+          "right": 77,
+          "candidate": "基",
+          "score": 0.7470905184745789,
+          "margin": 0.005682229995727539,
+          "alternatives": [
+            {
+              "character": "基",
+              "score": 0.7470905184745789
+            },
+            {
+              "character": "星",
+              "score": 0.7414082884788513
+            },
+            {
+              "character": "骞",
+              "score": 0.7406334280967712
+            }
+          ]
+        },
+        {
+          "left": 40,
+          "right": 89,
+          "candidate": "星",
+          "score": 0.896687388420105,
+          "margin": 0.060652971267700195,
+          "alternatives": [
+            {
+              "character": "星",
+              "score": 0.896687388420105
+            },
+            {
+              "character": "昱",
+              "score": 0.8360344171524048
+            },
+            {
+              "character": "垦",
+              "score": 0.8310852646827698
+            }
+          ]
+        },
+        {
+          "left": 40,
+          "right": 85,
+          "candidate": "星",
+          "score": 0.8840323090553284,
+          "margin": 0.05921810865402222,
+          "alternatives": [
+            {
+              "character": "星",
+              "score": 0.8840323090553284
+            },
+            {
+              "character": "昱",
+              "score": 0.8248142004013062
+            },
+            {
+              "character": "屋",
+              "score": 0.8234772682189941
+            }
+          ]
+        },
+        {
+          "left": 40,
+          "right": 81,
+          "candidate": "星",
+          "score": 0.8251739740371704,
+          "margin": 0.039879798889160156,
+          "alternatives": [
+            {
+              "character": "星",
+              "score": 0.8251739740371704
+            },
+            {
+              "character": "骞",
+              "score": 0.7852941751480103
+            },
+            {
+              "character": "屋",
+              "score": 0.7834149599075317
+            }
+          ]
+        },
+        {
+          "left": 44,
+          "right": 89,
+          "candidate": "星",
+          "score": 0.8904662728309631,
+          "margin": 0.05159574747085571,
+          "alternatives": [
+            {
+              "character": "星",
+              "score": 0.8904662728309631
+            },
+            {
+              "character": "昱",
+              "score": 0.8388705253601074
+            },
+            {
+              "character": "垦",
+              "score": 0.8377665877342224
+            }
+          ]
+        },
+        {
+          "left": 44,
+          "right": 85,
+          "candidate": "星",
+          "score": 0.8792957067489624,
+          "margin": 0.05083686113357544,
+          "alternatives": [
+            {
+              "character": "星",
+              "score": 0.8792957067489624
+            },
+            {
+              "character": "昱",
+              "score": 0.828458845615387
+            },
+            {
+              "character": "量",
+              "score": 0.8267176747322083
+            }
+          ]
+        },
+        {
+          "left": 48,
+          "right": 89,
+          "candidate": "星",
+          "score": 0.8470938801765442,
+          "margin": 0.01102137565612793,
+          "alternatives": [
+            {
+              "character": "星",
+              "score": 0.8470938801765442
+            },
+            {
+              "character": "呈",
+              "score": 0.8360725045204163
+            },
+            {
+              "character": "皇",
+              "score": 0.8287206888198853
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_133529_ryr9ccce/images/00004_20261120_133729_805719.png",
+      "truth": "星河大厦",
+      "old": "睾河大厦",
+      "baseline_crop_boundaries": [
+        31,
+        96,
+        160,
+        224,
+        288
+      ],
+      "votes": {
+        "璧": 1,
+        "霉": 1,
+        "昼": 2,
+        "里": 5,
+        "辜": 1
+      },
+      "selected": "里",
+      "selected_support": 5,
+      "total_crops": 10,
+      "selected_mean_score": 0.8117915987968445,
+      "selected_margin_mean": 0.010982179641723632,
+      "crops": [
+        {
+          "left": 35,
+          "right": 88,
+          "candidate": "璧",
+          "score": 0.7972496151924133,
+          "margin": 0.0034137964248657227,
+          "alternatives": [
+            {
+              "character": "璧",
+              "score": 0.7972496151924133
+            },
+            {
+              "character": "睾",
+              "score": 0.7938358187675476
+            },
+            {
+              "character": "辜",
+              "score": 0.7896425724029541
+            }
+          ]
+        },
+        {
+          "left": 35,
+          "right": 84,
+          "candidate": "霉",
+          "score": 0.7932900190353394,
+          "margin": 0.004888355731964111,
+          "alternatives": [
+            {
+              "character": "霉",
+              "score": 0.7932900190353394
+            },
+            {
+              "character": "辜",
+              "score": 0.7884016633033752
+            },
+            {
+              "character": "璧",
+              "score": 0.7838994860649109
+            }
+          ]
+        },
+        {
+          "left": 35,
+          "right": 80,
+          "candidate": "昼",
+          "score": 0.7879816293716431,
+          "margin": 0.004912674427032471,
+          "alternatives": [
+            {
+              "character": "昼",
+              "score": 0.7879816293716431
+            },
+            {
+              "character": "霉",
+              "score": 0.7830689549446106
+            },
+            {
+              "character": "蚕",
+              "score": 0.7792891263961792
+            }
+          ]
+        },
+        {
+          "left": 35,
+          "right": 76,
+          "candidate": "昼",
+          "score": 0.8071399927139282,
+          "margin": 0.017547965049743652,
+          "alternatives": [
+            {
+              "character": "昼",
+              "score": 0.8071399927139282
+            },
+            {
+              "character": "蚕",
+              "score": 0.7895920276641846
+            },
+            {
+              "character": "霉",
+              "score": 0.7851466536521912
+            }
+          ]
+        },
+        {
+          "left": 39,
+          "right": 88,
+          "candidate": "里",
+          "score": 0.8100922703742981,
+          "margin": 0.0017251968383789062,
+          "alternatives": [
+            {
+              "character": "里",
+              "score": 0.8100922703742981
+            },
+            {
+              "character": "辜",
+              "score": 0.8083670735359192
+            },
+            {
+              "character": "睾",
+              "score": 0.8010703921318054
+            }
+          ]
+        },
+        {
+          "left": 39,
+          "right": 84,
+          "candidate": "里",
+          "score": 0.8022717833518982,
+          "margin": 0.00501251220703125,
+          "alternatives": [
+            {
+              "character": "里",
+              "score": 0.8022717833518982
+            },
+            {
+              "character": "董",
+              "score": 0.7972592711448669
+            },
+            {
+              "character": "霉",
+              "score": 0.7901531457901001
+            }
+          ]
+        },
+        {
+          "left": 39,
+          "right": 80,
+          "candidate": "里",
+          "score": 0.8083765506744385,
+          "margin": 0.013799726963043213,
+          "alternatives": [
+            {
+              "character": "里",
+              "score": 0.8083765506744385
+            },
+            {
+              "character": "霉",
+              "score": 0.7945768237113953
+            },
+            {
+              "character": "辜",
+              "score": 0.7942286729812622
+            }
+          ]
+        },
+        {
+          "left": 43,
+          "right": 88,
+          "candidate": "里",
+          "score": 0.8035978674888611,
+          "margin": 0.007133781909942627,
+          "alternatives": [
+            {
+              "character": "里",
+              "score": 0.8035978674888611
+            },
+            {
+              "character": "晕",
+              "score": 0.7964640855789185
+            },
+            {
+              "character": "辜",
+              "score": 0.7955634593963623
+            }
+          ]
+        },
+        {
+          "left": 43,
+          "right": 84,
+          "candidate": "里",
+          "score": 0.8346195220947266,
+          "margin": 0.027239680290222168,
+          "alternatives": [
+            {
+              "character": "里",
+              "score": 0.8346195220947266
+            },
+            {
+              "character": "辜",
+              "score": 0.8073798418045044
+            },
+            {
+              "character": "圭",
+              "score": 0.8049539923667908
+            }
+          ]
+        },
+        {
+          "left": 47,
+          "right": 88,
+          "candidate": "辜",
+          "score": 0.7999539375305176,
+          "margin": 0.0009398460388183594,
+          "alternatives": [
+            {
+              "character": "辜",
+              "score": 0.7999539375305176
+            },
+            {
+              "character": "晕",
+              "score": 0.7990140914916992
+            },
+            {
+              "character": "睾",
+              "score": 0.7985758185386658
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_133529_ryr9ccce/images/00013_20261120_133848_645792.png",
+      "truth": "瑞丰大厦",
+      "old": "瑞丰大厦",
+      "baseline_crop_boundaries": [
+        24,
+        94,
+        160,
+        224,
+        288
+      ],
+      "votes": {
+        "瑞": 12,
+        "喘": 1
+      },
+      "selected": "瑞",
+      "selected_support": 12,
+      "total_crops": 13,
+      "selected_mean_score": 0.8615642587343851,
+      "selected_margin_mean": 0.02138182024161021,
+      "crops": [
+        {
+          "left": 28,
+          "right": 86,
+          "candidate": "瑞",
+          "score": 0.8980105519294739,
+          "margin": 0.0399622917175293,
+          "alternatives": [
+            {
+              "character": "瑞",
+              "score": 0.8980105519294739
+            },
+            {
+              "character": "端",
+              "score": 0.8580482602119446
+            },
+            {
+              "character": "璀",
+              "score": 0.8288217186927795
+            }
+          ]
+        },
+        {
+          "left": 28,
+          "right": 82,
+          "candidate": "瑞",
+          "score": 0.885168731212616,
+          "margin": 0.0365978479385376,
+          "alternatives": [
+            {
+              "character": "瑞",
+              "score": 0.885168731212616
+            },
+            {
+              "character": "端",
+              "score": 0.8485708832740784
+            },
+            {
+              "character": "玮",
+              "score": 0.8371542692184448
+            }
+          ]
+        },
+        {
+          "left": 28,
+          "right": 78,
+          "candidate": "瑞",
+          "score": 0.8547401428222656,
+          "margin": 0.008595585823059082,
+          "alternatives": [
+            {
+              "character": "瑞",
+              "score": 0.8547401428222656
+            },
+            {
+              "character": "玮",
+              "score": 0.8461445569992065
+            },
+            {
+              "character": "端",
+              "score": 0.829138994216919
+            }
+          ]
+        },
+        {
+          "left": 28,
+          "right": 74,
+          "candidate": "瑞",
+          "score": 0.8275826573371887,
+          "margin": 0.013782978057861328,
+          "alternatives": [
+            {
+              "character": "瑞",
+              "score": 0.8275826573371887
+            },
+            {
+              "character": "端",
+              "score": 0.8137996792793274
+            },
+            {
+              "character": "玮",
+              "score": 0.8127503991127014
+            }
+          ]
+        },
+        {
+          "left": 32,
+          "right": 86,
+          "candidate": "瑞",
+          "score": 0.9084970951080322,
+          "margin": 0.0235368013381958,
+          "alternatives": [
+            {
+              "character": "瑞",
+              "score": 0.9084970951080322
+            },
+            {
+              "character": "喘",
+              "score": 0.8849602937698364
+            },
+            {
+              "character": "端",
+              "score": 0.8586483001708984
+            }
+          ]
+        },
+        {
+          "left": 32,
+          "right": 82,
+          "candidate": "瑞",
+          "score": 0.892296552658081,
+          "margin": 0.03244739770889282,
+          "alternatives": [
+            {
+              "character": "瑞",
+              "score": 0.892296552658081
+            },
+            {
+              "character": "端",
+              "score": 0.8598491549491882
+            },
+            {
+              "character": "喘",
+              "score": 0.8277090191841125
+            }
+          ]
+        },
+        {
+          "left": 32,
+          "right": 78,
+          "candidate": "瑞",
+          "score": 0.8583107590675354,
+          "margin": 0.024675846099853516,
+          "alternatives": [
+            {
+              "character": "瑞",
+              "score": 0.8583107590675354
+            },
+            {
+              "character": "端",
+              "score": 0.8336349129676819
+            },
+            {
+              "character": "埔",
+              "score": 0.8218010067939758
+            }
+          ]
+        },
+        {
+          "left": 32,
+          "right": 74,
+          "candidate": "瑞",
+          "score": 0.8136121034622192,
+          "margin": 0.014646530151367188,
+          "alternatives": [
+            {
+              "character": "瑞",
+              "score": 0.8136121034622192
+            },
+            {
+              "character": "玮",
+              "score": 0.798965573310852
+            },
+            {
+              "character": "瞄",
+              "score": 0.7970149517059326
+            }
+          ]
+        },
+        {
+          "left": 36,
+          "right": 86,
+          "candidate": "喘",
+          "score": 0.8957868814468384,
+          "margin": 0.0023347139358520508,
+          "alternatives": [
+            {
+              "character": "喘",
+              "score": 0.8957868814468384
+            },
+            {
+              "character": "瑞",
+              "score": 0.8934521675109863
+            },
+            {
+              "character": "揣",
+              "score": 0.8678309321403503
+            }
+          ]
+        },
+        {
+          "left": 36,
+          "right": 82,
+          "candidate": "瑞",
+          "score": 0.887966513633728,
+          "margin": 0.01907801628112793,
+          "alternatives": [
+            {
+              "character": "瑞",
+              "score": 0.887966513633728
+            },
+            {
+              "character": "喘",
+              "score": 0.8688884973526001
+            },
+            {
+              "character": "揣",
+              "score": 0.8556321859359741
+            }
+          ]
+        },
+        {
+          "left": 36,
+          "right": 78,
+          "candidate": "瑞",
+          "score": 0.8615422248840332,
+          "margin": 0.03172421455383301,
+          "alternatives": [
+            {
+              "character": "瑞",
+              "score": 0.8615422248840332
+            },
+            {
+              "character": "端",
+              "score": 0.8298180103302002
+            },
+            {
+              "character": "揣",
+              "score": 0.8224290013313293
+            }
+          ]
+        },
+        {
+          "left": 40,
+          "right": 86,
+          "candidate": "瑞",
+          "score": 0.821479320526123,
+          "margin": 0.0005699396133422852,
+          "alternatives": [
+            {
+              "character": "瑞",
+              "score": 0.821479320526123
+            },
+            {
+              "character": "喘",
+              "score": 0.8209093809127808
+            },
+            {
+              "character": "揣",
+              "score": 0.8143457174301147
+            }
+          ]
+        },
+        {
+          "left": 40,
+          "right": 82,
+          "candidate": "瑞",
+          "score": 0.8295644521713257,
+          "margin": 0.010964393615722656,
+          "alternatives": [
+            {
+              "character": "瑞",
+              "score": 0.8295644521713257
+            },
+            {
+              "character": "喘",
+              "score": 0.818600058555603
+            },
+            {
+              "character": "揣",
+              "score": 0.8180714845657349
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_133529_ryr9ccce/images/00014_20261120_133858_089779.png",
+      "truth": "瑞丰大厦",
+      "old": "瑞丰大厦",
+      "baseline_crop_boundaries": [
+        25,
+        94,
+        160,
+        224,
+        288
+      ],
+      "votes": {
+        "瑞": 11,
+        "喘": 1,
+        "揣": 1
+      },
+      "selected": "瑞",
+      "selected_support": 11,
+      "total_crops": 13,
+      "selected_mean_score": 0.8404044292189858,
+      "selected_margin_mean": 0.027774496511979538,
+      "crops": [
+        {
+          "left": 29,
+          "right": 86,
+          "candidate": "瑞",
+          "score": 0.8758862018585205,
+          "margin": 0.05144190788269043,
+          "alternatives": [
+            {
+              "character": "瑞",
+              "score": 0.8758862018585205
+            },
+            {
+              "character": "端",
+              "score": 0.8244442939758301
+            },
+            {
+              "character": "埔",
+              "score": 0.8097565174102783
+            }
+          ]
+        },
+        {
+          "left": 29,
+          "right": 82,
+          "candidate": "瑞",
+          "score": 0.8496957421302795,
+          "margin": 0.03292989730834961,
+          "alternatives": [
+            {
+              "character": "瑞",
+              "score": 0.8496957421302795
+            },
+            {
+              "character": "玮",
+              "score": 0.8167658448219299
+            },
+            {
+              "character": "端",
+              "score": 0.809911847114563
+            }
+          ]
+        },
+        {
+          "left": 29,
+          "right": 78,
+          "candidate": "瑞",
+          "score": 0.8336901664733887,
+          "margin": 0.015795588493347168,
+          "alternatives": [
+            {
+              "character": "瑞",
+              "score": 0.8336901664733887
+            },
+            {
+              "character": "玮",
+              "score": 0.8178945779800415
+            },
+            {
+              "character": "端",
+              "score": 0.8027336001396179
+            }
+          ]
+        },
+        {
+          "left": 29,
+          "right": 74,
+          "candidate": "瑞",
+          "score": 0.808728814125061,
+          "margin": 0.01920616626739502,
+          "alternatives": [
+            {
+              "character": "瑞",
+              "score": 0.808728814125061
+            },
+            {
+              "character": "端",
+              "score": 0.789522647857666
+            },
+            {
+              "character": "玮",
+              "score": 0.7850687503814697
+            }
+          ]
+        },
+        {
+          "left": 33,
+          "right": 86,
+          "candidate": "瑞",
+          "score": 0.897549569606781,
+          "margin": 0.043792784214019775,
+          "alternatives": [
+            {
+              "character": "瑞",
+              "score": 0.897549569606781
+            },
+            {
+              "character": "喘",
+              "score": 0.8537567853927612
+            },
+            {
+              "character": "端",
+              "score": 0.847570538520813
+            }
+          ]
+        },
+        {
+          "left": 33,
+          "right": 82,
+          "candidate": "瑞",
+          "score": 0.8765304684638977,
+          "margin": 0.040284156799316406,
+          "alternatives": [
+            {
+              "character": "瑞",
+              "score": 0.8765304684638977
+            },
+            {
+              "character": "端",
+              "score": 0.8362463116645813
+            },
+            {
+              "character": "喘",
+              "score": 0.8169488906860352
+            }
+          ]
+        },
+        {
+          "left": 33,
+          "right": 78,
+          "candidate": "瑞",
+          "score": 0.8357408046722412,
+          "margin": 0.029259920120239258,
+          "alternatives": [
+            {
+              "character": "瑞",
+              "score": 0.8357408046722412
+            },
+            {
+              "character": "端",
+              "score": 0.806480884552002
+            },
+            {
+              "character": "爵",
+              "score": 0.7988782525062561
+            }
+          ]
+        },
+        {
+          "left": 33,
+          "right": 74,
+          "candidate": "瑞",
+          "score": 0.7867245078086853,
+          "margin": 0.006845235824584961,
+          "alternatives": [
+            {
+              "character": "瑞",
+              "score": 0.7867245078086853
+            },
+            {
+              "character": "昂",
+              "score": 0.7798792719841003
+            },
+            {
+              "character": "诺",
+              "score": 0.7798027396202087
+            }
+          ]
+        },
+        {
+          "left": 37,
+          "right": 86,
+          "candidate": "喘",
+          "score": 0.8749927878379822,
+          "margin": 0.014634311199188232,
+          "alternatives": [
+            {
+              "character": "喘",
+              "score": 0.8749927878379822
+            },
+            {
+              "character": "瑞",
+              "score": 0.860358476638794
+            },
+            {
+              "character": "揣",
+              "score": 0.8441244959831238
+            }
+          ]
+        },
+        {
+          "left": 37,
+          "right": 82,
+          "candidate": "瑞",
+          "score": 0.8660091757774353,
+          "margin": 0.035496652126312256,
+          "alternatives": [
+            {
+              "character": "瑞",
+              "score": 0.8660091757774353
+            },
+            {
+              "character": "揣",
+              "score": 0.830512523651123
+            },
+            {
+              "character": "喘",
+              "score": 0.8303060531616211
+            }
+          ]
+        },
+        {
+          "left": 37,
+          "right": 78,
+          "candidate": "瑞",
+          "score": 0.8274151682853699,
+          "margin": 0.026711225509643555,
+          "alternatives": [
+            {
+              "character": "瑞",
+              "score": 0.8274151682853699
+            },
+            {
+              "character": "端",
+              "score": 0.8007039427757263
+            },
+            {
+              "character": "爵",
+              "score": 0.796226441860199
+            }
+          ]
+        },
+        {
+          "left": 41,
+          "right": 86,
+          "candidate": "揣",
+          "score": 0.812751293182373,
+          "margin": 0.00016576051712036133,
+          "alternatives": [
+            {
+              "character": "揣",
+              "score": 0.812751293182373
+            },
+            {
+              "character": "瑞",
+              "score": 0.8125855326652527
+            },
+            {
+              "character": "喘",
+              "score": 0.8118932843208313
+            }
+          ]
+        },
+        {
+          "left": 41,
+          "right": 82,
+          "candidate": "瑞",
+          "score": 0.7864781022071838,
+          "margin": 0.003755927085876465,
+          "alternatives": [
+            {
+              "character": "瑞",
+              "score": 0.7864781022071838
+            },
+            {
+              "character": "揣",
+              "score": 0.7827221751213074
+            },
+            {
+              "character": "喘",
+              "score": 0.7812660932540894
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_133529_ryr9ccce/images/00017_20261120_133925_179674.png",
+      "truth": "金茂大厦",
+      "old": "金茂大厦",
+      "baseline_crop_boundaries": [
+        27,
+        93,
+        160,
+        224,
+        288
+      ],
+      "votes": {
+        "金": 9,
+        "合": 1
+      },
+      "selected": "金",
+      "selected_support": 9,
+      "total_crops": 10,
+      "selected_mean_score": 0.8176176879141066,
+      "selected_margin_mean": 0.024654805660247803,
+      "crops": [
+        {
+          "left": 31,
+          "right": 85,
+          "candidate": "金",
+          "score": 0.8706260919570923,
+          "margin": 0.031034231185913086,
+          "alternatives": [
+            {
+              "character": "金",
+              "score": 0.8706260919570923
+            },
+            {
+              "character": "全",
+              "score": 0.8395918607711792
+            },
+            {
+              "character": "企",
+              "score": 0.7793157696723938
+            }
+          ]
+        },
+        {
+          "left": 31,
+          "right": 81,
+          "candidate": "金",
+          "score": 0.8592941164970398,
+          "margin": 0.024346351623535156,
+          "alternatives": [
+            {
+              "character": "金",
+              "score": 0.8592941164970398
+            },
+            {
+              "character": "全",
+              "score": 0.8349477648735046
+            },
+            {
+              "character": "合",
+              "score": 0.7937799096107483
+            }
+          ]
+        },
+        {
+          "left": 31,
+          "right": 77,
+          "candidate": "金",
+          "score": 0.7984358072280884,
+          "margin": 0.0033311843872070312,
+          "alternatives": [
+            {
+              "character": "金",
+              "score": 0.7984358072280884
+            },
+            {
+              "character": "全",
+              "score": 0.7951046228408813
+            },
+            {
+              "character": "合",
+              "score": 0.7811179161071777
+            }
+          ]
+        },
+        {
+          "left": 31,
+          "right": 73,
+          "candidate": "合",
+          "score": 0.7597424983978271,
+          "margin": 0.005721628665924072,
+          "alternatives": [
+            {
+              "character": "合",
+              "score": 0.7597424983978271
+            },
+            {
+              "character": "全",
+              "score": 0.7540208697319031
+            },
+            {
+              "character": "金",
+              "score": 0.7402154207229614
+            }
+          ]
+        },
+        {
+          "left": 35,
+          "right": 85,
+          "candidate": "金",
+          "score": 0.8389307856559753,
+          "margin": 0.04074031114578247,
+          "alternatives": [
+            {
+              "character": "金",
+              "score": 0.8389307856559753
+            },
+            {
+              "character": "全",
+              "score": 0.7981904745101929
+            },
+            {
+              "character": "釜",
+              "score": 0.7421950101852417
+            }
+          ]
+        },
+        {
+          "left": 35,
+          "right": 81,
+          "candidate": "金",
+          "score": 0.8436211347579956,
+          "margin": 0.03200066089630127,
+          "alternatives": [
+            {
+              "character": "金",
+              "score": 0.8436211347579956
+            },
+            {
+              "character": "全",
+              "score": 0.8116204738616943
+            },
+            {
+              "character": "合",
+              "score": 0.7764056324958801
+            }
+          ]
+        },
+        {
+          "left": 35,
+          "right": 77,
+          "candidate": "金",
+          "score": 0.8121165633201599,
+          "margin": 0.018644332885742188,
+          "alternatives": [
+            {
+              "character": "金",
+              "score": 0.8121165633201599
+            },
+            {
+              "character": "全",
+              "score": 0.7934722304344177
+            },
+            {
+              "character": "合",
+              "score": 0.7807156443595886
+            }
+          ]
+        },
+        {
+          "left": 39,
+          "right": 85,
+          "candidate": "金",
+          "score": 0.7988752722740173,
+          "margin": 0.03466266393661499,
+          "alternatives": [
+            {
+              "character": "金",
+              "score": 0.7988752722740173
+            },
+            {
+              "character": "全",
+              "score": 0.7642126083374023
+            },
+            {
+              "character": "瓮",
+              "score": 0.7352576851844788
+            }
+          ]
+        },
+        {
+          "left": 39,
+          "right": 81,
+          "candidate": "金",
+          "score": 0.811264157295227,
+          "margin": 0.03684568405151367,
+          "alternatives": [
+            {
+              "character": "金",
+              "score": 0.811264157295227
+            },
+            {
+              "character": "全",
+              "score": 0.7744184732437134
+            },
+            {
+              "character": "合",
+              "score": 0.7487818598747253
+            }
+          ]
+        },
+        {
+          "left": 43,
+          "right": 85,
+          "candidate": "金",
+          "score": 0.7253952622413635,
+          "margin": 0.00028783082962036133,
+          "alternatives": [
+            {
+              "character": "金",
+              "score": 0.7253952622413635
+            },
+            {
+              "character": "瓮",
+              "score": 0.7251074314117432
+            },
+            {
+              "character": "盒",
+              "score": 0.7149129509925842
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00009_20261120_124717_097907.png",
+      "truth": "启明大厦",
+      "old": "启明大厦",
+      "baseline_crop_boundaries": [
+        29,
+        96,
+        160,
+        224,
+        288
+      ],
+      "votes": {
+        "启": 7,
+        "自": 2,
+        "音": 1
+      },
+      "selected": "启",
+      "selected_support": 7,
+      "total_crops": 10,
+      "selected_mean_score": 0.8911728007452828,
+      "selected_margin_mean": 0.030490364347185408,
+      "crops": [
+        {
+          "left": 33,
+          "right": 88,
+          "candidate": "启",
+          "score": 0.9253253936767578,
+          "margin": 0.04434174299240112,
+          "alternatives": [
+            {
+              "character": "启",
+              "score": 0.9253253936767578
+            },
+            {
+              "character": "肩",
+              "score": 0.8809836506843567
+            },
+            {
+              "character": "雇",
+              "score": 0.8542193174362183
+            }
+          ]
+        },
+        {
+          "left": 33,
+          "right": 84,
+          "candidate": "启",
+          "score": 0.9253253936767578,
+          "margin": 0.04434174299240112,
+          "alternatives": [
+            {
+              "character": "启",
+              "score": 0.9253253936767578
+            },
+            {
+              "character": "肩",
+              "score": 0.8809836506843567
+            },
+            {
+              "character": "雇",
+              "score": 0.8542193174362183
+            }
+          ]
+        },
+        {
+          "left": 33,
+          "right": 80,
+          "candidate": "启",
+          "score": 0.907339870929718,
+          "margin": 0.029351532459259033,
+          "alternatives": [
+            {
+              "character": "启",
+              "score": 0.907339870929718
+            },
+            {
+              "character": "肩",
+              "score": 0.877988338470459
+            },
+            {
+              "character": "后",
+              "score": 0.8513966798782349
+            }
+          ]
+        },
+        {
+          "left": 33,
+          "right": 76,
+          "candidate": "启",
+          "score": 0.8504234552383423,
+          "margin": 0.016077637672424316,
+          "alternatives": [
+            {
+              "character": "启",
+              "score": 0.8504234552383423
+            },
+            {
+              "character": "肩",
+              "score": 0.834345817565918
+            },
+            {
+              "character": "雇",
+              "score": 0.811992347240448
+            }
+          ]
+        },
+        {
+          "left": 37,
+          "right": 88,
+          "candidate": "启",
+          "score": 0.8613086342811584,
+          "margin": 0.012109518051147461,
+          "alternatives": [
+            {
+              "character": "启",
+              "score": 0.8613086342811584
+            },
+            {
+              "character": "庸",
+              "score": 0.849199116230011
+            },
+            {
+              "character": "宕",
+              "score": 0.840491533279419
+            }
+          ]
+        },
+        {
+          "left": 37,
+          "right": 84,
+          "candidate": "启",
+          "score": 0.8617070317268372,
+          "margin": 0.011778593063354492,
+          "alternatives": [
+            {
+              "character": "启",
+              "score": 0.8617070317268372
+            },
+            {
+              "character": "庸",
+              "score": 0.8499284386634827
+            },
+            {
+              "character": "宕",
+              "score": 0.8414239287376404
+            }
+          ]
+        },
+        {
+          "left": 37,
+          "right": 80,
+          "candidate": "启",
+          "score": 0.9067798256874084,
+          "margin": 0.0554317831993103,
+          "alternatives": [
+            {
+              "character": "启",
+              "score": 0.9067798256874084
+            },
+            {
+              "character": "庸",
+              "score": 0.8513480424880981
+            },
+            {
+              "character": "肩",
+              "score": 0.8443772792816162
+            }
+          ]
+        },
+        {
+          "left": 41,
+          "right": 88,
+          "candidate": "自",
+          "score": 0.8394898772239685,
+          "margin": 0.012195348739624023,
+          "alternatives": [
+            {
+              "character": "自",
+              "score": 0.8394898772239685
+            },
+            {
+              "character": "音",
+              "score": 0.8272945284843445
+            },
+            {
+              "character": "目",
+              "score": 0.8265030980110168
+            }
+          ]
+        },
+        {
+          "left": 41,
+          "right": 84,
+          "candidate": "自",
+          "score": 0.8394308686256409,
+          "margin": 0.012445509433746338,
+          "alternatives": [
+            {
+              "character": "自",
+              "score": 0.8394308686256409
+            },
+            {
+              "character": "音",
+              "score": 0.8269853591918945
+            },
+            {
+              "character": "目",
+              "score": 0.8264915943145752
+            }
+          ]
+        },
+        {
+          "left": 45,
+          "right": 88,
+          "candidate": "音",
+          "score": 0.8421757817268372,
+          "margin": 0.01649308204650879,
+          "alternatives": [
+            {
+              "character": "音",
+              "score": 0.8421757817268372
+            },
+            {
+              "character": "膏",
+              "score": 0.8256826996803284
+            },
+            {
+              "character": "昔",
+              "score": 0.8115787506103516
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00013_20261120_124827_421831.png",
+      "truth": "嘉和大厦",
+      "old": "嘉和大厦",
+      "baseline_crop_boundaries": [
+        32,
+        101,
+        161,
+        224,
+        288
+      ],
+      "votes": {
+        "嘉": 4,
+        "鑫": 7,
+        "爵": 2
+      },
+      "selected": "鑫",
+      "selected_support": 7,
+      "total_crops": 13,
+      "selected_mean_score": 0.7829626372882298,
+      "selected_margin_mean": 0.009286539895193917,
+      "crops": [
+        {
+          "left": 36,
+          "right": 93,
+          "candidate": "嘉",
+          "score": 0.8207378387451172,
+          "margin": 0.0025420784950256348,
+          "alternatives": [
+            {
+              "character": "嘉",
+              "score": 0.8207378387451172
+            },
+            {
+              "character": "鑫",
+              "score": 0.8181957602500916
+            },
+            {
+              "character": "幕",
+              "score": 0.8092638850212097
+            }
+          ]
+        },
+        {
+          "left": 36,
+          "right": 89,
+          "candidate": "鑫",
+          "score": 0.7972217202186584,
+          "margin": 0.010582506656646729,
+          "alternatives": [
+            {
+              "character": "鑫",
+              "score": 0.7972217202186584
+            },
+            {
+              "character": "慕",
+              "score": 0.7866392135620117
+            },
+            {
+              "character": "幕",
+              "score": 0.783698320388794
+            }
+          ]
+        },
+        {
+          "left": 36,
+          "right": 85,
+          "candidate": "鑫",
+          "score": 0.7671034932136536,
+          "margin": 0.004848480224609375,
+          "alternatives": [
+            {
+              "character": "鑫",
+              "score": 0.7671034932136536
+            },
+            {
+              "character": "慕",
+              "score": 0.7622550129890442
+            },
+            {
+              "character": "爵",
+              "score": 0.7615296244621277
+            }
+          ]
+        },
+        {
+          "left": 36,
+          "right": 81,
+          "candidate": "爵",
+          "score": 0.7329103350639343,
+          "margin": 0.002689659595489502,
+          "alternatives": [
+            {
+              "character": "爵",
+              "score": 0.7329103350639343
+            },
+            {
+              "character": "瀛",
+              "score": 0.7302206754684448
+            },
+            {
+              "character": "纂",
+              "score": 0.7255780696868896
+            }
+          ]
+        },
+        {
+          "left": 40,
+          "right": 93,
+          "candidate": "嘉",
+          "score": 0.8198833465576172,
+          "margin": 0.0031508803367614746,
+          "alternatives": [
+            {
+              "character": "嘉",
+              "score": 0.8198833465576172
+            },
+            {
+              "character": "鑫",
+              "score": 0.8167324662208557
+            },
+            {
+              "character": "幕",
+              "score": 0.8099132180213928
+            }
+          ]
+        },
+        {
+          "left": 40,
+          "right": 89,
+          "candidate": "鑫",
+          "score": 0.7966598272323608,
+          "margin": 0.013045549392700195,
+          "alternatives": [
+            {
+              "character": "鑫",
+              "score": 0.7966598272323608
+            },
+            {
+              "character": "慕",
+              "score": 0.7836142778396606
+            },
+            {
+              "character": "嘉",
+              "score": 0.780841052532196
+            }
+          ]
+        },
+        {
+          "left": 40,
+          "right": 85,
+          "candidate": "鑫",
+          "score": 0.7659873366355896,
+          "margin": 0.00398176908493042,
+          "alternatives": [
+            {
+              "character": "鑫",
+              "score": 0.7659873366355896
+            },
+            {
+              "character": "慕",
+              "score": 0.7620055675506592
+            },
+            {
+              "character": "爵",
+              "score": 0.7597681879997253
+            }
+          ]
+        },
+        {
+          "left": 40,
+          "right": 81,
+          "candidate": "爵",
+          "score": 0.7329103350639343,
+          "margin": 0.002689659595489502,
+          "alternatives": [
+            {
+              "character": "爵",
+              "score": 0.7329103350639343
+            },
+            {
+              "character": "瀛",
+              "score": 0.7302206754684448
+            },
+            {
+              "character": "纂",
+              "score": 0.7255780696868896
+            }
+          ]
+        },
+        {
+          "left": 44,
+          "right": 93,
+          "candidate": "嘉",
+          "score": 0.8208776116371155,
+          "margin": 0.002959907054901123,
+          "alternatives": [
+            {
+              "character": "嘉",
+              "score": 0.8208776116371155
+            },
+            {
+              "character": "鑫",
+              "score": 0.8179177045822144
+            },
+            {
+              "character": "幕",
+              "score": 0.8115226030349731
+            }
+          ]
+        },
+        {
+          "left": 44,
+          "right": 89,
+          "candidate": "鑫",
+          "score": 0.7975151538848877,
+          "margin": 0.014628291130065918,
+          "alternatives": [
+            {
+              "character": "鑫",
+              "score": 0.7975151538848877
+            },
+            {
+              "character": "慕",
+              "score": 0.7828868627548218
+            },
+            {
+              "character": "幕",
+              "score": 0.7798901200294495
+            }
+          ]
+        },
+        {
+          "left": 44,
+          "right": 85,
+          "candidate": "鑫",
+          "score": 0.7683320641517639,
+          "margin": 0.0072664618492126465,
+          "alternatives": [
+            {
+              "character": "鑫",
+              "score": 0.7683320641517639
+            },
+            {
+              "character": "慕",
+              "score": 0.7610656023025513
+            },
+            {
+              "character": "募",
+              "score": 0.7580791115760803
+            }
+          ]
+        },
+        {
+          "left": 48,
+          "right": 93,
+          "candidate": "嘉",
+          "score": 0.8251287341117859,
+          "margin": 0.01114046573638916,
+          "alternatives": [
+            {
+              "character": "嘉",
+              "score": 0.8251287341117859
+            },
+            {
+              "character": "鑫",
+              "score": 0.8139882683753967
+            },
+            {
+              "character": "慕",
+              "score": 0.8125178217887878
+            }
+          ]
+        },
+        {
+          "left": 48,
+          "right": 89,
+          "candidate": "鑫",
+          "score": 0.7879188656806946,
+          "margin": 0.010652720928192139,
+          "alternatives": [
+            {
+              "character": "鑫",
+              "score": 0.7879188656806946
+            },
+            {
+              "character": "慕",
+              "score": 0.7772661447525024
+            },
+            {
+              "character": "嘉",
+              "score": 0.7758723497390747
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00015_20261120_124848_224432.png",
+      "truth": "嘉和大厦",
+      "old": "嘉和大厦",
+      "baseline_crop_boundaries": [
+        32,
+        102,
+        160,
+        224,
+        288
+      ],
+      "votes": {
+        "嘉": 4,
+        "鑫": 5,
+        "爵": 4
+      },
+      "selected": "鑫",
+      "selected_support": 5,
+      "total_crops": 13,
+      "selected_mean_score": 0.7822235584259033,
+      "selected_margin_mean": 0.010495626926422119,
+      "crops": [
+        {
+          "left": 36,
+          "right": 94,
+          "candidate": "嘉",
+          "score": 0.8282573223114014,
+          "margin": 0.015346407890319824,
+          "alternatives": [
+            {
+              "character": "嘉",
+              "score": 0.8282573223114014
+            },
+            {
+              "character": "鑫",
+              "score": 0.8129109144210815
+            },
+            {
+              "character": "幕",
+              "score": 0.8043073415756226
+            }
+          ]
+        },
+        {
+          "left": 36,
+          "right": 90,
+          "candidate": "鑫",
+          "score": 0.78718501329422,
+          "margin": 0.011473357677459717,
+          "alternatives": [
+            {
+              "character": "鑫",
+              "score": 0.78718501329422
+            },
+            {
+              "character": "嘉",
+              "score": 0.7757116556167603
+            },
+            {
+              "character": "纂",
+              "score": 0.7745875716209412
+            }
+          ]
+        },
+        {
+          "left": 36,
+          "right": 86,
+          "candidate": "爵",
+          "score": 0.7523896098136902,
+          "margin": 0.0011504292488098145,
+          "alternatives": [
+            {
+              "character": "爵",
+              "score": 0.7523896098136902
+            },
+            {
+              "character": "鑫",
+              "score": 0.7512391805648804
+            },
+            {
+              "character": "瀛",
+              "score": 0.7470017671585083
+            }
+          ]
+        },
+        {
+          "left": 36,
+          "right": 82,
+          "candidate": "爵",
+          "score": 0.7231241464614868,
+          "margin": 0.0032724738121032715,
+          "alternatives": [
+            {
+              "character": "爵",
+              "score": 0.7231241464614868
+            },
+            {
+              "character": "曹",
+              "score": 0.7198516726493835
+            },
+            {
+              "character": "瀛",
+              "score": 0.7166496515274048
+            }
+          ]
+        },
+        {
+          "left": 40,
+          "right": 94,
+          "candidate": "嘉",
+          "score": 0.8282573223114014,
+          "margin": 0.015346407890319824,
+          "alternatives": [
+            {
+              "character": "嘉",
+              "score": 0.8282573223114014
+            },
+            {
+              "character": "鑫",
+              "score": 0.8129109144210815
+            },
+            {
+              "character": "幕",
+              "score": 0.8043073415756226
+            }
+          ]
+        },
+        {
+          "left": 40,
+          "right": 90,
+          "candidate": "鑫",
+          "score": 0.78718501329422,
+          "margin": 0.011473357677459717,
+          "alternatives": [
+            {
+              "character": "鑫",
+              "score": 0.78718501329422
+            },
+            {
+              "character": "嘉",
+              "score": 0.7757116556167603
+            },
+            {
+              "character": "纂",
+              "score": 0.7745875716209412
+            }
+          ]
+        },
+        {
+          "left": 40,
+          "right": 86,
+          "candidate": "爵",
+          "score": 0.7524377107620239,
+          "margin": 0.0022441744804382324,
+          "alternatives": [
+            {
+              "character": "爵",
+              "score": 0.7524377107620239
+            },
+            {
+              "character": "鑫",
+              "score": 0.7501935362815857
+            },
+            {
+              "character": "募",
+              "score": 0.7485767602920532
+            }
+          ]
+        },
+        {
+          "left": 40,
+          "right": 82,
+          "candidate": "爵",
+          "score": 0.7224058508872986,
+          "margin": 0.002772033214569092,
+          "alternatives": [
+            {
+              "character": "爵",
+              "score": 0.7224058508872986
+            },
+            {
+              "character": "曹",
+              "score": 0.7196338176727295
+            },
+            {
+              "character": "瀛",
+              "score": 0.715657114982605
+            }
+          ]
+        },
+        {
+          "left": 44,
+          "right": 94,
+          "candidate": "嘉",
+          "score": 0.8373736143112183,
+          "margin": 0.021933674812316895,
+          "alternatives": [
+            {
+              "character": "嘉",
+              "score": 0.8373736143112183
+            },
+            {
+              "character": "鑫",
+              "score": 0.8154399394989014
+            },
+            {
+              "character": "幕",
+              "score": 0.8061521649360657
+            }
+          ]
+        },
+        {
+          "left": 44,
+          "right": 90,
+          "candidate": "鑫",
+          "score": 0.7878482341766357,
+          "margin": 0.014038145542144775,
+          "alternatives": [
+            {
+              "character": "鑫",
+              "score": 0.7878482341766357
+            },
+            {
+              "character": "嘉",
+              "score": 0.773810088634491
+            },
+            {
+              "character": "幕",
+              "score": 0.7726777791976929
+            }
+          ]
+        },
+        {
+          "left": 44,
+          "right": 86,
+          "candidate": "鑫",
+          "score": 0.7612822651863098,
+          "margin": 0.00164109468460083,
+          "alternatives": [
+            {
+              "character": "鑫",
+              "score": 0.7612822651863098
+            },
+            {
+              "character": "爵",
+              "score": 0.759641170501709
+            },
+            {
+              "character": "寅",
+              "score": 0.7548364996910095
+            }
+          ]
+        },
+        {
+          "left": 48,
+          "right": 94,
+          "candidate": "嘉",
+          "score": 0.8372485637664795,
+          "margin": 0.02223879098892212,
+          "alternatives": [
+            {
+              "character": "嘉",
+              "score": 0.8372485637664795
+            },
+            {
+              "character": "鑫",
+              "score": 0.8150097727775574
+            },
+            {
+              "character": "幕",
+              "score": 0.8060615658760071
+            }
+          ]
+        },
+        {
+          "left": 48,
+          "right": 90,
+          "candidate": "鑫",
+          "score": 0.7876172661781311,
+          "margin": 0.013852179050445557,
+          "alternatives": [
+            {
+              "character": "鑫",
+              "score": 0.7876172661781311
+            },
+            {
+              "character": "嘉",
+              "score": 0.7737650871276855
+            },
+            {
+              "character": "幕",
+              "score": 0.7724014520645142
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00020_20261120_125028_640309.png",
+      "truth": "锦华大厦",
+      "old": "锦华大厦",
+      "baseline_crop_boundaries": [
+        21,
+        91,
+        160,
+        224,
+        288
+      ],
+      "votes": {
+        "锦": 10,
+        "钥": 2,
+        "爵": 1
+      },
+      "selected": "锦",
+      "selected_support": 10,
+      "total_crops": 13,
+      "selected_mean_score": 0.8584501087665558,
+      "selected_margin_mean": 0.027112841606140137,
+      "crops": [
+        {
+          "left": 25,
+          "right": 83,
+          "candidate": "锦",
+          "score": 0.9106391668319702,
+          "margin": 0.047775208950042725,
+          "alternatives": [
+            {
+              "character": "锦",
+              "score": 0.9106391668319702
+            },
+            {
+              "character": "锟",
+              "score": 0.8628639578819275
+            },
+            {
+              "character": "铜",
+              "score": 0.8463060855865479
+            }
+          ]
+        },
+        {
+          "left": 25,
+          "right": 79,
+          "candidate": "锦",
+          "score": 0.8779096007347107,
+          "margin": 0.03726917505264282,
+          "alternatives": [
+            {
+              "character": "锦",
+              "score": 0.8779096007347107
+            },
+            {
+              "character": "锟",
+              "score": 0.8406404256820679
+            },
+            {
+              "character": "镜",
+              "score": 0.836374044418335
+            }
+          ]
+        },
+        {
+          "left": 25,
+          "right": 75,
+          "candidate": "锦",
+          "score": 0.831744372844696,
+          "margin": 0.019644856452941895,
+          "alternatives": [
+            {
+              "character": "锦",
+              "score": 0.831744372844696
+            },
+            {
+              "character": "锛",
+              "score": 0.8120995163917542
+            },
+            {
+              "character": "镜",
+              "score": 0.8120579719543457
+            }
+          ]
+        },
+        {
+          "left": 25,
+          "right": 71,
+          "candidate": "钥",
+          "score": 0.8072656989097595,
+          "margin": 0.0014089345932006836,
+          "alternatives": [
+            {
+              "character": "钥",
+              "score": 0.8072656989097595
+            },
+            {
+              "character": "钼",
+              "score": 0.8058567643165588
+            },
+            {
+              "character": "铂",
+              "score": 0.8023540377616882
+            }
+          ]
+        },
+        {
+          "left": 29,
+          "right": 83,
+          "candidate": "锦",
+          "score": 0.8912639617919922,
+          "margin": 0.04042375087738037,
+          "alternatives": [
+            {
+              "character": "锦",
+              "score": 0.8912639617919922
+            },
+            {
+              "character": "锟",
+              "score": 0.8508402109146118
+            },
+            {
+              "character": "棉",
+              "score": 0.8390023708343506
+            }
+          ]
+        },
+        {
+          "left": 29,
+          "right": 79,
+          "candidate": "锦",
+          "score": 0.8928287029266357,
+          "margin": 0.03175616264343262,
+          "alternatives": [
+            {
+              "character": "锦",
+              "score": 0.8928287029266357
+            },
+            {
+              "character": "锟",
+              "score": 0.8610725402832031
+            },
+            {
+              "character": "镍",
+              "score": 0.8421265482902527
+            }
+          ]
+        },
+        {
+          "left": 29,
+          "right": 75,
+          "candidate": "锦",
+          "score": 0.8579269051551819,
+          "margin": 0.02156364917755127,
+          "alternatives": [
+            {
+              "character": "锦",
+              "score": 0.8579269051551819
+            },
+            {
+              "character": "锟",
+              "score": 0.8363632559776306
+            },
+            {
+              "character": "钾",
+              "score": 0.8274325132369995
+            }
+          ]
+        },
+        {
+          "left": 29,
+          "right": 71,
+          "candidate": "钥",
+          "score": 0.7931172251701355,
+          "margin": 0.008371472358703613,
+          "alternatives": [
+            {
+              "character": "钥",
+              "score": 0.7931172251701355
+            },
+            {
+              "character": "锦",
+              "score": 0.7847457528114319
+            },
+            {
+              "character": "钼",
+              "score": 0.7836527824401855
+            }
+          ]
+        },
+        {
+          "left": 33,
+          "right": 83,
+          "candidate": "锦",
+          "score": 0.8356873989105225,
+          "margin": 0.01607435941696167,
+          "alternatives": [
+            {
+              "character": "锦",
+              "score": 0.8356873989105225
+            },
+            {
+              "character": "爵",
+              "score": 0.8196130394935608
+            },
+            {
+              "character": "瑞",
+              "score": 0.8183907866477966
+            }
+          ]
+        },
+        {
+          "left": 33,
+          "right": 79,
+          "candidate": "锦",
+          "score": 0.848442018032074,
+          "margin": 0.02305549383163452,
+          "alternatives": [
+            {
+              "character": "锦",
+              "score": 0.848442018032074
+            },
+            {
+              "character": "锟",
+              "score": 0.8253865242004395
+            },
+            {
+              "character": "棉",
+              "score": 0.8196730017662048
+            }
+          ]
+        },
+        {
+          "left": 33,
+          "right": 75,
+          "candidate": "锦",
+          "score": 0.832862138748169,
+          "margin": 0.01857733726501465,
+          "alternatives": [
+            {
+              "character": "锦",
+              "score": 0.832862138748169
+            },
+            {
+              "character": "锟",
+              "score": 0.8142848014831543
+            },
+            {
+              "character": "钾",
+              "score": 0.797926127910614
+            }
+          ]
+        },
+        {
+          "left": 37,
+          "right": 83,
+          "candidate": "爵",
+          "score": 0.8246507048606873,
+          "margin": 0.01718771457672119,
+          "alternatives": [
+            {
+              "character": "爵",
+              "score": 0.8246507048606873
+            },
+            {
+              "character": "瑞",
+              "score": 0.8074629902839661
+            },
+            {
+              "character": "滞",
+              "score": 0.805156946182251
+            }
+          ]
+        },
+        {
+          "left": 37,
+          "right": 79,
+          "candidate": "锦",
+          "score": 0.8051968216896057,
+          "margin": 0.014988422393798828,
+          "alternatives": [
+            {
+              "character": "锦",
+              "score": 0.8051968216896057
+            },
+            {
+              "character": "镰",
+              "score": 0.7902083992958069
+            },
+            {
+              "character": "棉",
+              "score": 0.7900384664535522
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00021_20261120_125041_059035.png",
+      "truth": "锦华大厦",
+      "old": "锦华大厦",
+      "baseline_crop_boundaries": [
+        32,
+        98,
+        160,
+        222,
+        283
+      ],
+      "votes": {
+        "镰": 7,
+        "群": 1,
+        "锦": 2
+      },
+      "selected": "镰",
+      "selected_support": 7,
+      "total_crops": 10,
+      "selected_mean_score": 0.7712156176567078,
+      "selected_margin_mean": 0.004333283220018659,
+      "crops": [
+        {
+          "left": 36,
+          "right": 90,
+          "candidate": "镰",
+          "score": 0.7891871333122253,
+          "margin": 0.0009566545486450195,
+          "alternatives": [
+            {
+              "character": "镰",
+              "score": 0.7891871333122253
+            },
+            {
+              "character": "铸",
+              "score": 0.7882304787635803
+            },
+            {
+              "character": "锦",
+              "score": 0.7813810706138611
+            }
+          ]
+        },
+        {
+          "left": 36,
+          "right": 86,
+          "candidate": "镰",
+          "score": 0.7727301716804504,
+          "margin": 0.004868507385253906,
+          "alternatives": [
+            {
+              "character": "镰",
+              "score": 0.7727301716804504
+            },
+            {
+              "character": "铸",
+              "score": 0.7678616642951965
+            },
+            {
+              "character": "潇",
+              "score": 0.7662096619606018
+            }
+          ]
+        },
+        {
+          "left": 36,
+          "right": 82,
+          "candidate": "镰",
+          "score": 0.7424322962760925,
+          "margin": 0.0011591315269470215,
+          "alternatives": [
+            {
+              "character": "镰",
+              "score": 0.7424322962760925
+            },
+            {
+              "character": "辅",
+              "score": 0.7412731647491455
+            },
+            {
+              "character": "佛",
+              "score": 0.7361851334571838
+            }
+          ]
+        },
+        {
+          "left": 36,
+          "right": 78,
+          "candidate": "群",
+          "score": 0.7181211709976196,
+          "margin": 0.010353922843933105,
+          "alternatives": [
+            {
+              "character": "群",
+              "score": 0.7181211709976196
+            },
+            {
+              "character": "爵",
+              "score": 0.7077672481536865
+            },
+            {
+              "character": "舞",
+              "score": 0.7060415148735046
+            }
+          ]
+        },
+        {
+          "left": 40,
+          "right": 90,
+          "candidate": "镰",
+          "score": 0.7891871333122253,
+          "margin": 0.0009566545486450195,
+          "alternatives": [
+            {
+              "character": "镰",
+              "score": 0.7891871333122253
+            },
+            {
+              "character": "铸",
+              "score": 0.7882304787635803
+            },
+            {
+              "character": "锦",
+              "score": 0.7813810706138611
+            }
+          ]
+        },
+        {
+          "left": 40,
+          "right": 86,
+          "candidate": "镰",
+          "score": 0.7727301716804504,
+          "margin": 0.004868507385253906,
+          "alternatives": [
+            {
+              "character": "镰",
+              "score": 0.7727301716804504
+            },
+            {
+              "character": "铸",
+              "score": 0.7678616642951965
+            },
+            {
+              "character": "潇",
+              "score": 0.7662096619606018
+            }
+          ]
+        },
+        {
+          "left": 40,
+          "right": 82,
+          "candidate": "镰",
+          "score": 0.7424322962760925,
+          "margin": 0.0011591315269470215,
+          "alternatives": [
+            {
+              "character": "镰",
+              "score": 0.7424322962760925
+            },
+            {
+              "character": "辅",
+              "score": 0.7412731647491455
+            },
+            {
+              "character": "佛",
+              "score": 0.7361851334571838
+            }
+          ]
+        },
+        {
+          "left": 44,
+          "right": 90,
+          "candidate": "锦",
+          "score": 0.8175550699234009,
+          "margin": 0.0172576904296875,
+          "alternatives": [
+            {
+              "character": "锦",
+              "score": 0.8175550699234009
+            },
+            {
+              "character": "镍",
+              "score": 0.8002973794937134
+            },
+            {
+              "character": "镜",
+              "score": 0.7964811325073242
+            }
+          ]
+        },
+        {
+          "left": 44,
+          "right": 86,
+          "candidate": "镰",
+          "score": 0.7898101210594177,
+          "margin": 0.01636439561843872,
+          "alternatives": [
+            {
+              "character": "镰",
+              "score": 0.7898101210594177
+            },
+            {
+              "character": "篱",
+              "score": 0.773445725440979
+            },
+            {
+              "character": "镜",
+              "score": 0.7730488181114197
+            }
+          ]
+        },
+        {
+          "left": 48,
+          "right": 90,
+          "candidate": "锦",
+          "score": 0.8239843249320984,
+          "margin": 0.024289608001708984,
+          "alternatives": [
+            {
+              "character": "锦",
+              "score": 0.8239843249320984
+            },
+            {
+              "character": "镍",
+              "score": 0.7996947169303894
+            },
+            {
+              "character": "钾",
+              "score": 0.7974840998649597
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00001_20261120_130240_347155.png",
+      "truth": "瑞景大厦",
+      "old": "瑞景大厦",
+      "baseline_crop_boundaries": [
+        27,
+        95,
+        160,
+        224,
+        288
+      ],
+      "votes": {
+        "瑞": 9,
+        "玮": 2,
+        "爵": 1,
+        "昂": 1
+      },
+      "selected": "瑞",
+      "selected_support": 9,
+      "total_crops": 13,
+      "selected_mean_score": 0.8495165573226081,
+      "selected_margin_mean": 0.02539083692762587,
+      "crops": [
+        {
+          "left": 31,
+          "right": 87,
+          "candidate": "瑞",
+          "score": 0.8589827418327332,
+          "margin": 0.029749810695648193,
+          "alternatives": [
+            {
+              "character": "瑞",
+              "score": 0.8589827418327332
+            },
+            {
+              "character": "玮",
+              "score": 0.829232931137085
+            },
+            {
+              "character": "璀",
+              "score": 0.8160558938980103
+            }
+          ]
+        },
+        {
+          "left": 31,
+          "right": 83,
+          "candidate": "瑞",
+          "score": 0.8463929891586304,
+          "margin": 0.0053261518478393555,
+          "alternatives": [
+            {
+              "character": "瑞",
+              "score": 0.8463929891586304
+            },
+            {
+              "character": "玮",
+              "score": 0.841066837310791
+            },
+            {
+              "character": "珠",
+              "score": 0.8109206557273865
+            }
+          ]
+        },
+        {
+          "left": 31,
+          "right": 79,
+          "candidate": "玮",
+          "score": 0.8230328559875488,
+          "margin": 0.005426764488220215,
+          "alternatives": [
+            {
+              "character": "玮",
+              "score": 0.8230328559875488
+            },
+            {
+              "character": "瑞",
+              "score": 0.8176060914993286
+            },
+            {
+              "character": "端",
+              "score": 0.7918006181716919
+            }
+          ]
+        },
+        {
+          "left": 31,
+          "right": 75,
+          "candidate": "爵",
+          "score": 0.7809632420539856,
+          "margin": 0.014886438846588135,
+          "alternatives": [
+            {
+              "character": "爵",
+              "score": 0.7809632420539856
+            },
+            {
+              "character": "玮",
+              "score": 0.7660768032073975
+            },
+            {
+              "character": "瑞",
+              "score": 0.7647615671157837
+            }
+          ]
+        },
+        {
+          "left": 35,
+          "right": 87,
+          "candidate": "瑞",
+          "score": 0.8861305117607117,
+          "margin": 0.04917818307876587,
+          "alternatives": [
+            {
+              "character": "瑞",
+              "score": 0.8861305117607117
+            },
+            {
+              "character": "端",
+              "score": 0.8369523286819458
+            },
+            {
+              "character": "喘",
+              "score": 0.8162369728088379
+            }
+          ]
+        },
+        {
+          "left": 35,
+          "right": 83,
+          "candidate": "瑞",
+          "score": 0.8686817288398743,
+          "margin": 0.042162537574768066,
+          "alternatives": [
+            {
+              "character": "瑞",
+              "score": 0.8686817288398743
+            },
+            {
+              "character": "端",
+              "score": 0.8265191912651062
+            },
+            {
+              "character": "玮",
+              "score": 0.8191335797309875
+            }
+          ]
+        },
+        {
+          "left": 35,
+          "right": 79,
+          "candidate": "玮",
+          "score": 0.8152037262916565,
+          "margin": 0.0015564560890197754,
+          "alternatives": [
+            {
+              "character": "玮",
+              "score": 0.8152037262916565
+            },
+            {
+              "character": "瑞",
+              "score": 0.8136472702026367
+            },
+            {
+              "character": "珠",
+              "score": 0.789265513420105
+            }
+          ]
+        },
+        {
+          "left": 35,
+          "right": 75,
+          "candidate": "昂",
+          "score": 0.7705194354057312,
+          "margin": 0.00332796573638916,
+          "alternatives": [
+            {
+              "character": "昂",
+              "score": 0.7705194354057312
+            },
+            {
+              "character": "爵",
+              "score": 0.767191469669342
+            },
+            {
+              "character": "量",
+              "score": 0.7668473720550537
+            }
+          ]
+        },
+        {
+          "left": 39,
+          "right": 87,
+          "candidate": "瑞",
+          "score": 0.8691872358322144,
+          "margin": 0.014095783233642578,
+          "alternatives": [
+            {
+              "character": "瑞",
+              "score": 0.8691872358322144
+            },
+            {
+              "character": "喘",
+              "score": 0.8550914525985718
+            },
+            {
+              "character": "揣",
+              "score": 0.8323913812637329
+            }
+          ]
+        },
+        {
+          "left": 39,
+          "right": 83,
+          "candidate": "瑞",
+          "score": 0.8555241823196411,
+          "margin": 0.03665494918823242,
+          "alternatives": [
+            {
+              "character": "瑞",
+              "score": 0.8555241823196411
+            },
+            {
+              "character": "端",
+              "score": 0.8188692331314087
+            },
+            {
+              "character": "揣",
+              "score": 0.8144806623458862
+            }
+          ]
+        },
+        {
+          "left": 39,
+          "right": 79,
+          "candidate": "瑞",
+          "score": 0.8080310821533203,
+          "margin": 0.015911102294921875,
+          "alternatives": [
+            {
+              "character": "瑞",
+              "score": 0.8080310821533203
+            },
+            {
+              "character": "埔",
+              "score": 0.7921199798583984
+            },
+            {
+              "character": "爵",
+              "score": 0.7891890406608582
+            }
+          ]
+        },
+        {
+          "left": 43,
+          "right": 87,
+          "candidate": "瑞",
+          "score": 0.8386390805244446,
+          "margin": 0.013807058334350586,
+          "alternatives": [
+            {
+              "character": "瑞",
+              "score": 0.8386390805244446
+            },
+            {
+              "character": "喘",
+              "score": 0.824832022190094
+            },
+            {
+              "character": "揣",
+              "score": 0.823715090751648
+            }
+          ]
+        },
+        {
+          "left": 43,
+          "right": 83,
+          "candidate": "瑞",
+          "score": 0.8140794634819031,
+          "margin": 0.021631956100463867,
+          "alternatives": [
+            {
+              "character": "瑞",
+              "score": 0.8140794634819031
+            },
+            {
+              "character": "揣",
+              "score": 0.7924475073814392
+            },
+            {
+              "character": "喘",
+              "score": 0.7892985939979553
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00006_20261120_130351_296123.png",
+      "truth": "锦绣大厦",
+      "old": "锦绣大厦",
+      "baseline_crop_boundaries": [
+        43,
+        86,
+        159,
+        224,
+        288
+      ],
+      "votes": {},
+      "selected": "锦",
+      "selected_support": 0,
+      "total_crops": 0,
+      "selected_mean_score": 0.0,
+      "selected_margin_mean": 0.0,
+      "crops": []
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00007_20261120_130402_167491.png",
+      "truth": "锦绣大厦",
+      "old": "锦绣大厦",
+      "baseline_crop_boundaries": [
+        25,
+        93,
+        159,
+        224,
+        288
+      ],
+      "votes": {
+        "锦": 7,
+        "镰": 3,
+        "篱": 2,
+        "爵": 1
+      },
+      "selected": "锦",
+      "selected_support": 7,
+      "total_crops": 13,
+      "selected_mean_score": 0.8292912415095738,
+      "selected_margin_mean": 0.022759710039411272,
+      "crops": [
+        {
+          "left": 29,
+          "right": 85,
+          "candidate": "锦",
+          "score": 0.8723719120025635,
+          "margin": 0.035649657249450684,
+          "alternatives": [
+            {
+              "character": "锦",
+              "score": 0.8723719120025635
+            },
+            {
+              "character": "镜",
+              "score": 0.8367222547531128
+            },
+            {
+              "character": "镍",
+              "score": 0.8340907692909241
+            }
+          ]
+        },
+        {
+          "left": 29,
+          "right": 81,
+          "candidate": "锦",
+          "score": 0.8225173354148865,
+          "margin": 0.009999096393585205,
+          "alternatives": [
+            {
+              "character": "锦",
+              "score": 0.8225173354148865
+            },
+            {
+              "character": "镜",
+              "score": 0.8125182390213013
+            },
+            {
+              "character": "镰",
+              "score": 0.8116503357887268
+            }
+          ]
+        },
+        {
+          "left": 29,
+          "right": 77,
+          "candidate": "镰",
+          "score": 0.797199010848999,
+          "margin": 0.01769387722015381,
+          "alternatives": [
+            {
+              "character": "镰",
+              "score": 0.797199010848999
+            },
+            {
+              "character": "镜",
+              "score": 0.7795051336288452
+            },
+            {
+              "character": "篱",
+              "score": 0.7785072922706604
+            }
+          ]
+        },
+        {
+          "left": 29,
+          "right": 73,
+          "candidate": "篱",
+          "score": 0.7630580067634583,
+          "margin": 0.0035439133644104004,
+          "alternatives": [
+            {
+              "character": "篱",
+              "score": 0.7630580067634583
+            },
+            {
+              "character": "镰",
+              "score": 0.7595140933990479
+            },
+            {
+              "character": "葡",
+              "score": 0.7543649673461914
+            }
+          ]
+        },
+        {
+          "left": 33,
+          "right": 85,
+          "candidate": "锦",
+          "score": 0.872041642665863,
+          "margin": 0.03718400001525879,
+          "alternatives": [
+            {
+              "character": "锦",
+              "score": 0.872041642665863
+            },
+            {
+              "character": "镍",
+              "score": 0.8348576426506042
+            },
+            {
+              "character": "镜",
+              "score": 0.8337685465812683
+            }
+          ]
+        },
+        {
+          "left": 33,
+          "right": 81,
+          "candidate": "锦",
+          "score": 0.8509459495544434,
+          "margin": 0.02910822629928589,
+          "alternatives": [
+            {
+              "character": "锦",
+              "score": 0.8509459495544434
+            },
+            {
+              "character": "钾",
+              "score": 0.8218377232551575
+            },
+            {
+              "character": "镜",
+              "score": 0.8209197521209717
+            }
+          ]
+        },
+        {
+          "left": 33,
+          "right": 77,
+          "candidate": "镰",
+          "score": 0.7908040285110474,
+          "margin": 0.0018908977508544922,
+          "alternatives": [
+            {
+              "character": "镰",
+              "score": 0.7908040285110474
+            },
+            {
+              "character": "锦",
+              "score": 0.7889131307601929
+            },
+            {
+              "character": "镜",
+              "score": 0.7868465781211853
+            }
+          ]
+        },
+        {
+          "left": 33,
+          "right": 73,
+          "candidate": "篱",
+          "score": 0.7648674249649048,
+          "margin": 0.005898594856262207,
+          "alternatives": [
+            {
+              "character": "篱",
+              "score": 0.7648674249649048
+            },
+            {
+              "character": "崭",
+              "score": 0.7589688301086426
+            },
+            {
+              "character": "镰",
+              "score": 0.7585322260856628
+            }
+          ]
+        },
+        {
+          "left": 37,
+          "right": 85,
+          "candidate": "镰",
+          "score": 0.8111610412597656,
+          "margin": 0.00017523765563964844,
+          "alternatives": [
+            {
+              "character": "镰",
+              "score": 0.8111610412597656
+            },
+            {
+              "character": "锦",
+              "score": 0.810985803604126
+            },
+            {
+              "character": "爵",
+              "score": 0.7993605136871338
+            }
+          ]
+        },
+        {
+          "left": 37,
+          "right": 81,
+          "candidate": "锦",
+          "score": 0.8250884413719177,
+          "margin": 0.023878276348114014,
+          "alternatives": [
+            {
+              "character": "锦",
+              "score": 0.8250884413719177
+            },
+            {
+              "character": "镰",
+              "score": 0.8012101650238037
+            },
+            {
+              "character": "锟",
+              "score": 0.7954480051994324
+            }
+          ]
+        },
+        {
+          "left": 37,
+          "right": 77,
+          "candidate": "锦",
+          "score": 0.7691868543624878,
+          "margin": 0.009905457496643066,
+          "alternatives": [
+            {
+              "character": "锦",
+              "score": 0.7691868543624878
+            },
+            {
+              "character": "番",
+              "score": 0.7592813968658447
+            },
+            {
+              "character": "肯",
+              "score": 0.7503155469894409
+            }
+          ]
+        },
+        {
+          "left": 41,
+          "right": 85,
+          "candidate": "爵",
+          "score": 0.8138875961303711,
+          "margin": 0.03009355068206787,
+          "alternatives": [
+            {
+              "character": "爵",
+              "score": 0.8138875961303711
+            },
+            {
+              "character": "镰",
+              "score": 0.7837940454483032
+            },
+            {
+              "character": "嚣",
+              "score": 0.7818865776062012
+            }
+          ]
+        },
+        {
+          "left": 41,
+          "right": 81,
+          "candidate": "锦",
+          "score": 0.7928865551948547,
+          "margin": 0.01359325647354126,
+          "alternatives": [
+            {
+              "character": "锦",
+              "score": 0.7928865551948547
+            },
+            {
+              "character": "镰",
+              "score": 0.7792932987213135
+            },
+            {
+              "character": "蹄",
+              "score": 0.7785055041313171
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00009_20261120_130436_783886.png",
+      "truth": "金辉大厦",
+      "old": "金辉大厦",
+      "baseline_crop_boundaries": [
+        26,
+        92,
+        159,
+        224,
+        288
+      ],
+      "votes": {
+        "金": 8,
+        "合": 2
+      },
+      "selected": "金",
+      "selected_support": 8,
+      "total_crops": 10,
+      "selected_mean_score": 0.8177641928195953,
+      "selected_margin_mean": 0.03570108115673065,
+      "crops": [
+        {
+          "left": 30,
+          "right": 84,
+          "candidate": "金",
+          "score": 0.8555349111557007,
+          "margin": 0.0364680290222168,
+          "alternatives": [
+            {
+              "character": "金",
+              "score": 0.8555349111557007
+            },
+            {
+              "character": "全",
+              "score": 0.8190668821334839
+            },
+            {
+              "character": "余",
+              "score": 0.7797189354896545
+            }
+          ]
+        },
+        {
+          "left": 30,
+          "right": 80,
+          "candidate": "金",
+          "score": 0.835074782371521,
+          "margin": 0.027471601963043213,
+          "alternatives": [
+            {
+              "character": "金",
+              "score": 0.835074782371521
+            },
+            {
+              "character": "全",
+              "score": 0.8076031804084778
+            },
+            {
+              "character": "合",
+              "score": 0.788276195526123
+            }
+          ]
+        },
+        {
+          "left": 30,
+          "right": 76,
+          "candidate": "合",
+          "score": 0.7946681976318359,
+          "margin": 0.005646646022796631,
+          "alternatives": [
+            {
+              "character": "合",
+              "score": 0.7946681976318359
+            },
+            {
+              "character": "金",
+              "score": 0.7890215516090393
+            },
+            {
+              "character": "全",
+              "score": 0.7882979512214661
+            }
+          ]
+        },
+        {
+          "left": 30,
+          "right": 72,
+          "candidate": "合",
+          "score": 0.7711411118507385,
+          "margin": 0.005809426307678223,
+          "alternatives": [
+            {
+              "character": "合",
+              "score": 0.7711411118507385
+            },
+            {
+              "character": "全",
+              "score": 0.7653316855430603
+            },
+            {
+              "character": "金",
+              "score": 0.7472820281982422
+            }
+          ]
+        },
+        {
+          "left": 34,
+          "right": 84,
+          "candidate": "金",
+          "score": 0.8519892692565918,
+          "margin": 0.055813729763031006,
+          "alternatives": [
+            {
+              "character": "金",
+              "score": 0.8519892692565918
+            },
+            {
+              "character": "全",
+              "score": 0.7961755394935608
+            },
+            {
+              "character": "余",
+              "score": 0.7564519643783569
+            }
+          ]
+        },
+        {
+          "left": 34,
+          "right": 80,
+          "candidate": "金",
+          "score": 0.8301931619644165,
+          "margin": 0.03688448667526245,
+          "alternatives": [
+            {
+              "character": "金",
+              "score": 0.8301931619644165
+            },
+            {
+              "character": "全",
+              "score": 0.793308675289154
+            },
+            {
+              "character": "合",
+              "score": 0.7653990387916565
+            }
+          ]
+        },
+        {
+          "left": 34,
+          "right": 76,
+          "candidate": "金",
+          "score": 0.792935311794281,
+          "margin": 0.0037230253219604492,
+          "alternatives": [
+            {
+              "character": "金",
+              "score": 0.792935311794281
+            },
+            {
+              "character": "合",
+              "score": 0.7892122864723206
+            },
+            {
+              "character": "全",
+              "score": 0.7848905920982361
+            }
+          ]
+        },
+        {
+          "left": 38,
+          "right": 84,
+          "candidate": "金",
+          "score": 0.8234555125236511,
+          "margin": 0.05892544984817505,
+          "alternatives": [
+            {
+              "character": "金",
+              "score": 0.8234555125236511
+            },
+            {
+              "character": "全",
+              "score": 0.7645300626754761
+            },
+            {
+              "character": "鑫",
+              "score": 0.7485646605491638
+            }
+          ]
+        },
+        {
+          "left": 38,
+          "right": 80,
+          "candidate": "金",
+          "score": 0.8065376281738281,
+          "margin": 0.05251288414001465,
+          "alternatives": [
+            {
+              "character": "金",
+              "score": 0.8065376281738281
+            },
+            {
+              "character": "急",
+              "score": 0.7540247440338135
+            },
+            {
+              "character": "全",
+              "score": 0.7495750188827515
+            }
+          ]
+        },
+        {
+          "left": 42,
+          "right": 84,
+          "candidate": "金",
+          "score": 0.7463929653167725,
+          "margin": 0.013809442520141602,
+          "alternatives": [
+            {
+              "character": "金",
+              "score": 0.7463929653167725
+            },
+            {
+              "character": "瓮",
+              "score": 0.7325835227966309
+            },
+            {
+              "character": "鑫",
+              "score": 0.7266250848770142
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00010_20261120_130441_155417.png",
+      "truth": "金辉大厦",
+      "old": "金辉大厦",
+      "baseline_crop_boundaries": [
+        23,
+        89,
+        159,
+        224,
+        288
+      ],
+      "votes": {
+        "金": 9,
+        "全": 1
+      },
+      "selected": "金",
+      "selected_support": 9,
+      "total_crops": 10,
+      "selected_mean_score": 0.8103181786007352,
+      "selected_margin_mean": 0.03689244720670912,
+      "crops": [
+        {
+          "left": 27,
+          "right": 81,
+          "candidate": "金",
+          "score": 0.8545697331428528,
+          "margin": 0.05400890111923218,
+          "alternatives": [
+            {
+              "character": "金",
+              "score": 0.8545697331428528
+            },
+            {
+              "character": "全",
+              "score": 0.8005608320236206
+            },
+            {
+              "character": "余",
+              "score": 0.7618556618690491
+            }
+          ]
+        },
+        {
+          "left": 27,
+          "right": 77,
+          "candidate": "金",
+          "score": 0.8264850378036499,
+          "margin": 0.027822911739349365,
+          "alternatives": [
+            {
+              "character": "金",
+              "score": 0.8264850378036499
+            },
+            {
+              "character": "全",
+              "score": 0.7986621260643005
+            },
+            {
+              "character": "合",
+              "score": 0.7667751908302307
+            }
+          ]
+        },
+        {
+          "left": 27,
+          "right": 73,
+          "candidate": "金",
+          "score": 0.7898614406585693,
+          "margin": 0.0035186409950256348,
+          "alternatives": [
+            {
+              "character": "金",
+              "score": 0.7898614406585693
+            },
+            {
+              "character": "全",
+              "score": 0.7863427996635437
+            },
+            {
+              "character": "合",
+              "score": 0.7718752026557922
+            }
+          ]
+        },
+        {
+          "left": 27,
+          "right": 69,
+          "candidate": "全",
+          "score": 0.7557162046432495,
+          "margin": 0.007669329643249512,
+          "alternatives": [
+            {
+              "character": "全",
+              "score": 0.7557162046432495
+            },
+            {
+              "character": "合",
+              "score": 0.748046875
+            },
+            {
+              "character": "金",
+              "score": 0.747039258480072
+            }
+          ]
+        },
+        {
+          "left": 31,
+          "right": 81,
+          "candidate": "金",
+          "score": 0.854462742805481,
+          "margin": 0.06382596492767334,
+          "alternatives": [
+            {
+              "character": "金",
+              "score": 0.854462742805481
+            },
+            {
+              "character": "全",
+              "score": 0.7906367778778076
+            },
+            {
+              "character": "余",
+              "score": 0.7501192688941956
+            }
+          ]
+        },
+        {
+          "left": 31,
+          "right": 77,
+          "candidate": "金",
+          "score": 0.8364014029502869,
+          "margin": 0.0479888916015625,
+          "alternatives": [
+            {
+              "character": "金",
+              "score": 0.8364014029502869
+            },
+            {
+              "character": "全",
+              "score": 0.7884125113487244
+            },
+            {
+              "character": "合",
+              "score": 0.7520627975463867
+            }
+          ]
+        },
+        {
+          "left": 31,
+          "right": 73,
+          "candidate": "金",
+          "score": 0.7865220904350281,
+          "margin": 0.007932662963867188,
+          "alternatives": [
+            {
+              "character": "金",
+              "score": 0.7865220904350281
+            },
+            {
+              "character": "全",
+              "score": 0.7785894274711609
+            },
+            {
+              "character": "合",
+              "score": 0.7669669985771179
+            }
+          ]
+        },
+        {
+          "left": 35,
+          "right": 81,
+          "candidate": "金",
+          "score": 0.8014012575149536,
+          "margin": 0.06267815828323364,
+          "alternatives": [
+            {
+              "character": "金",
+              "score": 0.8014012575149536
+            },
+            {
+              "character": "釜",
+              "score": 0.73872309923172
+            },
+            {
+              "character": "全",
+              "score": 0.7379320859909058
+            }
+          ]
+        },
+        {
+          "left": 35,
+          "right": 77,
+          "candidate": "金",
+          "score": 0.8047085404396057,
+          "margin": 0.04836010932922363,
+          "alternatives": [
+            {
+              "character": "金",
+              "score": 0.8047085404396057
+            },
+            {
+              "character": "全",
+              "score": 0.7563484311103821
+            },
+            {
+              "character": "台",
+              "score": 0.7340547442436218
+            }
+          ]
+        },
+        {
+          "left": 39,
+          "right": 81,
+          "candidate": "金",
+          "score": 0.738451361656189,
+          "margin": 0.0158957839012146,
+          "alternatives": [
+            {
+              "character": "金",
+              "score": 0.738451361656189
+            },
+            {
+              "character": "釜",
+              "score": 0.7225555777549744
+            },
+            {
+              "character": "瓮",
+              "score": 0.7112169861793518
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00019_20261120_130615_653561.png",
+      "truth": "云锦大厦",
+      "old": "云锦大厦",
+      "baseline_crop_boundaries": [
+        22,
+        93,
+        160,
+        224,
+        288
+      ],
+      "votes": {
+        "云": 13
+      },
+      "selected": "云",
+      "selected_support": 13,
+      "total_crops": 13,
+      "selected_mean_score": 0.8343659868607154,
+      "selected_margin_mean": 0.07238546701577994,
+      "crops": [
+        {
+          "left": 26,
+          "right": 85,
+          "candidate": "云",
+          "score": 0.8751257658004761,
+          "margin": 0.10368764400482178,
+          "alternatives": [
+            {
+              "character": "云",
+              "score": 0.8751257658004761
+            },
+            {
+              "character": "去",
+              "score": 0.7714381217956543
+            },
+            {
+              "character": "丢",
+              "score": 0.7649083733558655
+            }
+          ]
+        },
+        {
+          "left": 26,
+          "right": 81,
+          "candidate": "云",
+          "score": 0.8555035591125488,
+          "margin": 0.08175832033157349,
+          "alternatives": [
+            {
+              "character": "云",
+              "score": 0.8555035591125488
+            },
+            {
+              "character": "去",
+              "score": 0.7737452387809753
+            },
+            {
+              "character": "宏",
+              "score": 0.7717995643615723
+            }
+          ]
+        },
+        {
+          "left": 26,
+          "right": 77,
+          "candidate": "云",
+          "score": 0.8350895643234253,
+          "margin": 0.06638240814208984,
+          "alternatives": [
+            {
+              "character": "云",
+              "score": 0.8350895643234253
+            },
+            {
+              "character": "瑟",
+              "score": 0.7687071561813354
+            },
+            {
+              "character": "无",
+              "score": 0.7591068148612976
+            }
+          ]
+        },
+        {
+          "left": 26,
+          "right": 73,
+          "candidate": "云",
+          "score": 0.7893094420433044,
+          "margin": 0.027635931968688965,
+          "alternatives": [
+            {
+              "character": "云",
+              "score": 0.7893094420433044
+            },
+            {
+              "character": "瑟",
+              "score": 0.7616735100746155
+            },
+            {
+              "character": "无",
+              "score": 0.7496860027313232
+            }
+          ]
+        },
+        {
+          "left": 30,
+          "right": 85,
+          "candidate": "云",
+          "score": 0.851036787033081,
+          "margin": 0.0694761872291565,
+          "alternatives": [
+            {
+              "character": "云",
+              "score": 0.851036787033081
+            },
+            {
+              "character": "宏",
+              "score": 0.7815605998039246
+            },
+            {
+              "character": "去",
+              "score": 0.7766067385673523
+            }
+          ]
+        },
+        {
+          "left": 30,
+          "right": 81,
+          "candidate": "云",
+          "score": 0.8589341640472412,
+          "margin": 0.08555597066879272,
+          "alternatives": [
+            {
+              "character": "云",
+              "score": 0.8589341640472412
+            },
+            {
+              "character": "宏",
+              "score": 0.7733781933784485
+            },
+            {
+              "character": "去",
+              "score": 0.7625967860221863
+            }
+          ]
+        },
+        {
+          "left": 30,
+          "right": 77,
+          "candidate": "云",
+          "score": 0.8460778594017029,
+          "margin": 0.0792684555053711,
+          "alternatives": [
+            {
+              "character": "云",
+              "score": 0.8460778594017029
+            },
+            {
+              "character": "瑟",
+              "score": 0.7668094038963318
+            },
+            {
+              "character": "茜",
+              "score": 0.7633222341537476
+            }
+          ]
+        },
+        {
+          "left": 30,
+          "right": 73,
+          "candidate": "云",
+          "score": 0.824715793132782,
+          "margin": 0.05936741828918457,
+          "alternatives": [
+            {
+              "character": "云",
+              "score": 0.824715793132782
+            },
+            {
+              "character": "茜",
+              "score": 0.7653483748435974
+            },
+            {
+              "character": "瑟",
+              "score": 0.7630746364593506
+            }
+          ]
+        },
+        {
+          "left": 34,
+          "right": 85,
+          "candidate": "云",
+          "score": 0.8109294176101685,
+          "margin": 0.07020962238311768,
+          "alternatives": [
+            {
+              "character": "云",
+              "score": 0.8109294176101685
+            },
+            {
+              "character": "麦",
+              "score": 0.7407197952270508
+            },
+            {
+              "character": "丢",
+              "score": 0.7310322523117065
+            }
+          ]
+        },
+        {
+          "left": 34,
+          "right": 81,
+          "candidate": "云",
+          "score": 0.8424753546714783,
+          "margin": 0.08104169368743896,
+          "alternatives": [
+            {
+              "character": "云",
+              "score": 0.8424753546714783
+            },
+            {
+              "character": "宏",
+              "score": 0.7614336609840393
+            },
+            {
+              "character": "去",
+              "score": 0.7516553997993469
+            }
+          ]
+        },
+        {
+          "left": 34,
+          "right": 77,
+          "candidate": "云",
+          "score": 0.8445113301277161,
+          "margin": 0.07634514570236206,
+          "alternatives": [
+            {
+              "character": "云",
+              "score": 0.8445113301277161
+            },
+            {
+              "character": "茜",
+              "score": 0.768166184425354
+            },
+            {
+              "character": "蕾",
+              "score": 0.759768545627594
+            }
+          ]
+        },
+        {
+          "left": 38,
+          "right": 85,
+          "candidate": "云",
+          "score": 0.7888829708099365,
+          "margin": 0.05749976634979248,
+          "alternatives": [
+            {
+              "character": "云",
+              "score": 0.7888829708099365
+            },
+            {
+              "character": "麦",
+              "score": 0.731383204460144
+            },
+            {
+              "character": "奏",
+              "score": 0.7308030128479004
+            }
+          ]
+        },
+        {
+          "left": 38,
+          "right": 81,
+          "candidate": "云",
+          "score": 0.8241658210754395,
+          "margin": 0.08278250694274902,
+          "alternatives": [
+            {
+              "character": "云",
+              "score": 0.8241658210754395
+            },
+            {
+              "character": "蠢",
+              "score": 0.7413833141326904
+            },
+            {
+              "character": "茜",
+              "score": 0.7374641299247742
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "image": "src/competition/runs/20261127_182500/raw/008_building_C_0.jpg",
+      "truth": "望舒大厦",
+      "old": "望舒大厦",
+      "baseline_crop_boundaries": [
+        33,
+        96,
+        160,
+        223,
+        288
+      ],
+      "votes": {
+        "望": 6
+      },
+      "selected": "望",
+      "selected_support": 6,
+      "total_crops": 6,
+      "selected_mean_score": 0.8785358170668284,
+      "selected_margin_mean": 0.038494388262430825,
+      "crops": [
+        {
+          "left": 37,
+          "right": 88,
+          "candidate": "望",
+          "score": 0.9127141237258911,
+          "margin": 0.05560117959976196,
+          "alternatives": [
+            {
+              "character": "望",
+              "score": 0.9127141237258911
+            },
+            {
+              "character": "塑",
+              "score": 0.8571129441261292
+            },
+            {
+              "character": "壁",
+              "score": 0.8401626348495483
+            }
+          ]
+        },
+        {
+          "left": 37,
+          "right": 84,
+          "candidate": "望",
+          "score": 0.8834695816040039,
+          "margin": 0.04186820983886719,
+          "alternatives": [
+            {
+              "character": "望",
+              "score": 0.8834695816040039
+            },
+            {
+              "character": "塑",
+              "score": 0.8416013717651367
+            },
+            {
+              "character": "星",
+              "score": 0.8273325562477112
+            }
+          ]
+        },
+        {
+          "left": 37,
+          "right": 80,
+          "candidate": "望",
+          "score": 0.8319031000137329,
+          "margin": 0.02733135223388672,
+          "alternatives": [
+            {
+              "character": "望",
+              "score": 0.8319031000137329
+            },
+            {
+              "character": "塑",
+              "score": 0.8045717477798462
+            },
+            {
+              "character": "彗",
+              "score": 0.803912341594696
+            }
+          ]
+        },
+        {
+          "left": 41,
+          "right": 88,
+          "candidate": "望",
+          "score": 0.8975731134414673,
+          "margin": 0.04629594087600708,
+          "alternatives": [
+            {
+              "character": "望",
+              "score": 0.8975731134414673
+            },
+            {
+              "character": "塑",
+              "score": 0.8512771725654602
+            },
+            {
+              "character": "墨",
+              "score": 0.8471391201019287
+            }
+          ]
+        },
+        {
+          "left": 41,
+          "right": 84,
+          "candidate": "望",
+          "score": 0.8794230222702026,
+          "margin": 0.03964078426361084,
+          "alternatives": [
+            {
+              "character": "望",
+              "score": 0.8794230222702026
+            },
+            {
+              "character": "留",
+              "score": 0.8397822380065918
+            },
+            {
+              "character": "塑",
+              "score": 0.8279406428337097
+            }
+          ]
+        },
+        {
+          "left": 45,
+          "right": 88,
+          "candidate": "望",
+          "score": 0.8661319613456726,
+          "margin": 0.020228862762451172,
+          "alternatives": [
+            {
+              "character": "望",
+              "score": 0.8661319613456726
+            },
+            {
+              "character": "留",
+              "score": 0.8459030985832214
+            },
+            {
+              "character": "雷",
+              "score": 0.8412506580352783
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "image": "vision_training/checks/building_fire/20261128_201431_19zqol4l/source_dalou.png",
+      "truth": "青禾大厦",
+      "old": "青禾大厦",
+      "baseline_crop_boundaries": [
+        32,
+        96,
+        160,
+        224,
+        288
+      ],
+      "votes": {
+        "宥": 2,
+        "筒": 1,
+        "篱": 1,
+        "育": 2,
+        "宵": 3,
+        "膏": 1
+      },
+      "selected": "宵",
+      "selected_support": 3,
+      "total_crops": 10,
+      "selected_mean_score": 0.8226174712181091,
+      "selected_margin_mean": 0.009288628896077475,
+      "crops": [
+        {
+          "left": 36,
+          "right": 88,
+          "candidate": "宥",
+          "score": 0.8394191861152649,
+          "margin": 0.0044446587562561035,
+          "alternatives": [
+            {
+              "character": "宥",
+              "score": 0.8394191861152649
+            },
+            {
+              "character": "宵",
+              "score": 0.8349745273590088
+            },
+            {
+              "character": "庸",
+              "score": 0.8222605586051941
+            }
+          ]
+        },
+        {
+          "left": 36,
+          "right": 84,
+          "candidate": "宥",
+          "score": 0.814340353012085,
+          "margin": 0.00814962387084961,
+          "alternatives": [
+            {
+              "character": "宥",
+              "score": 0.814340353012085
+            },
+            {
+              "character": "宵",
+              "score": 0.8061907291412354
+            },
+            {
+              "character": "筒",
+              "score": 0.8050249218940735
+            }
+          ]
+        },
+        {
+          "left": 36,
+          "right": 80,
+          "candidate": "筒",
+          "score": 0.7702767848968506,
+          "margin": 0.0026929378509521484,
+          "alternatives": [
+            {
+              "character": "筒",
+              "score": 0.7702767848968506
+            },
+            {
+              "character": "宵",
+              "score": 0.7675838470458984
+            },
+            {
+              "character": "篱",
+              "score": 0.7648938894271851
+            }
+          ]
+        },
+        {
+          "left": 36,
+          "right": 76,
+          "candidate": "篱",
+          "score": 0.7418544292449951,
+          "margin": 0.007158815860748291,
+          "alternatives": [
+            {
+              "character": "篱",
+              "score": 0.7418544292449951
+            },
+            {
+              "character": "澶",
+              "score": 0.7346956133842468
+            },
+            {
+              "character": "滑",
+              "score": 0.7341869473457336
+            }
+          ]
+        },
+        {
+          "left": 40,
+          "right": 88,
+          "candidate": "育",
+          "score": 0.8627868294715881,
+          "margin": 0.002022385597229004,
+          "alternatives": [
+            {
+              "character": "育",
+              "score": 0.8627868294715881
+            },
+            {
+              "character": "宵",
+              "score": 0.8607644438743591
+            },
+            {
+              "character": "青",
+              "score": 0.8448708653450012
+            }
+          ]
+        },
+        {
+          "left": 40,
+          "right": 84,
+          "candidate": "宵",
+          "score": 0.844677746295929,
+          "margin": 0.0058768391609191895,
+          "alternatives": [
+            {
+              "character": "宵",
+              "score": 0.844677746295929
+            },
+            {
+              "character": "宥",
+              "score": 0.8388009071350098
+            },
+            {
+              "character": "胃",
+              "score": 0.8309000134468079
+            }
+          ]
+        },
+        {
+          "left": 40,
+          "right": 80,
+          "candidate": "宵",
+          "score": 0.7923510074615479,
+          "margin": 0.009233534336090088,
+          "alternatives": [
+            {
+              "character": "宵",
+              "score": 0.7923510074615479
+            },
+            {
+              "character": "曹",
+              "score": 0.7831174731254578
+            },
+            {
+              "character": "宥",
+              "score": 0.7804165482521057
+            }
+          ]
+        },
+        {
+          "left": 44,
+          "right": 88,
+          "candidate": "育",
+          "score": 0.8572031259536743,
+          "margin": 0.00819164514541626,
+          "alternatives": [
+            {
+              "character": "育",
+              "score": 0.8572031259536743
+            },
+            {
+              "character": "青",
+              "score": 0.8490114808082581
+            },
+            {
+              "character": "宵",
+              "score": 0.8441861867904663
+            }
+          ]
+        },
+        {
+          "left": 44,
+          "right": 84,
+          "candidate": "宵",
+          "score": 0.8308236598968506,
+          "margin": 0.012755513191223145,
+          "alternatives": [
+            {
+              "character": "宵",
+              "score": 0.8308236598968506
+            },
+            {
+              "character": "骨",
+              "score": 0.8180681467056274
+            },
+            {
+              "character": "官",
+              "score": 0.8153378367424011
+            }
+          ]
+        },
+        {
+          "left": 48,
+          "right": 88,
+          "candidate": "膏",
+          "score": 0.8364324569702148,
+          "margin": 0.014001607894897461,
+          "alternatives": [
+            {
+              "character": "膏",
+              "score": 0.8364324569702148
+            },
+            {
+              "character": "育",
+              "score": 0.8224308490753174
+            },
+            {
+              "character": "胃",
+              "score": 0.8216426372528076
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/vision_training/checks/building_fire/20261128_204924_fxda6ama/source_dalou2.png",
+      "truth": "观澜大厦",
+      "old": "观澜大厦",
+      "baseline_crop_boundaries": [
+        40,
+        98,
+        160,
+        224,
+        288
+      ],
+      "votes": {
+        "观": 2,
+        "瓯": 1
+      },
+      "selected": "观",
+      "selected_support": 2,
+      "total_crops": 3,
+      "selected_mean_score": 0.8942845463752747,
+      "selected_margin_mean": 0.05964276194572449,
+      "crops": [
+        {
+          "left": 44,
+          "right": 90,
+          "candidate": "观",
+          "score": 0.8873242735862732,
+          "margin": 0.05792057514190674,
+          "alternatives": [
+            {
+              "character": "观",
+              "score": 0.8873242735862732
+            },
+            {
+              "character": "双",
+              "score": 0.8294036984443665
+            },
+            {
+              "character": "规",
+              "score": 0.8162187933921814
+            }
+          ]
+        },
+        {
+          "left": 44,
+          "right": 86,
+          "candidate": "瓯",
+          "score": 0.7895917296409607,
+          "margin": 0.006570994853973389,
+          "alternatives": [
+            {
+              "character": "瓯",
+              "score": 0.7895917296409607
+            },
+            {
+              "character": "双",
+              "score": 0.7830207347869873
+            },
+            {
+              "character": "溉",
+              "score": 0.7798995971679688
+            }
+          ]
+        },
+        {
+          "left": 48,
+          "right": 90,
+          "candidate": "观",
+          "score": 0.9012448191642761,
+          "margin": 0.061364948749542236,
+          "alternatives": [
+            {
+              "character": "观",
+              "score": 0.9012448191642761
+            },
+            {
+              "character": "舰",
+              "score": 0.8398798704147339
+            },
+            {
+              "character": "规",
+              "score": 0.8382706642150879
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

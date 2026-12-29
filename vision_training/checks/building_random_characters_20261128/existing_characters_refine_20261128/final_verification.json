@@ -1,0 +1,53 @@
+{
+  "scope": "Saved development replay only; current samples used for previous development/diagnosis, not independent field accuracy",
+  "summary": {
+    "total": 86,
+    "old_correct": 83,
+    "new_correct": 84,
+    "regressions": 0,
+    "fire_unchanged": 86
+  },
+  "remaining_known_errors": [
+    [
+      "00005_20261120_123311_965461.png",
+      "嘉禾大厦",
+      "摹禾大厦"
+    ],
+    [
+      "00004_20261120_133729_805719.png",
+      "星河大厦",
+      "睾河大厦"
+    ]
+  ],
+  "synthetic_random_names": {
+    "old_correct": 32,
+    "new_correct": 32,
+    "total": 32,
+    "regressions": 0
+  },
+  "worker": [
+    {
+      "tag": "building_A",
+      "sentence": "诗雨大厦发现火灾隐患2个",
+      "elapsed_s": 1.8500051099999837
+    },
+    {
+      "tag": "building_C",
+      "sentence": "望舒大厦发现火灾隐患2个",
+      "elapsed_s": 2.1013704080014577
+    },
+    {
+      "tag": "building_B",
+      "sentence": "青禾大厦发现火灾隐患2个",
+      "elapsed_s": 2.257585580999148
+    }
+  ],
+  "character_count": 3899,
+  "added_characters": 0,
+  "default_model": "/home/mowen/newznzc_ws/vision_training/models/building_name_glyph/20261128_random_prefix_v4",
+  "backup": "vision_training/previous_latest_building_fire_reader_20261128_before_existing_glyph_refinement.json",
+  "visual_unit_tests_passed": 47,
+  "result_presentation_tests_passed": 7,
+  "navigation_test": "blocked only at fake referee HTTPServer due sandbox local socket policy",
+  "camera_runs": 0
+}

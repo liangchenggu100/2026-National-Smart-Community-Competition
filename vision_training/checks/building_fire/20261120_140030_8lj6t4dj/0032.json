@@ -1,0 +1,64 @@
+{
+  "task": "building_fire",
+  "detections": [
+    {
+      "label": "fire_icon",
+      "confidence": 0.9594826102256775,
+      "bbox": [
+        425.84,
+        257.14,
+        451.53,
+        289.44
+      ]
+    },
+    {
+      "label": "fire_icon",
+      "confidence": 0.9564292430877686,
+      "bbox": [
+        315.25,
+        415.88,
+        344.36,
+        456.78
+      ]
+    },
+    {
+      "label": "nameplate",
+      "confidence": 0.9088902473449707,
+      "bbox": [
+        308.79,
+        156.82,
+        440.42,
+        221.1
+      ]
+    },
+    {
+      "label": "fire_icon",
+      "confidence": 0.4346011281013489,
+      "bbox": [
+        317.96,
+        422.87,
+        338.1,
+        448.67
+      ]
+    }
+  ],
+  "counts": {
+    "fire_icon": 3,
+    "nameplate": 1
+  },
+  "elapsed_s": 0.2909678589999203,
+  "independent_accuracy_established": false,
+  "status": "recognized",
+  "name_reading": {
+    "name": "华盛大厦",
+    "candidate": "华盛大厦",
+    "score": 0.9999511241912842,
+    "margin": 0.9999081926471263
+  },
+  "building_name": "华盛大厦",
+  "fire_count": 3,
+  "name_model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_name/20261120_135035_38ulusdd",
+  "model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_fire/20261120_134437_enr20811",
+  "source_image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_133529_ryr9ccce/images/00007_20261120_133755_468095.png",
+  "source_sha256": "10e872eade471de78650b5caf9a3c6baa4bfe567fd7052ad5997aac9dc0bfcc5"
+}

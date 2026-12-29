@@ -1,0 +1,290 @@
+[
+  {
+    "font": "NotoSansCJK-Regular.ttc",
+    "scale": 24,
+    "candidate": "膏",
+    "score": 0.8534213304519653,
+    "qing_score": 0.8428077101707458,
+    "qing_rank": 2
+  },
+  {
+    "font": "NotoSansCJK-Regular.ttc",
+    "scale": 32,
+    "candidate": "育",
+    "score": 0.7992358207702637,
+    "qing_score": 0.7744463682174683,
+    "qing_rank": 7
+  },
+  {
+    "font": "NotoSansCJK-Regular.ttc",
+    "scale": 40,
+    "candidate": "育",
+    "score": 0.8228652477264404,
+    "qing_score": 0.7915497422218323,
+    "qing_rank": 5
+  },
+  {
+    "font": "NotoSansCJK-Regular.ttc",
+    "scale": 48,
+    "candidate": "膏",
+    "score": 0.8014376163482666,
+    "qing_score": 0.7881991863250732,
+    "qing_rank": 7
+  },
+  {
+    "font": "NotoSansCJK-Regular.ttc",
+    "scale": 64,
+    "candidate": "青",
+    "score": 0.7915034890174866,
+    "qing_score": 0.7915034890174866,
+    "qing_rank": 1
+  },
+  {
+    "font": "NotoSansCJK-Regular.ttc",
+    "scale": 96,
+    "candidate": "育",
+    "score": 0.8033444285392761,
+    "qing_score": 0.7994974255561829,
+    "qing_rank": 3
+  },
+  {
+    "font": "NotoSansCJK-Bold.ttc",
+    "scale": 24,
+    "candidate": "青",
+    "score": 0.8432466983795166,
+    "qing_score": 0.8432466983795166,
+    "qing_rank": 1
+  },
+  {
+    "font": "NotoSansCJK-Bold.ttc",
+    "scale": 32,
+    "candidate": "胃",
+    "score": 0.8212440609931946,
+    "qing_score": 0.7962589263916016,
+    "qing_rank": 4
+  },
+  {
+    "font": "NotoSansCJK-Bold.ttc",
+    "scale": 40,
+    "candidate": "育",
+    "score": 0.8286641836166382,
+    "qing_score": 0.8097124099731445,
+    "qing_rank": 6
+  },
+  {
+    "font": "NotoSansCJK-Bold.ttc",
+    "scale": 48,
+    "candidate": "育",
+    "score": 0.8535710573196411,
+    "qing_score": 0.8414236903190613,
+    "qing_rank": 2
+  },
+  {
+    "font": "NotoSansCJK-Bold.ttc",
+    "scale": 64,
+    "candidate": "膏",
+    "score": 0.8287376761436462,
+    "qing_score": 0.7892888188362122,
+    "qing_rank": 11
+  },
+  {
+    "font": "NotoSansCJK-Bold.ttc",
+    "scale": 96,
+    "candidate": "育",
+    "score": 0.8386930823326111,
+    "qing_score": 0.8145369291305542,
+    "qing_rank": 5
+  },
+  {
+    "font": "NotoSansCJK-Medium.ttc",
+    "scale": 24,
+    "candidate": "青",
+    "score": 0.8428077101707458,
+    "qing_score": 0.8428077101707458,
+    "qing_rank": 1
+  },
+  {
+    "font": "NotoSansCJK-Medium.ttc",
+    "scale": 32,
+    "candidate": "胃",
+    "score": 0.8141347169876099,
+    "qing_score": 0.787003219127655,
+    "qing_rank": 7
+  },
+  {
+    "font": "NotoSansCJK-Medium.ttc",
+    "scale": 40,
+    "candidate": "育",
+    "score": 0.8269016146659851,
+    "qing_score": 0.8047080636024475,
+    "qing_rank": 3
+  },
+  {
+    "font": "NotoSansCJK-Medium.ttc",
+    "scale": 48,
+    "candidate": "育",
+    "score": 0.8296104669570923,
+    "qing_score": 0.7790104150772095,
+    "qing_rank": 19
+  },
+  {
+    "font": "NotoSansCJK-Medium.ttc",
+    "scale": 64,
+    "candidate": "育",
+    "score": 0.8105572462081909,
+    "qing_score": 0.8028219938278198,
+    "qing_rank": 2
+  },
+  {
+    "font": "NotoSansCJK-Medium.ttc",
+    "scale": 96,
+    "candidate": "宵",
+    "score": 0.8132156729698181,
+    "qing_score": 0.8101000785827637,
+    "qing_rank": 3
+  },
+  {
+    "font": "NotoSansCJK-Black.ttc",
+    "scale": 24,
+    "candidate": "青",
+    "score": 0.8313912749290466,
+    "qing_score": 0.8313912749290466,
+    "qing_rank": 1
+  },
+  {
+    "font": "NotoSansCJK-Black.ttc",
+    "scale": 32,
+    "candidate": "臂",
+    "score": 0.819330096244812,
+    "qing_score": 0.7808136940002441,
+    "qing_rank": 9
+  },
+  {
+    "font": "NotoSansCJK-Black.ttc",
+    "scale": 40,
+    "candidate": "育",
+    "score": 0.8535552024841309,
+    "qing_score": 0.8103729486465454,
+    "qing_rank": 10
+  },
+  {
+    "font": "NotoSansCJK-Black.ttc",
+    "scale": 48,
+    "candidate": "育",
+    "score": 0.8467704653739929,
+    "qing_score": 0.8462131023406982,
+    "qing_rank": 2
+  },
+  {
+    "font": "NotoSansCJK-Black.ttc",
+    "scale": 64,
+    "candidate": "青",
+    "score": 0.8602839112281799,
+    "qing_score": 0.8602839112281799,
+    "qing_rank": 1
+  },
+  {
+    "font": "NotoSansCJK-Black.ttc",
+    "scale": 96,
+    "candidate": "宵",
+    "score": 0.8426562547683716,
+    "qing_score": 0.8342020511627197,
+    "qing_rank": 5
+  },
+  {
+    "font": "NotoSerifCJK-Regular.ttc",
+    "scale": 24,
+    "candidate": "青",
+    "score": 0.8267669081687927,
+    "qing_score": 0.8267669081687927,
+    "qing_rank": 1
+  },
+  {
+    "font": "NotoSerifCJK-Regular.ttc",
+    "scale": 32,
+    "candidate": "膏",
+    "score": 0.8238977789878845,
+    "qing_score": 0.6511471271514893,
+    "qing_rank": 25
+  },
+  {
+    "font": "NotoSerifCJK-Regular.ttc",
+    "scale": 40,
+    "candidate": "膏",
+    "score": 0.8265178203582764,
+    "qing_score": 0.7950116395950317,
+    "qing_rank": 5
+  },
+  {
+    "font": "NotoSerifCJK-Regular.ttc",
+    "scale": 48,
+    "candidate": "膏",
+    "score": 0.829340398311615,
+    "qing_score": 0.793300211429596,
+    "qing_rank": 6
+  },
+  {
+    "font": "NotoSerifCJK-Regular.ttc",
+    "scale": 64,
+    "candidate": "膏",
+    "score": 0.792806088924408,
+    "qing_score": 0.775425374507904,
+    "qing_rank": 2
+  },
+  {
+    "font": "NotoSerifCJK-Regular.ttc",
+    "scale": 96,
+    "candidate": "膏",
+    "score": 0.8139597177505493,
+    "qing_score": 0.7627816796302795,
+    "qing_rank": 10
+  },
+  {
+    "font": "NotoSerifCJK-Bold.ttc",
+    "scale": 24,
+    "candidate": "胃",
+    "score": 0.8256577849388123,
+    "qing_score": 0.8186317086219788,
+    "qing_rank": 2
+  },
+  {
+    "font": "NotoSerifCJK-Bold.ttc",
+    "scale": 32,
+    "candidate": "臂",
+    "score": 0.8147057890892029,
+    "qing_score": 0.714953601360321,
+    "qing_rank": 23
+  },
+  {
+    "font": "NotoSerifCJK-Bold.ttc",
+    "scale": 40,
+    "candidate": "膏",
+    "score": 0.8251035213470459,
+    "qing_score": 0.7813885807991028,
+    "qing_rank": 11
+  },
+  {
+    "font": "NotoSerifCJK-Bold.ttc",
+    "scale": 48,
+    "candidate": "膏",
+    "score": 0.8422519564628601,
+    "qing_score": 0.7667465209960938,
+    "qing_rank": 15
+  },
+  {
+    "font": "NotoSerifCJK-Bold.ttc",
+    "scale": 64,
+    "candidate": "膏",
+    "score": 0.8255245089530945,
+    "qing_score": 0.7696906328201294,
+    "qing_rank": 8
+  },
+  {
+    "font": "NotoSerifCJK-Bold.ttc",
+    "scale": 96,
+    "candidate": "膏",
+    "score": 0.8177045583724976,
+    "qing_score": 0.7633037567138672,
+    "qing_rank": 12
+  }
+]

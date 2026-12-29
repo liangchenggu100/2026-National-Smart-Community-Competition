@@ -1,0 +1,26 @@
+{
+  "scope": "In-memory counterfactual only; 睾 removed from rankings, no model/index/template files changed. Saved development replay, not independent field accuracy.",
+  "summary": {
+    "total": 88,
+    "original_correct": 87,
+    "counterfactual_correct": 87,
+    "regressions": 0,
+    "improvements": 0,
+    "fire_count_unchanged": 88,
+    "removed_character": "睾",
+    "counterfactual_inventory_count": 3898,
+    "production_model_changed": false
+  },
+  "changed_rows": [
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_133529_ryr9ccce/images/00004_20261120_133729_805719.png",
+      "truth": "星河大厦",
+      "original_candidate": "睾河大厦",
+      "counterfactual_candidate": "璧河大厦",
+      "original_correct": false,
+      "counterfactual_correct": false,
+      "fire_count_unchanged": true,
+      "elapsed_s": 0.94416996200016
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "task": "building_fire",
+  "detections": [
+    {
+      "label": "fire_icon",
+      "confidence": 0.9416976571083069,
+      "bbox": [
+        213.29,
+        323.69,
+        235.43,
+        360.62
+      ]
+    },
+    {
+      "label": "nameplate",
+      "confidence": 0.956368625164032,
+      "bbox": [
+        165.83,
+        147.53,
+        302.09,
+        198.07
+      ],
+      "paper_fraction": 0.7179046801202232
+    }
+  ],
+  "counts": {
+    "nameplate": 1,
+    "fire_icon": 1
+  },
+  "elapsed_s": 1.260902456999247,
+  "independent_accuracy_established": false,
+  "status": "recognized",
+  "name_reading": {
+    "candidate": "宏泰大厦",
+    "score": 1.0,
+    "margin": 0.9999999998408158,
+    "crop_checks": [
+      {
+        "candidate": "宏泰大厦",
+        "score": 1.0
+      },
+      {
+        "candidate": "宏泰大厦",
+        "score": 1.0
+      }
+    ],
+    "crop_agreement": true,
+    "name": "宏泰大厦"
+  },
+  "building_name": "宏泰大厦",
+  "nameplate_bbox": [
+    165.83,
+    147.53,
+    302.09,
+    198.07
+  ],
+  "fire_count": 1,
+  "name_model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_name/20261124_232802_c13vyl2a",
+  "model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_fire/20261120_134437_enr20811",
+  "source_image": "/home/mowen/newznzc_ws/src/competition/runs/20261124_202017/raw/009_building_A_1.jpg",
+  "source_sha256": "189d82602a1c48ea507d75e78cdd42f34f6bc27350b394a68e9f805e5ece01e7"
+}

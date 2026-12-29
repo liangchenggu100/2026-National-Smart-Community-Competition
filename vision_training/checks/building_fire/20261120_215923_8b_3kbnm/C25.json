@@ -1,0 +1,33 @@
+{
+  "task": "building_fire",
+  "detections": [
+    {
+      "label": "nameplate",
+      "confidence": 0.8016781210899353,
+      "bbox": [
+        232.58,
+        225.36,
+        345.51,
+        279.6
+      ]
+    }
+  ],
+  "counts": {
+    "nameplate": 1
+  },
+  "elapsed_s": 0.29507943900000555,
+  "independent_accuracy_established": false,
+  "status": "recognized",
+  "name_reading": {
+    "name": "云锦大厦",
+    "candidate": "云锦大厦",
+    "score": 0.9986975193023682,
+    "margin": 0.997799372416921
+  },
+  "building_name": "云锦大厦",
+  "fire_count": 0,
+  "name_model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_name/20261120_135035_38ulusdd",
+  "model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_fire/20261120_134437_enr20811",
+  "source_image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00021_20261120_130636_238665.png",
+  "source_sha256": "00b94cb9fcf14d94f609eed7d53a980a90eb237d3cf2d42af268aabc85e63ef0"
+}

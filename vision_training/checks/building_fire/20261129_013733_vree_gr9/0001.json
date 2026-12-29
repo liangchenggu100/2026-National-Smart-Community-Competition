@@ -1,0 +1,215 @@
+{
+  "task": "building_fire",
+  "detections": [
+    {
+      "label": "fire_icon",
+      "confidence": 0.9639217257499695,
+      "bbox": [
+        539.26,
+        227.48,
+        561.36,
+        256.23
+      ]
+    },
+    {
+      "label": "fire_icon",
+      "confidence": 0.8944641351699829,
+      "bbox": [
+        431.65,
+        125.3,
+        454.32,
+        153.64
+      ]
+    },
+    {
+      "label": "nameplate",
+      "confidence": 0.9571951627731323,
+      "bbox": [
+        423.74005126953125,
+        64.25260162353516,
+        524.2599487304688,
+        92.24739837646484
+      ]
+    }
+  ],
+  "counts": {
+    "fire_icon": 2,
+    "nameplate": 1
+  },
+  "elapsed_s": 1.5269907709998733,
+  "independent_accuracy_established": false,
+  "status": "recognized",
+  "name_reading": {
+    "candidate": "星景大厦",
+    "score": 0.9571951627731323,
+    "margin": 0.08617529273033142,
+    "suffix_reading": "大厦",
+    "suffix_similarity": 0.9143303632736206,
+    "quad": [
+      [
+        424.25994873046875,
+        64.25260162353516
+      ],
+      [
+        524.2599487304688,
+        66.25260162353516
+      ],
+      [
+        523.7400512695312,
+        92.24739837646484
+      ],
+      [
+        423.74005126953125,
+        90.24739837646484
+      ]
+    ],
+    "characters": [
+      {
+        "candidate": "星",
+        "alternatives": [
+          {
+            "character": "星",
+            "similarity": 0.958053708076477
+          },
+          {
+            "character": "垦",
+            "similarity": 0.8802485466003418
+          },
+          {
+            "character": "呈",
+            "similarity": 0.8765003681182861
+          }
+        ]
+      },
+      {
+        "candidate": "景",
+        "alternatives": [
+          {
+            "character": "景",
+            "similarity": 0.9563366174697876
+          },
+          {
+            "character": "暴",
+            "similarity": 0.86179119348526
+          },
+          {
+            "character": "最",
+            "similarity": 0.8545402884483337
+          }
+        ]
+      },
+      {
+        "candidate": "大",
+        "alternatives": [
+          {
+            "character": "大",
+            "similarity": 0.9239851832389832
+          },
+          {
+            "character": "太",
+            "similarity": 0.8781886100769043
+          },
+          {
+            "character": "犬",
+            "similarity": 0.8631854057312012
+          }
+        ]
+      },
+      {
+        "candidate": "厦",
+        "alternatives": [
+          {
+            "character": "厦",
+            "similarity": 0.9173279404640198
+          },
+          {
+            "character": "度",
+            "similarity": 0.8629089593887329
+          },
+          {
+            "character": "厘",
+            "similarity": 0.8602432012557983
+          }
+        ]
+      }
+    ],
+    "source": "observed_suffix_shapes",
+    "variant_votes": 8,
+    "variant_total": 8,
+    "variant_reads": [
+      {
+        "candidate": "星景大厦",
+        "score": 0.9262420237064362,
+        "suffix_reading": "大厦"
+      },
+      {
+        "candidate": "星景大厦",
+        "score": 0.9163810312747955,
+        "suffix_reading": "大厦"
+      },
+      {
+        "candidate": "星景大厦",
+        "score": 0.9053717255592346,
+        "suffix_reading": "大厦"
+      },
+      {
+        "candidate": "星景大厦",
+        "score": 0.9143264293670654,
+        "suffix_reading": "大厦"
+      },
+      {
+        "candidate": "星景大厦",
+        "score": 0.9571951627731323,
+        "suffix_reading": "大厦"
+      },
+      {
+        "candidate": "星景大厦",
+        "score": 0.9178436994552612,
+        "suffix_reading": "大厦"
+      },
+      {
+        "candidate": "星景大厦",
+        "score": 0.9244339764118195,
+        "suffix_reading": "大厦"
+      },
+      {
+        "candidate": "星景大厦",
+        "score": 0.9025216698646545,
+        "suffix_reading": "大厦"
+      }
+    ],
+    "name": "星景大厦",
+    "nameplate_bbox": [
+      423.74005126953125,
+      64.25260162353516,
+      524.2599487304688,
+      92.24739837646484
+    ],
+    "format": "building_name_han_glyph_v1",
+    "first_candidate_output": true,
+    "score_is_probability": false,
+    "dictionary_name_matching": false,
+    "method": "arbitrary_two_Han_glyphs_plus_大厦",
+    "candidates": [
+      {
+        "candidate": "星景大厦",
+        "score": 0.9571951627731323,
+        "variant_votes": 8,
+        "variant_total": 8
+      }
+    ],
+    "elapsed_s": 0.2204
+  },
+  "building_name": "星景大厦",
+  "nameplate_bbox": [
+    423.74005126953125,
+    64.25260162353516,
+    524.2599487304688,
+    92.24739837646484
+  ],
+  "fire_count": 2,
+  "name_model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_name_glyph/20261129_random_prefix_v5",
+  "model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_fire/20261120_134437_enr20811",
+  "source_image": "/home/mowen/桌面/xingjing-building.png",
+  "source_sha256": "8f12b17172d746f42bb4fd7650e5c605b9efc180c172093af7a4b01e644683a5"
+}

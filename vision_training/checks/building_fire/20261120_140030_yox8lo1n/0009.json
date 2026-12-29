@@ -1,0 +1,38 @@
+{
+  "task": "building_fire",
+  "detections": [
+    {
+      "label": "fire_icon",
+      "confidence": 0.719711184501648,
+      "bbox": [
+        309.04,
+        192.11,
+        404.77,
+        395.79
+      ]
+    },
+    {
+      "label": "fire_icon",
+      "confidence": 0.4154660999774933,
+      "bbox": [
+        359.55,
+        190.76,
+        449.29,
+        349.86
+      ]
+    }
+  ],
+  "counts": {
+    "fire_icon": 2
+  },
+  "elapsed_s": 0.35271998500002155,
+  "independent_accuracy_established": false,
+  "status": "nameplate_missing",
+  "name_reading": null,
+  "building_name": null,
+  "fire_count": 2,
+  "name_model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_name/20261120_135035_38ulusdd",
+  "model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_fire/20261120_134437_enr20811",
+  "source_image": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/湿度表/20261116_131312_nr1r23xe/images/00004_20261116_131807_295348.png",
+  "source_sha256": "c1b29d8071c96686950a5dfb0b398e22f09fe72b8ea6f646f32adccb8b5e6fd4"
+}

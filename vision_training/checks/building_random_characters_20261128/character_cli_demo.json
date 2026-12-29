@@ -1,0 +1,20 @@
+{
+  "candidate": "山",
+  "alternatives": [
+    {
+      "character": "山",
+      "similarity": 0.9715856909751892
+    },
+    {
+      "character": "由",
+      "similarity": 0.8152802586555481
+    },
+    {
+      "character": "出",
+      "similarity": 0.8121569752693176
+    }
+  ],
+  "margin": 0.1563054323196411,
+  "score_is_probability": false,
+  "status": "isolated_character_candidate_only"
+}

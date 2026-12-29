@@ -1,0 +1,53 @@
+{
+  "task": "building_fire",
+  "detections": [
+    {
+      "label": "nameplate",
+      "confidence": 0.787470281124115,
+      "bbox": [
+        276.76,
+        184.25,
+        408.43,
+        251.77
+      ],
+      "paper_fraction": 0.6871325192220714
+    }
+  ],
+  "counts": {
+    "nameplate": 1
+  },
+  "elapsed_s": 0.44661972899984903,
+  "independent_accuracy_established": false,
+  "status": "name_unavailable",
+  "name_reading": {
+    "candidate": "金辉大厦",
+    "score": 0.44729751348495483,
+    "margin": 0.18262115120887756,
+    "crop_checks": [
+      {
+        "candidate": "金辉大厦",
+        "score": 0.5478382110595703
+      },
+      {
+        "candidate": "金辉大厦",
+        "score": 0.3984431326389313
+      }
+    ],
+    "crop_agreement": false,
+    "name": null
+  },
+  "building_name": null,
+  "nameplate_bbox": [
+    276.76,
+    184.25,
+    408.43,
+    251.77
+  ],
+  "fire_count": 0,
+  "name_model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_name/20261120_221319_de10t_ee",
+  "stable_fire_count": null,
+  "temporal_holding": false,
+  "temporal_name_votes": 0,
+  "temporal_window": 5,
+  "model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_fire/20261120_134437_enr20811"
+}

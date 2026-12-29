@@ -1,0 +1,15 @@
+{
+  "task": "building_fire",
+  "detections": [],
+  "counts": {},
+  "elapsed_s": 0.2956883840000728,
+  "independent_accuracy_established": false,
+  "status": "nameplate_missing",
+  "name_reading": null,
+  "building_name": null,
+  "fire_count": 0,
+  "name_model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_name/20261120_135035_38ulusdd",
+  "model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_fire/20261120_134437_enr20811",
+  "source_image": "/home/mowen/newznzc_ws/src/competition/datasets/07_车辆车牌/1号车位/20261118_190117_vrzsozfd/images/00001_20261118_190127_020496.png",
+  "source_sha256": "c1281ee8ce80530372b77f2961e9cc67e7dbd407643cbaae2d88eb22ab6079bf"
+}

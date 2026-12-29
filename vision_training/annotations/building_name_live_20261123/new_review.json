@@ -1,0 +1,37 @@
+{
+  "format": "building_name_field_review_v1",
+  "images": [
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/现场纠错/20261123_191449_5pd58yt5/images/0001_191735_941922_raw.png",
+      "sha256": "3735bc10174ca9785964aaef1156b687164a082fdcbced31287f2825a12fdc73",
+      "building_name": "盛景大厦",
+      "nameplate_bbox": [
+        157,
+        220,
+        270,
+        269
+      ],
+      "reviewed": true,
+      "use": "correction",
+      "label_basis": "user explicitly confirmed 盛景大厦; Codex also visually checked printed text",
+      "original_saved_result": "/home/mowen/newznzc_ws/vision_training/checks/building_fire/20261123_191449_5pd58yt5/0001_191735_941922.json",
+      "fire_count": 1
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/现场纠错/20261123_191449_5pd58yt5/images/0002_192112_883751_raw.png",
+      "sha256": "4bba40068633e5ab64e41295be8552267236c4b3869921b13979fa3118400ee7",
+      "building_name": "金茂大厦",
+      "nameplate_bbox": [
+        136,
+        194,
+        275,
+        260
+      ],
+      "reviewed": true,
+      "use": "correction",
+      "label_basis": "Codex visual inspection of four clearly printed characters; not user-confirmed truth",
+      "original_saved_result": "/home/mowen/newznzc_ws/vision_training/checks/building_fire/20261123_191449_5pd58yt5/0002_192112_883751.json",
+      "fire_count": 1
+    }
+  ]
+}

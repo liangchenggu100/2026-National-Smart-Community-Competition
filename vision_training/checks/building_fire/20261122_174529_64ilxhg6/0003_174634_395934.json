@@ -1,0 +1,74 @@
+{
+  "task": "building_fire",
+  "detections": [
+    {
+      "label": "fire_icon",
+      "confidence": 0.9734728336334229,
+      "bbox": [
+        377.91,
+        287.75,
+        407.33,
+        320.24
+      ]
+    },
+    {
+      "label": "fire_icon",
+      "confidence": 0.8764204978942871,
+      "bbox": [
+        324.32,
+        351.81,
+        349.05,
+        385.92
+      ]
+    },
+    {
+      "label": "nameplate",
+      "confidence": 0.9252126812934875,
+      "bbox": [
+        295.85,
+        202.0,
+        421.38,
+        253.36
+      ],
+      "paper_fraction": 0.7995642701525054
+    }
+  ],
+  "counts": {
+    "fire_icon": 2,
+    "nameplate": 1
+  },
+  "elapsed_s": 0.29664961399976164,
+  "independent_accuracy_established": false,
+  "status": "name_unavailable",
+  "name_reading": {
+    "candidate": "云锦大厦",
+    "score": 0.9953287839889526,
+    "margin": 0.9916660322342068,
+    "crop_checks": [
+      {
+        "candidate": "云锦大厦",
+        "score": 0.976432204246521
+      },
+      {
+        "candidate": "宏泰大厦",
+        "score": 0.6098951101303101
+      }
+    ],
+    "crop_agreement": false,
+    "name": null
+  },
+  "building_name": null,
+  "nameplate_bbox": [
+    295.85,
+    202.0,
+    421.38,
+    253.36
+  ],
+  "fire_count": 2,
+  "name_model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_name/20261120_221319_de10t_ee",
+  "stable_fire_count": null,
+  "temporal_holding": false,
+  "temporal_name_votes": 0,
+  "temporal_window": 5,
+  "model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_fire/20261120_134437_enr20811"
+}

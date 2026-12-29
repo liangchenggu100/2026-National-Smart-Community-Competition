@@ -1,0 +1,202 @@
+[
+  {
+    "tilt_delta_per_100px": -2.0,
+    "y_shift": -3.0,
+    "candidate": "音",
+    "score": 0.8259473443031311,
+    "qing_rank": 12,
+    "qing_score": 0.7988272309303284
+  },
+  {
+    "tilt_delta_per_100px": -2.0,
+    "y_shift": -1.5,
+    "candidate": "育",
+    "score": 0.8292920589447021,
+    "qing_rank": 4,
+    "qing_score": 0.8086451888084412
+  },
+  {
+    "tilt_delta_per_100px": -2.0,
+    "y_shift": 0.0,
+    "candidate": "宵",
+    "score": 0.8357295989990234,
+    "qing_rank": 3,
+    "qing_score": 0.8153390884399414
+  },
+  {
+    "tilt_delta_per_100px": -2.0,
+    "y_shift": 1.5,
+    "candidate": "胃",
+    "score": 0.8110337853431702,
+    "qing_rank": 8,
+    "qing_score": 0.7864500880241394
+  },
+  {
+    "tilt_delta_per_100px": -2.0,
+    "y_shift": 3.0,
+    "candidate": "宣",
+    "score": 0.8086419105529785,
+    "qing_rank": 147,
+    "qing_score": 0.7052010893821716
+  },
+  {
+    "tilt_delta_per_100px": -1.0,
+    "y_shift": -3.0,
+    "candidate": "音",
+    "score": 0.8390253186225891,
+    "qing_rank": 10,
+    "qing_score": 0.8111802935600281
+  },
+  {
+    "tilt_delta_per_100px": -1.0,
+    "y_shift": -1.5,
+    "candidate": "育",
+    "score": 0.8304505348205566,
+    "qing_rank": 4,
+    "qing_score": 0.8083233833312988
+  },
+  {
+    "tilt_delta_per_100px": -1.0,
+    "y_shift": 0.0,
+    "candidate": "宵",
+    "score": 0.8397050499916077,
+    "qing_rank": 5,
+    "qing_score": 0.8167434334754944
+  },
+  {
+    "tilt_delta_per_100px": -1.0,
+    "y_shift": 1.5,
+    "candidate": "宵",
+    "score": 0.8249379992485046,
+    "qing_rank": 5,
+    "qing_score": 0.7938949465751648
+  },
+  {
+    "tilt_delta_per_100px": -1.0,
+    "y_shift": 3.0,
+    "candidate": "宣",
+    "score": 0.7970353960990906,
+    "qing_rank": 85,
+    "qing_score": 0.7221593856811523
+  },
+  {
+    "tilt_delta_per_100px": 0.0,
+    "y_shift": -3.0,
+    "candidate": "音",
+    "score": 0.8254194855690002,
+    "qing_rank": 26,
+    "qing_score": 0.7862918376922607
+  },
+  {
+    "tilt_delta_per_100px": 0.0,
+    "y_shift": -1.5,
+    "candidate": "育",
+    "score": 0.8422893285751343,
+    "qing_rank": 5,
+    "qing_score": 0.8213422298431396
+  },
+  {
+    "tilt_delta_per_100px": 0.0,
+    "y_shift": 0.0,
+    "candidate": "育",
+    "score": 0.8386930823326111,
+    "qing_rank": 5,
+    "qing_score": 0.8145369291305542
+  },
+  {
+    "tilt_delta_per_100px": 0.0,
+    "y_shift": 1.5,
+    "candidate": "宵",
+    "score": 0.8291524052619934,
+    "qing_rank": 5,
+    "qing_score": 0.8066411018371582
+  },
+  {
+    "tilt_delta_per_100px": 0.0,
+    "y_shift": 3.0,
+    "candidate": "耳",
+    "score": 0.7726776003837585,
+    "qing_rank": 87,
+    "qing_score": 0.7233994007110596
+  },
+  {
+    "tilt_delta_per_100px": 1.0,
+    "y_shift": -3.0,
+    "candidate": "音",
+    "score": 0.8159258961677551,
+    "qing_rank": 43,
+    "qing_score": 0.7761906385421753
+  },
+  {
+    "tilt_delta_per_100px": 1.0,
+    "y_shift": -1.5,
+    "candidate": "育",
+    "score": 0.8447825312614441,
+    "qing_rank": 6,
+    "qing_score": 0.8290374875068665
+  },
+  {
+    "tilt_delta_per_100px": 1.0,
+    "y_shift": 0.0,
+    "candidate": "育",
+    "score": 0.8356596231460571,
+    "qing_rank": 6,
+    "qing_score": 0.8108537197113037
+  },
+  {
+    "tilt_delta_per_100px": 1.0,
+    "y_shift": 1.5,
+    "candidate": "宵",
+    "score": 0.8344663381576538,
+    "qing_rank": 2,
+    "qing_score": 0.8109709620475769
+  },
+  {
+    "tilt_delta_per_100px": 1.0,
+    "y_shift": 3.0,
+    "candidate": "胃",
+    "score": 0.8217263221740723,
+    "qing_rank": 14,
+    "qing_score": 0.7826545238494873
+  },
+  {
+    "tilt_delta_per_100px": 2.0,
+    "y_shift": -3.0,
+    "candidate": "官",
+    "score": 0.8263529539108276,
+    "qing_rank": 33,
+    "qing_score": 0.7846741676330566
+  },
+  {
+    "tilt_delta_per_100px": 2.0,
+    "y_shift": -1.5,
+    "candidate": "音",
+    "score": 0.8179415464401245,
+    "qing_rank": 10,
+    "qing_score": 0.7947357296943665
+  },
+  {
+    "tilt_delta_per_100px": 2.0,
+    "y_shift": 0.0,
+    "candidate": "育",
+    "score": 0.8337626457214355,
+    "qing_rank": 5,
+    "qing_score": 0.8120648860931396
+  },
+  {
+    "tilt_delta_per_100px": 2.0,
+    "y_shift": 1.5,
+    "candidate": "宵",
+    "score": 0.8257152438163757,
+    "qing_rank": 3,
+    "qing_score": 0.8000350594520569
+  },
+  {
+    "tilt_delta_per_100px": 2.0,
+    "y_shift": 3.0,
+    "candidate": "宵",
+    "score": 0.8125762343406677,
+    "qing_rank": 10,
+    "qing_score": 0.7816392183303833
+  }
+]

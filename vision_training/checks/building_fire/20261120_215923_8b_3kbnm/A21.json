@@ -1,0 +1,54 @@
+{
+  "task": "building_fire",
+  "detections": [
+    {
+      "label": "fire_icon",
+      "confidence": 0.9393101334571838,
+      "bbox": [
+        387.42,
+        395.63,
+        409.54,
+        424.44
+      ]
+    },
+    {
+      "label": "nameplate",
+      "confidence": 0.893902599811554,
+      "bbox": [
+        306.8,
+        205.95,
+        421.75,
+        250.5
+      ]
+    },
+    {
+      "label": "fire_icon",
+      "confidence": 0.8149858117103577,
+      "bbox": [
+        334.97,
+        398.81,
+        360.36,
+        427.62
+      ]
+    }
+  ],
+  "counts": {
+    "fire_icon": 2,
+    "nameplate": 1
+  },
+  "elapsed_s": 0.3711294810000254,
+  "independent_accuracy_established": false,
+  "status": "recognized",
+  "name_reading": {
+    "name": "天悦大厦",
+    "candidate": "天悦大厦",
+    "score": 0.9999973773956299,
+    "margin": 0.9999952564912746
+  },
+  "building_name": "天悦大厦",
+  "fire_count": 2,
+  "name_model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_name/20261120_135035_38ulusdd",
+  "model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_fire/20261120_134437_enr20811",
+  "source_image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_133529_ryr9ccce/images/00009_20261120_133814_869024.png",
+  "source_sha256": "3eda0a6621c60f7d660b3991df63123fd13e6f6c90d2a8a7543e7cdc0ec8da67"
+}

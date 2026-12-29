@@ -1,0 +1,44 @@
+{
+  "task": "building_fire",
+  "detections": [
+    {
+      "label": "fire_icon",
+      "confidence": 0.9673762917518616,
+      "bbox": [
+        443.92,
+        227.6,
+        471.52,
+        262.08
+      ]
+    },
+    {
+      "label": "nameplate",
+      "confidence": 0.8566859364509583,
+      "bbox": [
+        306.17,
+        102.78,
+        452.84,
+        173.46
+      ]
+    }
+  ],
+  "counts": {
+    "fire_icon": 1,
+    "nameplate": 1
+  },
+  "elapsed_s": 0.3038067060000458,
+  "independent_accuracy_established": false,
+  "status": "recognized",
+  "name_reading": {
+    "name": "鸿瑞大厦",
+    "candidate": "鸿瑞大厦",
+    "score": 0.9999979734420776,
+    "margin": 0.9999964826523637
+  },
+  "building_name": "鸿瑞大厦",
+  "fire_count": 1,
+  "name_model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_name/20261120_135035_38ulusdd",
+  "model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_fire/20261120_134437_enr20811",
+  "source_image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/B楼/20261120_124222_48_3vz_m/images/00016_20261120_124904_534009.png",
+  "source_sha256": "14a9f9edc651406c470e41062ce15c8e14169fc435524a9687462e01aace9d3b"
+}

@@ -1,0 +1,151 @@
+{
+  "scope": "two user supplied field images; no training; production and OCR using same automatic box",
+  "default_index_unchanged": true,
+  "rows": [
+    {
+      "image": "src/competition/runs/20261127_182500/raw/006_building_A_0.jpg",
+      "production": {
+        "task": "building_fire",
+        "detections": [
+          {
+            "label": "fire_icon",
+            "confidence": 0.9135140180587769,
+            "bbox": [
+              395.21,
+              127.18,
+              421.71,
+              159.97
+            ]
+          },
+          {
+            "label": "fire_icon",
+            "confidence": 0.9084331393241882,
+            "bbox": [
+              267.08,
+              172.19,
+              289.71,
+              204.45
+            ]
+          },
+          {
+            "label": "nameplate",
+            "confidence": 0.485023558139801,
+            "bbox": [
+              278.18,
+              33.9,
+              408.58,
+              84.78
+            ],
+            "paper_fraction": 0.8042232277526395
+          }
+        ],
+        "counts": {
+          "fire_icon": 2,
+          "nameplate": 1
+        },
+        "elapsed_s": 0.908054120000088,
+        "independent_accuracy_established": false,
+        "status": "name_unavailable",
+        "name_reading": {
+          "candidate": "星河大厦",
+          "score": 0.9999927282333374,
+          "margin": 0.9999858949090594,
+          "crop_checks": [
+            {
+              "candidate": "星河大厦",
+              "score": 0.995267391204834
+            },
+            {
+              "candidate": "启明大厦",
+              "score": 0.9278115630149841
+            }
+          ],
+          "crop_agreement": false,
+          "name": null
+        },
+        "building_name": null,
+        "nameplate_bbox": [
+          278.18,
+          33.9,
+          408.58,
+          84.78
+        ],
+        "fire_count": 2,
+        "name_model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_name/20261124_232802_c13vyl2a"
+      },
+      "unrestricted_ocr_on_automatic_box": {
+        "candidate": null,
+        "name": null,
+        "score": 0.0,
+        "margin": 0.0,
+        "ocr_votes": 0,
+        "margin_kind": "ocr_variant_vote_margin",
+        "variants": [
+          {
+            "text": "",
+            "candidate": null,
+            "score": 0.0,
+            "psm": 7
+          },
+          {
+            "text": "ES",
+            "candidate": null,
+            "score": 0.24,
+            "psm": 13
+          },
+          {
+            "text": "ES",
+            "candidate": null,
+            "score": 0.24,
+            "psm": 8
+          }
+        ],
+        "method": "pretrained_chi_sim_unrestricted_prefix",
+        "format": "two_Han_characters_plus_observed_大厦",
+        "dictionary_name_matching": false,
+        "elapsed_s": 0.4509,
+        "pretrained_general_ocr": true
+      }
+    },
+    {
+      "image": "src/competition/runs/20261127_182500/raw/008_building_C_0.jpg",
+      "production": {
+        "task": "building_fire",
+        "detections": [
+          {
+            "label": "fire_icon",
+            "confidence": 0.8682618141174316,
+            "bbox": [
+              539.03,
+              230.27,
+              561.57,
+              257.06
+            ]
+          },
+          {
+            "label": "fire_icon",
+            "confidence": 0.8618192672729492,
+            "bbox": [
+              431.96,
+              127.12,
+              455.8,
+              157.26
+            ]
+          }
+        ],
+        "counts": {
+          "fire_icon": 2
+        },
+        "elapsed_s": 3.47529901300004,
+        "independent_accuracy_established": false,
+        "status": "name_unavailable",
+        "name_reading": null,
+        "building_name": null,
+        "nameplate_bbox": null,
+        "fire_count": 2,
+        "name_model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_name/20261124_232802_c13vyl2a"
+      },
+      "unrestricted_ocr_on_automatic_box": null
+    }
+  ]
+}

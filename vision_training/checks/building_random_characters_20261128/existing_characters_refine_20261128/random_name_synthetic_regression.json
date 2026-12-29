@@ -1,0 +1,201 @@
+{
+  "scope": "Synthetic random combinations, same font families; not field accuracy",
+  "total": 32,
+  "old_correct": 32,
+  "new_correct": 32,
+  "regressions": 0,
+  "rows": [
+    {
+      "truth": "溶厂大厦",
+      "font": "NotoSansCJK-Light.ttc",
+      "old": "溶厂大厦",
+      "new": "溶厂大厦"
+    },
+    {
+      "truth": "蘑弊大厦",
+      "font": "NotoSansCJK-Light.ttc",
+      "old": "蘑弊大厦",
+      "new": "蘑弊大厦"
+    },
+    {
+      "truth": "睫聘大厦",
+      "font": "NotoSansCJK-Light.ttc",
+      "old": "睫聘大厦",
+      "new": "睫聘大厦"
+    },
+    {
+      "truth": "属陌大厦",
+      "font": "NotoSansCJK-Light.ttc",
+      "old": "属陌大厦",
+      "new": "属陌大厦"
+    },
+    {
+      "truth": "陡螃大厦",
+      "font": "NotoSansCJK-Light.ttc",
+      "old": "陡螃大厦",
+      "new": "陡螃大厦"
+    },
+    {
+      "truth": "畸赫大厦",
+      "font": "NotoSansCJK-Light.ttc",
+      "old": "畸赫大厦",
+      "new": "畸赫大厦"
+    },
+    {
+      "truth": "乾雷大厦",
+      "font": "NotoSansCJK-Light.ttc",
+      "old": "乾雷大厦",
+      "new": "乾雷大厦"
+    },
+    {
+      "truth": "噜堰大厦",
+      "font": "NotoSansCJK-Light.ttc",
+      "old": "噜堰大厦",
+      "new": "噜堰大厦"
+    },
+    {
+      "truth": "墨被大厦",
+      "font": "NotoSansCJK-Light.ttc",
+      "old": "墨被大厦",
+      "new": "墨被大厦"
+    },
+    {
+      "truth": "斐扣大厦",
+      "font": "NotoSansCJK-Light.ttc",
+      "old": "斐扣大厦",
+      "new": "斐扣大厦"
+    },
+    {
+      "truth": "妞逾大厦",
+      "font": "NotoSansCJK-Light.ttc",
+      "old": "妞逾大厦",
+      "new": "妞逾大厦"
+    },
+    {
+      "truth": "刺翁大厦",
+      "font": "NotoSansCJK-Light.ttc",
+      "old": "刺翁大厦",
+      "new": "刺翁大厦"
+    },
+    {
+      "truth": "谦芥大厦",
+      "font": "NotoSansCJK-Light.ttc",
+      "old": "谦芥大厦",
+      "new": "谦芥大厦"
+    },
+    {
+      "truth": "公虚大厦",
+      "font": "NotoSansCJK-Light.ttc",
+      "old": "公虚大厦",
+      "new": "公虚大厦"
+    },
+    {
+      "truth": "障煽大厦",
+      "font": "NotoSansCJK-Light.ttc",
+      "old": "障煽大厦",
+      "new": "障煽大厦"
+    },
+    {
+      "truth": "晾查大厦",
+      "font": "NotoSansCJK-Light.ttc",
+      "old": "晾查大厦",
+      "new": "晾查大厦"
+    },
+    {
+      "truth": "喜湘大厦",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "old": "喜湘大厦",
+      "new": "喜湘大厦"
+    },
+    {
+      "truth": "辫苑大厦",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "old": "辫苑大厦",
+      "new": "辫苑大厦"
+    },
+    {
+      "truth": "裳伙大厦",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "old": "裳伙大厦",
+      "new": "裳伙大厦"
+    },
+    {
+      "truth": "膨潍大厦",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "old": "膨潍大厦",
+      "new": "膨潍大厦"
+    },
+    {
+      "truth": "鸭芮大厦",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "old": "鸭芮大厦",
+      "new": "鸭芮大厦"
+    },
+    {
+      "truth": "番淼大厦",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "old": "番淼大厦",
+      "new": "番淼大厦"
+    },
+    {
+      "truth": "桢质大厦",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "old": "桢质大厦",
+      "new": "桢质大厦"
+    },
+    {
+      "truth": "窒纠大厦",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "old": "窒纠大厦",
+      "new": "窒纠大厦"
+    },
+    {
+      "truth": "肌瞧大厦",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "old": "肌瞧大厦",
+      "new": "肌瞧大厦"
+    },
+    {
+      "truth": "枯睹大厦",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "old": "枯睹大厦",
+      "new": "枯睹大厦"
+    },
+    {
+      "truth": "涓芋大厦",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "old": "涓芋大厦",
+      "new": "涓芋大厦"
+    },
+    {
+      "truth": "霞您大厦",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "old": "霞您大厦",
+      "new": "霞您大厦"
+    },
+    {
+      "truth": "膀斌大厦",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "old": "膀斌大厦",
+      "new": "膀斌大厦"
+    },
+    {
+      "truth": "捉心大厦",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "old": "捉心大厦",
+      "new": "捉心大厦"
+    },
+    {
+      "truth": "阜疏大厦",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "old": "阜疏大厦",
+      "new": "阜疏大厦"
+    },
+    {
+      "truth": "政晃大厦",
+      "font": "NotoSerifCJK-Medium.ttc",
+      "old": "政晃大厦",
+      "new": "政晃大厦"
+    }
+  ]
+}

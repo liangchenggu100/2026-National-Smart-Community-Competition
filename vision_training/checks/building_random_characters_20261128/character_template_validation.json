@@ -1,0 +1,643 @@
+{
+  "scope": "isolated common Han candidate; no field names or primary-school-list certification",
+  "model": "vision_training/models/building_characters/20261128_common_han_sc_v2",
+  "character_count": 3899,
+  "template_count": 15596,
+  "font_collection_index": 2,
+  "font_language": "Simplified Chinese (SC)",
+  "font_holdout": {
+    "scope": "held-out font faces with slight geometric/noise changes; not independent font families or field accuracy",
+    "correct": 511,
+    "total": 512,
+    "templates_sha256": "dad1a0c9b1754b5d2c88f46d6f450a4862004731a18ae872a30de24335716134"
+  },
+  "font_holdout_errors": [
+    {
+      "font": "NotoSerifCJK-Medium.ttc",
+      "truth": "呢",
+      "candidate": "昵",
+      "similarity": 0.9453786015510559,
+      "margin": 0.003964364528656006,
+      "correct": false
+    }
+  ],
+  "reload_predictions_match": 32,
+  "reload_similarity_max_abs_difference": 0.0,
+  "basic_character_probe": {
+    "correct": 26,
+    "total": 26,
+    "rows": [
+      {
+        "truth": "一",
+        "candidate": "一",
+        "alternatives": [
+          {
+            "character": "一",
+            "similarity": 0.9854601621627808
+          },
+          {
+            "character": "十",
+            "similarity": 0.5756052136421204
+          },
+          {
+            "character": "千",
+            "similarity": 0.5748848915100098
+          }
+        ],
+        "margin": 0.4098549485206604,
+        "score_is_probability": false,
+        "status": "isolated_character_candidate_only",
+        "correct": true
+      },
+      {
+        "truth": "二",
+        "candidate": "二",
+        "alternatives": [
+          {
+            "character": "二",
+            "similarity": 0.9732100367546082
+          },
+          {
+            "character": "工",
+            "similarity": 0.8218644261360168
+          },
+          {
+            "character": "三",
+            "similarity": 0.7398539781570435
+          }
+        ],
+        "margin": 0.1513456106185913,
+        "score_is_probability": false,
+        "status": "isolated_character_candidate_only",
+        "correct": true
+      },
+      {
+        "truth": "三",
+        "candidate": "三",
+        "alternatives": [
+          {
+            "character": "三",
+            "similarity": 0.9720631837844849
+          },
+          {
+            "character": "王",
+            "similarity": 0.8484607338905334
+          },
+          {
+            "character": "辜",
+            "similarity": 0.7863091826438904
+          }
+        ],
+        "margin": 0.12360244989395142,
+        "score_is_probability": false,
+        "status": "isolated_character_candidate_only",
+        "correct": true
+      },
+      {
+        "truth": "十",
+        "candidate": "十",
+        "alternatives": [
+          {
+            "character": "十",
+            "similarity": 0.9413080215454102
+          },
+          {
+            "character": "干",
+            "similarity": 0.8009709119796753
+          },
+          {
+            "character": "千",
+            "similarity": 0.7968201041221619
+          }
+        ],
+        "margin": 0.14033710956573486,
+        "score_is_probability": false,
+        "status": "isolated_character_candidate_only",
+        "correct": true
+      },
+      {
+        "truth": "上",
+        "candidate": "上",
+        "alternatives": [
+          {
+            "character": "上",
+            "similarity": 0.9792510867118835
+          },
+          {
+            "character": "土",
+            "similarity": 0.8790432214736938
+          },
+          {
+            "character": "士",
+            "similarity": 0.8562544584274292
+          }
+        ],
+        "margin": 0.1002078652381897,
+        "score_is_probability": false,
+        "status": "isolated_character_candidate_only",
+        "correct": true
+      },
+      {
+        "truth": "下",
+        "candidate": "下",
+        "alternatives": [
+          {
+            "character": "下",
+            "similarity": 0.9348270297050476
+          },
+          {
+            "character": "不",
+            "similarity": 0.7188730835914612
+          },
+          {
+            "character": "干",
+            "similarity": 0.6871454119682312
+          }
+        ],
+        "margin": 0.21595394611358643,
+        "score_is_probability": false,
+        "status": "isolated_character_candidate_only",
+        "correct": true
+      },
+      {
+        "truth": "大",
+        "candidate": "大",
+        "alternatives": [
+          {
+            "character": "大",
+            "similarity": 0.9397709369659424
+          },
+          {
+            "character": "犬",
+            "similarity": 0.8955153822898865
+          },
+          {
+            "character": "太",
+            "similarity": 0.8740018606185913
+          }
+        ],
+        "margin": 0.04425555467605591,
+        "score_is_probability": false,
+        "status": "isolated_character_candidate_only",
+        "correct": true
+      },
+      {
+        "truth": "小",
+        "candidate": "小",
+        "alternatives": [
+          {
+            "character": "小",
+            "similarity": 0.9650728702545166
+          },
+          {
+            "character": "山",
+            "similarity": 0.6633681654930115
+          },
+          {
+            "character": "郴",
+            "similarity": 0.6600795388221741
+          }
+        ],
+        "margin": 0.3017047047615051,
+        "score_is_probability": false,
+        "status": "isolated_character_candidate_only",
+        "correct": true
+      },
+      {
+        "truth": "山",
+        "candidate": "山",
+        "alternatives": [
+          {
+            "character": "山",
+            "similarity": 0.9715856909751892
+          },
+          {
+            "character": "由",
+            "similarity": 0.8152802586555481
+          },
+          {
+            "character": "出",
+            "similarity": 0.8121569752693176
+          }
+        ],
+        "margin": 0.1563054323196411,
+        "score_is_probability": false,
+        "status": "isolated_character_candidate_only",
+        "correct": true
+      },
+      {
+        "truth": "水",
+        "candidate": "水",
+        "alternatives": [
+          {
+            "character": "水",
+            "similarity": 0.9635758996009827
+          },
+          {
+            "character": "木",
+            "similarity": 0.8162896037101746
+          },
+          {
+            "character": "术",
+            "similarity": 0.7875869870185852
+          }
+        ],
+        "margin": 0.1472862958908081,
+        "score_is_probability": false,
+        "status": "isolated_character_candidate_only",
+        "correct": true
+      },
+      {
+        "truth": "火",
+        "candidate": "火",
+        "alternatives": [
+          {
+            "character": "火",
+            "similarity": 0.9521155953407288
+          },
+          {
+            "character": "欠",
+            "similarity": 0.7788490056991577
+          },
+          {
+            "character": "灭",
+            "similarity": 0.7718245983123779
+          }
+        ],
+        "margin": 0.17326658964157104,
+        "score_is_probability": false,
+        "status": "isolated_character_candidate_only",
+        "correct": true
+      },
+      {
+        "truth": "木",
+        "candidate": "木",
+        "alternatives": [
+          {
+            "character": "木",
+            "similarity": 0.9738852381706238
+          },
+          {
+            "character": "术",
+            "similarity": 0.9211282134056091
+          },
+          {
+            "character": "本",
+            "similarity": 0.8250212669372559
+          }
+        ],
+        "margin": 0.05275702476501465,
+        "score_is_probability": false,
+        "status": "isolated_character_candidate_only",
+        "correct": true
+      },
+      {
+        "truth": "日",
+        "candidate": "日",
+        "alternatives": [
+          {
+            "character": "日",
+            "similarity": 0.9719774127006531
+          },
+          {
+            "character": "曰",
+            "similarity": 0.8791616559028625
+          },
+          {
+            "character": "目",
+            "similarity": 0.8759663105010986
+          }
+        ],
+        "margin": 0.09281575679779053,
+        "score_is_probability": false,
+        "status": "isolated_character_candidate_only",
+        "correct": true
+      },
+      {
+        "truth": "月",
+        "candidate": "月",
+        "alternatives": [
+          {
+            "character": "月",
+            "similarity": 0.9578306078910828
+          },
+          {
+            "character": "用",
+            "similarity": 0.760908842086792
+          },
+          {
+            "character": "眉",
+            "similarity": 0.7519118189811707
+          }
+        ],
+        "margin": 0.19692176580429077,
+        "score_is_probability": false,
+        "status": "isolated_character_candidate_only",
+        "correct": true
+      },
+      {
+        "truth": "天",
+        "candidate": "天",
+        "alternatives": [
+          {
+            "character": "天",
+            "similarity": 0.9619595408439636
+          },
+          {
+            "character": "夭",
+            "similarity": 0.8676952123641968
+          },
+          {
+            "character": "大",
+            "similarity": 0.8162532448768616
+          }
+        ],
+        "margin": 0.09426432847976685,
+        "score_is_probability": false,
+        "status": "isolated_character_candidate_only",
+        "correct": true
+      },
+      {
+        "truth": "地",
+        "candidate": "地",
+        "alternatives": [
+          {
+            "character": "地",
+            "similarity": 0.9497803449630737
+          },
+          {
+            "character": "她",
+            "similarity": 0.8158916234970093
+          },
+          {
+            "character": "弛",
+            "similarity": 0.804228663444519
+          }
+        ],
+        "margin": 0.13388872146606445,
+        "score_is_probability": false,
+        "status": "isolated_character_candidate_only",
+        "correct": true
+      },
+      {
+        "truth": "人",
+        "candidate": "人",
+        "alternatives": [
+          {
+            "character": "人",
+            "similarity": 0.9676252603530884
+          },
+          {
+            "character": "入",
+            "similarity": 0.8318114876747131
+          },
+          {
+            "character": "大",
+            "similarity": 0.7379575967788696
+          }
+        ],
+        "margin": 0.13581377267837524,
+        "score_is_probability": false,
+        "status": "isolated_character_candidate_only",
+        "correct": true
+      },
+      {
+        "truth": "和",
+        "candidate": "和",
+        "alternatives": [
+          {
+            "character": "和",
+            "similarity": 0.9666375517845154
+          },
+          {
+            "character": "利",
+            "similarity": 0.8316303491592407
+          },
+          {
+            "character": "相",
+            "similarity": 0.7848264575004578
+          }
+        ],
+        "margin": 0.13500720262527466,
+        "score_is_probability": false,
+        "status": "isolated_character_candidate_only",
+        "correct": true
+      },
+      {
+        "truth": "平",
+        "candidate": "平",
+        "alternatives": [
+          {
+            "character": "平",
+            "similarity": 0.9618231058120728
+          },
+          {
+            "character": "乎",
+            "similarity": 0.8085775375366211
+          },
+          {
+            "character": "干",
+            "similarity": 0.7611799240112305
+          }
+        ],
+        "margin": 0.15324556827545166,
+        "score_is_probability": false,
+        "status": "isolated_character_candidate_only",
+        "correct": true
+      },
+      {
+        "truth": "学",
+        "candidate": "学",
+        "alternatives": [
+          {
+            "character": "学",
+            "similarity": 0.9564420580863953
+          },
+          {
+            "character": "字",
+            "similarity": 0.8250026106834412
+          },
+          {
+            "character": "掌",
+            "similarity": 0.7774460315704346
+          }
+        ],
+        "margin": 0.1314394474029541,
+        "score_is_probability": false,
+        "status": "isolated_character_candidate_only",
+        "correct": true
+      },
+      {
+        "truth": "明",
+        "candidate": "明",
+        "alternatives": [
+          {
+            "character": "明",
+            "similarity": 0.9644201993942261
+          },
+          {
+            "character": "阴",
+            "similarity": 0.854521632194519
+          },
+          {
+            "character": "瞩",
+            "similarity": 0.7878714799880981
+          }
+        ],
+        "margin": 0.10989856719970703,
+        "score_is_probability": false,
+        "status": "isolated_character_candidate_only",
+        "correct": true
+      },
+      {
+        "truth": "春",
+        "candidate": "春",
+        "alternatives": [
+          {
+            "character": "春",
+            "similarity": 0.9746461510658264
+          },
+          {
+            "character": "吞",
+            "similarity": 0.8554390072822571
+          },
+          {
+            "character": "善",
+            "similarity": 0.8323172330856323
+          }
+        ],
+        "margin": 0.11920714378356934,
+        "score_is_probability": false,
+        "status": "isolated_character_candidate_only",
+        "correct": true
+      },
+      {
+        "truth": "光",
+        "candidate": "光",
+        "alternatives": [
+          {
+            "character": "光",
+            "similarity": 0.9581384062767029
+          },
+          {
+            "character": "先",
+            "similarity": 0.774202287197113
+          },
+          {
+            "character": "米",
+            "similarity": 0.7469707727432251
+          }
+        ],
+        "margin": 0.18393611907958984,
+        "score_is_probability": false,
+        "status": "isolated_character_candidate_only",
+        "correct": true
+      },
+      {
+        "truth": "雨",
+        "candidate": "雨",
+        "alternatives": [
+          {
+            "character": "雨",
+            "similarity": 0.9599428176879883
+          },
+          {
+            "character": "丽",
+            "similarity": 0.7950387597084045
+          },
+          {
+            "character": "而",
+            "similarity": 0.7889963388442993
+          }
+        ],
+        "margin": 0.16490405797958374,
+        "score_is_probability": false,
+        "status": "isolated_character_candidate_only",
+        "correct": true
+      },
+      {
+        "truth": "风",
+        "candidate": "风",
+        "alternatives": [
+          {
+            "character": "风",
+            "similarity": 0.9607837796211243
+          },
+          {
+            "character": "凤",
+            "similarity": 0.8723271489143372
+          },
+          {
+            "character": "冈",
+            "similarity": 0.8438640832901001
+          }
+        ],
+        "margin": 0.08845663070678711,
+        "score_is_probability": false,
+        "status": "isolated_character_candidate_only",
+        "correct": true
+      },
+      {
+        "truth": "厦",
+        "candidate": "厦",
+        "alternatives": [
+          {
+            "character": "厦",
+            "similarity": 0.9772073030471802
+          },
+          {
+            "character": "度",
+            "similarity": 0.8464111089706421
+          },
+          {
+            "character": "厘",
+            "similarity": 0.8166114687919617
+          }
+        ],
+        "margin": 0.13079619407653809,
+        "score_is_probability": false,
+        "status": "isolated_character_candidate_only",
+        "correct": true
+      }
+    ]
+  },
+  "uniform_blank_images_rejected": 3,
+  "font_feature_collision_audit": [
+    {
+      "font": "NotoSansCJK-Regular.ttc",
+      "same_feature_character_groups": []
+    },
+    {
+      "font": "NotoSansCJK-Bold.ttc",
+      "same_feature_character_groups": []
+    },
+    {
+      "font": "NotoSerifCJK-Regular.ttc",
+      "same_feature_character_groups": []
+    },
+    {
+      "font": "NotoSerifCJK-Bold.ttc",
+      "same_feature_character_groups": []
+    }
+  ],
+  "protected_hashes_unchanged": {
+    "people_training/latest_people.json": true,
+    "vision_training/latest_bike_state.json": true,
+    "vision_training/latest_bike_presence.json": true,
+    "people_training/models/people/20261122_165207_16qjv8yw/model.torchscript.pt": true,
+    "vision_training/latest_building_fire_reader.json": true
+  },
+  "ocr_tests_passed": 8,
+  "combined_vision_tests": {
+    "passed": 33,
+    "total": 34,
+    "existing_failure": "camera_saves_confirming_frame_when_current_frame_disagrees"
+  },
+  "navigation_test": {
+    "exit_code": 1,
+    "limitation": "referee HTTPServer blocked by sandbox socket permission"
+  },
+  "production_deployed": false,
+  "new_field_runs": 0,
+  "single_character_cli_verified": "山"
+}

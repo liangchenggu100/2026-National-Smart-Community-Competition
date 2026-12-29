@@ -1,0 +1,44 @@
+{
+  "task": "building_fire",
+  "detections": [
+    {
+      "label": "fire_icon",
+      "confidence": 0.9702132344245911,
+      "bbox": [
+        294.77,
+        265.38,
+        314.59,
+        293.04
+      ]
+    },
+    {
+      "label": "nameplate",
+      "confidence": 0.8947120904922485,
+      "bbox": [
+        263.06,
+        212.46,
+        353.84,
+        260.76
+      ]
+    }
+  ],
+  "counts": {
+    "fire_icon": 1,
+    "nameplate": 1
+  },
+  "elapsed_s": 0.3085033669999575,
+  "independent_accuracy_established": false,
+  "status": "recognized",
+  "name_reading": {
+    "name": "金辉大厦",
+    "candidate": "金辉大厦",
+    "score": 0.999993085861206,
+    "margin": 0.9999903250134139
+  },
+  "building_name": "金辉大厦",
+  "fire_count": 1,
+  "name_model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_name/20261120_135035_38ulusdd",
+  "model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_fire/20261120_134437_enr20811",
+  "source_image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00010_20261120_130441_155417.png",
+  "source_sha256": "bdf81d2b8448e2bb3aca53dc6c71a1d4860fa21e99e219379098027382e501ab"
+}

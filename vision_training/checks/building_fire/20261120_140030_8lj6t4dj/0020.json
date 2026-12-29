@@ -1,0 +1,44 @@
+{
+  "task": "building_fire",
+  "detections": [
+    {
+      "label": "fire_icon",
+      "confidence": 0.8956491947174072,
+      "bbox": [
+        429.6,
+        243.46,
+        454.67,
+        278.78
+      ]
+    },
+    {
+      "label": "nameplate",
+      "confidence": 0.8583315014839172,
+      "bbox": [
+        294.85,
+        126.77,
+        452.67,
+        215.55
+      ]
+    }
+  ],
+  "counts": {
+    "fire_icon": 1,
+    "nameplate": 1
+  },
+  "elapsed_s": 0.5087171410000337,
+  "independent_accuracy_established": false,
+  "status": "recognized",
+  "name_reading": {
+    "name": "星河大厦",
+    "candidate": "星河大厦",
+    "score": 0.9999957084655762,
+    "margin": 0.9999923228488115
+  },
+  "building_name": "星河大厦",
+  "fire_count": 1,
+  "name_model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_name/20261120_135035_38ulusdd",
+  "model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_fire/20261120_134437_enr20811",
+  "source_image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_133529_ryr9ccce/images/00004_20261120_133729_805719.png",
+  "source_sha256": "410d66dd14a7184ab563541d854ab9287dadd4ddedf33280584524064d3dc36c"
+}

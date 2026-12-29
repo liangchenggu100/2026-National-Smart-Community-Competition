@@ -1,0 +1,74 @@
+[
+  {
+    "truth": "和平大厦",
+    "text": "和和平大厦",
+    "exact": false,
+    "synthetic": true
+  },
+  {
+    "truth": "山水大厦",
+    "text": "山水大厦",
+    "exact": true,
+    "synthetic": true
+  },
+  {
+    "truth": "春风大厦",
+    "text": "春风大厦",
+    "exact": true,
+    "synthetic": true
+  },
+  {
+    "truth": "阳光大厦",
+    "text": "阳光大厦",
+    "exact": true,
+    "synthetic": true
+  },
+  {
+    "truth": "海天大厦",
+    "text": "海天大厦",
+    "exact": true,
+    "synthetic": true
+  },
+  {
+    "truth": "树木大厦",
+    "text": "树木大厦",
+    "exact": true,
+    "synthetic": true
+  },
+  {
+    "truth": "学校大厦",
+    "text": "学校大厦",
+    "exact": true,
+    "synthetic": true
+  },
+  {
+    "truth": "文明大厦",
+    "text": "文明大厦",
+    "exact": true,
+    "synthetic": true
+  },
+  {
+    "truth": "正义大厦",
+    "text": "正义大厦",
+    "exact": true,
+    "synthetic": true
+  },
+  {
+    "truth": "北京大厦",
+    "text": "北京大厦",
+    "exact": true,
+    "synthetic": true
+  },
+  {
+    "truth": "明天大厦",
+    "text": "明天大厦",
+    "exact": true,
+    "synthetic": true
+  },
+  {
+    "truth": "小雨大厦",
+    "text": "小雨大厦",
+    "exact": true,
+    "synthetic": true
+  }
+]

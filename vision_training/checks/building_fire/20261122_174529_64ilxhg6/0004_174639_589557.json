@@ -1,0 +1,74 @@
+{
+  "task": "building_fire",
+  "detections": [
+    {
+      "label": "fire_icon",
+      "confidence": 0.9779679179191589,
+      "bbox": [
+        376.88,
+        288.05,
+        407.86,
+        320.47
+      ]
+    },
+    {
+      "label": "fire_icon",
+      "confidence": 0.9316883087158203,
+      "bbox": [
+        323.88,
+        351.07,
+        349.33,
+        386.62
+      ]
+    },
+    {
+      "label": "nameplate",
+      "confidence": 0.9738054275512695,
+      "bbox": [
+        298.61,
+        191.84,
+        412.18,
+        248.12
+      ],
+      "paper_fraction": 0.7377654662973222
+    }
+  ],
+  "counts": {
+    "fire_icon": 2,
+    "nameplate": 1
+  },
+  "elapsed_s": 0.2997215089999372,
+  "independent_accuracy_established": false,
+  "status": "recognized",
+  "name_reading": {
+    "candidate": "云锦大厦",
+    "score": 0.923784077167511,
+    "margin": 0.8838081546127796,
+    "crop_checks": [
+      {
+        "candidate": "云锦大厦",
+        "score": 0.9369379878044128
+      },
+      {
+        "candidate": "云锦大厦",
+        "score": 0.8840863108634949
+      }
+    ],
+    "crop_agreement": true,
+    "name": "云锦大厦"
+  },
+  "building_name": "云锦大厦",
+  "nameplate_bbox": [
+    298.61,
+    191.84,
+    412.18,
+    248.12
+  ],
+  "fire_count": 2,
+  "name_model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_name/20261120_221319_de10t_ee",
+  "stable_fire_count": 2,
+  "temporal_holding": false,
+  "temporal_name_votes": 3,
+  "temporal_window": 5,
+  "model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_fire/20261120_134437_enr20811"
+}

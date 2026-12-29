@@ -1,0 +1,26 @@
+{
+  "detector": "/home/mowen/newznzc_ws/vision_training/models/building_fire/20261120_134437_enr20811",
+  "name_reader": "/home/mowen/newznzc_ws/vision_training/models/building_name_glyph/20261128_random_prefix_v3",
+  "detection_confidence": 0.25,
+  "thresholds": {
+    "nameplate": 0.35,
+    "fire_icon": 0.6
+  },
+  "minimum_name_score": 0.0,
+  "nameplate_minimum_paper_fraction": 0.6,
+  "temporal_consensus": {
+    "window": 5,
+    "votes": 3,
+    "mean_score": 0.0,
+    "mean_margin": 0.0,
+    "output_first_candidate": true
+  },
+  "fire_detector": "/home/mowen/newznzc_ws/vision_training/models/building_fire/20261122_180747_1wizmfub",
+  "selection_20261123": "Claude：名牌用原检测器20261120_134437；火苗用现场纠错检测器20261122_180747；楼名用现场纠错续训20261122_181657。predict.py加火苗去重阈值0.40、火苗须低于名牌下沿、名牌距画面边≥20px。单帧：原76张75/76、现场24帧22/24、历史现场12/12、非楼宇150张读出楼名0；task_worker 3帧投票按楼分组：19组17/19（旧组合4/19）。旧索引 previous_latest_building_fire_reader_20261123.json",
+  "selection_20261123b": "Claude：楼名换为加入用户24名×4张采集续训的20261123_204308（131张现场纠错名牌）。留出验证（每名1张未参与训练，用留出版模型20261123_203259）：楼名3/24→20/24、0错名；原76张76/76、11-22现场24帧23/24、历史12/12、非楼宇150张0误读。火苗检测器续训候选20261123_203750未采用（留出+1但原76/现场24各-1）。旧索引 previous_latest_building_fire_reader_20261123b.json",
+  "selection_20261124": "按用户指示，将楼名替换为 models/building_name/20261124_094900_4cvhua9_，供 building_A/B/C 共用。9张同场图名称9/9（其中7张已用于纠错，2张未训练对照2/2）；不同楼模/角度及动态稳定性未独立验收。原索引备份 previous_latest_building_fire_reader_20261124_before_v3.json。",
+  "selection_20261124_mission": "Claude：mission 20:20/21:16 两轮 A楼宏泰被读成嘉禾、C楼华府被读成锦华（多帧拒识→未识别）。加入mission实拍纠错续训15轮。启用 20261124_214601_jgyxd8wz（5张mission纠错；20:20 C楼第3帧和21:16 A楼3帧留出）：留出4张 旧0/4→新4/4、0错名；既有复核142张 132→131正确、0错名；下午无名牌楼12张均不读楼名。9张全用的 20261124_215347_kvcv45x7 在142张里出现1张错名（明辉→宏远），未启用。旧索引 previous_latest_building_fire_reader_20261124_before_mission.json",
+  "candidate_note": "Random two observed Han glyphs plus 大厦; no historical whole-name dictionary. User requests first candidate without confidence rejection.",
+  "output_first_name_candidate": true,
+  "selection_20261128_random_han": "Codex: unrestricted two-Han-character prefix, fixed 大厦; suffix-guided localization and whitespace segmentation; first candidate without confidence rejection per user. Same-capture 6/6, historical development 72/76. No actual field/mission run this change."
+}

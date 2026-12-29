@@ -1,0 +1,190 @@
+{
+  "format": "independent_detection_boxes_v1",
+  "task": "bike_state",
+  "labels": [
+    "normal",
+    "fallen"
+  ],
+  "images": [
+    {
+      "image": "/home/mowen/newznzc_ws/vision_training/checks/bike_state/20261116_181019_jtcgjvu1/0001_181025_957775_raw.png",
+      "sha256": "b28ab460afcb14f2fb2e2505244db36334975b4f01814b7df244733a08815fdf",
+      "width": 640,
+      "height": 480,
+      "reviewed": true,
+      "reviewed_by": "Codex_visual_review_user_confirmed_all_three_normal_20261116",
+      "source_group": "20261116_181019_jtcgjvu1_side_all_normal",
+      "previous_use": "manual_live_check_now_added_to_training",
+      "objects": [
+        {
+          "label": "normal",
+          "bbox": [
+            101,
+            303,
+            194,
+            396
+          ],
+          "truncated": false,
+          "annotation_method": "user_confirmed_all_upright_and_Codex_visual_full_vehicle_review"
+        },
+        {
+          "label": "normal",
+          "bbox": [
+            208,
+            298,
+            313,
+            406
+          ],
+          "truncated": false,
+          "annotation_method": "user_confirmed_all_upright_and_Codex_visual_full_vehicle_review"
+        },
+        {
+          "label": "normal",
+          "bbox": [
+            377,
+            292,
+            479,
+            438
+          ],
+          "truncated": false,
+          "annotation_method": "user_confirmed_all_upright_and_Codex_visual_full_vehicle_review"
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/vision_training/checks/bike_state/20261116_181019_jtcgjvu1/0002_181035_927951_raw.png",
+      "sha256": "930b669246a9f4ffec3b912aa2b998331f2ef757893cc09e98a476f0bbb7ea15",
+      "width": 640,
+      "height": 480,
+      "reviewed": true,
+      "reviewed_by": "Codex_visual_review_user_confirmed_all_three_normal_20261116",
+      "source_group": "20261116_181019_jtcgjvu1_side_all_normal",
+      "previous_use": "manual_live_check_now_added_to_training",
+      "objects": [
+        {
+          "label": "normal",
+          "bbox": [
+            101,
+            303,
+            194,
+            396
+          ],
+          "truncated": false,
+          "annotation_method": "user_confirmed_all_upright_and_Codex_visual_full_vehicle_review"
+        },
+        {
+          "label": "normal",
+          "bbox": [
+            208,
+            298,
+            313,
+            406
+          ],
+          "truncated": false,
+          "annotation_method": "user_confirmed_all_upright_and_Codex_visual_full_vehicle_review"
+        },
+        {
+          "label": "normal",
+          "bbox": [
+            377,
+            292,
+            479,
+            438
+          ],
+          "truncated": false,
+          "annotation_method": "user_confirmed_all_upright_and_Codex_visual_full_vehicle_review"
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/vision_training/checks/bike_state/20261116_181019_jtcgjvu1/0003_181145_671655_raw.png",
+      "sha256": "328de025db1c81e687cb6bb5acb002749455fe1760e4f70f3aed5f4c235006f7",
+      "width": 640,
+      "height": 480,
+      "reviewed": true,
+      "reviewed_by": "Codex_visual_review_user_confirmed_all_three_normal_20261116",
+      "source_group": "20261116_181019_jtcgjvu1_side_all_normal",
+      "previous_use": "manual_live_check_now_added_to_training",
+      "objects": [
+        {
+          "label": "normal",
+          "bbox": [
+            101,
+            303,
+            194,
+            396
+          ],
+          "truncated": false,
+          "annotation_method": "user_confirmed_all_upright_and_Codex_visual_full_vehicle_review"
+        },
+        {
+          "label": "normal",
+          "bbox": [
+            208,
+            298,
+            313,
+            406
+          ],
+          "truncated": false,
+          "annotation_method": "user_confirmed_all_upright_and_Codex_visual_full_vehicle_review"
+        },
+        {
+          "label": "normal",
+          "bbox": [
+            377,
+            292,
+            479,
+            438
+          ],
+          "truncated": false,
+          "annotation_method": "user_confirmed_all_upright_and_Codex_visual_full_vehicle_review"
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/vision_training/checks/bike_state/20261116_181019_jtcgjvu1/0004_181152_426502_raw.png",
+      "sha256": "97dc5fb2151d85bf16cf3b887e9ee934b793087009cf17e31de9976e3d66c4dd",
+      "width": 640,
+      "height": 480,
+      "reviewed": true,
+      "reviewed_by": "Codex_visual_review_user_confirmed_all_three_normal_20261116",
+      "source_group": "20261116_181019_jtcgjvu1_side_all_normal",
+      "previous_use": "manual_live_check_now_added_to_training",
+      "objects": [
+        {
+          "label": "normal",
+          "bbox": [
+            101,
+            303,
+            194,
+            396
+          ],
+          "truncated": false,
+          "annotation_method": "user_confirmed_all_upright_and_Codex_visual_full_vehicle_review"
+        },
+        {
+          "label": "normal",
+          "bbox": [
+            208,
+            298,
+            313,
+            406
+          ],
+          "truncated": false,
+          "annotation_method": "user_confirmed_all_upright_and_Codex_visual_full_vehicle_review"
+        },
+        {
+          "label": "normal",
+          "bbox": [
+            377,
+            292,
+            479,
+            438
+          ],
+          "truncated": false,
+          "annotation_method": "user_confirmed_all_upright_and_Codex_visual_full_vehicle_review"
+        }
+      ]
+    }
+  ]
+}

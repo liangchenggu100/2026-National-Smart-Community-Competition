@@ -1,0 +1,195 @@
+{
+  "task": "building_fire",
+  "detections": [
+    {
+      "label": "fire_icon",
+      "confidence": 0.9079727530479431,
+      "bbox": [
+        426.33,
+        182.59,
+        449.85,
+        210.98
+      ]
+    },
+    {
+      "label": "nameplate",
+      "confidence": 0.8512414693832397,
+      "bbox": [
+        373.6924743652344,
+        59.51295852661133,
+        460.8075256347656,
+        87.48704528808594
+      ]
+    }
+  ],
+  "counts": {
+    "fire_icon": 1,
+    "nameplate": 1
+  },
+  "elapsed_s": 1.087119858000051,
+  "independent_accuracy_established": false,
+  "status": "recognized",
+  "name_reading": {
+    "candidate": "长风大厦",
+    "score": 0.8512414693832397,
+    "margin": 0.07330825924873352,
+    "suffix_reading": "大厦",
+    "suffix_similarity": 0.8698916435241699,
+    "quad": [
+      [
+        374.8075256347656,
+        59.51295852661133
+      ],
+      [
+        460.8075256347656,
+        63.51295852661133
+      ],
+      [
+        459.6924743652344,
+        87.48704528808594
+      ],
+      [
+        373.6924743652344,
+        83.48704528808594
+      ]
+    ],
+    "characters": [
+      {
+        "candidate": "长",
+        "alternatives": [
+          {
+            "character": "长",
+            "similarity": 0.8184429407119751
+          },
+          {
+            "character": "滕",
+            "similarity": 0.7055355310440063
+          },
+          {
+            "character": "畏",
+            "similarity": 0.6883613467216492
+          }
+        ]
+      },
+      {
+        "candidate": "风",
+        "alternatives": [
+          {
+            "character": "风",
+            "similarity": 0.8840399980545044
+          },
+          {
+            "character": "凤",
+            "similarity": 0.8503308892250061
+          },
+          {
+            "character": "冈",
+            "similarity": 0.7900440692901611
+          }
+        ]
+      },
+      {
+        "candidate": "大",
+        "alternatives": [
+          {
+            "character": "大",
+            "similarity": 0.9111747145652771
+          },
+          {
+            "character": "犬",
+            "similarity": 0.8684667944908142
+          },
+          {
+            "character": "太",
+            "similarity": 0.8504029512405396
+          }
+        ]
+      },
+      {
+        "candidate": "厦",
+        "alternatives": [
+          {
+            "character": "厦",
+            "similarity": 0.8915340900421143
+          },
+          {
+            "character": "凰",
+            "similarity": 0.8435646891593933
+          },
+          {
+            "character": "夏",
+            "similarity": 0.8432171940803528
+          }
+        ]
+      }
+    ],
+    "source": "observed_suffix_shapes",
+    "variant_votes": 4,
+    "variant_total": 6,
+    "variant_reads": [
+      {
+        "candidate": "长风大厦",
+        "score": 0.8512414693832397,
+        "suffix_reading": "大厦"
+      },
+      {
+        "candidate": "长风大厦",
+        "score": 0.8263943195343018,
+        "suffix_reading": "大厦"
+      },
+      {
+        "candidate": "长风大厦",
+        "score": 0.8264837265014648,
+        "suffix_reading": "大厦"
+      },
+      {
+        "candidate": "长风大厦",
+        "score": 0.7894279658794403,
+        "suffix_reading": "大康"
+      },
+      {
+        "candidate": "帐风大厦",
+        "score": 0.7470960021018982,
+        "suffix_reading": "大厦"
+      },
+      {
+        "candidate": "睐风大厦",
+        "score": 0.7349286377429962,
+        "suffix_reading": "大凰"
+      }
+    ],
+    "name": "长风大厦",
+    "nameplate_bbox": [
+      373.6924743652344,
+      59.51295852661133,
+      460.8075256347656,
+      87.48704528808594
+    ],
+    "format": "building_name_han_glyph_v1",
+    "first_candidate_output": true,
+    "score_is_probability": false,
+    "dictionary_name_matching": false,
+    "method": "arbitrary_two_Han_glyphs_plus_大厦",
+    "candidates": [
+      {
+        "candidate": "长风大厦",
+        "score": 0.8512414693832397,
+        "variant_votes": 4,
+        "variant_total": 6
+      }
+    ],
+    "elapsed_s": 0.1408
+  },
+  "building_name": "长风大厦",
+  "nameplate_bbox": [
+    373.6924743652344,
+    59.51295852661133,
+    460.8075256347656,
+    87.48704528808594
+  ],
+  "fire_count": 1,
+  "name_model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_name_glyph/20261128_random_prefix_v1",
+  "model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_fire/20261120_134437_enr20811",
+  "source_image": "/home/mowen/newznzc_ws/src/competition/runs/20261127_182500/raw/016_building_B_1.jpg",
+  "source_sha256": "c54d893d5e18d8f4d8f228937b2f376738d0bee1da7b73d373b918667aaa8a90"
+}

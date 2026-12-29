@@ -1,0 +1,23 @@
+{
+  "scope": "Offline saved development replay, not independent field accuracy; camera/movement/speech/upload not run",
+  "name_correct_before": 79,
+  "name_correct_after": 81,
+  "name_total": 84,
+  "regressions": 0,
+  "fire_counts_unchanged": 84,
+  "random_synthetic_names_correct": 32,
+  "random_synthetic_names_total": 32,
+  "visual_tests": {
+    "passed": 45
+  },
+  "result_presentation_tests": {
+    "passed": 7
+  },
+  "navigation_test": {
+    "exit_code": 1,
+    "reason": "Environment denied local socket for simulated referee HTTPServer"
+  },
+  "default_bundle_sha256": "f41075dede53f3f216950a73e55591df7bbda51c580d1c3635e054e298c2f67b",
+  "deployed_name_reader": "/home/mowen/newznzc_ws/vision_training/models/building_name_glyph/20261128_random_prefix_v3",
+  "glyph_templates_unchanged": true
+}

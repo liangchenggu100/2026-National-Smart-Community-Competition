@@ -1,0 +1,44 @@
+{
+  "task": "building_fire",
+  "detections": [
+    {
+      "label": "fire_icon",
+      "confidence": 0.9785468578338623,
+      "bbox": [
+        330.49,
+        291.04,
+        353.66,
+        323.46
+      ]
+    },
+    {
+      "label": "nameplate",
+      "confidence": 0.8293364644050598,
+      "bbox": [
+        226.19,
+        119.48,
+        361.68,
+        168.44
+      ]
+    }
+  ],
+  "counts": {
+    "fire_icon": 1,
+    "nameplate": 1
+  },
+  "elapsed_s": 0.4489956920001532,
+  "independent_accuracy_established": false,
+  "status": "recognized",
+  "name_reading": {
+    "name": "恒安大厦",
+    "candidate": "恒安大厦",
+    "score": 0.9999998807907104,
+    "margin": 0.9999998137385973
+  },
+  "building_name": "恒安大厦",
+  "fire_count": 1,
+  "name_model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_name/20261120_135035_38ulusdd",
+  "model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_fire/20261120_134437_enr20811",
+  "source_image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_122916_0wm29_z9/images/00003_20261120_123217_113350.png",
+  "source_sha256": "06dfd901d196b6dc2d8ad21e9d5b8f850af44e14309a586c3e1c5cc53e902c3a"
+}

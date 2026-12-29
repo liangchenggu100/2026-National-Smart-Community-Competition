@@ -1,0 +1,54 @@
+{
+  "task": "building_fire",
+  "detections": [
+    {
+      "label": "fire_icon",
+      "confidence": 0.9016865491867065,
+      "bbox": [
+        370.9,
+        309.07,
+        390.29,
+        336.46
+      ]
+    },
+    {
+      "label": "nameplate",
+      "confidence": 0.839033305644989,
+      "bbox": [
+        329.19,
+        222.44,
+        406.82,
+        261.49
+      ]
+    },
+    {
+      "label": "fire_icon",
+      "confidence": 0.7974510192871094,
+      "bbox": [
+        353.1,
+        268.6,
+        370.81,
+        294.31
+      ]
+    }
+  ],
+  "counts": {
+    "fire_icon": 2,
+    "nameplate": 1
+  },
+  "elapsed_s": 0.29816077999976187,
+  "independent_accuracy_established": false,
+  "status": "recognized",
+  "name_reading": {
+    "name": "华庭大厦",
+    "candidate": "华庭大厦",
+    "score": 0.9999933242797852,
+    "margin": 0.99999169225066
+  },
+  "building_name": "华庭大厦",
+  "fire_count": 2,
+  "name_model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_name/20261120_135035_38ulusdd",
+  "model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_fire/20261120_134437_enr20811",
+  "source_image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/C楼/20261120_130210_lplg8h5y/images/00013_20261120_130526_862445.png",
+  "source_sha256": "f8b4605bee802189ad1ef488b813117874418c2388939c0f89454a1dd9eba751"
+}

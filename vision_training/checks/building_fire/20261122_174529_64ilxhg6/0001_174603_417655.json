@@ -1,0 +1,74 @@
+{
+  "task": "building_fire",
+  "detections": [
+    {
+      "label": "fire_icon",
+      "confidence": 0.9768847823143005,
+      "bbox": [
+        387.07,
+        290.13,
+        415.29,
+        320.03
+      ]
+    },
+    {
+      "label": "fire_icon",
+      "confidence": 0.9593939185142517,
+      "bbox": [
+        330.66,
+        352.78,
+        362.2,
+        386.72
+      ]
+    },
+    {
+      "label": "nameplate",
+      "confidence": 0.7399687767028809,
+      "bbox": [
+        302.08,
+        203.02,
+        418.82,
+        253.49
+      ],
+      "paper_fraction": 0.7813793103448275
+    }
+  ],
+  "counts": {
+    "fire_icon": 2,
+    "nameplate": 1
+  },
+  "elapsed_s": 0.29497061599977314,
+  "independent_accuracy_established": false,
+  "status": "name_unavailable",
+  "name_reading": {
+    "candidate": "锦绣大厦",
+    "score": 0.4811936318874359,
+    "margin": 0.29958876967430115,
+    "crop_checks": [
+      {
+        "candidate": "锦绣大厦",
+        "score": 0.7294571995735168
+      },
+      {
+        "candidate": "锦绣大厦",
+        "score": 0.9469300508499146
+      }
+    ],
+    "crop_agreement": true,
+    "name": null
+  },
+  "building_name": null,
+  "nameplate_bbox": [
+    302.08,
+    203.02,
+    418.82,
+    253.49
+  ],
+  "fire_count": 2,
+  "name_model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_name/20261120_221319_de10t_ee",
+  "stable_fire_count": null,
+  "temporal_holding": false,
+  "temporal_name_votes": 0,
+  "temporal_window": 5,
+  "model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_fire/20261120_134437_enr20811"
+}

@@ -1,0 +1,143 @@
+{
+  "scope": "diagnostic manual crops; images/truth not used for training; no acceptance claim",
+  "correct": 4,
+  "total": 4,
+  "rows": [
+    {
+      "image": "006_building_A_0",
+      "scope": "manual single-character crops only; no automatic segmentation or full-name acceptance",
+      "truth_for_evaluation_only": "诗雨大厦",
+      "characters": [
+        {
+          "manual_character_box": [
+            289,
+            43,
+            315,
+            71
+          ],
+          "reading": {
+            "candidate": "诗",
+            "alternatives": [
+              {
+                "character": "诗",
+                "similarity": 0.9001814723014832
+              },
+              {
+                "character": "持",
+                "similarity": 0.8585364818572998
+              },
+              {
+                "character": "峙",
+                "similarity": 0.846165120601654
+              }
+            ],
+            "margin": 0.04164499044418335,
+            "score_is_probability": false,
+            "status": "isolated_character_candidate_only"
+          },
+          "truth_for_evaluation_only": "诗",
+          "correct": true
+        },
+        {
+          "manual_character_box": [
+            316,
+            42,
+            344,
+            71
+          ],
+          "reading": {
+            "candidate": "雨",
+            "alternatives": [
+              {
+                "character": "雨",
+                "similarity": 0.9528089761734009
+              },
+              {
+                "character": "丽",
+                "similarity": 0.8827028870582581
+              },
+              {
+                "character": "而",
+                "similarity": 0.8637761473655701
+              }
+            ],
+            "margin": 0.07010608911514282,
+            "score_is_probability": false,
+            "status": "isolated_character_candidate_only"
+          },
+          "truth_for_evaluation_only": "雨",
+          "correct": true
+        }
+      ],
+      "candidate_prefix": "诗雨"
+    },
+    {
+      "image": "008_building_C_0",
+      "scope": "manual single-character crops only; no automatic segmentation or full-name acceptance",
+      "truth_for_evaluation_only": "望舒大厦",
+      "characters": [
+        {
+          "manual_character_box": [
+            425,
+            62,
+            449,
+            89
+          ],
+          "reading": {
+            "candidate": "望",
+            "alternatives": [
+              {
+                "character": "望",
+                "similarity": 0.9016006588935852
+              },
+              {
+                "character": "里",
+                "similarity": 0.8806741237640381
+              },
+              {
+                "character": "塑",
+                "similarity": 0.8732549548149109
+              }
+            ],
+            "margin": 0.02092653512954712,
+            "score_is_probability": false,
+            "status": "isolated_character_candidate_only"
+          },
+          "truth_for_evaluation_only": "望",
+          "correct": true
+        },
+        {
+          "manual_character_box": [
+            448,
+            63,
+            474,
+            90
+          ],
+          "reading": {
+            "candidate": "舒",
+            "alternatives": [
+              {
+                "character": "舒",
+                "similarity": 0.9100183844566345
+              },
+              {
+                "character": "野",
+                "similarity": 0.8348170518875122
+              },
+              {
+                "character": "奇",
+                "similarity": 0.8278104066848755
+              }
+            ],
+            "margin": 0.07520133256912231,
+            "score_is_probability": false,
+            "status": "isolated_character_candidate_only"
+          },
+          "truth_for_evaluation_only": "舒",
+          "correct": true
+        }
+      ],
+      "candidate_prefix": "望舒"
+    }
+  ]
+}

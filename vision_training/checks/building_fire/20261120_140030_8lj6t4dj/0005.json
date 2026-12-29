@@ -1,0 +1,44 @@
+{
+  "task": "building_fire",
+  "detections": [
+    {
+      "label": "fire_icon",
+      "confidence": 0.9392421245574951,
+      "bbox": [
+        408.25,
+        269.22,
+        429.27,
+        296.44
+      ]
+    },
+    {
+      "label": "nameplate",
+      "confidence": 0.9164233803749084,
+      "bbox": [
+        319.47,
+        196.36,
+        422.49,
+        243.6
+      ]
+    }
+  ],
+  "counts": {
+    "fire_icon": 1,
+    "nameplate": 1
+  },
+  "elapsed_s": 0.4614938880004047,
+  "independent_accuracy_established": false,
+  "status": "recognized",
+  "name_reading": {
+    "name": "明辉大厦",
+    "candidate": "明辉大厦",
+    "score": 1.0,
+    "margin": 0.9999999902811609
+  },
+  "building_name": "明辉大厦",
+  "fire_count": 1,
+  "name_model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_name/20261120_135035_38ulusdd",
+  "model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_fire/20261120_134437_enr20811",
+  "source_image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_133529_ryr9ccce/images/00001_20261120_133707_202594.png",
+  "source_sha256": "fb7469c0e3d54496b6de9613819a4d8772ef360a3d15c6e63181c5fa481d9601"
+}

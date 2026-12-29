@@ -1,0 +1,42 @@
+{
+  "task": "building_fire",
+  "detections": [
+    {
+      "label": "fire_icon",
+      "confidence": 0.9800460338592529,
+      "bbox": [
+        457.81,
+        241.42,
+        484.24,
+        274.45
+      ]
+    },
+    {
+      "label": "nameplate",
+      "confidence": 0.8146330118179321,
+      "bbox": [
+        363.66,
+        123.5,
+        500.84,
+        186.9
+      ]
+    }
+  ],
+  "counts": {
+    "fire_icon": 1,
+    "nameplate": 1
+  },
+  "elapsed_s": 0.29433280700004616,
+  "independent_accuracy_established": false,
+  "status": "recognized",
+  "name_reading": {
+    "name": "嘉禾大厦",
+    "candidate": "嘉禾大厦",
+    "score": 0.9763922691345215,
+    "margin": 0.9666366120800376
+  },
+  "building_name": "嘉禾大厦",
+  "fire_count": 1,
+  "name_model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_name/20261120_135035_38ulusdd",
+  "model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_fire/20261120_134437_enr20811"
+}

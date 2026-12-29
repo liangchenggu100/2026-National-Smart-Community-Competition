@@ -1,0 +1,89 @@
+{
+  "task": "building_fire",
+  "detections": [
+    {
+      "label": "fire_icon",
+      "confidence": 0.9801693558692932,
+      "bbox": [
+        429.37,
+        244.81,
+        459.93,
+        282.19
+      ]
+    },
+    {
+      "label": "fire_icon",
+      "confidence": 0.9569677114486694,
+      "bbox": [
+        385.1,
+        248.99,
+        412.31,
+        285.5
+      ]
+    },
+    {
+      "label": "nameplate",
+      "confidence": 0.8780637383460999,
+      "bbox": [
+        294.36,
+        130.83,
+        442.58,
+        213.14
+      ]
+    },
+    {
+      "label": "nameplate",
+      "confidence": 0.7210638523101807,
+      "bbox": [
+        311.39,
+        136.72,
+        392.69,
+        197.59
+      ]
+    },
+    {
+      "label": "nameplate",
+      "confidence": 0.6633288860321045,
+      "bbox": [
+        291.68,
+        75.98,
+        442.49,
+        267.63
+      ]
+    },
+    {
+      "label": "fire_icon",
+      "confidence": 0.3623015582561493,
+      "bbox": [
+        349.89,
+        232.51,
+        403.25,
+        297.74
+      ]
+    },
+    {
+      "label": "fire_icon",
+      "confidence": 0.34649184346199036,
+      "bbox": [
+        302.88,
+        145.58,
+        326.98,
+        177.61
+      ]
+    }
+  ],
+  "counts": {
+    "fire_icon": 4,
+    "nameplate": 3
+  },
+  "elapsed_s": 0.3181438070000695,
+  "independent_accuracy_established": false,
+  "status": "multiple_nameplates",
+  "name_reading": null,
+  "building_name": null,
+  "fire_count": 4,
+  "name_model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_name/20261120_135035_38ulusdd",
+  "model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_fire/20261120_134437_enr20811",
+  "source_image": "/home/mowen/newznzc_ws/src/competition/datasets/04_楼宇火灾/A楼/20261120_133529_ryr9ccce/images/00005_20261120_133744_837469.png",
+  "source_sha256": "e0032ea8aa9371df8cd18039782cdb53679feec446fd269e6ea75e5f455716ac"
+}

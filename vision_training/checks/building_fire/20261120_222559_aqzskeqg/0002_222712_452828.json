@@ -1,0 +1,42 @@
+{
+  "task": "building_fire",
+  "detections": [
+    {
+      "label": "fire_icon",
+      "confidence": 0.9756433367729187,
+      "bbox": [
+        0,
+        252.01,
+        26.77,
+        288.21
+      ]
+    },
+    {
+      "label": "nameplate",
+      "confidence": 0.6796098947525024,
+      "bbox": [
+        343.77,
+        196.48,
+        451.26,
+        257.49
+      ]
+    }
+  ],
+  "counts": {
+    "fire_icon": 1,
+    "nameplate": 1
+  },
+  "elapsed_s": 0.31247784700008197,
+  "independent_accuracy_established": false,
+  "status": "recognized",
+  "name_reading": {
+    "candidate": "云鼎大厦",
+    "score": 0.9919824004173279,
+    "margin": 0.9887701014522463,
+    "name": "云鼎大厦"
+  },
+  "building_name": "云鼎大厦",
+  "fire_count": 1,
+  "name_model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_name/20261120_135035_38ulusdd",
+  "model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_fire/20261120_134437_enr20811"
+}

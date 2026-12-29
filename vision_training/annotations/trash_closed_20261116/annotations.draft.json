@@ -1,0 +1,2040 @@
+{
+  "format": "independent_detection_boxes_v1",
+  "task": "trash_closed",
+  "labels": [
+    "recyclable_bin",
+    "hazardous_bin",
+    "kitchen_bin",
+    "other_bin",
+    "pattern_01",
+    "pattern_02",
+    "pattern_03",
+    "pattern_04"
+  ],
+  "source_session": "20261116_153713_4p6vye4c",
+  "limitations": [
+    "all 23 images used for first local training; no independent test",
+    "all bins closed; cannot validate open/closed discrimination",
+    "four sticker patterns only, semantic mapping pending confirmation",
+    "sticker-to-bin pairing fixed in this batch; need cross-bin sticker examples"
+  ],
+  "pattern_descriptions": {
+    "pattern_01": "light-coloured tube object; semantic unconfirmed",
+    "pattern_02": "round cell-like object; semantic unconfirmed",
+    "pattern_03": "paint-can-like object; semantic unconfirmed",
+    "pattern_04": "dark cylindrical object; semantic unconfirmed"
+  },
+  "images": [
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_153713_4p6vye4c/images/00001_20261116_154106_111851.png",
+      "sha256": "2edc7f97112bb4f2ad5813caedc31dcdc653569b46d7d0d8478b4648196f604b",
+      "width": 640,
+      "height": 480,
+      "reviewed": false,
+      "objects": [
+        {
+          "label": "recyclable_bin",
+          "bbox": [
+            39,
+            287,
+            176,
+            462
+          ],
+          "lid_state_observed": "closed",
+          "annotation_method": "manual_image_review"
+        },
+        {
+          "label": "hazardous_bin",
+          "bbox": [
+            177,
+            282,
+            294,
+            451
+          ],
+          "lid_state_observed": "closed",
+          "annotation_method": "manual_image_review"
+        },
+        {
+          "label": "kitchen_bin",
+          "bbox": [
+            307,
+            273,
+            426,
+            451
+          ],
+          "lid_state_observed": "closed",
+          "annotation_method": "manual_image_review"
+        },
+        {
+          "label": "other_bin",
+          "bbox": [
+            432,
+            273,
+            557,
+            446
+          ],
+          "lid_state_observed": "closed",
+          "annotation_method": "manual_image_review"
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_153713_4p6vye4c/images/00002_20261116_154112_839674.png",
+      "sha256": "cd5ac5304467fb550d3db343bb1940da43700ee8ed588b6bdf67f5a8d376159e",
+      "width": 640,
+      "height": 480,
+      "reviewed": false,
+      "objects": [
+        {
+          "label": "recyclable_bin",
+          "bbox": [
+            185,
+            272,
+            290,
+            419
+          ],
+          "lid_state_observed": "closed",
+          "annotation_method": "manual_image_review"
+        },
+        {
+          "label": "hazardous_bin",
+          "bbox": [
+            293,
+            268,
+            394,
+            414
+          ],
+          "lid_state_observed": "closed",
+          "annotation_method": "manual_image_review"
+        },
+        {
+          "label": "kitchen_bin",
+          "bbox": [
+            405,
+            259,
+            520,
+            415
+          ],
+          "lid_state_observed": "closed",
+          "annotation_method": "manual_image_review"
+        },
+        {
+          "label": "other_bin",
+          "bbox": [
+            522,
+            258,
+            640,
+            411
+          ],
+          "lid_state_observed": "closed",
+          "annotation_method": "manual_image_review"
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_153713_4p6vye4c/images/00003_20261116_154117_436496.png",
+      "sha256": "7ecd53a01e89803ead4df6996fb1832e2c2f8ca0d5a974eaa8bfd18e08e3edf6",
+      "width": 640,
+      "height": 480,
+      "reviewed": false,
+      "objects": [
+        {
+          "label": "recyclable_bin",
+          "bbox": [
+            20,
+            287,
+            164,
+            459
+          ],
+          "lid_state_observed": "closed",
+          "annotation_method": "manual_image_review"
+        },
+        {
+          "label": "hazardous_bin",
+          "bbox": [
+            162,
+            281,
+            280,
+            451
+          ],
+          "lid_state_observed": "closed",
+          "annotation_method": "manual_image_review"
+        },
+        {
+          "label": "kitchen_bin",
+          "bbox": [
+            295,
+            271,
+            414,
+            448
+          ],
+          "lid_state_observed": "closed",
+          "annotation_method": "manual_image_review"
+        },
+        {
+          "label": "other_bin",
+          "bbox": [
+            414,
+            270,
+            536,
+            442
+          ],
+          "lid_state_observed": "closed",
+          "annotation_method": "manual_image_review"
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_153713_4p6vye4c/images/00004_20261116_154159_487314.png",
+      "sha256": "ec42215fc7b7f2bd1135c5edd7213873eca99ff6c8c8a803bfa2ebfdd1a9bfd6",
+      "width": 640,
+      "height": 480,
+      "reviewed": false,
+      "objects": [
+        {
+          "label": "recyclable_bin",
+          "bbox": [
+            94,
+            300,
+            212,
+            470
+          ],
+          "lid_state_observed": "closed",
+          "annotation_method": "manual_image_review"
+        },
+        {
+          "label": "hazardous_bin",
+          "bbox": [
+            214,
+            294,
+            326,
+            462
+          ],
+          "lid_state_observed": "closed",
+          "annotation_method": "manual_image_review"
+        },
+        {
+          "label": "kitchen_bin",
+          "bbox": [
+            339,
+            286,
+            449,
+            459
+          ],
+          "lid_state_observed": "closed",
+          "annotation_method": "manual_image_review"
+        },
+        {
+          "label": "other_bin",
+          "bbox": [
+            461,
+            286,
+            588,
+            452
+          ],
+          "lid_state_observed": "closed",
+          "annotation_method": "manual_image_review"
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_153713_4p6vye4c/images/00005_20261116_154207_054702.png",
+      "sha256": "7b63c7bae9bffc1b9d9cfef33d049c4f5de7a1527ead3c9d624fb317dd388b5d",
+      "width": 640,
+      "height": 480,
+      "reviewed": false,
+      "objects": [
+        {
+          "label": "recyclable_bin",
+          "bbox": [
+            137,
+            290,
+            241,
+            435
+          ],
+          "lid_state_observed": "closed",
+          "annotation_method": "manual_image_review"
+        },
+        {
+          "label": "hazardous_bin",
+          "bbox": [
+            240,
+            285,
+            340,
+            431
+          ],
+          "lid_state_observed": "closed",
+          "annotation_method": "manual_image_review"
+        },
+        {
+          "label": "kitchen_bin",
+          "bbox": [
+            351,
+            278,
+            455,
+            430
+          ],
+          "lid_state_observed": "closed",
+          "annotation_method": "manual_image_review"
+        },
+        {
+          "label": "other_bin",
+          "bbox": [
+            466,
+            276,
+            589,
+            424
+          ],
+          "lid_state_observed": "closed",
+          "annotation_method": "manual_image_review"
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_153713_4p6vye4c/images/00006_20261116_154305_942773.png",
+      "sha256": "77e63bf0e7ee4029732ccd41aa1a9c1a60d19dba49fc5ddf5578626ee53f4c2d",
+      "width": 640,
+      "height": 480,
+      "reviewed": false,
+      "objects": [
+        {
+          "label": "recyclable_bin",
+          "bbox": [
+            117,
+            292,
+            223,
+            424
+          ],
+          "lid_state_observed": "closed",
+          "annotation_method": "manual_image_review"
+        },
+        {
+          "label": "pattern_01",
+          "bbox": [
+            140,
+            382,
+            174,
+            420
+          ],
+          "annotation_method": "candidate_pending_visual_review",
+          "associated_bin": "recyclable_bin"
+        },
+        {
+          "label": "hazardous_bin",
+          "bbox": [
+            220,
+            289,
+            321,
+            423
+          ],
+          "lid_state_observed": "closed",
+          "annotation_method": "manual_image_review"
+        },
+        {
+          "label": "pattern_02",
+          "bbox": [
+            245,
+            381,
+            284,
+            422
+          ],
+          "annotation_method": "candidate_pending_visual_review",
+          "associated_bin": "hazardous_bin"
+        },
+        {
+          "label": "kitchen_bin",
+          "bbox": [
+            315,
+            284,
+            413,
+            423
+          ],
+          "lid_state_observed": "closed",
+          "annotation_method": "manual_image_review"
+        },
+        {
+          "label": "pattern_03",
+          "bbox": [
+            342,
+            377,
+            381,
+            421
+          ],
+          "annotation_method": "candidate_pending_visual_review",
+          "associated_bin": "kitchen_bin"
+        },
+        {
+          "label": "other_bin",
+          "bbox": [
+            420,
+            281,
+            529,
+            423
+          ],
+          "lid_state_observed": "closed",
+          "annotation_method": "manual_image_review"
+        },
+        {
+          "label": "pattern_04",
+          "bbox": [
+            462,
+            376,
+            506,
+            422
+          ],
+          "annotation_method": "candidate_pending_visual_review",
+          "associated_bin": "other_bin"
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_153713_4p6vye4c/images/00007_20261116_154311_281585.png",
+      "sha256": "3f563b24ce52431ef7c4a7d09e41d2d7ff79378b3cbc46b7be14a0dc898ad380",
+      "width": 640,
+      "height": 480,
+      "reviewed": false,
+      "objects": [
+        {
+          "label": "recyclable_bin",
+          "bbox": [
+            46,
+            286,
+            192,
+            465
+          ],
+          "lid_state_observed": "closed",
+          "annotation_method": "manual_image_review"
+        },
+        {
+          "label": "pattern_01",
+          "bbox": [
+            79,
+            411,
+            121,
+            458
+          ],
+          "annotation_method": "candidate_pending_visual_review",
+          "associated_bin": "recyclable_bin"
+        },
+        {
+          "label": "hazardous_bin",
+          "bbox": [
+            184,
+            279,
+            318,
+            465
+          ],
+          "lid_state_observed": "closed",
+          "annotation_method": "manual_image_review"
+        },
+        {
+          "label": "pattern_02",
+          "bbox": [
+            218,
+            407,
+            273,
+            462
+          ],
+          "annotation_method": "candidate_pending_visual_review",
+          "associated_bin": "hazardous_bin"
+        },
+        {
+          "label": "kitchen_bin",
+          "bbox": [
+            315,
+            271,
+            439,
+            461
+          ],
+          "lid_state_observed": "closed",
+          "annotation_method": "manual_image_review"
+        },
+        {
+          "label": "pattern_03",
+          "bbox": [
+            349,
+            401,
+            403,
+            458
+          ],
+          "annotation_method": "candidate_pending_visual_review",
+          "associated_bin": "kitchen_bin"
+        },
+        {
+          "label": "other_bin",
+          "bbox": [
+            438,
+            270,
+            590,
+            460
+          ],
+          "lid_state_observed": "closed",
+          "annotation_method": "manual_image_review"
+        },
+        {
+          "label": "pattern_04",
+          "bbox": [
+            506,
+            393,
+            561,
+            457
+          ],
+          "annotation_method": "candidate_pending_visual_review",
+          "associated_bin": "other_bin"
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_153713_4p6vye4c/images/00008_20261116_154317_119086.png",
+      "sha256": "b8e04746e518400c1ed142b4a547b559fa4db89ab07792a80edba7569127e958",
+      "width": 640,
+      "height": 480,
+      "reviewed": false,
+      "objects": [
+        {
+          "label": "recyclable_bin",
+          "bbox": [
+            84,
+            291,
+            193,
+            425
+          ],
+          "lid_state_observed": "closed",
+          "annotation_method": "manual_image_review"
+        },
+        {
+          "label": "pattern_01",
+          "bbox": [
+            111,
+            383,
+            146,
+            424
+          ],
+          "annotation_method": "candidate_pending_visual_review",
+          "associated_bin": "recyclable_bin"
+        },
+        {
+          "label": "hazardous_bin",
+          "bbox": [
+            200,
+            290,
+            295,
+            421
+          ],
+          "lid_state_observed": "closed",
+          "annotation_method": "manual_image_review"
+        },
+        {
+          "label": "pattern_02",
+          "bbox": [
+            225,
+            377,
+            267,
+            419
+          ],
+          "annotation_method": "candidate_pending_visual_review",
+          "associated_bin": "hazardous_bin"
+        },
+        {
+          "label": "kitchen_bin",
+          "bbox": [
+            295,
+            284,
+            389,
+            413
+          ],
+          "lid_state_observed": "closed",
+          "annotation_method": "manual_image_review"
+        },
+        {
+          "label": "pattern_03",
+          "bbox": [
+            319,
+            367,
+            357,
+            412
+          ],
+          "annotation_method": "candidate_pending_visual_review",
+          "associated_bin": "kitchen_bin"
+        },
+        {
+          "label": "other_bin",
+          "bbox": [
+            378,
+            286,
+            480,
+            405
+          ],
+          "lid_state_observed": "closed",
+          "annotation_method": "manual_image_review"
+        },
+        {
+          "label": "pattern_04",
+          "bbox": [
+            425,
+            363,
+            461,
+            406
+          ],
+          "annotation_method": "candidate_pending_visual_review",
+          "associated_bin": "other_bin"
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_153713_4p6vye4c/images/00009_20261116_154331_355537.png",
+      "sha256": "a87ac587b6b4364be4e338b71a03527cf20c94e26263c1dfff2fd7c6a1cb47a4",
+      "width": 640,
+      "height": 480,
+      "reviewed": false,
+      "objects": [
+        {
+          "label": "recyclable_bin",
+          "bbox": [
+            74,
+            285,
+            197,
+            456
+          ],
+          "lid_state_observed": "closed",
+          "annotation_method": "manual_image_review"
+        },
+        {
+          "label": "pattern_01",
+          "bbox": [
+            111,
+            409,
+            155,
+            455
+          ],
+          "annotation_method": "candidate_pending_visual_review",
+          "associated_bin": "recyclable_bin"
+        },
+        {
+          "label": "hazardous_bin",
+          "bbox": [
+            201,
+            281,
+            321,
+            451
+          ],
+          "lid_state_observed": "closed",
+          "annotation_method": "manual_image_review"
+        },
+        {
+          "label": "pattern_02",
+          "bbox": [
+            247,
+            408,
+            289,
+            447
+          ],
+          "annotation_method": "candidate_pending_visual_review",
+          "associated_bin": "hazardous_bin"
+        },
+        {
+          "label": "kitchen_bin",
+          "bbox": [
+            359,
+            276,
+            489,
+            449
+          ],
+          "lid_state_observed": "closed",
+          "annotation_method": "manual_image_review"
+        },
+        {
+          "label": "pattern_03",
+          "bbox": [
+            402,
+            401,
+            449,
+            450
+          ],
+          "annotation_method": "candidate_pending_visual_review",
+          "associated_bin": "kitchen_bin"
+        },
+        {
+          "label": "other_bin",
+          "bbox": [
+            478,
+            270,
+            614,
+            444
+          ],
+          "lid_state_observed": "closed",
+          "annotation_method": "manual_image_review"
+        },
+        {
+          "label": "pattern_04",
+          "bbox": [
+            536,
+            392,
+            586,
+            443
+          ],
+          "annotation_method": "candidate_pending_visual_review",
+          "associated_bin": "other_bin"
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_153713_4p6vye4c/images/00010_20261116_154336_354933.png",
+      "sha256": "7d384bfff85b1ee5678c5cb9a42e4ce90e2e47de14428fe1022beec10cfda6fe",
+      "width": 640,
+      "height": 480,
+      "reviewed": false,
+      "objects": [
+        {
+          "label": "recyclable_bin",
+          "bbox": [
+            60,
+            292,
+            165,
+            423
+          ],
+          "lid_state_observed": "closed",
+          "annotation_method": "manual_image_review"
+        },
+        {
+          "label": "pattern_01",
+          "bbox": [
+            92,
+            392,
+            131,
+            428
+          ],
+          "annotation_method": "candidate_pending_visual_review",
+          "associated_bin": "recyclable_bin"
+        },
+        {
+          "label": "hazardous_bin",
+          "bbox": [
+            174,
+            288,
+            269,
+            415
+          ],
+          "lid_state_observed": "closed",
+          "annotation_method": "manual_image_review"
+        },
+        {
+          "label": "pattern_02",
+          "bbox": [
+            209,
+            380,
+            246,
+            420
+          ],
+          "annotation_method": "candidate_pending_visual_review",
+          "associated_bin": "hazardous_bin"
+        },
+        {
+          "label": "kitchen_bin",
+          "bbox": [
+            296,
+            282,
+            392,
+            406
+          ],
+          "lid_state_observed": "closed",
+          "annotation_method": "manual_image_review"
+        },
+        {
+          "label": "pattern_03",
+          "bbox": [
+            332,
+            374,
+            366,
+            411
+          ],
+          "annotation_method": "candidate_pending_visual_review",
+          "associated_bin": "kitchen_bin"
+        },
+        {
+          "label": "other_bin",
+          "bbox": [
+            387,
+            280,
+            481,
+            398
+          ],
+          "lid_state_observed": "closed",
+          "annotation_method": "manual_image_review"
+        },
+        {
+          "label": "pattern_04",
+          "bbox": [
+            430,
+            368,
+            462,
+            403
+          ],
+          "annotation_method": "candidate_pending_visual_review",
+          "associated_bin": "other_bin"
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_153713_4p6vye4c/images/00011_20261116_154415_970728.png",
+      "sha256": "b63516b8a2d69f8bb9adc2d43af8900d5463dd0f89030340ef559dbecbb069f4",
+      "width": 640,
+      "height": 480,
+      "reviewed": false,
+      "objects": [
+        {
+          "label": "kitchen_bin",
+          "bbox": [
+            64,
+            288,
+            185,
+            459
+          ],
+          "lid_state_observed": "closed",
+          "annotation_method": "manual_image_review"
+        },
+        {
+          "label": "pattern_03",
+          "bbox": [
+            94,
+            409,
+            139,
+            456
+          ],
+          "annotation_method": "candidate_pending_visual_review",
+          "associated_bin": "kitchen_bin"
+        },
+        {
+          "label": "recyclable_bin",
+          "bbox": [
+            168,
+            282,
+            305,
+            455
+          ],
+          "lid_state_observed": "closed",
+          "annotation_method": "manual_image_review"
+        },
+        {
+          "label": "pattern_01",
+          "bbox": [
+            217,
+            402,
+            260,
+            451
+          ],
+          "annotation_method": "candidate_pending_visual_review",
+          "associated_bin": "recyclable_bin"
+        },
+        {
+          "label": "other_bin",
+          "bbox": [
+            328,
+            278,
+            450,
+            449
+          ],
+          "lid_state_observed": "closed",
+          "annotation_method": "manual_image_review"
+        },
+        {
+          "label": "pattern_04",
+          "bbox": [
+            373,
+            399,
+            421,
+            448
+          ],
+          "annotation_method": "candidate_pending_visual_review",
+          "associated_bin": "other_bin"
+        },
+        {
+          "label": "hazardous_bin",
+          "bbox": [
+            479,
+            269,
+            606,
+            444
+          ],
+          "lid_state_observed": "closed",
+          "annotation_method": "manual_image_review"
+        },
+        {
+          "label": "pattern_02",
+          "bbox": [
+            533,
+            405,
+            582,
+            447
+          ],
+          "annotation_method": "candidate_pending_visual_review",
+          "associated_bin": "hazardous_bin"
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_153713_4p6vye4c/images/00012_20261116_154438_364353.png",
+      "sha256": "00a24248e437543bf1f6d554bd4bccee3518e0a9d0732815e539500f2a55b342",
+      "width": 640,
+      "height": 480,
+      "reviewed": false,
+      "objects": [
+        {
+          "label": "hazardous_bin",
+          "bbox": [
+            36,
+            278,
+            166,
+            456
+          ],
+          "lid_state_observed": "closed",
+          "annotation_method": "manual_image_review"
+        },
+        {
+          "label": "pattern_02",
+          "bbox": [
+            65,
+            393,
+            112,
+            448
+          ],
+          "annotation_method": "candidate_pending_visual_review",
+          "associated_bin": "hazardous_bin"
+        },
+        {
+          "label": "recyclable_bin",
+          "bbox": [
+            161,
+            283,
+            295,
+            460
+          ],
+          "lid_state_observed": "closed",
+          "annotation_method": "manual_image_review"
+        },
+        {
+          "label": "pattern_01",
+          "bbox": [
+            197,
+            404,
+            246,
+            456
+          ],
+          "annotation_method": "candidate_pending_visual_review",
+          "associated_bin": "recyclable_bin"
+        },
+        {
+          "label": "kitchen_bin",
+          "bbox": [
+            320,
+            274,
+            442,
+            453
+          ],
+          "lid_state_observed": "closed",
+          "annotation_method": "manual_image_review"
+        },
+        {
+          "label": "pattern_03",
+          "bbox": [
+            358,
+            398,
+            419,
+            458
+          ],
+          "annotation_method": "candidate_pending_visual_review",
+          "associated_bin": "kitchen_bin"
+        },
+        {
+          "label": "other_bin",
+          "bbox": [
+            447,
+            273,
+            576,
+            452
+          ],
+          "lid_state_observed": "closed",
+          "annotation_method": "manual_image_review"
+        },
+        {
+          "label": "pattern_04",
+          "bbox": [
+            492,
+            393,
+            546,
+            447
+          ],
+          "annotation_method": "candidate_pending_visual_review",
+          "associated_bin": "other_bin"
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_153713_4p6vye4c/images/00013_20261116_154456_875660.png",
+      "sha256": "ad015a69ea3f37049b9c7e0d7595694640bed8b19f5c008de7639dcdc5a16493",
+      "width": 640,
+      "height": 480,
+      "reviewed": false,
+      "objects": [
+        {
+          "label": "recyclable_bin",
+          "bbox": [
+            49,
+            288,
+            183,
+            455
+          ],
+          "lid_state_observed": "closed",
+          "annotation_method": "manual_image_review"
+        },
+        {
+          "label": "pattern_01",
+          "bbox": [
+            78,
+            406,
+            116,
+            454
+          ],
+          "annotation_method": "candidate_pending_visual_review",
+          "associated_bin": "recyclable_bin"
+        },
+        {
+          "label": "hazardous_bin",
+          "bbox": [
+            166,
+            278,
+            302,
+            450
+          ],
+          "lid_state_observed": "closed",
+          "annotation_method": "manual_image_review"
+        },
+        {
+          "label": "pattern_02",
+          "bbox": [
+            203,
+            398,
+            251,
+            446
+          ],
+          "annotation_method": "candidate_pending_visual_review",
+          "associated_bin": "hazardous_bin"
+        },
+        {
+          "label": "kitchen_bin",
+          "bbox": [
+            312,
+            271,
+            437,
+            453
+          ],
+          "lid_state_observed": "closed",
+          "annotation_method": "manual_image_review"
+        },
+        {
+          "label": "pattern_03",
+          "bbox": [
+            337,
+            389,
+            403,
+            458
+          ],
+          "annotation_method": "candidate_pending_visual_review",
+          "associated_bin": "kitchen_bin"
+        },
+        {
+          "label": "other_bin",
+          "bbox": [
+            434,
+            262,
+            570,
+            449
+          ],
+          "lid_state_observed": "closed",
+          "annotation_method": "manual_image_review"
+        },
+        {
+          "label": "pattern_04",
+          "bbox": [
+            474,
+            383,
+            534,
+            447
+          ],
+          "annotation_method": "candidate_pending_visual_review",
+          "associated_bin": "other_bin"
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_153713_4p6vye4c/images/00014_20261116_154503_063350.png",
+      "sha256": "ebe0727e6ab2435b861cbe9ecc4d46cbec9999616869df89139990f7c25b1a34",
+      "width": 640,
+      "height": 480,
+      "reviewed": false,
+      "objects": [
+        {
+          "label": "recyclable_bin",
+          "bbox": [
+            106,
+            289,
+            228,
+            435
+          ],
+          "lid_state_observed": "closed",
+          "annotation_method": "manual_image_review"
+        },
+        {
+          "label": "pattern_01",
+          "bbox": [
+            131,
+            393,
+            164,
+            437
+          ],
+          "annotation_method": "candidate_pending_visual_review",
+          "associated_bin": "recyclable_bin"
+        },
+        {
+          "label": "hazardous_bin",
+          "bbox": [
+            214,
+            282,
+            328,
+            430
+          ],
+          "lid_state_observed": "closed",
+          "annotation_method": "manual_image_review"
+        },
+        {
+          "label": "pattern_02",
+          "bbox": [
+            241,
+            387,
+            283,
+            433
+          ],
+          "annotation_method": "candidate_pending_visual_review",
+          "associated_bin": "hazardous_bin"
+        },
+        {
+          "label": "kitchen_bin",
+          "bbox": [
+            339,
+            272,
+            459,
+            444
+          ],
+          "lid_state_observed": "closed",
+          "annotation_method": "manual_image_review"
+        },
+        {
+          "label": "pattern_03",
+          "bbox": [
+            359,
+            383,
+            422,
+            449
+          ],
+          "annotation_method": "candidate_pending_visual_review",
+          "associated_bin": "kitchen_bin"
+        },
+        {
+          "label": "other_bin",
+          "bbox": [
+            457,
+            264,
+            592,
+            448
+          ],
+          "lid_state_observed": "closed",
+          "annotation_method": "manual_image_review"
+        },
+        {
+          "label": "pattern_04",
+          "bbox": [
+            493,
+            383,
+            553,
+            443
+          ],
+          "annotation_method": "candidate_pending_visual_review",
+          "associated_bin": "other_bin"
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_153713_4p6vye4c/images/00015_20261116_154524_357924.png",
+      "sha256": "52e35b476993932db45b491b15b2c9d65aff168736cacf3739c044a5fd8fee73",
+      "width": 640,
+      "height": 480,
+      "reviewed": false,
+      "objects": [
+        {
+          "label": "kitchen_bin",
+          "bbox": [
+            92,
+            290,
+            222,
+            463
+          ],
+          "lid_state_observed": "closed",
+          "annotation_method": "manual_image_review"
+        },
+        {
+          "label": "pattern_03",
+          "bbox": [
+            119,
+            406,
+            159,
+            450
+          ],
+          "annotation_method": "candidate_pending_visual_review",
+          "associated_bin": "kitchen_bin"
+        },
+        {
+          "label": "recyclable_bin",
+          "bbox": [
+            213,
+            287,
+            338,
+            463
+          ],
+          "lid_state_observed": "closed",
+          "annotation_method": "manual_image_review"
+        },
+        {
+          "label": "pattern_01",
+          "bbox": [
+            252,
+            401,
+            295,
+            446
+          ],
+          "annotation_method": "candidate_pending_visual_review",
+          "associated_bin": "recyclable_bin"
+        },
+        {
+          "label": "hazardous_bin",
+          "bbox": [
+            337,
+            280,
+            456,
+            464
+          ],
+          "lid_state_observed": "closed",
+          "annotation_method": "manual_image_review"
+        },
+        {
+          "label": "pattern_02",
+          "bbox": [
+            378,
+            399,
+            434,
+            448
+          ],
+          "annotation_method": "candidate_pending_visual_review",
+          "associated_bin": "hazardous_bin"
+        },
+        {
+          "label": "other_bin",
+          "bbox": [
+            459,
+            275,
+            601,
+            465
+          ],
+          "lid_state_observed": "closed",
+          "annotation_method": "manual_image_review"
+        },
+        {
+          "label": "pattern_04",
+          "bbox": [
+            502,
+            398,
+            553,
+            452
+          ],
+          "annotation_method": "candidate_pending_visual_review",
+          "associated_bin": "other_bin"
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_153713_4p6vye4c/images/00016_20261116_154529_485199.png",
+      "sha256": "b77422b4514b21dd055c9cafa0b382cec91029d52f27fccdcaba7ea1d4dc1bdf",
+      "width": 640,
+      "height": 480,
+      "reviewed": false,
+      "objects": [
+        {
+          "label": "kitchen_bin",
+          "bbox": [
+            41,
+            291,
+            176,
+            475
+          ],
+          "lid_state_observed": "closed",
+          "annotation_method": "manual_image_review"
+        },
+        {
+          "label": "pattern_03",
+          "bbox": [
+            62,
+            413,
+            104,
+            460
+          ],
+          "annotation_method": "candidate_pending_visual_review",
+          "associated_bin": "kitchen_bin"
+        },
+        {
+          "label": "recyclable_bin",
+          "bbox": [
+            162,
+            289,
+            298,
+            464
+          ],
+          "lid_state_observed": "closed",
+          "annotation_method": "manual_image_review"
+        },
+        {
+          "label": "pattern_01",
+          "bbox": [
+            203,
+            405,
+            248,
+            456
+          ],
+          "annotation_method": "candidate_pending_visual_review",
+          "associated_bin": "recyclable_bin"
+        },
+        {
+          "label": "hazardous_bin",
+          "bbox": [
+            299,
+            283,
+            420,
+            474
+          ],
+          "lid_state_observed": "closed",
+          "annotation_method": "manual_image_review"
+        },
+        {
+          "label": "pattern_02",
+          "bbox": [
+            339,
+            407,
+            390,
+            456
+          ],
+          "annotation_method": "candidate_pending_visual_review",
+          "associated_bin": "hazardous_bin"
+        },
+        {
+          "label": "other_bin",
+          "bbox": [
+            425,
+            278,
+            558,
+            477
+          ],
+          "lid_state_observed": "closed",
+          "annotation_method": "manual_image_review"
+        },
+        {
+          "label": "pattern_04",
+          "bbox": [
+            457,
+            407,
+            515,
+            458
+          ],
+          "annotation_method": "candidate_pending_visual_review",
+          "associated_bin": "other_bin"
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_153713_4p6vye4c/images/00017_20261116_154533_360201.png",
+      "sha256": "fd3f51c402152daffcd8762b30a9ab55b9d98c089b532f4b75a6791a269a3db0",
+      "width": 640,
+      "height": 480,
+      "reviewed": false,
+      "objects": [
+        {
+          "label": "kitchen_bin",
+          "bbox": [
+            108,
+            288,
+            211,
+            422
+          ],
+          "lid_state_observed": "closed",
+          "annotation_method": "manual_image_review"
+        },
+        {
+          "label": "pattern_03",
+          "bbox": [
+            129,
+            381,
+            162,
+            418
+          ],
+          "annotation_method": "candidate_pending_visual_review",
+          "associated_bin": "kitchen_bin"
+        },
+        {
+          "label": "recyclable_bin",
+          "bbox": [
+            201,
+            286,
+            303,
+            416
+          ],
+          "lid_state_observed": "closed",
+          "annotation_method": "manual_image_review"
+        },
+        {
+          "label": "pattern_01",
+          "bbox": [
+            235,
+            375,
+            269,
+            414
+          ],
+          "annotation_method": "candidate_pending_visual_review",
+          "associated_bin": "recyclable_bin"
+        },
+        {
+          "label": "hazardous_bin",
+          "bbox": [
+            307,
+            282,
+            399,
+            411
+          ],
+          "lid_state_observed": "closed",
+          "annotation_method": "manual_image_review"
+        },
+        {
+          "label": "pattern_02",
+          "bbox": [
+            337,
+            371,
+            374,
+            412
+          ],
+          "annotation_method": "candidate_pending_visual_review",
+          "associated_bin": "hazardous_bin"
+        },
+        {
+          "label": "other_bin",
+          "bbox": [
+            397,
+            276,
+            497,
+            412
+          ],
+          "lid_state_observed": "closed",
+          "annotation_method": "manual_image_review"
+        },
+        {
+          "label": "pattern_04",
+          "bbox": [
+            421,
+            364,
+            460,
+            410
+          ],
+          "annotation_method": "candidate_pending_visual_review",
+          "associated_bin": "other_bin"
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_153713_4p6vye4c/images/00018_20261116_154557_964110.png",
+      "sha256": "dea045ccf9005ee89639e4e4672ca7d45aa7087e699db6c7bcbd53dfdea310fa",
+      "width": 640,
+      "height": 480,
+      "reviewed": false,
+      "objects": [
+        {
+          "label": "other_bin",
+          "bbox": [
+            77,
+            281,
+            210,
+            445
+          ],
+          "lid_state_observed": "closed",
+          "annotation_method": "manual_image_review"
+        },
+        {
+          "label": "pattern_04",
+          "bbox": [
+            113,
+            395,
+            162,
+            450
+          ],
+          "annotation_method": "candidate_pending_visual_review",
+          "associated_bin": "other_bin"
+        },
+        {
+          "label": "kitchen_bin",
+          "bbox": [
+            213,
+            274,
+            329,
+            442
+          ],
+          "lid_state_observed": "closed",
+          "annotation_method": "manual_image_review"
+        },
+        {
+          "label": "pattern_03",
+          "bbox": [
+            247,
+            392,
+            294,
+            447
+          ],
+          "annotation_method": "candidate_pending_visual_review",
+          "associated_bin": "kitchen_bin"
+        },
+        {
+          "label": "hazardous_bin",
+          "bbox": [
+            333,
+            274,
+            446,
+            431
+          ],
+          "lid_state_observed": "closed",
+          "annotation_method": "manual_image_review"
+        },
+        {
+          "label": "pattern_02",
+          "bbox": [
+            369,
+            376,
+            420,
+            433
+          ],
+          "annotation_method": "candidate_pending_visual_review",
+          "associated_bin": "hazardous_bin"
+        },
+        {
+          "label": "recyclable_bin",
+          "bbox": [
+            455,
+            265,
+            581,
+            429
+          ],
+          "lid_state_observed": "closed",
+          "annotation_method": "manual_image_review"
+        },
+        {
+          "label": "pattern_01",
+          "bbox": [
+            503,
+            383,
+            550,
+            432
+          ],
+          "annotation_method": "candidate_pending_visual_review",
+          "associated_bin": "recyclable_bin"
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_153713_4p6vye4c/images/00019_20261116_154602_746511.png",
+      "sha256": "ad26cf057b60426c6828b5316f4d485a514ce0b62708010e552a8391b6ebb397",
+      "width": 640,
+      "height": 480,
+      "reviewed": false,
+      "objects": [
+        {
+          "label": "other_bin",
+          "bbox": [
+            204,
+            274,
+            289,
+            395
+          ],
+          "lid_state_observed": "closed",
+          "annotation_method": "manual_image_review"
+        },
+        {
+          "label": "pattern_04",
+          "bbox": [
+            227,
+            364,
+            264,
+            400
+          ],
+          "annotation_method": "candidate_pending_visual_review",
+          "associated_bin": "other_bin"
+        },
+        {
+          "label": "kitchen_bin",
+          "bbox": [
+            293,
+            269,
+            381,
+            393
+          ],
+          "lid_state_observed": "closed",
+          "annotation_method": "manual_image_review"
+        },
+        {
+          "label": "pattern_03",
+          "bbox": [
+            321,
+            363,
+            356,
+            398
+          ],
+          "annotation_method": "candidate_pending_visual_review",
+          "associated_bin": "kitchen_bin"
+        },
+        {
+          "label": "hazardous_bin",
+          "bbox": [
+            376,
+            266,
+            466,
+            383
+          ],
+          "lid_state_observed": "closed",
+          "annotation_method": "manual_image_review"
+        },
+        {
+          "label": "pattern_02",
+          "bbox": [
+            411,
+            359,
+            447,
+            388
+          ],
+          "annotation_method": "candidate_pending_visual_review",
+          "associated_bin": "hazardous_bin"
+        },
+        {
+          "label": "recyclable_bin",
+          "bbox": [
+            476,
+            264,
+            568,
+            384
+          ],
+          "lid_state_observed": "closed",
+          "annotation_method": "manual_image_review"
+        },
+        {
+          "label": "pattern_01",
+          "bbox": [
+            509,
+            359,
+            545,
+            389
+          ],
+          "annotation_method": "candidate_pending_visual_review",
+          "associated_bin": "recyclable_bin"
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_153713_4p6vye4c/images/00020_20261116_154603_292783.png",
+      "sha256": "c26268832c1ce62f549bf700a13ae17d079a5c8bb600e49ec3fcc5b236e13ddd",
+      "width": 640,
+      "height": 480,
+      "reviewed": false,
+      "objects": [
+        {
+          "label": "other_bin",
+          "bbox": [
+            204,
+            276,
+            290,
+            396
+          ],
+          "lid_state_observed": "closed",
+          "annotation_method": "manual_image_review"
+        },
+        {
+          "label": "pattern_04",
+          "bbox": [
+            227,
+            364,
+            264,
+            401
+          ],
+          "annotation_method": "candidate_pending_visual_review",
+          "associated_bin": "other_bin"
+        },
+        {
+          "label": "kitchen_bin",
+          "bbox": [
+            295,
+            271,
+            379,
+            395
+          ],
+          "lid_state_observed": "closed",
+          "annotation_method": "manual_image_review"
+        },
+        {
+          "label": "pattern_03",
+          "bbox": [
+            321,
+            363,
+            356,
+            400
+          ],
+          "annotation_method": "candidate_pending_visual_review",
+          "associated_bin": "kitchen_bin"
+        },
+        {
+          "label": "hazardous_bin",
+          "bbox": [
+            375,
+            270,
+            465,
+            386
+          ],
+          "lid_state_observed": "closed",
+          "annotation_method": "manual_image_review"
+        },
+        {
+          "label": "pattern_02",
+          "bbox": [
+            411,
+            358,
+            448,
+            391
+          ],
+          "annotation_method": "candidate_pending_visual_review",
+          "associated_bin": "hazardous_bin"
+        },
+        {
+          "label": "recyclable_bin",
+          "bbox": [
+            477,
+            267,
+            568,
+            386
+          ],
+          "lid_state_observed": "closed",
+          "annotation_method": "manual_image_review"
+        },
+        {
+          "label": "pattern_01",
+          "bbox": [
+            510,
+            359,
+            546,
+            391
+          ],
+          "annotation_method": "candidate_pending_visual_review",
+          "associated_bin": "recyclable_bin"
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_153713_4p6vye4c/images/00021_20261116_154603_453051.png",
+      "sha256": "05a329abc9e399ab13b41180926c253466011f80a169813acfab01936f4c95ac",
+      "width": 640,
+      "height": 480,
+      "reviewed": false,
+      "objects": [
+        {
+          "label": "other_bin",
+          "bbox": [
+            204,
+            277,
+            290,
+            397
+          ],
+          "lid_state_observed": "closed",
+          "annotation_method": "manual_image_review"
+        },
+        {
+          "label": "pattern_04",
+          "bbox": [
+            227,
+            364,
+            264,
+            402
+          ],
+          "annotation_method": "candidate_pending_visual_review",
+          "associated_bin": "other_bin"
+        },
+        {
+          "label": "kitchen_bin",
+          "bbox": [
+            295,
+            274,
+            379,
+            395
+          ],
+          "lid_state_observed": "closed",
+          "annotation_method": "manual_image_review"
+        },
+        {
+          "label": "pattern_03",
+          "bbox": [
+            319,
+            352,
+            356,
+            400
+          ],
+          "annotation_method": "candidate_pending_visual_review",
+          "associated_bin": "kitchen_bin"
+        },
+        {
+          "label": "hazardous_bin",
+          "bbox": [
+            375,
+            271,
+            466,
+            386
+          ],
+          "lid_state_observed": "closed",
+          "annotation_method": "manual_image_review"
+        },
+        {
+          "label": "pattern_02",
+          "bbox": [
+            410,
+            359,
+            449,
+            391
+          ],
+          "annotation_method": "candidate_pending_visual_review",
+          "associated_bin": "hazardous_bin"
+        },
+        {
+          "label": "recyclable_bin",
+          "bbox": [
+            476,
+            268,
+            567,
+            386
+          ],
+          "lid_state_observed": "closed",
+          "annotation_method": "manual_image_review"
+        },
+        {
+          "label": "pattern_01",
+          "bbox": [
+            509,
+            359,
+            546,
+            391
+          ],
+          "annotation_method": "candidate_pending_visual_review",
+          "associated_bin": "recyclable_bin"
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_153713_4p6vye4c/images/00022_20261116_154608_171975.png",
+      "sha256": "755fa534a0c5cbaafe2b750d6035bf6adcb971b8e4565db4fab6335a87aea3f5",
+      "width": 640,
+      "height": 480,
+      "reviewed": false,
+      "objects": [
+        {
+          "label": "other_bin",
+          "bbox": [
+            89,
+            271,
+            220,
+            453
+          ],
+          "lid_state_observed": "closed",
+          "annotation_method": "manual_image_review"
+        },
+        {
+          "label": "pattern_04",
+          "bbox": [
+            127,
+            397,
+            195,
+            458
+          ],
+          "annotation_method": "candidate_pending_visual_review",
+          "associated_bin": "other_bin"
+        },
+        {
+          "label": "kitchen_bin",
+          "bbox": [
+            227,
+            265,
+            351,
+            452
+          ],
+          "lid_state_observed": "closed",
+          "annotation_method": "manual_image_review"
+        },
+        {
+          "label": "pattern_03",
+          "bbox": [
+            265,
+            386,
+            316,
+            450
+          ],
+          "annotation_method": "candidate_pending_visual_review",
+          "associated_bin": "kitchen_bin"
+        },
+        {
+          "label": "hazardous_bin",
+          "bbox": [
+            340,
+            265,
+            466,
+            444
+          ],
+          "lid_state_observed": "closed",
+          "annotation_method": "manual_image_review"
+        },
+        {
+          "label": "pattern_02",
+          "bbox": [
+            389,
+            381,
+            442,
+            434
+          ],
+          "annotation_method": "candidate_pending_visual_review",
+          "associated_bin": "hazardous_bin"
+        },
+        {
+          "label": "recyclable_bin",
+          "bbox": [
+            474,
+            257,
+            604,
+            439
+          ],
+          "lid_state_observed": "closed",
+          "annotation_method": "manual_image_review"
+        },
+        {
+          "label": "pattern_01",
+          "bbox": [
+            526,
+            381,
+            575,
+            431
+          ],
+          "annotation_method": "candidate_pending_visual_review",
+          "associated_bin": "recyclable_bin"
+        }
+      ]
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/datasets/03_垃圾桶/四桶全景/20261116_153713_4p6vye4c/images/00023_20261116_154622_471921.png",
+      "sha256": "8438f8abfeb999d562e93399a9ea2068bec563637b485953c03d7ecc1dfb6c2b",
+      "width": 640,
+      "height": 480,
+      "reviewed": false,
+      "objects": [
+        {
+          "label": "hazardous_bin",
+          "bbox": [
+            79,
+            293,
+            186,
+            435
+          ],
+          "lid_state_observed": "closed",
+          "annotation_method": "manual_image_review"
+        },
+        {
+          "label": "pattern_02",
+          "bbox": [
+            116,
+            385,
+            155,
+            426
+          ],
+          "annotation_method": "candidate_pending_visual_review",
+          "associated_bin": "hazardous_bin"
+        },
+        {
+          "label": "other_bin",
+          "bbox": [
+            193,
+            287,
+            285,
+            424
+          ],
+          "lid_state_observed": "closed",
+          "annotation_method": "manual_image_review"
+        },
+        {
+          "label": "pattern_04",
+          "bbox": [
+            218,
+            376,
+            257,
+            420
+          ],
+          "annotation_method": "candidate_pending_visual_review",
+          "associated_bin": "other_bin"
+        },
+        {
+          "label": "kitchen_bin",
+          "bbox": [
+            313,
+            279,
+            409,
+            419
+          ],
+          "lid_state_observed": "closed",
+          "annotation_method": "manual_image_review"
+        },
+        {
+          "label": "pattern_03",
+          "bbox": [
+            343,
+            371,
+            391,
+            424
+          ],
+          "annotation_method": "candidate_pending_visual_review",
+          "associated_bin": "kitchen_bin"
+        },
+        {
+          "label": "recyclable_bin",
+          "bbox": [
+            423,
+            277,
+            529,
+            414
+          ],
+          "lid_state_observed": "closed",
+          "annotation_method": "manual_image_review"
+        },
+        {
+          "label": "pattern_01",
+          "bbox": [
+            467,
+            372,
+            506,
+            413
+          ],
+          "annotation_method": "candidate_pending_visual_review",
+          "associated_bin": "recyclable_bin"
+        }
+      ]
+    }
+  ]
+}

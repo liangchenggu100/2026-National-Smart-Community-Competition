@@ -1,0 +1,11 @@
+{
+  "scope": "one saved image, offline test only; no training",
+  "truth_source": "visual review of provided image, used for scoring only",
+  "expected_name": "观澜大厦",
+  "expected_fire_count": 2,
+  "actual_name": "观澜大厦",
+  "actual_fire_count": 2,
+  "name_correct": true,
+  "fire_count_correct": true,
+  "source_sha256": "55c43bebd9792141998465fb81978cf3b79357ca00533ece7e0400f67d900863"
+}

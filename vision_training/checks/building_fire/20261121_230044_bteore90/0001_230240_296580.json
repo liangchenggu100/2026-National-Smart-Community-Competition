@@ -1,0 +1,74 @@
+{
+  "task": "building_fire",
+  "detections": [
+    {
+      "label": "fire_icon",
+      "confidence": 0.9458205699920654,
+      "bbox": [
+        444.28,
+        225.15,
+        470.83,
+        257.29
+      ]
+    },
+    {
+      "label": "fire_icon",
+      "confidence": 0.7517329454421997,
+      "bbox": [
+        339.82,
+        274.52,
+        371.32,
+        308.37
+      ]
+    },
+    {
+      "label": "nameplate",
+      "confidence": 0.9668494462966919,
+      "bbox": [
+        327.36,
+        126.67,
+        459.89,
+        182.91
+      ],
+      "paper_fraction": 0.8300865800865801
+    }
+  ],
+  "counts": {
+    "nameplate": 1,
+    "fire_icon": 2
+  },
+  "elapsed_s": 0.6153053090001777,
+  "independent_accuracy_established": false,
+  "status": "name_unavailable",
+  "name_reading": {
+    "candidate": "嘉禾大厦",
+    "score": 0.31212007999420166,
+    "margin": 0.0539679229259491,
+    "crop_checks": [
+      {
+        "candidate": "瑞丰大厦",
+        "score": 0.4862895905971527
+      },
+      {
+        "candidate": "盛景大厦",
+        "score": 0.48401939868927
+      }
+    ],
+    "crop_agreement": false,
+    "name": null
+  },
+  "building_name": null,
+  "nameplate_bbox": [
+    327.36,
+    126.67,
+    459.89,
+    182.91
+  ],
+  "fire_count": 2,
+  "name_model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_name/20261120_221319_de10t_ee",
+  "stable_fire_count": null,
+  "temporal_holding": false,
+  "temporal_name_votes": 0,
+  "temporal_window": 5,
+  "model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_fire/20261120_134437_enr20811"
+}

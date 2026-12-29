@@ -1,0 +1,64 @@
+{
+  "task": "building_fire",
+  "detections": [
+    {
+      "label": "fire_icon",
+      "confidence": 0.9470623731613159,
+      "bbox": [
+        335.16,
+        265.13,
+        358.49,
+        291.48
+      ]
+    },
+    {
+      "label": "nameplate",
+      "confidence": 0.788462221622467,
+      "bbox": [
+        255.81,
+        170.29,
+        376.35,
+        221.25
+      ],
+      "paper_fraction": 0.6609949765029979
+    }
+  ],
+  "counts": {
+    "fire_icon": 1,
+    "nameplate": 1
+  },
+  "elapsed_s": 0.29365438200056815,
+  "independent_accuracy_established": false,
+  "status": "recognized",
+  "name_reading": {
+    "candidate": "盛景大厦",
+    "score": 0.9875357747077942,
+    "margin": 0.9829341378062963,
+    "crop_checks": [
+      {
+        "candidate": "盛景大厦",
+        "score": 0.9838805794715881
+      },
+      {
+        "candidate": "盛景大厦",
+        "score": 0.7768118381500244
+      }
+    ],
+    "crop_agreement": true,
+    "name": "盛景大厦"
+  },
+  "building_name": "盛景大厦",
+  "nameplate_bbox": [
+    255.81,
+    170.29,
+    376.35,
+    221.25
+  ],
+  "fire_count": 1,
+  "name_model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_name/20261120_221319_de10t_ee",
+  "stable_fire_count": 1,
+  "temporal_holding": false,
+  "temporal_name_votes": 5,
+  "temporal_window": 5,
+  "model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_fire/20261120_134437_enr20811"
+}

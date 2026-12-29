@@ -1,0 +1,176 @@
+{
+  "candidate": "/home/mowen/newznzc_ws/vision_training/models/building_name/20261124_093851_6zrap3qc",
+  "source_run": "/home/mowen/newznzc_ws/vision_training/checks/building_fire/20261124_090516_h66b_e_o",
+  "independent_scene_test": false,
+  "note": "Six user-marked error/unstable frames were used as corrections; IDs 0002 and 0009 are same-session controls.",
+  "samples": [
+    {
+      "id": "0001",
+      "truth": "嘉和大厦",
+      "image": "/home/mowen/newznzc_ws/vision_training/checks/building_fire/20261124_090516_h66b_e_o/0001_090736_431818_raw.png",
+      "results": {
+        "current": {
+          "status": "name_unavailable",
+          "name": null,
+          "candidate": "嘉和大厦",
+          "score": 0.8062059879302979,
+          "crop_agreement": false
+        },
+        "candidate": {
+          "status": "recognized",
+          "name": "嘉和大厦",
+          "candidate": "嘉和大厦",
+          "score": 0.9999966621398926,
+          "crop_agreement": true
+        }
+      }
+    },
+    {
+      "id": "0002",
+      "truth": "云锦大厦",
+      "image": "/home/mowen/newznzc_ws/vision_training/checks/building_fire/20261124_090516_h66b_e_o/0002_090817_719387_raw.png",
+      "results": {
+        "current": {
+          "status": "recognized",
+          "name": "云锦大厦",
+          "candidate": "云锦大厦",
+          "score": 0.9983499050140381,
+          "crop_agreement": true
+        },
+        "candidate": {
+          "status": "recognized",
+          "name": "云锦大厦",
+          "candidate": "云锦大厦",
+          "score": 0.9998031258583069,
+          "crop_agreement": true
+        }
+      }
+    },
+    {
+      "id": "0004",
+      "truth": "华府大厦",
+      "image": "/home/mowen/newznzc_ws/vision_training/checks/building_fire/20261124_090516_h66b_e_o/0004_091130_844733_raw.png",
+      "results": {
+        "current": {
+          "status": "recognized",
+          "name": "锦华大厦",
+          "candidate": "锦华大厦",
+          "score": 0.9997488856315613,
+          "crop_agreement": true
+        },
+        "candidate": {
+          "status": "recognized",
+          "name": "华府大厦",
+          "candidate": "华府大厦",
+          "score": 0.9999762773513794,
+          "crop_agreement": true
+        }
+      }
+    },
+    {
+      "id": "0005",
+      "truth": "锦程大厦",
+      "image": "/home/mowen/newznzc_ws/vision_training/checks/building_fire/20261124_090516_h66b_e_o/0005_091307_971237_raw.png",
+      "results": {
+        "current": {
+          "status": "name_unavailable",
+          "name": null,
+          "candidate": "锦华大厦",
+          "score": 0.9507567882537842,
+          "crop_agreement": false
+        },
+        "candidate": {
+          "status": "recognized",
+          "name": "锦程大厦",
+          "candidate": "锦程大厦",
+          "score": 0.999998927116394,
+          "crop_agreement": true
+        }
+      }
+    },
+    {
+      "id": "0006",
+      "truth": "启明大厦",
+      "image": "/home/mowen/newznzc_ws/vision_training/checks/building_fire/20261124_090516_h66b_e_o/0006_091345_542362_raw.png",
+      "results": {
+        "current": {
+          "status": "recognized",
+          "name": "嘉和大厦",
+          "candidate": "嘉和大厦",
+          "score": 0.9945933222770691,
+          "crop_agreement": true
+        },
+        "candidate": {
+          "status": "recognized",
+          "name": "启明大厦",
+          "candidate": "启明大厦",
+          "score": 0.9987841248512268,
+          "crop_agreement": true
+        }
+      }
+    },
+    {
+      "id": "0007",
+      "truth": "盛景大厦",
+      "image": "/home/mowen/newznzc_ws/vision_training/checks/building_fire/20261124_090516_h66b_e_o/0007_091705_840976_raw.png",
+      "results": {
+        "current": {
+          "status": "recognized",
+          "name": "盛景大厦",
+          "candidate": "盛景大厦",
+          "score": 0.9953188300132751,
+          "crop_agreement": true
+        },
+        "candidate": {
+          "status": "recognized",
+          "name": "盛景大厦",
+          "candidate": "盛景大厦",
+          "score": 0.9999972581863403,
+          "crop_agreement": true
+        }
+      }
+    },
+    {
+      "id": "0008",
+      "truth": "嘉禾大厦",
+      "image": "/home/mowen/newznzc_ws/vision_training/checks/building_fire/20261124_090516_h66b_e_o/0008_091931_099358_raw.png",
+      "results": {
+        "current": {
+          "status": "recognized",
+          "name": "金茂大厦",
+          "candidate": "金茂大厦",
+          "score": 0.9990290403366089,
+          "crop_agreement": true
+        },
+        "candidate": {
+          "status": "recognized",
+          "name": "嘉禾大厦",
+          "candidate": "嘉禾大厦",
+          "score": 0.9999381303787231,
+          "crop_agreement": true
+        }
+      }
+    },
+    {
+      "id": "0009",
+      "truth": "嘉禾大厦",
+      "image": "/home/mowen/newznzc_ws/vision_training/checks/building_fire/20261124_090516_h66b_e_o/0009_092113_014397_raw.png",
+      "results": {
+        "current": {
+          "status": "recognized",
+          "name": "嘉禾大厦",
+          "candidate": "嘉禾大厦",
+          "score": 0.9676387310028076,
+          "crop_agreement": true
+        },
+        "candidate": {
+          "status": "recognized",
+          "name": "嘉禾大厦",
+          "candidate": "嘉禾大厦",
+          "score": 0.9999696016311646,
+          "crop_agreement": true
+        }
+      }
+    }
+  ]
+}

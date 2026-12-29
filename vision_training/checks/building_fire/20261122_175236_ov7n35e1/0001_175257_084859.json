@@ -1,0 +1,84 @@
+{
+  "task": "building_fire",
+  "detections": [
+    {
+      "label": "fire_icon",
+      "confidence": 0.9633685350418091,
+      "bbox": [
+        366.06,
+        258.84,
+        390.75,
+        289.85
+      ]
+    },
+    {
+      "label": "fire_icon",
+      "confidence": 0.9368076920509338,
+      "bbox": [
+        410.3,
+        327.21,
+        434.94,
+        357.72
+      ]
+    },
+    {
+      "label": "fire_icon",
+      "confidence": 0.6511809825897217,
+      "bbox": [
+        486.34,
+        305.07,
+        510.74,
+        344.28
+      ]
+    },
+    {
+      "label": "nameplate",
+      "confidence": 0.9257278442382812,
+      "bbox": [
+        279.22,
+        147.07,
+        415.44,
+        208.84
+      ],
+      "paper_fraction": 0.7386692381870781
+    }
+  ],
+  "counts": {
+    "fire_icon": 3,
+    "nameplate": 1
+  },
+  "elapsed_s": 0.2946249579999858,
+  "independent_accuracy_established": false,
+  "status": "name_unavailable",
+  "name_reading": {
+    "candidate": "瑞丰大厦",
+    "score": 0.8419775366783142,
+    "margin": 0.7329602017998695,
+    "crop_checks": [
+      {
+        "candidate": "瑞丰大厦",
+        "score": 0.508671760559082
+      },
+      {
+        "candidate": "鸿瑞大厦",
+        "score": 0.439065545797348
+      }
+    ],
+    "crop_agreement": false,
+    "name": null
+  },
+  "building_name": null,
+  "nameplate_bbox": [
+    279.22,
+    147.07,
+    415.44,
+    208.84
+  ],
+  "fire_count": 3,
+  "name_model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_name/20261120_221319_de10t_ee",
+  "stable_fire_count": null,
+  "temporal_holding": false,
+  "temporal_name_votes": 0,
+  "temporal_window": 5,
+  "model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_fire/20261120_134437_enr20811"
+}

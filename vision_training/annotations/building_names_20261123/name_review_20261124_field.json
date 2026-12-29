@@ -1,0 +1,26 @@
+{
+  "format": "building_name_field_review_v1",
+  "label_basis": "Visual reading of the single target nameplate; no fire stickers are visible in these frames.",
+  "images": [
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/runs/20261124_073633/raw/006_building_A_0.jpg",
+      "sha256": "82f6d446e455cc772bf9d56be09483c91431d24497f63b7b03c337053b0109fe",
+      "nameplate_bbox": [77.06, 189.36, 194.18, 239.66],
+      "building_name": "嘉禾大厦",
+      "fire_count": 0,
+      "reviewed": true,
+      "use": "correction",
+      "review_id": "巡航A_01"
+    },
+    {
+      "image": "/home/mowen/newznzc_ws/src/competition/runs/20261124_073633/raw/008_building_C_0.jpg",
+      "sha256": "8eb98f5ab34ba21409442cbc946d970c190b2b97f9cdb2696101ef4aef917cba",
+      "nameplate_bbox": [69.66, 100.9, 234.2, 169.92],
+      "building_name": "金辉大厦",
+      "fire_count": 0,
+      "reviewed": true,
+      "use": "correction",
+      "review_id": "巡航C_01"
+    }
+  ]
+}

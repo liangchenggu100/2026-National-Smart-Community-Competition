@@ -1,0 +1,235 @@
+{
+  "task": "building_fire",
+  "detections": [
+    {
+      "label": "fire_icon",
+      "confidence": 0.9624884724617004,
+      "bbox": [
+        539.21,
+        227.49,
+        561.42,
+        256.25
+      ]
+    },
+    {
+      "label": "fire_icon",
+      "confidence": 0.8760667443275452,
+      "bbox": [
+        432.29,
+        126.93,
+        453.49,
+        153.96
+      ]
+    },
+    {
+      "label": "nameplate",
+      "confidence": 0.8965015113353729,
+      "bbox": [
+        419.4755554199219,
+        62.252689361572266,
+        522.0244750976562,
+        92.24730682373047
+      ]
+    }
+  ],
+  "counts": {
+    "fire_icon": 2,
+    "nameplate": 1
+  },
+  "elapsed_s": 1.2431967210004586,
+  "independent_accuracy_established": false,
+  "status": "recognized",
+  "name_reading": {
+    "candidate": "观澜大厦",
+    "score": 0.8965015113353729,
+    "margin": 0.03965345025062561,
+    "suffix_reading": "大厦",
+    "suffix_similarity": 0.9154125452041626,
+    "quad": [
+      [
+        420.0244445800781,
+        62.252689361572266
+      ],
+      [
+        522.0244750976562,
+        64.25269317626953
+      ],
+      [
+        521.4755249023438,
+        92.24730682373047
+      ],
+      [
+        419.4755554199219,
+        90.24730682373047
+      ]
+    ],
+    "characters": [
+      {
+        "candidate": "观",
+        "alternatives": [
+          {
+            "character": "观",
+            "similarity": 0.9100096225738525
+          },
+          {
+            "character": "现",
+            "similarity": 0.8708890676498413
+          },
+          {
+            "character": "规",
+            "similarity": 0.8294405937194824
+          }
+        ]
+      },
+      {
+        "candidate": "澜",
+        "alternatives": [
+          {
+            "character": "澜",
+            "similarity": 0.8829934000968933
+          },
+          {
+            "character": "灞",
+            "similarity": 0.8428070545196533
+          },
+          {
+            "character": "漏",
+            "similarity": 0.8314393758773804
+          }
+        ]
+      },
+      {
+        "candidate": "大",
+        "alternatives": [
+          {
+            "character": "大",
+            "similarity": 0.9391707181930542
+          },
+          {
+            "character": "太",
+            "similarity": 0.9018440842628479
+          },
+          {
+            "character": "犬",
+            "similarity": 0.8864477872848511
+          }
+        ]
+      },
+      {
+        "candidate": "厦",
+        "alternatives": [
+          {
+            "character": "厦",
+            "similarity": 0.9436171054840088
+          },
+          {
+            "character": "厘",
+            "similarity": 0.8739964365959167
+          },
+          {
+            "character": "度",
+            "similarity": 0.8735262155532837
+          }
+        ]
+      }
+    ],
+    "source": "observed_suffix_shapes",
+    "variant_votes": 8,
+    "variant_total": 8,
+    "variant_reads": [
+      {
+        "candidate": "观澜大厦",
+        "score": 0.8965015113353729,
+        "suffix_reading": "大厦"
+      },
+      {
+        "candidate": "观澜大厦",
+        "score": 0.869407594203949,
+        "suffix_reading": "大厦"
+      },
+      {
+        "candidate": "观澜大厦",
+        "score": 0.8932849168777466,
+        "suffix_reading": "大厦"
+      },
+      {
+        "candidate": "观澜大厦",
+        "score": 0.8895110785961151,
+        "suffix_reading": "大厦"
+      },
+      {
+        "candidate": "观澜大厦",
+        "score": 0.8924184441566467,
+        "suffix_reading": "大厦"
+      },
+      {
+        "candidate": "观澜大厦",
+        "score": 0.858116626739502,
+        "suffix_reading": "大厦"
+      },
+      {
+        "candidate": "观澜大厦",
+        "score": 0.8945730626583099,
+        "suffix_reading": "大厦"
+      },
+      {
+        "candidate": "观澜大厦",
+        "score": 0.8813018500804901,
+        "suffix_reading": "大厦"
+      }
+    ],
+    "name": "观澜大厦",
+    "nameplate_bbox": [
+      419.4755554199219,
+      62.252689361572266,
+      522.0244750976562,
+      92.24730682373047
+    ],
+    "format": "building_name_han_glyph_v1",
+    "first_candidate_output": true,
+    "score_is_probability": false,
+    "dictionary_name_matching": false,
+    "method": "arbitrary_two_Han_glyphs_plus_大厦",
+    "candidates": [
+      {
+        "candidate": "观澜大厦",
+        "score": 0.8965015113353729,
+        "variant_votes": 8,
+        "variant_total": 8
+      }
+    ],
+    "elapsed_s": 0.3502,
+    "ocr_refinement": {
+      "views": [
+        {
+          "text": "|观澜大厦",
+          "candidate": null,
+          "score": 0.8860000000000001,
+          "view": "rectified_line",
+          "prefix": null
+        },
+        {
+          "text": "观澜大厦",
+          "candidate": "观澜大厦",
+          "score": 0.9,
+          "view": "normalized_characters",
+          "prefix": "观澜"
+        }
+      ],
+      "corrections": [],
+      "elapsed_s": 0.1891
+    }
+  },
+  "building_name": "观澜大厦",
+  "nameplate_bbox": [
+    419.4755554199219,
+    62.252689361572266,
+    522.0244750976562,
+    92.24730682373047
+  ],
+  "fire_count": 2,
+  "name_model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_name_glyph/20261128_random_prefix_v3",
+  "model_directory": "/home/mowen/newznzc_ws/vision_training/models/building_fire/20261120_134437_enr20811",
+  "source_image": "/home/mowen/桌面/dalou2.png",
+  "source_sha256": "55c43bebd9792141998465fb81978cf3b79357ca00533ece7e0400f67d900863"
+}

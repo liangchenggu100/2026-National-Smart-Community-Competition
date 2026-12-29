@@ -1,0 +1,390 @@
+{
+  "scope": "Offline replay of the three saved mission frames per building from 20261127_182500; no new field accuracy",
+  "repetitions_per_task": 4,
+  "truth_source": "previously confirmed saved-image review; truth not passed into inference",
+  "summary": {
+    "previous_default_v4": {
+      "correct": 3,
+      "total": 3,
+      "tasks_with_consistent_fire_counts": 3,
+      "median_task_s": 2.2303,
+      "max_task_s": 2.3594
+    },
+    "candidate_v5_ocr_timeout_060": {
+      "correct": 3,
+      "total": 3,
+      "tasks_with_consistent_fire_counts": 3,
+      "median_task_s": 2.3324,
+      "max_task_s": 2.5733
+    },
+    "candidate_v5_ocr_timeout_030": {
+      "correct": 3,
+      "total": 3,
+      "tasks_with_consistent_fire_counts": 3,
+      "median_task_s": 2.2576,
+      "max_task_s": 2.6126
+    }
+  },
+  "rows": [
+    {
+      "model": "previous_default_v4",
+      "model_path": "/home/mowen/newznzc_ws/vision_training/models/building_name_glyph/20261128_random_prefix_v4",
+      "tag": "building_A",
+      "truth": "诗雨大厦",
+      "output": "诗雨大厦",
+      "correct": true,
+      "fire_count": 2,
+      "frame_count_processed": 2,
+      "frame_names": [
+        "诗雨大厦",
+        "诗雨大厦"
+      ],
+      "frame_fire_counts": [
+        2,
+        2
+      ],
+      "frame_elapsed_s": [
+        1.079,
+        1.0932
+      ],
+      "frame_name_elapsed_s": [
+        0.3061,
+        0.2696
+      ],
+      "frame_ocr_elapsed_s": [
+        0.0,
+        0.0
+      ],
+      "frame_fire_counts_consistent": true,
+      "vote_rule": "strict",
+      "elapsed_samples_s": [
+        1.8639,
+        2.1466,
+        2.222,
+        2.2457
+      ],
+      "elapsed_median_s": 2.1843,
+      "elapsed_max_s": 2.2457
+    },
+    {
+      "model": "previous_default_v4",
+      "model_path": "/home/mowen/newznzc_ws/vision_training/models/building_name_glyph/20261128_random_prefix_v4",
+      "tag": "building_B",
+      "truth": "长风大厦",
+      "output": "长风大厦",
+      "correct": true,
+      "fire_count": 1,
+      "frame_count_processed": 2,
+      "frame_names": [
+        "长风大厦",
+        "长风大厦"
+      ],
+      "frame_fire_counts": [
+        1,
+        1
+      ],
+      "frame_elapsed_s": [
+        1.0266,
+        1.0522
+      ],
+      "frame_name_elapsed_s": [
+        0.398,
+        0.451
+      ],
+      "frame_ocr_elapsed_s": [
+        0.22,
+        0.2037
+      ],
+      "frame_fire_counts_consistent": true,
+      "vote_rule": "strict",
+      "elapsed_samples_s": [
+        2.3594,
+        2.258,
+        2.2224,
+        2.1295
+      ],
+      "elapsed_median_s": 2.2402,
+      "elapsed_max_s": 2.3594
+    },
+    {
+      "model": "previous_default_v4",
+      "model_path": "/home/mowen/newznzc_ws/vision_training/models/building_name_glyph/20261128_random_prefix_v4",
+      "tag": "building_C",
+      "truth": "望舒大厦",
+      "output": "望舒大厦",
+      "correct": true,
+      "fire_count": 2,
+      "frame_count_processed": 2,
+      "frame_names": [
+        "望舒大厦",
+        "望舒大厦"
+      ],
+      "frame_fire_counts": [
+        2,
+        2
+      ],
+      "frame_elapsed_s": [
+        1.3075,
+        0.9181
+      ],
+      "frame_name_elapsed_s": [
+        0.486,
+        0.3104
+      ],
+      "frame_ocr_elapsed_s": [
+        0.2205,
+        0.0
+      ],
+      "frame_fire_counts_consistent": true,
+      "vote_rule": "strict",
+      "elapsed_samples_s": [
+        1.9954,
+        2.1635,
+        2.3008,
+        2.297
+      ],
+      "elapsed_median_s": 2.2303,
+      "elapsed_max_s": 2.3008
+    },
+    {
+      "model": "candidate_v5_ocr_timeout_060",
+      "model_path": "/home/mowen/newznzc_ws/vision_training/models/building_name_glyph/20261129_random_prefix_v5",
+      "tag": "building_A",
+      "truth": "诗雨大厦",
+      "output": "诗雨大厦",
+      "correct": true,
+      "fire_count": 2,
+      "frame_count_processed": 2,
+      "frame_names": [
+        "诗雨大厦",
+        "诗雨大厦"
+      ],
+      "frame_fire_counts": [
+        2,
+        2
+      ],
+      "frame_elapsed_s": [
+        1.0865,
+        1.0808
+      ],
+      "frame_name_elapsed_s": [
+        0.247,
+        0.2695
+      ],
+      "frame_ocr_elapsed_s": [
+        0.0,
+        0.0
+      ],
+      "frame_fire_counts_consistent": true,
+      "vote_rule": "strict",
+      "elapsed_samples_s": [
+        2.112,
+        2.3139,
+        2.2497,
+        2.2376
+      ],
+      "elapsed_median_s": 2.2436,
+      "elapsed_max_s": 2.3139
+    },
+    {
+      "model": "candidate_v5_ocr_timeout_060",
+      "model_path": "/home/mowen/newznzc_ws/vision_training/models/building_name_glyph/20261129_random_prefix_v5",
+      "tag": "building_B",
+      "truth": "长风大厦",
+      "output": "长风大厦",
+      "correct": true,
+      "fire_count": 1,
+      "frame_count_processed": 2,
+      "frame_names": [
+        "长风大厦",
+        "长风大厦"
+      ],
+      "frame_fire_counts": [
+        1,
+        1
+      ],
+      "frame_elapsed_s": [
+        1.2903,
+        1.2211
+      ],
+      "frame_name_elapsed_s": [
+        0.613,
+        0.5244
+      ],
+      "frame_ocr_elapsed_s": [
+        0.342,
+        0.2647
+      ],
+      "frame_fire_counts_consistent": true,
+      "vote_rule": "strict",
+      "elapsed_samples_s": [
+        2.523,
+        2.386,
+        2.281,
+        2.5733
+      ],
+      "elapsed_median_s": 2.4545,
+      "elapsed_max_s": 2.5733
+    },
+    {
+      "model": "candidate_v5_ocr_timeout_060",
+      "model_path": "/home/mowen/newznzc_ws/vision_training/models/building_name_glyph/20261129_random_prefix_v5",
+      "tag": "building_C",
+      "truth": "望舒大厦",
+      "output": "望舒大厦",
+      "correct": true,
+      "fire_count": 2,
+      "frame_count_processed": 2,
+      "frame_names": [
+        "望舒大厦",
+        "望舒大厦"
+      ],
+      "frame_fire_counts": [
+        2,
+        2
+      ],
+      "frame_elapsed_s": [
+        1.3316,
+        0.9707
+      ],
+      "frame_name_elapsed_s": [
+        0.4452,
+        0.2775
+      ],
+      "frame_ocr_elapsed_s": [
+        0.238,
+        0.0
+      ],
+      "frame_fire_counts_consistent": true,
+      "vote_rule": "strict",
+      "elapsed_samples_s": [
+        2.2732,
+        2.3088,
+        2.356,
+        2.3991
+      ],
+      "elapsed_median_s": 2.3324,
+      "elapsed_max_s": 2.3991
+    },
+    {
+      "model": "candidate_v5_ocr_timeout_030",
+      "model_path": "/home/mowen/newznzc_ws/vision_training/models/building_name_glyph/20261129_random_prefix_v5",
+      "tag": "building_A",
+      "truth": "诗雨大厦",
+      "output": "诗雨大厦",
+      "correct": true,
+      "fire_count": 2,
+      "frame_count_processed": 2,
+      "frame_names": [
+        "诗雨大厦",
+        "诗雨大厦"
+      ],
+      "frame_fire_counts": [
+        2,
+        2
+      ],
+      "frame_elapsed_s": [
+        1.1165,
+        1.1018
+      ],
+      "frame_name_elapsed_s": [
+        0.2907,
+        0.2517
+      ],
+      "frame_ocr_elapsed_s": [
+        0.0,
+        0.0
+      ],
+      "frame_fire_counts_consistent": true,
+      "vote_rule": "strict",
+      "elapsed_samples_s": [
+        2.0441,
+        2.2626,
+        2.2525,
+        2.2938
+      ],
+      "elapsed_median_s": 2.2576,
+      "elapsed_max_s": 2.2938
+    },
+    {
+      "model": "candidate_v5_ocr_timeout_030",
+      "model_path": "/home/mowen/newznzc_ws/vision_training/models/building_name_glyph/20261129_random_prefix_v5",
+      "tag": "building_B",
+      "truth": "长风大厦",
+      "output": "长风大厦",
+      "correct": true,
+      "fire_count": 1,
+      "frame_count_processed": 2,
+      "frame_names": [
+        "长风大厦",
+        "长风大厦"
+      ],
+      "frame_fire_counts": [
+        1,
+        1
+      ],
+      "frame_elapsed_s": [
+        1.0908,
+        1.1183
+      ],
+      "frame_name_elapsed_s": [
+        0.4495,
+        0.4672
+      ],
+      "frame_ocr_elapsed_s": [
+        0.2263,
+        0.2423
+      ],
+      "frame_fire_counts_consistent": true,
+      "vote_rule": "strict",
+      "elapsed_samples_s": [
+        2.5067,
+        2.2188,
+        2.2203,
+        2.2672
+      ],
+      "elapsed_median_s": 2.2438,
+      "elapsed_max_s": 2.5067
+    },
+    {
+      "model": "candidate_v5_ocr_timeout_030",
+      "model_path": "/home/mowen/newznzc_ws/vision_training/models/building_name_glyph/20261129_random_prefix_v5",
+      "tag": "building_C",
+      "truth": "望舒大厦",
+      "output": "望舒大厦",
+      "correct": true,
+      "fire_count": 2,
+      "frame_count_processed": 2,
+      "frame_names": [
+        "望舒大厦",
+        "望舒大厦"
+      ],
+      "frame_fire_counts": [
+        2,
+        2
+      ],
+      "frame_elapsed_s": [
+        1.3753,
+        0.9876
+      ],
+      "frame_name_elapsed_s": [
+        0.5214,
+        0.3447
+      ],
+      "frame_ocr_elapsed_s": [
+        0.2348,
+        0.0
+      ],
+      "frame_fire_counts_consistent": true,
+      "vote_rule": "strict",
+      "elapsed_samples_s": [
+        2.2017,
+        2.6126,
+        2.3811,
+        2.4658
+      ],
+      "elapsed_median_s": 2.4234,
+      "elapsed_max_s": 2.6126
+    }
+  ]
+}
