@@ -1,0 +1,9 @@
+{"lights": ["traffic_light_1", "traffic_light_2"], "worker": true, "event": "recognizer_started", "timestamp": 1795643106.690898}
+{"votes": "0/5帧", "timestamp": 1795643151.183263, "frames": [{"state": "absent", "bbox": null, "method": null}, {"state": "absent", "bbox": null, "method": null}, {"state": "unknown", "bbox": null, "method": null}, {"state": "absent", "bbox": null, "method": null}, {"state": "unknown", "bbox": null, "method": null}], "found": false, "image": "annotated_frames/001_sign_result.jpg", "event": "sign_local"}
+{"tag": "sign", "job_id": "001_sign", "images": ["raw/001_sign_0.jpg", "raw/001_sign_1.jpg", "raw/001_sign_2.jpg", "raw/001_sign_3.jpg", "raw/001_sign_4.jpg"], "timestamp": 1795643151.187255, "blocking": false, "event": "job_queued"}
+{"job_id": "001_sign", "tag": "sign", "status": "ok", "elapsed_s": 0.015, "error": null, "event": "job_done", "timestamp": 1795643151.2806218}
+{"sign_found": false, "timestamp": 1795643152.141247, "route": 2, "event": "route_choice"}
+{"tag": "bike_area_1", "job_id": "002_bike_area_1", "images": ["raw/002_bike_area_1_0.jpg", "raw/002_bike_area_1_1.jpg", "raw/002_bike_area_1_2.jpg"], "timestamp": 1795643259.307412, "blocking": false, "event": "job_queued"}
+{"job_id": "002_bike_area_1", "tag": "bike_area_1", "status": "ok", "elapsed_s": 1.245, "error": null, "event": "job_done", "timestamp": 1795643260.5656433}
+{"tag": "bike_area_2", "job_id": "003_bike_area_2", "images": ["raw/003_bike_area_2_0.jpg", "raw/003_bike_area_2_1.jpg", "raw/003_bike_area_2_2.jpg"], "timestamp": 1795643270.49596, "blocking": false, "event": "job_queued"}
+{"job_id": "003_bike_area_2", "tag": "bike_area_2", "status": "ok", "elapsed_s": 1.114, "error": null, "event": "job_done", "timestamp": 1795643271.6134021}

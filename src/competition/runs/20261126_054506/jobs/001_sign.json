@@ -1,0 +1,1 @@
+{"captured_at": 1795643150.552697, "local_decision": {"found": false, "image": "annotated_frames/001_sign_result.jpg", "votes": "0/5帧", "sentence": null}, "pose": [3.3836, 0.5264, 1.3906], "id": "001_sign", "tag": "sign", "images": ["raw/001_sign_0.jpg", "raw/001_sign_1.jpg", "raw/001_sign_2.jpg", "raw/001_sign_3.jpg", "raw/001_sign_4.jpg"], "blocking": false}

@@ -1,0 +1,55 @@
+[裁判] 连不上裁判机 http://10.190.215.221:8080：HTTPConnectionPool(host='10.190.215.221', port=8080): Max retries exceeded with url: /api/hello (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x7f3637c75780>, 'Connection to 10.190.215.221 timed out. (connect timeout=3)'))
+识别耗时 [street_A_1] 2.339 秒
+001_street_A_1：A街区第1点社区4人，非社区0人；A街区无违停
+识别耗时 [sign] 0.013 秒
+识别耗时 [street_A_2] 2.259 秒
+003_street_A_2：A街区第2点社区2人，非社区0人；A街区无违停
+识别耗时 [street_B_1] 2.294 秒
+004_street_B_1：B街区第1点社区2人，非社区0人；B街区无违停
+任务失败 005_building_D：RuntimeError: RuntimeError: 没找到 Tiny-1B（USB 0bda:3901）或相机格式未探测
+[ WARN:0@667.451] global loadsave.cpp:241 findDecoder imread_('/home/mowen/newznzc_ws/src/competition/runs/20261127_131331/annotated/005_building_D_thermal.png'): can't open/read file: check file path/integrity
+[ WARN:0@667.452] global loadsave.cpp:241 findDecoder imread_('/home/mowen/newznzc_ws/src/competition/runs/20261127_131331/annotated/005_building_D_thermal.jpg'): can't open/read file: check file path/integrity
+识别耗时 [building_D] 0.907 秒
+识别耗时 [meter] 5.299 秒
+006_meter：未识别
+识别耗时 [street_B_2] 2.260 秒
+007_street_B_2：B街区第2点社区3人，非社区0人；B街区无违停
+识别耗时 [building_C] 3.703 秒
+008_building_C：未识别
+识别耗时 [building_A] 2.164 秒
+009_building_A：未识别
+识别耗时 [street_A_3] 2.245 秒
+010_street_A_3：A街区第3点社区0人，非社区1人；A街区无违停
+识别耗时 [street_B_3] 2.262 秒
+011_street_B_3：B街区第3点社区0人，非社区1人；B街区无违停
+播报：社区内共有11人，其中A街人数6人，B街人数5人，发现1名非社区人员在A街，发现1名非社区人员在B街
+播报：A街区无违停，B街区无违停
+[裁判] 连接失败，1 秒后重发 crowd：HTTPConnectionPool(host='10.190.215.221', port=8080): Max retries exceeded with url: /api/report (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7f3629918080>: Failed to establish a new connection: [Errno 113] No route to host',))
+[裁判] 连接失败，1 秒后重发 ebike：HTTPConnectionPool(host='10.190.215.221', port=8080): Max retries exceeded with url: /api/report (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7f3629918940>: Failed to establish a new connection: [Errno 113] No route to host',))
+[裁判] 上报失败 ebike 街区：HTTPConnectionPool(host='10.190.215.221', port=8080): Max retries exceeded with url: /api/report (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7f362991e9e8>: Failed to establish a new connection: [Errno 113] No route to host',))
+[裁判] 上报失败 crowd ：HTTPConnectionPool(host='10.190.215.221', port=8080): Max retries exceeded with url: /api/report (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7f3629918f98>: Failed to establish a new connection: [Errno 113] No route to host',))
+识别耗时 [plate_1] 0.413 秒
+012_plate_1：未识别
+识别耗时 [plate_2] 0.457 秒
+013_plate_2：未识别
+识别耗时 [trash] 1.914 秒
+014_trash：其他垃圾桶状态为关闭；厨余垃圾桶状态为关闭，垃圾桶里的垃圾为面包，投放正确；可回收垃圾桶状态为关闭
+播报：其他垃圾桶状态为关闭
+播报：厨余垃圾桶状态为关闭，垃圾桶里的垃圾为面包，投放正确
+播报：可回收垃圾桶状态为关闭
+[裁判] 连接失败，1 秒后重发 trash：HTTPConnectionPool(host='10.190.215.221', port=8080): Max retries exceeded with url: /api/report (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7f362991ecf8>: Failed to establish a new connection: [Errno 113] No route to host',))
+[裁判] 上报失败 trash ：HTTPConnectionPool(host='10.190.215.221', port=8080): Max retries exceeded with url: /api/report (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7f362991e588>: Failed to establish a new connection: [Errno 113] No route to host',))
+识别耗时 [plate_3] 0.530 秒
+015_plate_3：3号停车场车牌号为琼N574J4
+播报：3号停车场车牌号为琼N574J4
+[裁判] 连接失败，1 秒后重发 plate：HTTPConnectionPool(host='10.190.215.221', port=8080): Max retries exceeded with url: /api/report (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7f362991eb00>: Failed to establish a new connection: [Errno 113] No route to host',))
+[裁判] 上报失败 plate 3号停车位：HTTPConnectionPool(host='10.190.215.221', port=8080): Max retries exceeded with url: /api/report (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7f362991eef0>: Failed to establish a new connection: [Errno 113] No route to host',))
+======== 比赛结果（按手册句式）========
+社区内共有11人，其中A街人数6人，B街人数5人，发现1名非社区人员在A街，发现1名非社区人员在B街
+其他垃圾桶状态为关闭
+厨余垃圾桶状态为关闭，垃圾桶里的垃圾为面包，投放正确
+可回收垃圾桶状态为关闭
+3号停车场车牌号为琼N574J4
+A街区无违停，B街区无违停
+（未识别：A楼火灾、B楼火灾、C楼火灾、D座异常温度、电表、温度表、湿度表、1号车位车牌、2号车位车牌、停车区非机动车）
+用时：识别 18 项，失败 9 项

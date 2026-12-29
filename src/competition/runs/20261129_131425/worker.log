@@ -1,0 +1,48 @@
+[裁判] 自检 http://192.168.43.156:8080 队名「随机战队」-> 200 {"ok":true,"message":"通信正常","team":"随机战队"}
+识别耗时 [street_A_1] 2.451 秒
+001_street_A_1：A街区第1点社区4人，非社区0人；A街区有1辆非机动车违停
+识别耗时 [sign] 0.012 秒
+识别耗时 [street_A_2] 2.386 秒
+003_street_A_2：A街区第2点社区3人，非社区0人；A街区有1辆非机动车违停
+识别耗时 [sign] 0.015 秒
+识别耗时 [street_B_1] 2.312 秒
+005_street_B_1：B街区第1点社区1人，非社区0人；B街区无违停
+任务失败 006_building_D：RuntimeError: RuntimeError: 没找到 Tiny-1B（USB 0bda:3901）或相机格式未探测
+[ WARN:0@95.339] global loadsave.cpp:241 findDecoder imread_('/home/mowen/newznzc_ws/src/competition/runs/20261129_131425/annotated/006_building_D_thermal.png'): can't open/read file: check file path/integrity
+[ WARN:0@95.339] global loadsave.cpp:241 findDecoder imread_('/home/mowen/newznzc_ws/src/competition/runs/20261129_131425/annotated/006_building_D_thermal.jpg'): can't open/read file: check file path/integrity
+识别耗时 [building_D] 0.787 秒
+识别耗时 [meter] 5.434 秒
+007_meter：电表读数为165.9kWh，温度表读数为12度，湿度表读数为20%RH
+播报：电表读数为165.9kWh，温度表读数为12度，湿度表读数为20%RH
+[裁判] 已上报 meter 「电表读数为165.9kWh，温度表读数为12度，湿度表读数为20%RH」1张图 2.5s -> 200
+识别耗时 [street_B_2] 2.343 秒
+008_street_B_2：B街区第2点社区1人，非社区2人；B街区有1辆非机动车违停
+识别耗时 [building_C] 2.925 秒
+009_building_C：瞒睡大厦发现火灾隐患0个
+播报：瞒睡大厦发现火灾隐患0个
+[裁判] 已上报 fire C楼「瞒睡大厦发现火灾隐患0个」1张图 0.6s -> 200
+识别耗时 [building_A] 2.612 秒
+010_building_A：韶君大厦发现火灾隐患2个
+播报：韶君大厦发现火灾隐患2个
+[裁判] 已上报 fire A楼「韶君大厦发现火灾隐患2个」1张图 0.3s -> 200
+识别耗时 [street_A_3] 2.294 秒
+011_street_A_3：A街区第3点人数：未识别；A街区无违停
+识别耗时 [street_B_3] 2.691 秒
+012_street_B_3：B街区第3点社区1人，非社区0人；B街区无违停
+播报：社区内共有10人，其中A街人数7人，B街人数3人，发现2名非社区人员在B街
+播报：A街区有2辆非机动车违停，B街区有1辆非机动车违停
+[裁判] 已上报 crowd 「社区内共有10人，其中A街人数7人，B街人数3人，发现2名非社区人员在B街」6张图 1.5s -> 200
+[裁判] 已上报 ebike 街区「A街区有2辆非机动车违停，B街区有1辆非机动车违停」6张图 1.5s -> 200
+======== 比赛结果（按手册句式）========
+社区内共有10人，其中A街人数7人，B街人数3人，发现2名非社区人员在B街
+韶君大厦发现火灾隐患2个
+瞒睡大厦发现火灾隐患0个
+电表读数为165.9kWh
+温度表读数为12度
+湿度表读数为20%RH
+A街区有2辆非机动车违停，B街区有1辆非机动车违停
+（未识别：垃圾桶、B楼火灾、D座异常温度、1号车位车牌、2号车位车牌、3号车位车牌、停车区非机动车）
+（人数未识别A街区3点位，为已识别点位小计）
+用时：识别 18 项，失败 9 项
+/home/mowen/newznzc_ws/meter_labeling/stop_dial.py:114: RuntimeWarning: divide by zero encountered in true_divide
+  u = (dx * np.cos(t) + dy * np.sin(t)) / (ma / 2.0)

@@ -1,0 +1,16 @@
+{"lights": ["traffic_light_1", "traffic_light_2"], "worker": true, "event": "recognizer_started", "timestamp": 1795774809.356128}
+{"tag": "traffic_light_1", "sequence": 944, "color": "unknown", "timestamp": 1795774864.541012, "image": "annotated/traffic_light_1_01_unknown.jpg", "event": "light_state"}
+{"tag": "traffic_light_1", "sequence": 1082, "color": "red", "timestamp": 1795774872.449514, "image": "annotated/traffic_light_1_02_red.jpg", "event": "light_state"}
+{"tag": "traffic_light_1", "sequence": 1083, "color": "unknown", "timestamp": 1795774872.503489, "image": "annotated/traffic_light_1_03_unknown.jpg", "event": "light_state"}
+{"tag": "traffic_light_1", "sequence": 1084, "color": "red", "timestamp": 1795774872.549741, "image": "annotated/traffic_light_1_04_red.jpg", "event": "light_state"}
+{"tag": "traffic_light_1", "sequence": 1085, "color": "unknown", "timestamp": 1795774872.630931, "image": "annotated/traffic_light_1_05_unknown.jpg", "event": "light_state"}
+{"tag": "traffic_light_1", "sequence": 1132, "color": "green", "timestamp": 1795774875.332538, "image": "annotated/traffic_light_1_06_green.jpg", "event": "light_state"}
+{"event": "light_released", "tag": "traffic_light_1", "color": "green", "timestamp": 1795774875.422358, "image": "raw/traffic_light_1_decision.jpg", "consecutive_green": 3, "frame": {"received_at": 1795774875.381379, "read_started": 1795774875.345399, "sequence": 1134}, "elapsed_s": 11.02}
+{"tag": "street_A_1", "job_id": "001_street_A_1", "images": ["raw/001_street_A_1_0.jpg", "raw/001_street_A_1_1.jpg", "raw/001_street_A_1_2.jpg", "raw/001_street_A_1_3.jpg", "raw/001_street_A_1_4.jpg"], "timestamp": 1795774888.603022, "blocking": false, "event": "job_queued"}
+{"job_id": "001_street_A_1", "tag": "street_A_1", "status": "ok", "elapsed_s": 3.076, "error": null, "event": "job_done", "timestamp": 1795774891.6899931}
+{"votes": "0/5帧", "timestamp": 1795774904.744619, "frames": [{"state": "absent", "bbox": null, "method": null}, {"state": "absent", "bbox": null, "method": null}, {"state": "absent", "bbox": null, "method": null}, {"state": "absent", "bbox": null, "method": null}, {"state": "absent", "bbox": null, "method": null}], "found": false, "image": "annotated_frames/002_sign_result.jpg", "event": "sign_local"}
+{"tag": "sign", "job_id": "002_sign", "images": ["raw/002_sign_0.jpg", "raw/002_sign_1.jpg", "raw/002_sign_2.jpg", "raw/002_sign_3.jpg", "raw/002_sign_4.jpg"], "timestamp": 1795774904.747832, "blocking": false, "event": "job_queued"}
+{"job_id": "002_sign", "tag": "sign", "status": "ok", "elapsed_s": 0.013, "error": null, "event": "job_done", "timestamp": 1795774904.8512685}
+{"sign_found": false, "timestamp": 1795774905.702209, "route": 2, "event": "route_choice"}
+{"tag": "street_A_2", "job_id": "003_street_A_2", "images": ["raw/003_street_A_2_0.jpg", "raw/003_street_A_2_1.jpg", "raw/003_street_A_2_2.jpg", "raw/003_street_A_2_3.jpg", "raw/003_street_A_2_4.jpg"], "timestamp": 1795774909.200458, "blocking": false, "event": "job_queued"}
+{"job_id": "003_street_A_2", "tag": "street_A_2", "status": "ok", "elapsed_s": 3.092, "error": null, "event": "job_done", "timestamp": 1795774912.3652754}
