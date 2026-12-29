@@ -1,0 +1,25 @@
+name: route_2_reteach_branch_20261119
+points:
+  - {x: 3.3456, y: 1.8727, action: pass}
+  - {x: 3.3304, y: 2.7394, action: pass}
+  - {x: 3.4257, y: 3.4573, action: pass}
+  - {x: 2.5637, y: 3.5187, action: pass}
+  - {x: 1.8599, y: 3.5091, action: pass}
+  - {x: 1.767, y: 2.8232, action: pass}
+  - {x: 1.7495, y: 2.0324, action: pass}
+  - {x: 1.7486, y: 2.0321, action: pass}
+  - {x: 1.7642, y: 1.3101, action: pass}
+  - {x: 2.3688, y: 1.2874, action: pass}
+  - {x: 2.527, y: 1.2943, action: pass}
+  - {x: 1.861, y: 1.3457, action: pass}
+  - {x: 1.9052, y: 2.0347, action: pass}
+  - {x: 1.7981, y: 3.4673, action: pass}
+  - {x: 0.5984, y: 3.5884, action: pass}
+  - {x: 0.5964, y: 3.5848, action: pass}
+  - {x: 0.5412, y: 3.0827, action: pass}
+  - {x: 0.5015, y: 2.7664, action: pass}
+  - {x: 0.4768, y: 2.4882, action: pass}
+  - {x: 0.4631, y: 1.792, action: pass}
+  - {x: 0.4637, y: 1.2136, action: pass}
+  - {x: 3.1779, y: 0.3668, action: pass}
+  - {x: 3.2174, y: -0.1794, action: pass}

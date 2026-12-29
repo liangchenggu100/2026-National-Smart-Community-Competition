@@ -1,0 +1,1 @@
+{"lights": {"traffic_light_1": {"roi": [214, 79, 293, 118], "frame_size": [640, 480], "axis": "vertical", "order": ["red", "yellow", "green"]}, "traffic_light_2": {"roi": [217, 90, 291, 101], "frame_size": [640, 480], "axis": "vertical", "order": ["red", "yellow", "green"]}}}

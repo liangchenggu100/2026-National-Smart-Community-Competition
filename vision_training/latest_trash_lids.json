@@ -1,0 +1,7 @@
+{
+  "model": "/home/mowen/newznzc_ws/vision_training/models/trash_lids/20261116_190324_ovkqmi42",
+  "status": "complete_training_replay_only",
+  "independent_test": false,
+  "selection_scope": "development_training_replay_only",
+  "reason": "Both candidates have 40/41 images with all four bin types/states/boxes matching; first 200-epoch model has 39/41 full images including patterns vs 38/41 for continuation. Keep both candidates and unresolved edge close-up."
+}

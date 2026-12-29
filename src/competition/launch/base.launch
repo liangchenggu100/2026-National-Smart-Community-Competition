@@ -1,0 +1,20 @@
+<launch>
+  <!-- 比赛底层：底盘、雷达、IMU、里程计、EKF、地图、AMCL、RViz。不含 move_base。
+       沿用 other/ 下已实车验证的 launch，只是不再启动 sample 导航。 -->
+  <arg name="map_yaml"/>
+  <arg name="latest_json"/>
+  <arg name="init_start" default="true"/>
+  <arg name="rviz" default="true"/>
+  <include file="$(find car_bringup)/../../other/debug_robot.launch"/>
+  <include file="$(find competition)/launch/ekf.launch"/>
+  <include file="$(find competition)/launch/localization.launch">
+    <arg name="map_yaml" value="$(arg map_yaml)"/>
+    <arg name="rviz" value="false"/>
+  </include>
+  <node if="$(arg init_start)" pkg="competition" type="set_start_pose.py" name="set_start_pose"
+        launch-prefix="python2" output="screen">
+    <param name="latest_json" value="$(arg latest_json)"/>
+  </node>
+  <node if="$(arg rviz)" pkg="rviz" type="rviz" name="competition_rviz"
+        args="-d $(find competition)/rviz/omni.rviz" output="log"/>
+</launch>

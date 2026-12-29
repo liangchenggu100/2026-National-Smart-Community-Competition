@@ -1,0 +1,24 @@
+name: route_1
+points:
+  - {x: 0.0012, y: -0.0911, yaw_deg: 2.18, action: stop, tag: start}
+  - {x: 1.0287, y: -0.0585, action: pass}
+  - {x: 2.4984, y: -0.1894, action: pass}
+  - {x: 2.5542, y: -0.105, action: pass}
+  - {x: 3.2896, y: -0.1997, action: pass}
+  - {x: 3.3629, y: 0.3879, action: pass}
+  - {x: 3.3587, y: 0.3842, action: pass}
+  - {x: 3.3632, y: 0.9828, action: pass}
+  - {x: 2.7576, y: 1.0671, action: pass}
+  - {x: 2.7568, y: 1.0634, action: pass}
+  - {x: 2.7627, y: 1.0558, action: pass}
+  - {x: 1.8281, y: 1.1413, action: pass}
+  - {x: 1.8579, y: 1.7517, action: pass}
+  - {x: 1.8705, y: 1.7705, action: pass}
+  - {x: 1.9011, y: 1.7911, action: pass}
+  - {x: 1.8956, y: 1.7935, action: pass}
+  - {x: 1.7717, y: 3.3061, action: pass}
+  - {x: 3.3384, y: 3.3955, action: pass}
+  - {x: 3.4942, y: 1.9608, action: pass}
+  - {x: 3.4885, y: 1.9479, action: pass}
+  - {x: 3.3447, y: 3.36, action: pass}
+  - {x: 0.6225, y: 3.0911, action: pass}

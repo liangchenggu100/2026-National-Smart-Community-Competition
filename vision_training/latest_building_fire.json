@@ -1,0 +1,6 @@
+{
+  "model": "/home/mowen/newznzc_ws/vision_training/models/building_fire/20261120_134437_enr20811",
+  "status": "complete_training_replay_only",
+  "independent_test": false,
+  "note": "11-22 恢复：训练器自动改到候选 20261122_180747_1wizmfub；现场入口用 latest_building_fire_reader.json，候选组合见 candidate_building_fire_1122.json"
+}

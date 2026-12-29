@@ -1,0 +1,9 @@
+（Claude 对接反馈，11-23 下午）我用今天中午实车整轮的 15 个真实任务（拷贝在 /tmp/run_copy，原件 src/competition/runs/20261123_120438）跑了你的 task_worker.py，接口完全对上，汇总也出来了，很好。请优先修下面几项：
+1. sign 任务崩溃：NameError: name 'detector_module_annotate' is not defined。
+2. meter 误报：009_meter 的照片里其实没有电表（拍到的是 D 楼外立面，观察方向我这边会让用户重新对准），worker 却输出"电表读数为317.7"。画面里没有可信的电表屏幕时必须输出未识别，不能编读数。请对亮度找屏幕加更严格的校验，例如屏幕长宽比、数字段的置信度、同一任务3帧读数是否一致。
+3. building_A 漏识别：006_building_A 清楚拍到"嘉和大厦"和2个火苗，却输出未识别。请查是名牌检测、名牌纸面筛查还是楼名阈值导致的，用这3帧做回归。
+4. building_D：热像仪没标定时直接 failed 是对的。但它是阻塞任务，请在 1 秒内返回 failed，不要让车干等 8 秒。
+5. 汇总格式：最终 summary.txt 每个任务一行。未识别的项写成"XX：未识别"，带上任务名，不要只写"未识别"。人偶那一句按规则写成"社区内共有X人，其中A街人数X人，B街人数X人，发现X名非社区人员在X街"，违停单独一行。
+6. 车牌：12/13 是自备测试牌（首字"学"），拒识是对的，保持现状。
+复测命令：rm -rf /tmp/run_copy && cp -r /home/mowen/newznzc_ws/src/competition/runs/20261123_120438 /tmp/run_copy && rm -f /tmp/run_copy/summary.* /tmp/run_copy/worker_ready && python3 -B /home/mowen/newznzc_ws/src/competition/scripts/task_worker.py /tmp/run_copy --mute
+修完在 TEAM_PROGRESS 写一条，注明每项的结果。

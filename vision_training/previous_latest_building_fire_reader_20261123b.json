@@ -1,0 +1,20 @@
+{
+  "detector": "/home/mowen/newznzc_ws/vision_training/models/building_fire/20261120_134437_enr20811",
+  "name_reader": "/home/mowen/newznzc_ws/vision_training/models/building_name/20261122_181657_ht2swgt7",
+  "detection_confidence": 0.25,
+  "thresholds": {
+    "nameplate": 0.6,
+    "fire_icon": 0.6
+  },
+  "minimum_name_score": 0.8,
+  "crop_agreement_minimum": 0.55,
+  "nameplate_minimum_paper_fraction": 0.6,
+  "temporal_consensus": {
+    "window": 5,
+    "votes": 3,
+    "mean_score": 0.8,
+    "mean_margin": 0.35
+  },
+  "fire_detector": "/home/mowen/newznzc_ws/vision_training/models/building_fire/20261122_180747_1wizmfub",
+  "selection_20261123": "Claude：名牌用原检测器20261120_134437；火苗用现场纠错检测器20261122_180747；楼名用现场纠错续训20261122_181657。predict.py加火苗去重阈值0.40、火苗须低于名牌下沿、名牌距画面边≥20px。单帧：原76张75/76、现场24帧22/24、历史现场12/12、非楼宇150张读出楼名0；task_worker 3帧投票按楼分组：19组17/19（旧组合4/19）。旧索引 previous_latest_building_fire_reader_20261123.json"
+}

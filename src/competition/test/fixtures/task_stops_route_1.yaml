@@ -1,0 +1,35 @@
+name: route_1
+reviewed_long_segments:
+- from_id: 17
+  to_id: 18
+  from_xy: [3.592, 3.2545]
+  to_xy: [0.7596, 3.4925]
+  evidence: 'fixture models the field-verified route-1 straight corridor'
+points:
+  - {x: -0.008, y: -0.071, action: pass, logical_id: 0, tag: start}
+  - {x: 1.0373, y: -0.0939, action: pass, logical_id: 1, tag: traffic_light_1, task_views: [{task: traffic_light_1, offset_deg: 0}]}
+  - {x: 2.4972, y: -0.1315, action: pass, logical_id: 2, tag: street_A_1, task_views: [{task: street_A_1, offset_deg: 90}]}
+  - {x: 3.3953, y: -0.1364, action: pass, logical_id: 3, path_turn: true}
+  - {x: 3.4031, y: 0.4274, action: pass, logical_id: 4, tag: sign, task_views: [{task: sign, offset_deg: 0}, {task: street_A_2, offset_deg: 90}]}
+  - {x: 3.4382, y: 1.0465, action: pass, logical_id: 5, path_turn: true}
+  - {x: 2.5738, y: 1.108, action: pass, logical_id: 6, tag: street_A_3_B_1, task_views: [{task: street_A_3, offset_deg: 90}, {task: street_B_1, offset_deg: -90}]}
+  - {x: 1.798, y: 1.1348, action: pass, logical_id: 7, tag: building_A, path_turn: true, task_views: [{task: building_A, offset_deg: 0}]}
+  - {x: 1.8608, y: 1.9177, action: pass, logical_id: 8, tag: street_B_2, task_views: [{task: street_B_2, offset_deg: -90}]}
+  - {x: 1.8594, y: 1.9174, action: pass, logical_id: 9, tag: building_C, task_views: [{task: building_C, offset_deg: 90}]}
+  - {x: 1.8583, y: 1.916, action: pass, logical_id: 10, tag: traffic_light_2, task_views: [{task: traffic_light_2, offset_deg: 0}]}
+  - {x: 2.0171, y: 3.3723, action: pass, logical_id: 11, path_turn: true}
+  - {x: 2.5409, y: 3.2963, action: pass, logical_id: 12, tag: meter, task_views: [{task: meter, offset_deg: -90}]}
+  - {x: 3.5534, y: 3.2482, action: pass, logical_id: 13, path_turn: true}
+  - {x: 3.5351, y: 2.5305, action: pass, logical_id: 14, tag: building_D, task_views: [{task: building_D, offset_deg: -90}]}
+  - {x: 3.482, y: 1.799, action: pass, logical_id: 15, tag: street_B_3, task_views: [{task: street_B_3, offset_deg: -90}]}
+  - {x: 3.4809, y: 1.7742, action: pass, logical_id: 16, tag: turnaround, turnaround: true}
+  - {x: 3.592, y: 3.2545, action: pass, logical_id: 17, path_turn: true}
+  - {x: 0.7596, y: 3.4925, action: pass, logical_id: 18, path_turn: true}
+  - {x: 0.7579, y: 3.4852, action: pass, logical_id: 19, tag: plate_1, task_views: [{task: plate_1, offset_deg: -90}]}
+  - {x: 0.7323, y: 2.8349, action: pass, logical_id: 20, tag: plate_2, task_views: [{task: plate_2, offset_deg: -90}]}
+  - {x: 0.7284, y: 2.6705, action: pass, logical_id: 21, tag: trash, task_views: [{task: trash, offset_deg: 90}]}
+  - {x: 0.6993, y: 2.26, action: pass, logical_id: 22, tag: plate_3, task_views: [{task: plate_3, offset_deg: -90}]}
+  - {x: 0.6467, y: 1.7949, action: pass, logical_id: 23, tag: building_B, task_views: [{task: building_B, offset_deg: 90}]}
+  - {x: 0.6112, y: 1.1355, action: pass, logical_id: 24, tag: bike_area, task_views: [{task: bike_area, offset_deg: -90}]}
+  - {x: 0.5077, y: 0.1156, action: pass, logical_id: 25, path_turn: true}
+  - {x: -0.0463, y: 0.1196, action: pass, logical_id: 26, tag: park, park_face_previous: true}

@@ -1,0 +1,7 @@
+{
+  "model": "/home/mowen/newznzc_ws/vision_training/models/bike_state/20261116_195945_creo7djb",
+  "status": "complete_training_replay_only",
+  "independent_test": false,
+  "confidence": 0.6,
+  "reason": "46/46 images and 138/138 boxes match including 5 full-body correction images; verify with new views."
+}

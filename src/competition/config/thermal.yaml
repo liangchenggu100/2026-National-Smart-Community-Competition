@@ -1,0 +1,8 @@
+# 红外热像仪（D楼异常温度）
+# enabled：巡航是否在 D 楼用红外识别。11-26 用户：识别任务保留 → true。
+#   改成 false：D 楼不开红外、不原地等，直接"未识别"。
+enabled: true
+# check_at_startup：mission/base 启动前的相机检查里是否检查红外设备。11-26 用户：先删掉 → false。
+#   false 时只检查 RGB 相机；红外没插也能启动巡航（到 D 楼时读不到才报未识别）。
+# 11-28 用户：红外已接到小车上，启动检查加回红外 → true（mission 时红外缺失/被占用会拦截启动）。
+check_at_startup: true

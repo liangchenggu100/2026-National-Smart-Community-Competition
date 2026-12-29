@@ -1,0 +1,6 @@
+{
+  "model": "/home/mowen/newznzc_ws/meter_labeling/models/electric_ocr/20261122_114419_8ed4302f",
+  "metrics": "/home/mowen/newznzc_ws/meter_labeling/models/electric_ocr/20261122_114419_8ed4302f/metrics.json",
+  "status": "development_candidate",
+  "selection_20261124": "Claude：11-24 清晰相机新采16组（未参与训练）三帧表决整串 候选15/16、旧10/16，切为默认；旧索引 latest_electric_ocr_before_20261124.json"
+}

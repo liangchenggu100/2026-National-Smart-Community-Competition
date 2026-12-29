@@ -1,0 +1,3 @@
+name: route_1
+points:
+  - {x: -0.0023, y: -0.0162, yaw_deg: -0.74, action: stop, tag: start}

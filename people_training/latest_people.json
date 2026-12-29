@@ -1,0 +1,109 @@
+{
+  "model": "/home/mowen/newznzc_ws/people_training/models/people/20261122_165207_16qjv8yw",
+  "annotations": "/home/mowen/newznzc_ws/people_training/annotations/AB_all_20261122b/annotations.json",
+  "district": "A+B",
+  "districts": [
+    "A",
+    "B"
+  ],
+  "parts": {
+    "A": [
+      1,
+      2,
+      3
+    ],
+    "B": [
+      1,
+      2,
+      3
+    ]
+  },
+  "parts_by_district": {
+    "A": [
+      1,
+      2,
+      3
+    ],
+    "B": [
+      1,
+      2,
+      3
+    ]
+  },
+  "recommended_confidence": 0.5,
+  "model_selection": {
+    "selected_by": "user_field_comparison_20261123",
+    "selected_model": "/home/mowen/newznzc_ws/people_training/models/people/20261122_165207_16qjv8yw",
+    "comparison_note": "用户11-23现场对比：282张联合续训版明显优于161张版；同日加\"框上沿须低于画面25%\"排除场外近处真人（people_local.TOP_LIMIT_FRACTION）",
+    "previous_index": "previous_latest_people_before_20261123_all1122b.json"
+  },
+  "status": "export_verified_training_replay_only",
+  "verification": "/home/mowen/newznzc_ws/people_training/models/people/20261121_161439__6pe8h1q/export_verification/results.json",
+  "previous_model_saved_camera_regression": {
+    "scope": "replay_of_previously_reviewed_saved_camera_frames_same_layout_not_new_live_test",
+    "report": "/home/mowen/newznzc_ws/people_training/models/people/20261119_142154_292lxvxm/saved_camera_regression/results.json",
+    "passed_images": 13,
+    "images": 13,
+    "includes_B1_20261117_retest": true,
+    "independent_accuracy_established": false
+  },
+  "new_live_B_part1_test_pending": true,
+  "new_live_B_part2_test_pending": true,
+  "new_live_B_part3_test_pending": true,
+  "new_live_A_part2_test_pending": true,
+  "automatic_cross_view_deduplication_implemented": false,
+  "original_A_model_preserved": "/home/mowen/newznzc_ws/people_training/models/people/20261113_210416_sdoxs9f5",
+  "previous_default_model_preserved": "/home/mowen/newznzc_ws/people_training/models/people/20261119_142154_292lxvxm",
+  "previous_model_preserved": "/home/mowen/newznzc_ws/people_training/models/people/20261117_105450_3_bifglc",
+  "previous_latest_index": "/home/mowen/newznzc_ws/people_training/previous_latest_people_before_20261121_occlusion_switch.json",
+  "previous_models_field_tests": {
+    "B_part_1": {
+      "status": "three_saved_frames_visual_check_passed",
+      "scope": "three_saved_camera_frames_same_layout_visual_check_not_independent_dataset",
+      "review": "/home/mowen/newznzc_ws/people_training/field_reviews/20261113_220658_4jfqvz6p_B_part1.json",
+      "frames": 3,
+      "front_counts_per_frame": {
+        "community": 2,
+        "non_community": 1
+      }
+    },
+    "B_part_1_retest_20261117": {
+      "status": "previous_model_saved_frames_checked_with_new_model",
+      "review": "/home/mowen/newznzc_ws/people_training/field_reviews/20261117_103258_p6879dn2_B_part1.json",
+      "frames": 3,
+      "front_counts_per_frame": {
+        "community": 2,
+        "non_community": 1
+      },
+      "training_inclusion": false
+    }
+  },
+  "manual_front_inventories": {
+    "B_part_1": {
+      "report": "/home/mowen/newznzc_ws/people_training/field_reviews/B_part1_front_inventory_20261113_220658_4jfqvz6p/inventory.json",
+      "contact_sheet": "/home/mowen/newznzc_ws/people_training/field_reviews/B_part1_front_inventory_20261113_220658_4jfqvz6p/contact_sheet.jpg",
+      "observed_counts": {
+        "community": 2,
+        "non_community": 1
+      },
+      "observed_total": 3,
+      "whole_B_front_coverage_confirmed": false
+    }
+  },
+  "training_replay": {
+    "images": 282,
+    "front_count_images": 279,
+    "front_box_images": 270,
+    "scope": "training replay only"
+  },
+  "B_part_2_expected_front_counts_from_user_labels": {
+    "community": 3,
+    "non_community": 0,
+    "scope": "fixed layout training labels, requires fresh camera test"
+  },
+  "B_part_3_source_annotations": {
+    "path": "/home/mowen/newznzc_ws/people_training/annotations/B_part_3_20261118_212256_q5axoncx/annotations.json",
+    "sha256": "d49cee510052579664827d8a1857df3053bb1148c928aabaa1c6210960d45fda",
+    "reviewed_images": 20
+  }
+}

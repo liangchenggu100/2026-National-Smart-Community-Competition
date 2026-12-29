@@ -1,0 +1,16 @@
+{
+  "detector": "/home/mowen/newznzc_ws/vision_training/models/building_fire/20261120_134437_enr20811",
+  "name_reader": "/home/mowen/newznzc_ws/vision_training/models/building_name/20261120_135035_38ulusdd",
+  "detection_confidence": 0.25,
+  "thresholds": {
+    "nameplate": 0.6,
+    "fire_icon": 0.6
+  },
+  "minimum_name_score": 0.9,
+  "temporal_consensus": {
+    "window": 5,
+    "votes": 3,
+    "mean_score": 0.75,
+    "mean_margin": 0.35
+  }
+}

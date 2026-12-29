@@ -1,0 +1,10 @@
+# 国赛路线1教点中：今日起点 + 昨日最新4个点（坐标及通过点属性原样复用）。
+# 这5点只覆盖路线1前段；尚缺灯/指示牌任务标记、新增路段、折返点和倒车park。
+# 暂勿自主运行；新增点先用 guosai_extra.yaml 单独采集，退出教点后按实际经过顺序合并。
+name: route_1
+points:
+  - {x: -0.0023, y: -0.0162, yaw_deg: -0.74, action: stop, tag: start}
+  - {x: 1.059, y: 0.0073, action: pass}
+  - {x: 3.3139, y: -0.1133, action: pass}
+  - {x: 3.2703, y: 0.973, action: pass}
+  - {x: 1.8262, y: 1.0632, action: pass}

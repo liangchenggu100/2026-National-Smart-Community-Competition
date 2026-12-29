@@ -1,0 +1,6 @@
+{
+  "model": "/home/mowen/newznzc_ws/vision_training/models/bike_presence/20261121_164554_p13q1jjs",
+  "status": "complete_training_replay_only",
+  "independent_test": false,
+  "note": "11-22 恢复：训练器自动把索引改到 20261122_142253_n77ynm88（留出B3试训，新图几乎全漏，作废）。街区违停汇总不用本模型，用 street_vehicles.py（bike_state+形状规则）"
+}

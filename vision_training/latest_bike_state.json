@@ -1,0 +1,7 @@
+{
+  "model": "/home/mowen/newznzc_ws/vision_training/models/bike_state/20261123_212314_sf1fhwjv",
+  "status": "complete_training_replay_only",
+  "independent_test": false,
+  "confidence": 0.6,
+  "note": "11-23 Claude接入（用户现场确认测试成功）：GPT/Codex停车区新增车型联合续训，旧46/46保持、新37张32/37；独立留测6张未采。旧索引 previous_latest_bike_state_20261123.json"
+}

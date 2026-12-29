@@ -1,0 +1,267 @@
+map_image_sha256: 64bff04aedcdddf22dc05151b22073d23f3170435680b843e2bc7a08e2e70c3d
+map_yaml_at_teach_review: /home/mowen/newznzc_ws/other/maps/community_20261115_203958_JLBT9h/map.yaml
+map_yaml_sha256: 51b9fc1b951428b73e97e129569a08b4b43fa87d84da4d5d23014e54471535f6
+name: route_1_reteach_20261120_tasks
+reviewed_long_segments:
+- from_id: 17
+  to_id: 18
+  from_xy: [3.3555, 3.3647]
+  to_xy: [0.6448, 3.3846]
+  evidence: '2026-11-20实车路线1整轮17/17段：logs/20261120_214251_UWZfgV_run.json'
+points:
+- action: pass
+  logical_id: 0
+  point_name: start
+  tag: start
+  x: -0.0091
+  y: 0.0032
+- action: pass
+  logical_id: 1
+  point_name: light1
+  tag: traffic_light_1
+  task_views:
+  - offset_deg: 0
+    task: traffic_light_1
+  x: 1.1147
+  y: -0.0106
+- action: pass
+  logical_id: 2
+  point_name: a1
+  tag: street_A_1
+  task_views:
+  - offset_deg: 90
+    task: street_A_1
+  x: 2.7003
+  y: -0.0529
+- action: pass
+  logical_id: 3
+  path_turn: true
+  point_name: sign_corner
+  x: 3.3228
+  y: -0.0795
+- action: pass
+  logical_id: 4
+  point_name: sign
+  tag: sign
+  task_views:
+  - offset_deg: 0
+    task: sign
+  - offset_deg: 90
+    task: street_A_2
+  x: 3.3614
+  y: 0.5123
+- action: pass
+  logical_id: 5
+  path_turn: true
+  point_name: a3_corner
+  x: 3.3787
+  y: 1.1573
+- action: pass
+  logical_id: 6
+  point_name: a3_b1
+  tag: street_A_3_B_1
+  task_views:
+  - offset_deg: 90
+    task: street_A_3
+  - offset_deg: -90
+    task: street_B_1
+  x: 2.499
+  y: 1.1656
+- action: pass
+  logical_id: 7
+  path_turn: true
+  point_name: building_a
+  tag: building_A
+  task_views:
+  - offset_deg: 0
+    task: building_A
+  x: 1.7754
+  y: 1.1889
+- action: pass
+  logical_id: 8
+  point_name: b2_c
+  tag: street_B_2
+  task_views:
+  - offset_deg: -90
+    task: street_B_2
+  - continuous_turn: true
+    offset_deg: 90
+    task: building_C
+  x: 1.7325
+  y: 1.8522
+- action: pass
+  logical_id: 9
+  point_name: light2
+  x: 1.7363
+  y: 1.9631
+- action: pass
+  logical_id: 10
+  point_name: light2
+  tag: traffic_light_2
+  task_views:
+  - offset_deg: 0
+    task: traffic_light_2
+  x: 1.7363
+  y: 1.9631
+- action: pass
+  logical_id: 11
+  path_turn: true
+  point_name: meter_w
+  x: 1.776
+  y: 3.3752
+- action: pass
+  logical_id: 12
+  point_name: meter
+  tag: meter
+  task_views:
+  - offset_deg: -90
+    task: meter
+  x: 2.5264
+  y: 3.3511
+- action: pass
+  logical_id: 13
+  path_turn: true
+  point_name: meter_e
+  x: 3.4095
+  y: 3.3425
+- action: pass
+  logical_id: 14
+  point_name: building_d
+  tag: building_D
+  task_views:
+  - offset_deg: -90
+    task: building_D
+  x: 3.4367
+  y: 2.6495
+- action: pass
+  logical_id: 15
+  point_name: b_end
+  tag: street_B_3
+  task_views:
+  - offset_deg: -90
+    task: street_B_3
+  x: 3.3876
+  y: 1.9009
+- action: pass
+  logical_id: 16
+  point_name: b_end
+  tag: turnaround
+  turnaround: true
+  x: 3.3876
+  y: 1.9009
+- action: pass
+  logical_id: 17
+  path_turn: true
+  point_name: return_corner
+  x: 3.3555
+  y: 3.3647
+- action: pass
+  logical_id: 18
+  point_name: plate1
+  x: 0.6448
+  y: 3.3846
+- action: pass
+  logical_id: 19
+  path_turn: true
+  point_name: plate1
+  tag: plate_1
+  task_views:
+  - offset_deg: 0
+    task: plate_1
+  x: 0.6448
+  y: 3.3846
+- action: pass
+  logical_id: 20
+  point_name: plate2
+  tag: plate_2
+  task_views:
+  - offset_deg: -90
+    task: plate_2
+  - offset_deg: 90
+    task: trash
+  x: 0.6463
+  y: 2.7719
+- action: pass
+  logical_id: 21
+  point_name: plate2
+  x: 0.6463
+  y: 2.7719
+- action: pass
+  logical_id: 22
+  point_name: plate3
+  tag: plate_3
+  task_views:
+  - offset_deg: -90
+    task: plate_3
+  x: 0.6179
+  y: 2.1636
+- action: pass
+  logical_id: 23
+  point_name: building_b
+  tag: building_B
+  task_views:
+  - offset_deg: 90
+    task: building_B
+  x: 0.6158
+  y: 1.6622
+- action: pass
+  logical_id: 24
+  point_name: bike
+  tag: bike_area
+  task_views:
+  - offset_deg: -90
+    task: bike_area
+  x: 0.6058
+  y: 1.0532
+- action: stop
+  logical_id: 25
+  path_turn: true
+  point_name: park_entry
+  x: 0.5827
+  y: 0.0655
+- action: pass
+  logical_id: 26
+  point_name: park
+  reverse: true
+  tag: park
+  x: 0.0181
+  y: 0.0194
+raw_samples: /home/mowen/newznzc_ws/src/competition/routes/route_1_reteach_20261120.yaml
+raw_samples_sha256: 49545f43170f1d40f0b0c97edc7a37639f16300b2f6ab96ee70c6c511badb09d
+review:
+  coordinate_normalizations:
+  - anchor: 9
+    distance_m: 0.000984885780179502
+    original_xy:
+    - 1.6798
+    - 1.9168
+    point: 10
+    reason: nearby_same_position_under_3cm
+  - anchor: 15
+    distance_m: 0.1628184571846816
+    original_xy:
+    - 3.3341
+    - 2.0337
+    point: 16
+    reason: user_confirmed_same_position_before_after_turnaround
+  - anchor: 18
+    distance_m: 0.0027313000567498863
+    original_xy:
+    - 0.5471
+    - 3.3774
+    point: 19
+    reason: nearby_same_position_under_3cm
+  - anchor: 20
+    original_xy:
+    - 0.5992
+    - 2.7681
+    point: 21
+    reason: user_moved_trash_observation_to_plate_2
+  ground_test_status: pending
+  point_order: user_confirmed_handbook_0_to_26
+  raw_labels: absent_order_confirmed_by_user
+  turnaround_15_16: user_confirmed_same_position_before_after_turnaround
+task_source: /home/mowen/newznzc_ws/src/competition/routes/route_1_reteach_full_20261115_tasks.yaml
+task_source_sha256: 929af3bf6a2a810ea59f5106ed5bf6f25c71fc7bcb930f65a1b84d4980692929
+task_template: /home/mowen/newznzc_ws/src/competition/routes/route_1.yaml
+task_template_sha256: c413ccaf7ca3b6821376a4da62b2bee3d5447cdb54327b160b04ee5e03057fdd

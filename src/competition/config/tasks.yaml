@@ -1,0 +1,45 @@
+# 每个识别点的识别任务（巡航 task_recognition.py 与后台 task_worker.py 都读这个文件；改完下一轮生效）
+#
+# 每项可改的字段：
+#   frames:  到点后连拍几张交给识别（多帧表决）
+#   wait_s:  车原地等结果的最长秒数；0 = 拍完就走，后台慢慢识别
+#   enabled: false = 到点不拍照、不识别（只做观察转向），汇总写"未识别"
+#   models:  只给本项换模型（路径可以是模型目录或 building_fire 的组合索引 json）。
+#            名字：people / bike_presence / bike_state / building_fire / trash_sorting
+#   command: 整项替换成你自己的识别程序（填了就不再用内置识别）。程序这样被调用：
+#              <command> <结果目录> <图1> <图2> ...
+#            它必须在标准输出最后一行打印一个 JSON：
+#              {"sentence": "国赛格式的一句话或 null", "image": "画好框的结果图路径（可选）", "data": {...可选}}
+#            例：command: "python3 /home/mowen/newznzc_ws/my_meter.py"
+#
+# 单独调试某一项（不开车）：bash src/competition/run.sh task-replay <任务名> <图片或目录...>
+# 交通灯 traffic_light_* 由巡航当场判定（mission_lights.py），这里只能改 enabled。
+
+defaults:
+  frames: 3
+  wait_s: 0
+
+tasks:
+  traffic_light_1: {说明: 第一处红绿灯，等连续3帧绿灯放行（最多35s）, enabled: true}
+  traffic_light_2: {说明: 第二处红绿灯；训练场只有一套灯时设 false 只停1秒, enabled: false}
+
+  sign:        {说明: 禁行指示牌，巡航当场判定并选路线1/2, frames: 5}
+
+  street_A_1:  {说明: A街区第1观察点：人偶人数 + 违停车辆, frames: 5}
+  street_A_2:  {说明: A街区第2观察点, frames: 5}
+  street_A_3:  {说明: A街区第3观察点, frames: 5}
+  street_B_1:  {说明: B街区第1观察点, frames: 5}
+  street_B_2:  {说明: B街区第2观察点, frames: 5}
+  street_B_3:  {说明: B街区第3观察点, frames: 5}
+
+  building_A:  {说明: 楼宇A：楼名 + 火苗数}
+  building_B:  {说明: 楼宇B}
+  building_C:  {说明: 楼宇C}
+  building_D:  {说明: D楼热像异常楼层（热像仪未标定时立即失败）, wait_s: 8}
+
+  meter:       {说明: 站房仪表（数显电表读数）}
+  plate_1:     {说明: 1号停车位车牌}
+  plate_2:     {说明: 2号停车位车牌}
+  plate_3:     {说明: 3号停车位车牌}
+  trash:       {说明: 垃圾桶开闭/垃圾名称/投放正误}
+  bike_area:   {说明: 停车区非机动车正常/倒伏}

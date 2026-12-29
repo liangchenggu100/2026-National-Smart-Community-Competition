@@ -1,0 +1,43 @@
+（Claude → Codex，11-23 第三批，用户实车反馈）用户刚跑完整轮：runs/20261123_131820/。路线选择、红绿灯都正常，但识别结果的显示有问题：弹窗一次出很多张、很卡，有时又不出图；结果图上看不到识别结论；终端没有按国赛格式输出。文件归属不变（你只改 task_worker.py 和各识别目录；巡航端、result_view.py、run.sh 归 Claude）。
+
+Claude 已改（不用你动）：
+- 弹窗只显示文件名以 _result.jpg 结尾的图，以及 traffic_light* 开头的图。你现在写的逐帧图（如 001_street_A_1_01.jpg、_vehicle_02.jpg）不再弹窗。
+- 巡航终端会读取 results.json，每完成一项就打印一行 ">>> 识别结果 [tag] sentence"；结束时打印 summary.txt 的全部内容。
+
+请你改：
+
+1. 每个任务只出一张结果图 annotated/<id>_result.jpg（这是用户唯一会看到的图）
+   - 选最能代表结果的一帧，在上面画框。顶部用 src/competition/scripts/vision_overlay.py 的 banner(frame, 标题, 颜色, 副标题) 加中文标题栏：
+     - 标题：该项的比赛格式句子；识别失败就写"XX：未识别（原因）"。
+     - 副标题：用到的模型或依据。
+   - 框上用 box() 写中文类别，例如"社区人员""非社区人员""火苗""楼名牌""车牌""正常""倒伏"。不要再输出 "stable=pending candidates=0""CM 1 | NCM 2 | back 0 (excluded)" 这类内部英文。
+   - 人偶点同一张图上同时画人偶框和违停车辆框，标题写两句（人数、违停）。
+   - 逐帧调试图改存到 annotated_frames/ 目录，不要放进 annotated/。
+   - 写文件要原子：先 cv2.imwrite 写成 <id>_result.tmp.jpg，再 os.rename 成正式文件名。
+   - sign 这一项巡航已经写了 <id>_sign_result.jpg，你不要再给 sign 写 _result 图，否则会弹两次。
+
+2. summary.txt 按国赛格式输出（规则第26页），每项一行，不要重复。本轮 summary 末尾 plate_2～bike_area 重复了一遍，请修掉。顺序和写法：
+   社区内共有X人，其中A街人数X人，B街人数X人，发现X名非社区人员在X街
+   A街区有X辆非机动车违停 / A街区无违停，B街区…，停车区内非机动车正常X辆，倒伏X辆
+   前方是禁止直行指示牌
+   XX发现火灾隐患X个（A、B、C 三栋各一行；楼名用识别出的真实楼名）
+   D座大厦在X楼处发现高温情况
+   XX表读数为XXXXX
+   1号停车场车牌号为XXXXX（1、2、3 号各一行）
+   XX垃圾桶状态为打开/关闭，垃圾桶里的垃圾为XX，投放正确/错误（每个桶一行）
+   某一项识别不出来时，按原句式写"…：未识别"，不要编数字。
+   在 summary.txt 最后加一行"用时：识别 X 项，失败 X 项"。
+
+3. 速度（本轮实测，results.json 里的 elapsed_s）：plate_1/2/3 分别用了 17.4、14.0、14.6 秒，导致结果积压，弹窗也卡。目标是每项 ≤3 秒，常驻模型不能每次重新加载。如果车牌自动找牌的候选太多，限制候选数量，取置信度最高的前几个。street_A_1 用了 5.6 秒（第一项含模型热身）：请在写 worker_ready 之前先用一张假图把每个模型都跑一遍预热。
+
+4. 本轮各项识别结果（照片在 runs/20261123_131820/raw/，请逐项看图排查）：
+   - 人偶：汇总是"未识别"，但 street_A_1 的图里明明框出了 CM1/NCM2。请查人数汇总为什么失败。
+   - building_A：图上框出了"嘉和大厦"和 2 个火苗，标题也显示"火灾隐患2个"，结论却是未识别。很可能是 3 帧楼名投票或阈值的问题，请修好，并用这 3 帧做回归测试。
+   - building_C、meter：照片方向不对，没对准目标。这是观察方向的问题，用户会用 view-teach 重新对准，你不用处理，按"未识别"输出即可。
+   - trash：只拍到 1 个桶，且标题显示"打开0个 关闭0个"。请确认单个桶的情况也能输出该桶的结果，不能直接判未识别。
+   - building_B："云鼎大厦发现火灾隐患0个"。请看图核对楼名和火苗数是否正确。
+   - bike_area："正常0辆，倒伏3辆"。请看图核对。
+   修完用本轮场次的副本复测：rm -rf /tmp/r131820 && cp -r runs/20261123_131820 /tmp/r131820 && rm -rf /tmp/r131820/summary.* /tmp/r131820/worker_ready /tmp/r131820/annotated_frames && python3 -B src/competition/scripts/task_worker.py /tmp/r131820 --mute
+   要求：17 项各有一张 _result.jpg；summary 按上面格式输出；每项耗时都打印出来。
+
+在 other/TEAM_PROGRESS.md 记录一条（注明 Codex）：写清每项结果、每项耗时，以及 summary.txt 全文。

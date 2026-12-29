@@ -1,0 +1,21 @@
+# 构建产物和运行缓存
+/build
+/devel
+/install
+/log
+/logs
+__pycache__/
+*.py[cod]
+
+# 本地 Git 仓库和工具配置
+/backups/*.git/
+/.codex/
+/.agents/
+/.aws/
+
+# 当前仓库只保存独立巡航，原应用与识别成果沿用原位置
+/people_training/
+/src/robot_voice/
+/capture_keyboard.sh
+/other/routes/
+/other/README.md

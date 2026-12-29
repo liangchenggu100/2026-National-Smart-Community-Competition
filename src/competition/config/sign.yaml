@@ -1,0 +1,8 @@
+# 同一观察点：有牌走路线1，无牌走路线2。无牌现场样本尚未验证，保持关闭。
+enabled: false
+method: orb_reference
+frame_size: [640, 480]
+template: ../models/sign/20261112_141619_orb/reference.png
+template_sha256: 94d89b57441153807128fb8684c666842d8f6ee76c3e687733771066b6e82060
+present_frames: 3
+absent_frames: 5

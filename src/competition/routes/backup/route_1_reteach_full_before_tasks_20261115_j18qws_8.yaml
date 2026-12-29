@@ -1,0 +1,29 @@
+name: route_1_reteach_full_20261115
+points:
+  - {x: 0.0805, y: -0.0363, action: pass}
+  - {x: 1.0336, y: -0.078, action: pass}
+  - {x: 2.573, y: -0.0406, action: pass}
+  - {x: 3.3584, y: 0.051, action: pass}
+  - {x: 3.3636, y: 0.6033, action: pass}
+  - {x: 3.3558, y: 1.2324, action: pass}
+  - {x: 2.5258, y: 1.2288, action: pass}
+  - {x: 1.7524, y: 1.2128, action: pass}
+  - {x: 1.6786, y: 1.8695, action: pass}
+  - {x: 1.6789, y: 1.9164, action: pass}
+  - {x: 1.6798, y: 1.9168, action: pass}
+  - {x: 1.6978, y: 3.4029, action: pass}
+  - {x: 2.2428, y: 3.3865, action: pass}
+  - {x: 3.2393, y: 3.4417, action: pass}
+  - {x: 3.2037, y: 2.7246, action: pass}
+  - {x: 3.1729, y: 2.0566, action: pass}
+  - {x: 3.3341, y: 2.0337, action: pass}
+  - {x: 3.2928, y: 3.4277, action: pass}
+  - {x: 0.546, y: 3.3749, action: pass}
+  - {x: 0.5471, y: 3.3774, action: pass}
+  - {x: 0.5758, y: 2.7875, action: pass}
+  - {x: 0.6128, y: 2.5185, action: pass}
+  - {x: 0.6866, y: 2.2467, action: pass}
+  - {x: 0.765, y: 1.7188, action: pass}
+  - {x: 0.7721, y: 1.3626, action: pass}
+  - {x: 0.8166, y: 0.1967, action: pass}
+  - {x: 0.189, y: 0.0445, action: pass}

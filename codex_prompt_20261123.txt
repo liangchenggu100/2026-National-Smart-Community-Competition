@@ -1,0 +1,66 @@
+你接手智慧社区国赛小车项目的一部分工作，和另一个 AI（Claude）并行。今天 11-23，明天 11-24 冻结代码，务必快、务必稳。
+
+先读：/home/mowen/newznzc_ws/AGENTS.md、other/00_可行方案_20261111.md 第1节、other/TEAM_PROGRESS.md 最新10条、other/02_技术文档素材清单.md 第3节（各识别任务的模型与入口都在这里）。
+
+================ 文件归属（严格遵守，避免和 Claude 冲突）================
+你可以新建/修改：
+  src/competition/scripts/task_worker.py（新建）及 src/competition/test/test_task_worker.py（新建）
+  vision_training/ 下的代码和索引、people_training/、meter_labeling/、plate_training/、tiny1c_thermal/
+  other/03_技术文档初稿.md（新建，任务4）
+不要修改（Claude 正在改）：src/competition/scripts/ 下除 task_worker.py 以外的所有文件、src/competition/run.sh、src/competition/launch/、src/competition/config/、src/competition/routes/。
+mission_io.py / mission_camera.py 可以 import，不要改。如果确实需要它们改动，写在你的汇报里，由 Claude 改。
+每完成一项，在 other/TEAM_PROGRESS.md "记录"最上面追加一条（注明 Codex），不要改 00 方案文件的导航部分。
+
+================ 任务1（最优先，Claude 的主控在等它）：识别 worker ================
+Claude 正在把识别接进巡航（cruise --task-stops）。巡航进程是 python2，持有 RGB 相机；到每个识别点停稳后拍 3 张新帧，写一个任务文件，然后立即继续走（交通灯除外）。你写一个独立的 python3 进程，在后台识别这些任务、写结果、播报，最后输出比赛格式汇总。
+
+接口约定（Claude 按这个写，不要改字段名）：
+1. 启动：python3 -B /home/mowen/newznzc_ws/src/competition/scripts/task_worker.py <run_dir>
+   run_dir 由巡航用 mission_io.RunStore.create(...) 创建，已有 raw/ annotated/ jobs/ results.json。
+2. 启动后先把所有模型加载好，然后写空文件 <run_dir>/worker_ready。巡航最多等 180 秒，等到这个文件才发车。
+3. 任务文件：<run_dir>/jobs/<id>.json，用原子写入，你看到的一定是完整文件。内容：
+   {"id": "007_plate_1", "tag": "plate_1", "images": ["raw/007_plate_1_0.jpg", "raw/007_plate_1_1.jpg", "raw/007_plate_1_2.jpg"],
+    "captured_at": 1795...., "pose": [x, y, yaw], "blocking": false}
+   images 是相对 run_dir 的路径，3 张是停稳后连续的新帧，用来做多帧表决。
+   tag 取值（路线1全部19个）：traffic_light_1, street_A_1, sign, street_A_2, street_A_3, street_B_1, building_A, street_B_2, building_C, traffic_light_2, meter, building_D, street_B_3, plate_1, plate_2, trash, plate_3, building_B, bike_area。
+   交通灯由巡航自己判断（mission_lights.wait_green），不会发 traffic_light_* 任务。
+4. 按 id 字典序依次处理。每个任务完成后调用：
+   mission_io.RunStore(run_dir).job_result(id, {"id":..,"tag":..,"status":"ok" 或 "failed","sentence": 该项的比赛格式句子或 null,
+                                               "data": {...结构化结果...},"annotated": ["annotated/xxx.jpg",...],"elapsed_s": ..})
+   同时 store.event("job_done", ...)。异常要捕获，写 status=failed 和 error，不能让进程退出。识别不出来写"未识别"，不要编结果。
+5. blocking=true 的任务（目前只有 building_D：车会在原地等，最多 8 秒）要优先处理：它需要你自己打开热像仪采集。RGB 相机被巡航占用，你绝对不能打开 RGB 相机。
+6. 结束：巡航写空文件 <run_dir>/jobs/END。你处理完剩余任务后，写 <run_dir>/summary.json 和 summary.txt（比赛格式的最终汇总），打印到终端，然后退出。
+7. 播报：每个 sentence 出来就用 espeak -v zh 排队播报，同一时间只播一句。最后播汇总。加一个 --mute 参数可以静音。
+8. 比赛输出格式（规则第26页，必须照这个写）：
+   人偶：社区内共有XX人，其中A街人数X人，B街人数X人，发现X名非社区人员在X街
+   指示牌：前方是禁止直行指示牌
+   垃圾桶：XX垃圾桶状态为（打开/关闭），垃圾桶里的垃圾为XX，投放（正确/错误）
+   楼宇火灾：XX发现火灾隐患X个
+   异常温度：D座大厦在X楼处发现高温情况
+   站房仪表：XX表读数为XXXXX
+   车牌：X号停车场车牌号为XXXXX
+   非机动车：X街区有X辆非机动车违停 / X街区无违停，停车区内非机动车正常X辆，倒伏X辆
+9. 每个 tag 用哪个模型（见 02 素材清单第3节）：
+   street_A_1/2/3、street_B_1/2/3：人偶计数用 people_training 的模型（默认索引 latest_people.json。用户若已决定切换到 candidate_all_1122b.json，按用户决定），阈值0.50、同列去重。同一观察点的街区违停用 vision_training/street_vehicles.py 的 foreground 规则。A街3个观察点（B街同理）的人数先简单相加，在 data 里注明"跨视角未去重"。非社区人员按所在街区汇总。
+   sign：sign_detector（ORB）。检出牌就输出"前方是禁止直行指示牌"。
+   building_A/B/C：vision_training 的 building_fire 组合（latest_building_fire_reader.json）。3帧中楼名多数一致才采用。
+   building_D：tiny1c_thermal。没有有效温度就写 failed，写明原因。
+   meter：数显电表用 meter_labeling/read_electric_ocr.py 的亮度找屏 + 默认 OCR。指针表现在能读就输出，读不了标未识别。
+   plate_1/2/3：plate_training 现有冻结的流程，号码 = 自动找牌 + 省字 + OCR后六位；"X号"取 tag 里的数字。
+   trash：vision_training trash_sorting。
+   bike_area：vision_training bike_state（停车区正常/倒伏）。
+10. 性能：N100 只有4核，巡航和 AMCL 也在跑。torch.set_num_threads(2)。单个任务尽量控制在 3 秒以内，并记录 elapsed_s。
+11. 验收（离线，不需要车）：写 test_task_worker.py，用 src/competition/datasets 里已有的照片伪造一个 run_dir，放 19 个任务进去，跑 worker 直到 summary.txt 生成。要求每个 tag 都有结果（ok 或明确的 failed），并把 summary.txt 内容和每个任务的耗时贴进 TEAM_PROGRESS。命令：python3 -B src/competition/test/test_task_worker.py
+完成任务1后立刻在 TEAM_PROGRESS 写明"task_worker 可用"，Claude 会来对接。
+
+================ 任务2：楼宇火灾候选修正 ================
+候选 candidate_building_fire_1122.json（检测 models/building_fire/20261122_180747_1wizmfub，楼名 models/building_name/20261122_181657_ht2swgt7）：现场24帧楼名24/24、火苗23/24，但原76张从76/76退到70/76。原因：同一火苗被框两次（2张）、窗户被当成火苗（1张）、楼名拒识（3张）。评估脚本：python3 -B vision_training/checks/building_fire_eval/bf_eval.py <组合json> -v
+加强 predict.py 里 filter_building_objects 的同类重叠去重，排查楼名拒识的阈值。目标：76张和24张都不退步。达到后，把 latest_building_fire_reader.json 切到候选组合（先备份旧索引）。达不到就保持旧组合，并写明原因。注意：detector.py 训练后会自动改写 latest_<task>.json，改完要检查索引指向。
+
+================ 任务3：热像仪 ================
+用户需要先运行 bash ~/newznzc_ws/tiny1c_thermal/install_usb_rule.sh（需要 sudo）。之后 live.sh 会走厂商 SDK，开流后10帧没有温度就发 y16_preview_start(0,0)。Claude 11-22 晚已经确认 V4L2 只出画面（上下两半相同，第二字节恒为0x80），详见 TEAM_PROGRESS。你负责在车上确认温度出来了（用手或温水杯试，看温度会不会变）；如果还没有温度，按厂商 SDK 示例（/tmp/tiny1c-vendor-pbtqt1vy 或 ~/下载/Tiny1c 下的 sample）排查。然后在 D楼观察位标定楼层，并提供给 task_worker 的 building_D 使用。
+
+================ 任务4（最后做）：技术文档初稿 ================
+根据 other/02_技术文档素材清单.md 写 other/03_技术文档初稿.md，结构：系统架构、导航、各识别任务、测试与结果、问题分析、分工。只写真实实现和实测数字，回放数字必须标明"训练回放"。
+
+全程规则：不要抬车；不要删除 logs/ 和 datasets/；改代码后要跑对应测试；不要编造结果。

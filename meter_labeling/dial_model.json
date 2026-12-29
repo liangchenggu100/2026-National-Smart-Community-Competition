@@ -1,0 +1,610 @@
+{
+  "temperature": {
+    "a": -88.601478504463,
+    "b": -0.37138507814266575,
+    "cut": -165,
+    "lo": -30,
+    "hi": 50,
+    "outliers": 0,
+    "table": [
+      [
+        -168.0,
+        -30.0
+      ],
+      [
+        -189.0,
+        -20.0
+      ],
+      [
+        -208.0,
+        -10.0
+      ],
+      [
+        -235.0,
+        0.0
+      ],
+      [
+        -261.0,
+        10.0
+      ],
+      [
+        -279.0,
+        15.0
+      ],
+      [
+        -296.0,
+        20.0
+      ],
+      [
+        -310.0,
+        25.0
+      ],
+      [
+        -322.5,
+        30.0
+      ],
+      [
+        -335.0,
+        35.0
+      ],
+      [
+        -345.0,
+        40.0
+      ],
+      [
+        -368.5,
+        50.0
+      ]
+    ]
+  },
+  "humidity": {
+    "a": 12.869445561818196,
+    "b": -0.3598892117253197,
+    "cut": 40,
+    "lo": 0,
+    "hi": 100,
+    "outliers": 0,
+    "table": [
+      [
+        37.0,
+        0.0
+      ],
+      [
+        1.0,
+        12.0
+      ],
+      [
+        -18.0,
+        24.0
+      ],
+      [
+        -76.0,
+        38.0
+      ],
+      [
+        -79.0,
+        45.0
+      ],
+      [
+        -115.5,
+        50.0
+      ],
+      [
+        -132.0,
+        55.0
+      ],
+      [
+        -138.0,
+        60.0
+      ],
+      [
+        -147.5,
+        65.0
+      ],
+      [
+        -176.0,
+        76.0
+      ],
+      [
+        -197.0,
+        88.0
+      ],
+      [
+        -226.0,
+        100.0
+      ]
+    ]
+  },
+  "reference": {
+    "source": "/home/mowen/newznzc_ws/src/competition/datasets/06_站房仪表/仪表全景/20261124_094542__hkw3i1i/images/00001_20261124_094614_859939.png",
+    "box": [
+      185,
+      78,
+      345,
+      185
+    ],
+    "scale": 3
+  },
+  "fit_report": [
+    {
+      "group": 1,
+      "phase": "标定",
+      "image": "00001_20261124_093507_152710.png",
+      "temperature": -30.0,
+      "temperature_read": -30.0,
+      "humidity": 60.0,
+      "humidity_read": 60.0,
+      "t_angle": -168.0,
+      "h_angle": -138.0,
+      "inliers": 17
+    },
+    {
+      "group": 2,
+      "phase": "标定",
+      "image": "00003_20261124_093802_518379.png",
+      "temperature": -20.0,
+      "temperature_read": -20.0,
+      "humidity": 100.0,
+      "humidity_read": 100.0,
+      "t_angle": 171.0,
+      "h_angle": 134.0,
+      "inliers": 51
+    },
+    {
+      "group": 3,
+      "phase": "标定",
+      "image": "00001_20261124_093903_478372.png",
+      "temperature": -10.0,
+      "temperature_read": -10.0,
+      "humidity": 24.0,
+      "humidity_read": 24.5,
+      "t_angle": 152.0,
+      "h_angle": -20.0,
+      "inliers": 22
+    },
+    {
+      "group": 3,
+      "phase": "标定",
+      "image": "00002_20261124_093905_092974.png",
+      "temperature": -10.0,
+      "temperature_read": -10.0,
+      "humidity": 24.0,
+      "humidity_read": 22.1,
+      "t_angle": 152.0,
+      "h_angle": -15.0,
+      "inliers": 34
+    },
+    {
+      "group": 3,
+      "phase": "标定",
+      "image": "00003_20261124_093907_055708.png",
+      "temperature": -10.0,
+      "temperature_read": -10.5,
+      "humidity": 24.0,
+      "humidity_read": 24.0,
+      "t_angle": 153.0,
+      "h_angle": -18.0,
+      "inliers": 34
+    },
+    {
+      "group": 4,
+      "phase": "标定",
+      "image": "00001_20261124_093954_620202.png",
+      "temperature": 0.0,
+      "temperature_read": 0.0,
+      "humidity": 88.0,
+      "humidity_read": 88.4,
+      "t_angle": 125.0,
+      "h_angle": 162.0,
+      "inliers": 34
+    },
+    {
+      "group": 4,
+      "phase": "标定",
+      "image": "00002_20261124_093958_320567.png",
+      "temperature": 0.0,
+      "temperature_read": 0.0,
+      "humidity": 88.0,
+      "humidity_read": 88.0,
+      "t_angle": 125.0,
+      "h_angle": 163.0,
+      "inliers": 35
+    },
+    {
+      "group": 4,
+      "phase": "标定",
+      "image": "00003_20261124_094000_949621.png",
+      "temperature": 0.0,
+      "temperature_read": -0.4,
+      "humidity": 88.0,
+      "humidity_read": 87.4,
+      "t_angle": 126.0,
+      "h_angle": 164.0,
+      "inliers": 52
+    },
+    {
+      "group": 5,
+      "phase": "标定",
+      "image": "00001_20261124_094051_266839.png",
+      "temperature": 10.0,
+      "temperature_read": 10.0,
+      "humidity": 0.0,
+      "humidity_read": -0.3,
+      "t_angle": 99.0,
+      "h_angle": 38.0,
+      "inliers": 40
+    },
+    {
+      "group": 5,
+      "phase": "标定",
+      "image": "00002_20261124_094100_533092.png",
+      "temperature": 10.0,
+      "temperature_read": 10.6,
+      "humidity": 0.0,
+      "humidity_read": 0.7,
+      "t_angle": 97.0,
+      "h_angle": 35.0,
+      "inliers": 54
+    },
+    {
+      "group": 5,
+      "phase": "标定",
+      "image": "00003_20261124_094103_520464.png",
+      "temperature": 10.0,
+      "temperature_read": 10.0,
+      "humidity": 0.0,
+      "humidity_read": 0.0,
+      "t_angle": 99.0,
+      "h_angle": 37.0,
+      "inliers": 49
+    },
+    {
+      "group": 6,
+      "phase": "标定",
+      "image": "00001_20261124_094145_589016.png",
+      "temperature": 20.0,
+      "temperature_read": 20.0,
+      "humidity": 38.0,
+      "humidity_read": 38.0,
+      "t_angle": 64.0,
+      "h_angle": -76.0,
+      "inliers": 35
+    },
+    {
+      "group": 6,
+      "phase": "标定",
+      "image": "00002_20261124_094149_306606.png",
+      "temperature": 20.0,
+      "temperature_read": 20.0,
+      "humidity": 38.0,
+      "humidity_read": 46.2,
+      "t_angle": 64.0,
+      "h_angle": -88.0,
+      "inliers": 23
+    },
+    {
+      "group": 6,
+      "phase": "标定",
+      "image": "00003_20261124_094151_985153.png",
+      "temperature": 20.0,
+      "temperature_read": 20.7,
+      "humidity": 38.0,
+      "humidity_read": 37.8,
+      "t_angle": 62.0,
+      "h_angle": -75.0,
+      "inliers": 22
+    },
+    {
+      "group": 7,
+      "phase": "标定",
+      "image": "00001_20261124_094238_478724.png",
+      "temperature": 30.0,
+      "temperature_read": 29.8,
+      "humidity": 76.0,
+      "humidity_read": 76.6,
+      "t_angle": 38.0,
+      "h_angle": -177.0,
+      "inliers": 22
+    },
+    {
+      "group": 7,
+      "phase": "标定",
+      "image": "00003_20261124_094310_527470.png",
+      "temperature": 30.0,
+      "temperature_read": 30.2,
+      "humidity": 76.0,
+      "humidity_read": 75.6,
+      "t_angle": 37.0,
+      "h_angle": -175.0,
+      "inliers": 35
+    },
+    {
+      "group": 8,
+      "phase": "标定",
+      "image": "00001_20261124_094404_184141.png",
+      "temperature": 40.0,
+      "temperature_read": 40.0,
+      "humidity": 12.0,
+      "humidity_read": 11.7,
+      "t_angle": 15.0,
+      "h_angle": 2.0,
+      "inliers": 47
+    },
+    {
+      "group": 8,
+      "phase": "标定",
+      "image": "00002_20261124_094420_175716.png",
+      "temperature": 40.0,
+      "temperature_read": 40.0,
+      "humidity": 12.0,
+      "humidity_read": 12.0,
+      "t_angle": 15.0,
+      "h_angle": 1.0,
+      "inliers": 39
+    },
+    {
+      "group": 8,
+      "phase": "标定",
+      "image": "00003_20261124_094432_357158.png",
+      "temperature": 40.0,
+      "temperature_read": 40.0,
+      "humidity": 12.0,
+      "humidity_read": 12.6,
+      "t_angle": 15.0,
+      "h_angle": 0.0,
+      "inliers": 48
+    },
+    {
+      "group": 9,
+      "phase": "标定",
+      "image": "00001_20261124_094515_742014.png",
+      "temperature": 50.0,
+      "temperature_read": 50.2,
+      "humidity": 50.0,
+      "humidity_read": 49.4,
+      "t_angle": -9.0,
+      "h_angle": -111.0,
+      "inliers": 33
+    },
+    {
+      "group": 9,
+      "phase": "标定",
+      "image": "00003_20261124_094527_890809.png",
+      "temperature": 50.0,
+      "temperature_read": 49.8,
+      "humidity": 50.0,
+      "humidity_read": 51.4,
+      "t_angle": -8.0,
+      "h_angle": -120.0,
+      "inliers": 49
+    },
+    {
+      "group": 10,
+      "phase": "标定",
+      "image": "00001_20261124_094614_859939.png",
+      "temperature": 15.0,
+      "temperature_read": 15.6,
+      "humidity": 45.0,
+      "humidity_read": 46.9,
+      "t_angle": 79.0,
+      "h_angle": -93.0,
+      "inliers": 596
+    },
+    {
+      "group": 10,
+      "phase": "标定",
+      "image": "00002_20261124_094620_138387.png",
+      "temperature": 15.0,
+      "temperature_read": 15.0,
+      "humidity": 45.0,
+      "humidity_read": 45.0,
+      "t_angle": 81.0,
+      "h_angle": -79.0,
+      "inliers": 35
+    },
+    {
+      "group": 10,
+      "phase": "标定",
+      "image": "00003_20261124_094626_334021.png",
+      "temperature": 15.0,
+      "temperature_read": 14.7,
+      "humidity": 45.0,
+      "humidity_read": 42.7,
+      "t_angle": 82.0,
+      "h_angle": -78.0,
+      "inliers": 49
+    },
+    {
+      "group": 11,
+      "phase": "标定",
+      "image": "00001_20261124_094717_684862.png",
+      "temperature": 25.0,
+      "temperature_read": 25.0,
+      "humidity": 55.0,
+      "humidity_read": 53.2,
+      "t_angle": 50.0,
+      "h_angle": -126.0,
+      "inliers": 54
+    },
+    {
+      "group": 11,
+      "phase": "标定",
+      "image": "00002_20261124_094721_254262.png",
+      "temperature": 25.0,
+      "temperature_read": 25.0,
+      "humidity": 55.0,
+      "humidity_read": 55.0,
+      "t_angle": 50.0,
+      "h_angle": -132.0,
+      "inliers": 27
+    },
+    {
+      "group": 11,
+      "phase": "标定",
+      "image": "00003_20261124_094725_930506.png",
+      "temperature": 25.0,
+      "temperature_read": 23.9,
+      "humidity": 55.0,
+      "humidity_read": 55.8,
+      "t_angle": 53.0,
+      "h_angle": -133.0,
+      "inliers": 38
+    },
+    {
+      "group": 12,
+      "phase": "标定",
+      "image": "00001_20261124_094827_483258.png",
+      "temperature": 35.0,
+      "temperature_read": 35.0,
+      "humidity": 65.0,
+      "humidity_read": 65.2,
+      "t_angle": 25.0,
+      "h_angle": -148.0,
+      "inliers": 25
+    },
+    {
+      "group": 12,
+      "phase": "标定",
+      "image": "00002_20261124_094833_319416.png",
+      "temperature": 35.0,
+      "temperature_read": 35.0,
+      "humidity": 65.0,
+      "humidity_read": 64.7,
+      "t_angle": 25.0,
+      "h_angle": -147.0,
+      "inliers": 31
+    },
+    {
+      "group": 13,
+      "phase": "留测",
+      "image": "00001_20261124_094932_360776.png",
+      "temperature": -25.0,
+      "temperature_read": -26.2,
+      "humidity": 8.0,
+      "humidity_read": 9.3,
+      "t_angle": -176.0,
+      "h_angle": 9.0,
+      "inliers": 17
+    },
+    {
+      "group": 13,
+      "phase": "留测",
+      "image": "00002_20261124_094936_202047.png",
+      "temperature": -25.0,
+      "temperature_read": -25.7,
+      "humidity": 8.0,
+      "humidity_read": 9.7,
+      "t_angle": -177.0,
+      "h_angle": 8.0,
+      "inliers": 30
+    },
+    {
+      "group": 13,
+      "phase": "留测",
+      "image": "00003_20261124_094938_692966.png",
+      "temperature": -25.0,
+      "temperature_read": -20.5,
+      "humidity": 8.0,
+      "humidity_read": 3.3,
+      "t_angle": 172.0,
+      "h_angle": 27.0,
+      "inliers": 28
+    },
+    {
+      "group": 14,
+      "phase": "留测",
+      "image": "00001_20261124_095041_843940.png",
+      "temperature": -5.0,
+      "temperature_read": -5.2,
+      "humidity": 32.0,
+      "humidity_read": 30.3,
+      "t_angle": 139.0,
+      "h_angle": -44.0,
+      "inliers": 41
+    },
+    {
+      "group": 14,
+      "phase": "留测",
+      "image": "00002_20261124_095044_603847.png",
+      "temperature": -5.0,
+      "temperature_read": -5.9,
+      "humidity": 32.0,
+      "humidity_read": 31.7,
+      "t_angle": 141.0,
+      "h_angle": -50.0,
+      "inliers": 44
+    },
+    {
+      "group": 14,
+      "phase": "留测",
+      "image": "00003_20261124_095054_906138.png",
+      "temperature": -5.0,
+      "temperature_read": -5.6,
+      "humidity": 32.0,
+      "humidity_read": 33.4,
+      "t_angle": 140.0,
+      "h_angle": -57.0,
+      "inliers": 46
+    },
+    {
+      "group": 15,
+      "phase": "留测",
+      "image": "00001_20261124_095140_185066.png",
+      "temperature": 22.5,
+      "temperature_read": 22.9,
+      "humidity": 63.0,
+      "humidity_read": 67.1,
+      "t_angle": 56.0,
+      "h_angle": -153.0,
+      "inliers": 36
+    },
+    {
+      "group": 15,
+      "phase": "留测",
+      "image": "00002_20261124_095147_122292.png",
+      "temperature": 22.5,
+      "temperature_read": 22.9,
+      "humidity": 63.0,
+      "humidity_read": 65.6,
+      "t_angle": 56.0,
+      "h_angle": -149.0,
+      "inliers": 37
+    },
+    {
+      "group": 15,
+      "phase": "留测",
+      "image": "00003_20261124_095152_366488.png",
+      "temperature": 22.5,
+      "temperature_read": 23.2,
+      "humidity": 63.0,
+      "humidity_read": 66.7,
+      "t_angle": 55.0,
+      "h_angle": -152.0,
+      "inliers": 18
+    },
+    {
+      "group": 16,
+      "phase": "留测",
+      "image": "00001_20261124_095322_410417.png",
+      "temperature": 45.0,
+      "temperature_read": 107.2,
+      "humidity": 96.0,
+      "humidity_read": 91.7,
+      "t_angle": -143.0,
+      "h_angle": 154.0,
+      "inliers": 19
+    },
+    {
+      "group": 16,
+      "phase": "留测",
+      "image": "00003_20261124_095345_287498.png",
+      "temperature": 45.0,
+      "temperature_read": 44.7,
+      "humidity": 96.0,
+      "humidity_read": 91.7,
+      "t_angle": 4.0,
+      "h_angle": 154.0,
+      "inliers": 22
+    }
+  ]
+}

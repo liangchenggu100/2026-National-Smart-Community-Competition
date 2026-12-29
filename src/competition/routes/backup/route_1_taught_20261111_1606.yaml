@@ -1,0 +1,12 @@
+# 用户 2026-11-11 16:06 教点的原始记录（9 个点，全部为通过点），未经修改
+name: route_1
+points:
+  - {x: 0.9924, y: -0.0263, action: pass}
+  - {x: 3.3202, y: -0.121, action: pass}
+  - {x: 3.3517, y: 0.9984, action: pass}
+  - {x: 1.8687, y: 1.1645, action: pass}
+  - {x: 1.9349, y: 1.8314, action: pass}
+  - {x: 2.0049, y: 3.3637, action: pass}
+  - {x: 0.8435, y: 3.3765, action: pass}
+  - {x: 0.5067, y: 0.1831, action: pass}
+  - {x: -0.0155, y: 0.0939, action: pass}

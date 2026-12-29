@@ -1,0 +1,14 @@
+name: route_1
+points:
+  - {x: -0.0236, y: -0.0425, yaw_deg: 3.91, action: stop, tag: start}
+  - {x: 0.9932, y: -0.0437, action: pass}
+  - {x: 3.3244, y: -0.1737, action: pass}
+  - {x: 3.426, y: 1.0248, action: pass}
+  - {x: 1.8379, y: 1.099, action: pass}
+  - {x: 1.9227, y: 3.3311, action: pass}
+  - {x: 3.5581, y: 3.1651, action: pass}
+  - {x: 3.5143, y: 1.682, yaw_deg: 90.09, action: stop, tag: turnaround}
+  - {x: 3.5119, y: 3.2481, action: pass}
+  - {x: 0.7547, y: 3.3584, action: pass}
+  - {x: 0.3973, y: -0.0453, action: pass}
+  - {x: -0.1171, y: 0.0073, yaw_deg: 3.91, action: stop, tag: park}

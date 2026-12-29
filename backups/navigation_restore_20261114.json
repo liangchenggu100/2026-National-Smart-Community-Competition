@@ -1,0 +1,41 @@
+{
+  "created_at": "2026-11-14T17:51:16.362419",
+  "active_workspace": "/home/mowen/newznzc_ws",
+  "source_workspace": "/home/mowen/桌面/newznzc_ws",
+  "scope": "navigation-only writable package and route recording; only existing chassis/lidar/IMU packages and compiled devel reused; no vision/mission code copied or modified",
+  "navigation_core_sha256": "1760b0f31c0272d1f06276d96e7699eb5c6015eb41b56ddd5a62d4aed4df6841",
+  "route_1_sha256": "e5a9890363b418ef149b38953053bada1701334b0c8a12fafab4e6845c469d48",
+  "original_desktop_files_modified": false,
+  "recognition_training_files_modified": false,
+  "existing_desktop_logs_preserved": true,
+  "new_navigation_logs": "/home/mowen/newznzc_ws/src/competition/logs",
+  "unrelated_copies_removed": 26,
+  "active_navigation_scripts": [
+    "keyboard_control.py",
+    "omni_core.py",
+    "omni_ros.py",
+    "omni_run.py",
+    "omni_teach.py",
+    "set_start_pose.py",
+    "speed_test.py"
+  ],
+  "validation": {
+    "navigation_simulation_python2": "passed",
+    "navigation_simulation_python3": "passed",
+    "teach_storage_scenarios_per_interpreter": 6,
+    "teach_storage_python2": "passed",
+    "teach_storage_python3": "passed",
+    "speed_statistics": {
+      "tests": 4,
+      "status": "passed"
+    },
+    "cruise_cli_dry_run": "passed_current_5_point_route",
+    "base_launch_static_parse_nodes": 11,
+    "hardware_nodes_started": false,
+    "ros_fake_car": "not_run_cancelled_by_user",
+    "real_vehicle_run": "not_performed",
+    "controller_algorithm_AST": "unchanged",
+    "DriveParams_defaults": "unchanged",
+    "original_source_and_recognition_artifact_hash_checks": 329
+  }
+}

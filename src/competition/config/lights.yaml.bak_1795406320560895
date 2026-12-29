@@ -1,0 +1,3 @@
+# 用 run.sh light-calib traffic_light_1（以及 traffic_light_2）现场框灯箱后生成。
+# 未标定时 mission 拒绝开车；不能用示例坐标代替现场标定。
+lights: {}

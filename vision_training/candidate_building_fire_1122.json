@@ -1,0 +1,19 @@
+{
+  "detector": "/home/mowen/newznzc_ws/vision_training/models/building_fire/20261122_180747_1wizmfub",
+  "name_reader": "/home/mowen/newznzc_ws/vision_training/models/building_name/20261122_181657_ht2swgt7",
+  "detection_confidence": 0.25,
+  "thresholds": {
+    "nameplate": 0.6,
+    "fire_icon": 0.6
+  },
+  "minimum_name_score": 0.8,
+  "crop_agreement_minimum": 0.55,
+  "nameplate_minimum_paper_fraction": 0.6,
+  "temporal_consensus": {
+    "window": 5,
+    "votes": 3,
+    "mean_score": 0.8,
+    "mean_margin": 0.35
+  },
+  "candidate_note": "11-22 现场纠错24帧续训候选；阈值沿用默认组合"
+}

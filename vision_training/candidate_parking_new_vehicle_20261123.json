@@ -1,0 +1,9 @@
+{
+  "model": "/home/mowen/newznzc_ws/vision_training/models/bike_state/20261123_212314_sf1fhwjv",
+  "status": "candidate_training_replay_only",
+  "independent_test": false,
+  "confidence": 0.6,
+  "annotations": "/home/mowen/newznzc_ws/vision_training/annotations/parking_new_vehicle_20261123/combined.json",
+  "evaluation": "/home/mowen/newznzc_ws/vision_training/checks/parking_new_vehicle_20261123/candidate_evaluation.json",
+  "default_index_changed": false
+}

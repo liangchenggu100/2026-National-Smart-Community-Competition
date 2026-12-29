@@ -1,0 +1,7 @@
+{
+  "model": "/home/mowen/newznzc_ws/vision_training/models/bike_presence/20261123_172556_ovk19b_b",
+  "status": "candidate_training_development_replay_only",
+  "independent_test": false,
+  "default_switched": false,
+  "note": "Old and new street images combined. Parking and people models unchanged; field acceptance pending."
+}

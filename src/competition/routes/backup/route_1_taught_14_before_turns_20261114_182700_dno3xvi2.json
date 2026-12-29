@@ -1,0 +1,266 @@
+{
+  "raw_backup": "/home/mowen/newznzc_ws/src/competition/routes/backup/route_1_taught_14_before_turns_20261114_182700_dno3xvi2.yaml",
+  "raw_sha256": "44c1f3a5b1de066439e1a29e40fdc9482a2759ddd01d7f26af7796678c7a41c0",
+  "candidate": "/tmp/route_1_turn_semantics_uak14gez/route_1.yaml",
+  "source_count": 14,
+  "prepared_count": 12,
+  "kept_raw_indices_1_based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    10,
+    11,
+    12,
+    13
+  ],
+  "in_place_turns_raw_pairs": [
+    [
+      8,
+      9
+    ],
+    [
+      13,
+      14
+    ]
+  ],
+  "final_yaw_deg": 3.91,
+  "raw_return_point_offset_from_start_cm": 10.59,
+  "turnaround_yaw_deg": 90.09,
+  "prepared_route": "/home/mowen/newznzc_ws/src/competition/routes/route_1.yaml",
+  "prepared_sha256": "828a3d53333b35861feb713846e827dd00fd7bc7440ae70df0aaaa56d6a31c2a",
+  "applied_at": "2026-11-14T18:32:46.619513",
+  "kept_coordinates_changed": false,
+  "stage_lengths_m": [
+    11.5055,
+    8.265
+  ],
+  "offline_checks": {
+    "coordinate_preservation": "passed",
+    "in_place_turn_representation": "passed",
+    "two_leg_structure": "passed",
+    "full_route_simulations": [
+      {
+        "time": 112.34999999999789,
+        "length": 19.770516143588818,
+        "max_cross": 0.024544690285218537,
+        "max_cmd": 0.25,
+        "finals": [
+          [
+            0.007384647025775668,
+            1.7809135863515408
+          ],
+          [
+            0.004609642470259991,
+            0.5473389240345928
+          ]
+        ],
+        "max_vy": 0.0,
+        "mode": "default",
+        "seed": 1
+      },
+      {
+        "time": 113.24999999999784,
+        "length": 19.770516143588818,
+        "max_cross": 0.04327902347624122,
+        "max_cmd": 0.25,
+        "finals": [
+          [
+            0.005359878490804296,
+            1.2034371398779111
+          ],
+          [
+            0.006213409769799278,
+            0.5081399909274843
+          ]
+        ],
+        "max_vy": 0.0,
+        "mode": "default",
+        "seed": 2
+      },
+      {
+        "time": 112.54999999999788,
+        "length": 19.770516143588818,
+        "max_cross": 0.014976386108543422,
+        "max_cmd": 0.25,
+        "finals": [
+          [
+            0.0023531349447732807,
+            1.5387503145116304
+          ],
+          [
+            0.006123374248707924,
+            0.30616624663539027
+          ]
+        ],
+        "max_vy": 0.0,
+        "mode": "default",
+        "seed": 3
+      },
+      {
+        "time": 112.1499999999979,
+        "length": 19.770516143588818,
+        "max_cross": 0.02694388514962769,
+        "max_cmd": 0.25,
+        "finals": [
+          [
+            0.005850607760066248,
+            0.2815329415739494
+          ],
+          [
+            0.005684660656088034,
+            0.25906823616529745
+          ]
+        ],
+        "max_vy": 0.0,
+        "mode": "default",
+        "seed": 4
+      },
+      {
+        "time": 75.79999999999997,
+        "length": 19.770516143588818,
+        "max_cross": 0.040418833895834554,
+        "max_cmd": 0.42,
+        "finals": [
+          [
+            0.007714627739648766,
+            0.3533131144558218
+          ],
+          [
+            0.0017121770266105862,
+            1.430305493217333
+          ]
+        ],
+        "max_vy": 0.0,
+        "mode": "cruise",
+        "seed": 1
+      },
+      {
+        "time": 75.19999999999996,
+        "length": 19.770516143588818,
+        "max_cross": 0.03801275285176158,
+        "max_cmd": 0.42,
+        "finals": [
+          [
+            0.006571149056935404,
+            0.7685656058154436
+          ],
+          [
+            0.002783876791560384,
+            1.397845109738021
+          ]
+        ],
+        "max_vy": 0.0,
+        "mode": "cruise",
+        "seed": 2
+      },
+      {
+        "time": 75.99999999999994,
+        "length": 19.770516143588818,
+        "max_cross": 0.06357995275353104,
+        "max_cmd": 0.42,
+        "finals": [
+          [
+            0.007002156985432545,
+            0.4662714400820889
+          ],
+          [
+            0.0008891371044265796,
+            1.1167023339604945
+          ]
+        ],
+        "max_vy": 0.0,
+        "mode": "cruise",
+        "seed": 3
+      },
+      {
+        "time": 76.04999999999993,
+        "length": 19.770516143588818,
+        "max_cross": 0.07435075808628974,
+        "max_cmd": 0.42,
+        "finals": [
+          [
+            0.007175916161054894,
+            0.5723959365832749
+          ],
+          [
+            0.0062748748816025225,
+            1.740381438236547
+          ]
+        ],
+        "max_vy": 0.0,
+        "mode": "cruise",
+        "seed": 4
+      }
+    ],
+    "first_trial_035_simulations": [
+      {
+        "time": 79.8499999999976,
+        "length": 19.770516143588818,
+        "max_cross": 0.03601297118543771,
+        "max_cmd": 0.35,
+        "finals": [
+          [
+            0.005535876766627144,
+            2.182301598687567
+          ]
+        ],
+        "max_vy": 0.0,
+        "mode": "cruise_035",
+        "seed": 1
+      },
+      {
+        "time": 79.74999999999761,
+        "length": 19.770516143588818,
+        "max_cross": 0.033214113787134854,
+        "max_cmd": 0.35,
+        "finals": [
+          [
+            0.00506800697548507,
+            1.8707719267850678
+          ]
+        ],
+        "max_vy": 0.0,
+        "mode": "cruise_035",
+        "seed": 2
+      },
+      {
+        "time": 79.69999999999762,
+        "length": 19.770516143588818,
+        "max_cross": 0.05993066153710471,
+        "max_cmd": 0.35,
+        "finals": [
+          [
+            0.0014852979284905494,
+            2.22634389641426
+          ]
+        ],
+        "max_vy": 0.0,
+        "mode": "cruise_035",
+        "seed": 3
+      },
+      {
+        "time": 79.9499999999976,
+        "length": 19.770516143588818,
+        "max_cross": 0.07059293512689824,
+        "max_cmd": 0.35,
+        "finals": [
+          [
+            0.003978798115636342,
+            1.812736044060603
+          ]
+        ],
+        "max_vy": 0.0,
+        "mode": "cruise_035",
+        "seed": 4
+      }
+    ],
+    "cruise_042_legacy_6cm_gate": "not_passed_seeds_3_4_max_cross_7_44cm",
+    "new_vehicle_test": "pending",
+    "ROS_fake_car": "cancelled_by_user"
+  }
+}

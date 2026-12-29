@@ -1,0 +1,10 @@
+{
+  "src/competition/run.sh": "03e2b8ae2d48f5747b495fd6af846f2c8e8d1ccdeb9079baf49f64acb6aa6670",
+  "src/competition/scripts/omni_core.py": "e7bc74c0453cf4163e92d2c9036f10150326482f2d853695f614b0f05d7d9408",
+  "src/competition/scripts/omni_ros.py": "ac843bf1f86cf22e5322c0be8fa8f444b6ed49514de33fe8afd508fe2da94a83",
+  "src/competition/scripts/omni_run.py": "854e99a7c73ee22029e607829c47b4d9df34d47b6f9729a0d16b84a03be48312",
+  "src/competition/test/test_omni_core.py": "cfd5227083293c61c52c13249066713bb15cb90fe0a5e26b5370de41e7f033cc",
+  "src/competition/routes/route_1.yaml": "828a3d53333b35861feb713846e827dd00fd7bc7440ae70df0aaaa56d6a31c2a",
+  "other/00_\u53ef\u884c\u65b9\u6848_20261111.md": "ea8e8324368edc7de5bb95368ad80c14180bec5fe40617bdf9bf60383a006f6d",
+  "other/TEAM_PROGRESS.md": "e5e7bdf45aa324506d9e5263c50aabe26cc07d145014213289c494ed7326b384"
+}

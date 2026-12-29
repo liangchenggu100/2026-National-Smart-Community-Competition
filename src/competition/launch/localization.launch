@@ -1,0 +1,37 @@
+<launch>
+  <!-- 与 other/debug_localization.launch 相同，只是 AMCL 改读时间修正后的 /scan_amcl（见 scripts/scan_delay.py）。other/ 原文件不改。
+       11-20 方案A：laser_max_beams 60→120、odom_alpha1（转向噪声）0.1→0.3，减少原地转后的定位残差。旧版备份 logs/20261120_localization_before_A.launch.bak -->
+  <!-- Keep start and ekf running; stop gmapping before this launch. -->
+  <arg name="map_yaml"/>
+  <arg name="rviz" default="true"/>
+  <node pkg="map_server" type="map_server" name="map_server"
+        args="$(arg map_yaml)" output="screen" required="true"/>
+  <node pkg="competition" type="scan_delay.py" name="scan_delay" launch-prefix="python2" output="screen"/>
+  <node pkg="amcl" type="amcl" name="amcl" output="screen" required="true" clear_params="true">
+    <remap from="scan" to="/scan_amcl"/>
+    <param name="odom_model_type" value="omni"/>
+    <param name="odom_frame_id" value="odom"/>
+    <param name="base_frame_id" value="base_footprint"/>
+    <param name="global_frame_id" value="map"/>
+    <param name="use_map_topic" value="true"/>
+    <param name="first_map_only" value="true"/>
+    <param name="tf_broadcast" value="true"/>
+    <param name="transform_tolerance" value="0.2"/>
+    <param name="min_particles" value="500"/>
+    <param name="max_particles" value="2000"/>
+    <param name="update_min_d" value="0.05"/>
+    <param name="update_min_a" value="0.05"/>
+    <param name="laser_model_type" value="likelihood_field"/>
+    <param name="laser_max_range" value="12.0"/>
+    <param name="laser_max_beams" value="120"/>
+    <param name="odom_alpha1" value="0.3"/>
+    <param name="odom_alpha2" value="0.1"/>
+    <param name="odom_alpha3" value="0.1"/>
+    <param name="odom_alpha4" value="0.1"/>
+    <param name="odom_alpha5" value="0.1"/>
+    <param name="recovery_alpha_slow" value="0.001"/>
+    <param name="recovery_alpha_fast" value="0.1"/>
+  </node>
+  <node if="$(arg rviz)" pkg="rviz" type="rviz" name="localization_rviz"
+        args="-d $(find car_bringup)/../../other/localization_debug.rviz" output="log"/>
+</launch>

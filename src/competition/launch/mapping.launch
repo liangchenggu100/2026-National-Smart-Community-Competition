@@ -1,0 +1,9 @@
+<launch>
+  <!-- 只增加建图入口，复用原硬件/EKF/gmapping配置；不启动AMCL或巡航。 -->
+  <arg name="rviz" default="true"/>
+  <include file="$(find car_bringup)/../../other/debug_robot.launch"/>
+  <include file="$(find competition)/launch/ekf.launch"/>
+  <include file="$(find car_bringup)/../../other/debug_slam.launch">
+    <arg name="rviz" value="$(arg rviz)"/>
+  </include>
+</launch>

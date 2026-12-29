@@ -1,0 +1,14 @@
+# 密钥从环境变量 SILICONFLOW_API_KEY 读取，不写进结果和任务文件。
+api_url: https://api.siliconflow.cn/v1/chat/completions
+model: Qwen/Qwen2.5-VL-72B-Instruct
+
+# 先按方案 6.4 用现场照片验证，再启用对应任务。空表时存图/排队照常，结果记未配置。
+# 按完整 tag 查找，其次按末尾编号/字母之前的任务名查找（plate_1 -> plate）。
+# 配置示例（未启用）：
+# plate:
+#   prompt: '识别唯一一辆车的完整车牌，data 中返回 number，框出车牌。'
+#   required_fields: [number]
+#   require_boxes: true
+#   speech: '{tag}号车位车牌为{number}'
+# street_A / street_B 的人数统一用 data.people，只有两区各一份有效结果才自动相加。
+tasks: {}

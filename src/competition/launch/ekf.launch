@@ -1,0 +1,12 @@
+<launch>
+  <!-- 与 other/debug_ekf.launch 相同，只是陀螺仪改用按 config/imu_scale.yaml 校准后的 /wit/imu_scaled。
+       other/ 下的原文件不改。 -->
+  <node pkg="tf2_ros" type="static_transform_publisher" name="debug_base_footprint_to_base_link"
+        args="0 0 0 0 0 0 base_footprint base_link"/>
+  <node pkg="competition" type="imu_scale.py" name="imu_scale" launch-prefix="python2" output="screen"/>
+  <node pkg="robot_localization" type="ekf_localization_node" name="ekf_debug" output="screen">
+    <rosparam command="load" file="$(find car_bringup)/../../other/ekf_debug.yaml"/>
+    <param name="imu0" value="/wit/imu_scaled"/>
+    <remap from="odometry/filtered" to="/odom"/>
+  </node>
+</launch>

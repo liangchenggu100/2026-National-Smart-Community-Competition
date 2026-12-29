@@ -1,0 +1,6 @@
+name: route_1
+points:
+  - {x: 1.059, y: 0.0073, action: pass}
+  - {x: 3.3139, y: -0.1133, action: pass}
+  - {x: 3.2703, y: 0.973, action: pass}
+  - {x: 1.8262, y: 1.0632, action: pass}
